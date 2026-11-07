@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+pymongo
+internetarchive
+indic-transliteration
+pyyaml
+jsonschema
+pytest
+tqdm
+python-dotenv

@@ -1,0 +1,1137 @@
+{
+  "deityId": "D07",
+  "deity": {
+    "id": "D07",
+    "parentId": null,
+    "gu": "માતાજી",
+    "gujlish": "Mataji",
+    "imageUrl": "assets/images/deities/d07_mataji_banner.png",
+    "avatarUrl": "assets/images/deities/d07_ambaji_avatar.png",
+    "mediaAssetId": "img_deity_d07_mataji_banner",
+    "hi": "माताजी",
+    "sa": "माता",
+    "mr": "माताजी",
+    "bn": "মাতা দেবী",
+    "ta": "மாதாஜி",
+    "te": "మాతాజీ",
+    "en": "Mataji"
+  },
+  "workCount": 6,
+  "works": [
+    {
+      "_id": "jai-adhya-shakti",
+      "slug": "jai-adhya-shakti",
+      "title": {
+        "gu": "જય આદ્યા શક્તિ અંબાજી આરતી",
+        "gujlish": "Jai Adhya Shakti Ambaji Aarti",
+        "hi": "जय आद्या शक्ति अम्बाजी आरती",
+        "sa": "जय आद्याशक्ति अम्बिका आरती",
+        "mr": "जय आद्या शक्ती अंबाजी आरती",
+        "bn": "জয় আদ্যা শক্তি অম্বাজী আরতি",
+        "ta": "ஜெய் ஆத்யா சக்தி அம்பாஜி ஆரத்தி",
+        "te": "జై ఆద్యా శక్తి అంబాజీ హారతి",
+        "en": "Jai Adhya Shakti Ambaji Aarti"
+      },
+      "deityId": "D07",
+      "deity": {
+        "gu": "માતાજી",
+        "gujlish": "Mataji",
+        "hi": "माताजी",
+        "sa": "माता",
+        "mr": "माताजी",
+        "bn": "মাতা দেবী",
+        "ta": "மாதாஜி",
+        "te": "మాతాజీ",
+        "en": "Mataji"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Shivalal Bhatt (Surat, 17th c.)",
+      "durationMin": 7,
+      "occasionIds": [
+        "navratri",
+        "shukravar",
+        "punam",
+        "diwali"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપંક્તિ / પડવો",
+            "gujlish": "Refrain / Padvo",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "పల్లవి",
+            "en": "Refrain"
+          },
+          "text": "જય આદ્યા શક્તિ, મા જય આદ્યા શક્તિ,\nઅખંડ બ્રહ્માંડ દીપાવ્યા, પડવે પ્રગટ્યા મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "जय आद्या शक्ति, मा जय आद्या शक्ति,\nअखंड ब्रह्मांड दीपाव्या, पडवे प्रगट्या मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Jai Aadhya Shakti, Ma Jai Aadhya Shakti,\nAkhanda brahmanda deepavya, padave pragatya Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": true
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "બીજ",
+            "gujlish": "Beej",
+            "hi": "बीज",
+            "sa": "बीज",
+            "mr": "बीज",
+            "bn": "বীজ",
+            "ta": "பீஜ",
+            "te": "బీజ",
+            "en": "Beej"
+          },
+          "text": "દ્વિતીયા બેય સ્વરૂપ, શિવશક્તિ જાણું, મા શિવશક્તિ જાણું,\nબ્રહ્મા ગણપતિ ગાએ, હર ગાએ હર મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "द्वितीया बेय स्वरूप, शिवशक्ति जाणुं, मा शिवशक्ति जाणुं,\nब्रह्मा गणपति गाए, हर गाए हर मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Dvitiya beya swaroop, Shivashakti janum, Ma Shivashakti janum,\nBrahma Ganapati gaaye, Hara gaaye Hara Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "ત્રીજ",
+            "gujlish": "Treej",
+            "hi": "त्रीज",
+            "sa": "त्रीज",
+            "mr": "त्रीज",
+            "bn": "ত্রীজ",
+            "ta": "த்ரீஜ",
+            "te": "త్రీజ",
+            "en": "Treej"
+          },
+          "text": "તૃતીયા ત્રણ સ્વરૂપ, ત્રિભુવનમાં બેઠાં, મા ત્રિભુવનમાં બેઠાં,\nત્રયા થકી તરવેણી, તું તરવેણી મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "तृतीया त्रण स्वरूप, त्रिभुवनमां बेठां, मा त्रिभुवनमां बेठां,\nत्रया थकी तरवेणी, तुं तरवेणी मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Tritiya trana swaroop, tribhuvanma betha, Ma tribhuvanma betha,\nTraya thaki taraveni, tu taraveni Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "ચોથ",
+            "gujlish": "Choth",
+            "hi": "चोथ",
+            "sa": "चोथ",
+            "mr": "चोथ",
+            "bn": "চোথ",
+            "ta": "சோத",
+            "te": "చోథ",
+            "en": "Choth"
+          },
+          "text": "ચોથે ચતુરા મહાલક્ષ્મી, મા સચરાચર વ્યાપ્યાં, મા સચરાચર વ્યાપ્યાં,\nચાર ભુજા ચૌદિશા, પ્રગટ્યાં દક્ષિણમાં.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "चोथे चतुरा महालक्ष्मी, मा सचराचर व्याप्यां, मा सचराचर व्याप्यां,\nचार भुजा चौदिशा, प्रगट्यां दक्षिणमां.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Chothe chatura Mahalakshmi, Ma sacharachara vyapya, Ma sacharachara vyapya,\nChara bhuja chaudisha, pragatya dakshinma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "પાંચમ",
+            "gujlish": "Pancham",
+            "hi": "पांचम",
+            "sa": "पांचम",
+            "mr": "पांचम",
+            "bn": "পাংচম",
+            "ta": "பாம்சம",
+            "te": "పాంచమ",
+            "en": "Pancham"
+          },
+          "text": "પંચમી પંચ ઋષિ, પંચમી ગુણ પદ્મા, મા પંચમી ગુણ પદ્મા,\nપંચતત્ત્વ ત્યાં સોહીએ, પંચે તત્ત્વોમાં.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "पंचमी पंच ऋषि, पंचमी गुण पद्मा, मा पंचमी गुण पद्मा,\nपंचतत्त्व त्यां सोहीए, पंचे तत्त्वोमां.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Panchami pancha rishi, panchami guna padma, Ma panchami guna padma,\nPanchatattva tyan sohie, panche tattvoma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 6,
+          "label": {
+            "gu": "છઠ્ઠ",
+            "gujlish": "Chhath",
+            "hi": "छठ्ठ",
+            "sa": "छठ्ठ",
+            "mr": "छठ्ठ",
+            "bn": "ছঠ্ঠ",
+            "ta": "சட்ட",
+            "te": "ఛఠ్ఠ",
+            "en": "Chhath"
+          },
+          "text": "ષષ્ઠી તું નારાયણી, મહિષાસુર માર્યો, મા મહિષાસુર માર્યો,\nનરનારીના રૂપે, વ્યાપ્યાં સઘળે મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "षष्ठी तुं नारायणी, महिषासुर मार्यो, मा महिषासुर मार्यो,\nनरनारीना रूपे, व्याप्यां सघळे मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Shashthi tu Narayani, Mahishasura maryo, Ma Mahishasura maryo,\nNaranarina roope, vyapya saghale Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 7,
+          "label": {
+            "gu": "સાતમ",
+            "gujlish": "Satam",
+            "hi": "सातम",
+            "sa": "सातम",
+            "mr": "सातम",
+            "bn": "সাতম",
+            "ta": "ஸாதம",
+            "te": "సాతమ",
+            "en": "Satam"
+          },
+          "text": "સપ્તમી સપ્ત પાતાળ, સંધ્યા સાવિત્રી, મા સંધ્યા સાવિત્રી,\nગૌ ગંગા ગાયત્રી, ગૌરી-ગીતા મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "सप्तमी सप्त पाताळ, संध्या सावित्री, मा संध्या सावित्री,\nगौ गंगा गायत्री, गौरी-गीता मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Saptami sapta patala, sandhya Savitri, Ma sandhya Savitri,\nGau Ganga Gayatri, Gauri-Geeta Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 8,
+          "label": {
+            "gu": "આઠમ",
+            "gujlish": "Aatham",
+            "hi": "आठम",
+            "sa": "आठम",
+            "mr": "आठम",
+            "bn": "আঠম",
+            "ta": "ஆடம",
+            "te": "ఆఠమ",
+            "en": "Aatham"
+          },
+          "text": "અષ્ટમી અષ્ટ ભુજા, આઈ આનંદા, મા આઈ આનંદા,\nસુરનર મુનિવર જન્મ્યા, દેવો દૈત્યોમાં.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "अष्टमी अष्ट भुजा, आई आनंदा, मा आई आनंदा,\nसुरनर मुनिवर जन्म्या, देवो दैत्योमां.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ashtami ashta bhuja, Aai Ananda, Ma Aai Ananda,\nSuranara munivara janmya, devo daityoma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 9,
+          "label": {
+            "gu": "નોમ",
+            "gujlish": "Nom",
+            "hi": "नोम",
+            "sa": "नोम",
+            "mr": "नोम",
+            "bn": "নোম",
+            "ta": "நோம",
+            "te": "నోమ",
+            "en": "Nom"
+          },
+          "text": "નવમી નવકુળ નાગ, સેવે નવ દુર્ગા, મા સેવે નવ દુર્ગા,\nનવરાત્રીનાં પૂજન, શિવરાત્રીનાં અર્ચન, કીધાં હર બ્રહ્મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "नवमी नवकुळ नाग, सेवे नव दुर्गा, मा सेवे नव दुर्गा,\nनवरात्रीनां पूजन, शिवरात्रीनां अर्चन, कीधां हर ब्रह्मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Navami navakula naga, seve Nava Durga, Ma seve Nava Durga,\nNavaratrina poojana, Shivaratrina archana, kidha Hara Brahma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 10,
+          "label": {
+            "gu": "દશમ",
+            "gujlish": "Dasham",
+            "hi": "दशम",
+            "sa": "दशम",
+            "mr": "दशम",
+            "bn": "দশম",
+            "ta": "தஶம",
+            "te": "దశమ",
+            "en": "Dasham"
+          },
+          "text": "દશમી દશ અવતાર, જય વિજયાદશમી, મા જય વિજયાદશમી,\nરામે રામ રમાડ્યા, રાવણ રોળ્યો મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "दशमी दश अवतार, जय विजयादशमी, मा जय विजयादशमी,\nरामे राम रमाड्या, रावण रोळ्यो मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Dashami dasha avatara, Jai Vijayadashami, Ma Jai Vijayadashami,\nRame Rama ramadya, Ravana rolyo Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 11,
+          "label": {
+            "gu": "અગિયારસ",
+            "gujlish": "Agiyaras",
+            "hi": "अगियारस",
+            "sa": "अगियारस",
+            "mr": "अगियारस",
+            "bn": "অগিযারস",
+            "ta": "அகியாரஸ",
+            "te": "అగియారస",
+            "en": "Agiyaras"
+          },
+          "text": "એકાદશી અગિયારશ, કાત્યાયની કામા, મા કાત્યાયની કામા,\nકામદુર્ગા કાલિકા, શ્યામા ને રામા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "एकादशी अगियारश, कात्यायनी कामा, मा कात्यायनी कामा,\nकामदुर्गा कालिका, श्यामा ने रामा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ekadashi agiyarasha, Katyayani Kama, Ma Katyayani Kama,\nKamadurga Kalika, Shyama ne Rama.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 12,
+          "label": {
+            "gu": "બારસ",
+            "gujlish": "Baras",
+            "hi": "बारस",
+            "sa": "बारस",
+            "mr": "बारस",
+            "bn": "বারস",
+            "ta": "பாரஸ",
+            "te": "బారస",
+            "en": "Baras"
+          },
+          "text": "બારશે બાળા રૂપ, બહુચરી અંબા, મા બહુચરી અંબા,\nબટુકભૈરવ સોહીએ, કાળભૈરવ સોહીએ, તારા છે તુજ મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "बारशे बाळा रूप, बहुचरी अंबा, मा बहुचरी अंबा,\nबटुकभैरव सोहीए, काळभैरव सोहीए, तारा छे तुज मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Barashe bala roopa, Bahuchari Amba, Ma Bahuchari Amba,\nBatukabhairava sohie, Kalabhairava sohie, tara chhe tuja Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 13,
+          "label": {
+            "gu": "તેરસ",
+            "gujlish": "Teras",
+            "hi": "तेरस",
+            "sa": "तेरस",
+            "mr": "तेरस",
+            "bn": "তেরস",
+            "ta": "தேரஸ",
+            "te": "తేరస",
+            "en": "Teras"
+          },
+          "text": "તેરશે તુળજા રૂપ, તું તારુણી માતા, મા તું તારુણી માતા,\nબ્રહ્મા વિષ્ણુ સદાશિવ, ગુણ તારા ગાતા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "तेरशे तुळजा रूप, तुं तारुणी माता, मा तुं तारुणी माता,\nब्रह्मा विष्णु सदाशिव, गुण तारा गाता.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Terashe Tulaja roopa, tu taruni Mata, Ma tu taruni Mata,\nBrahma Vishnu Sadashiv, guna tara gata.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 14,
+          "label": {
+            "gu": "ચૌદસ",
+            "gujlish": "Chaudas",
+            "hi": "चौदस",
+            "sa": "चौदस",
+            "mr": "चौदस",
+            "bn": "চৌদস",
+            "ta": "சௌதஸ",
+            "te": "చౌదస",
+            "en": "Chaudas"
+          },
+          "text": "ચૌદશે ચૌદા સ્વરૂપ, ચંડ પ્રચંડા, મા ચંડ પ્રચંડા,\nસિંહવાહિની માતા, વ્યાપ્યા સઘળે મા.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "चौदशे चौदा स्वरूप, चंड प्रचंडा, मा चंड प्रचंडा,\nसिंहवाहिनी माता, व्याप्या सघळे मा.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Chaudashe chauda swaroopa, Chanda Prachanda, Ma Chanda Prachanda,\nSinhavahini Mata, vyapya saghale Ma.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 15,
+          "label": {
+            "gu": "પૂનમ",
+            "gujlish": "Poonam",
+            "hi": "पूनम",
+            "sa": "पूनम",
+            "mr": "पूनम",
+            "bn": "পূনম",
+            "ta": "பூநம",
+            "te": "పూనమ",
+            "en": "Poonam"
+          },
+          "text": "પૂર્ણિમે કુંભ ભયો, મંછપૂર્ણ કરુણા, મા મંછપૂર્ણ કરુણા,\nસંવત સોળે પ્રગટ્યા, રેવાને તીરે.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "पूर्णिमे कुंभ भयो, मंछपूर्ण करुणा, मा मंछपूर्ण करुणा,\nसंवत सोळे प्रगट्या, रेवाने तीरे.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Purnime kumbha bhayo, manchhapurna karuna, Ma manchhapurna karuna,\nSamvat sole pragatya, Revane teere.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 16,
+          "label": {
+            "gu": "ફળશ્રુતિ",
+            "gujlish": "Phalashruti",
+            "hi": "फलश्रुति",
+            "sa": "फलश्रुतिः",
+            "mr": "फलश्रुती",
+            "bn": "ফলশ্রুতি",
+            "ta": "பலஸ்ருதி",
+            "te": "ఫలశ్రుతి",
+            "en": "Phalashruti"
+          },
+          "text": "અંબાજીની આરતી જે કોઈ જન ગાશે, મા જે ભાવે ગાશે,\nસુખ સંપત્તિ થાશે, હર કૈલાસે જાશે.\nૐ જયો જયો મા જગદંબે.",
+          "textDeva": "अंबाजीनी आरती जे कोई जन गाशे, मा जे भावे गाशे,\nसुख संपत्ति थाशे, हर कैलासे जाशे.\nॐ जयो जयो मा जगदंबे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ambajini aarti je koi jana gashe, Ma je bhave gashe,\nSukha sampatti thashe, Hara Kailase jashe.\nOm Jayo Jayo Ma Jagadambe.",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "durga-chalisa",
+      "slug": "durga-chalisa",
+      "title": {
+        "gu": "શ્રી દુર્ગા ચાલીસા",
+        "gujlish": "Shri Durga Chalisa",
+        "hi": "श्री दुर्गा चालीसा",
+        "sa": "श्रीदुर्गाचालीसा",
+        "mr": "श्री दुर्गा चालीसा",
+        "bn": "শ্রী দুর্গা চালীসা",
+        "ta": "ஸ்ரீ துர்க்கை சாலிசா",
+        "te": "శ్రీ దుర్గా చాలీసా",
+        "en": "Shri Durga Chalisa"
+      },
+      "deityId": "D07",
+      "deity": {
+        "gu": "માતાજી",
+        "gujlish": "Mataji",
+        "hi": "माताजी",
+        "sa": "माता",
+        "mr": "माताजी",
+        "bn": "মাতা দেবী",
+        "ta": "மாதாஜி",
+        "te": "మాతాజీ",
+        "en": "Mataji"
+      },
+      "formId": "chalisa",
+      "form": {
+        "gu": "ચાલીસા",
+        "gujlish": "Chalisa",
+        "hi": "चालीसा",
+        "sa": "चालीसा",
+        "mr": "चालीसा",
+        "bn": "চালীসা",
+        "ta": "சாலிசா",
+        "te": "చాలీసా",
+        "en": "Chalisa"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Traditional Folk",
+      "durationMin": 8,
+      "occasionIds": [
+        "navratri",
+        "shukravar",
+        "diwali"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ચૌપાઈ ૧-૪",
+            "gujlish": "Chaupai 1-4",
+            "hi": "चौपाई ૧-૪",
+            "sa": "चौपाई ૧-૪",
+            "mr": "चौपाई ૧-૪",
+            "bn": "চৌপাই ૧-૪",
+            "ta": "சௌபாய் ૧-૪",
+            "te": "చౌపాయ్ ૧-૪",
+            "en": "Chaupai 1-4"
+          },
+          "text": "નમો નમો દુર્ગે સુખ કરની । નમો નમો અંબે દુઃખ હરની ॥\nનિરંકાર હૈ જ્યોતિ તુમ્હારી । તિહૂ લોક ફૈલી ઉજિયારી ॥\nશશિ લલાટ મુખ મહાવિશાલા । નેત્ર લાલ ભૃકુટિ વિકરાલા ॥\nરૂપ માતુ કો અધિક સુહાવે । દરશ કરત જન અતિ સુખ પાવે ॥",
+          "textDeva": "नमो नमो दुर्गे सुख करनी । नमो नमो अंबे दुःख हरनी ॥\nनिरंकार है ज्योति तुम्हारी । तिहू लोक फैली उजियारी ॥\nशशि ललाट मुख महाविशाला । नेत्र लाल भृकुटि विकराला ॥\nरूप मातु को अधिक सुहावे । दरश करत जन अति सुख पावे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Namo namo Durge sukha karani | Namo namo Ambe dukha harani ||\nNirankara hai jyoti tumhari | Tihu loka phaili ujiyari ||\nShashi lalata mukha mahavishala | Netra lala bhrikuti vikarala ||\nRoopa matu ko adhika suhave | Darasha karata jana ati sukha pave ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "ચૌપાઈ ૫-૮",
+            "gujlish": "Chaupai 5-8",
+            "hi": "चौपाई ૫-૮",
+            "sa": "चौपाई ૫-૮",
+            "mr": "चौपाई ૫-૮",
+            "bn": "চৌপাই ૫-૮",
+            "ta": "சௌபாய் ૫-૮",
+            "te": "చౌపాయ్ ૫-૮",
+            "en": "Chaupai 5-8"
+          },
+          "text": "તુમ સંસાર શક્તિ લય કીના । પાલન હેતુ અન્ન ધન દીના ॥\nઅન્નપૂર્ણા હુયિ જગ પાલા । તુમ હી આદિ સુંદરી બાલા ॥\nપ્રલયકાલ સબ નાશન હારી । તુમ ગૌરી શિવ શંકર પ્યારી ॥\nશિવ યોગી તુમ્હરે ગુણ ગાવેમ્ । બ્રહ્મા વિષ્ણુ તુમ્હેં નિત ધ્યાવેમ્ ॥",
+          "textDeva": "तुम संसार शक्ति लय कीना । पालन हेतु अन्न धन दीना ॥\nअन्नपूर्णा हुयि जग पाला । तुम ही आदि सुंदरी बाला ॥\nप्रलयकाल सब नाशन हारी । तुम गौरी शिव शंकर प्यारी ॥\nशिव योगी तुम्हरे गुण गावेम् । ब्रह्मा विष्णु तुम्हें नित ध्यावेम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Tuma sansara shakti laya keena | Palana hetu anna dhana deena ||\nAnnapoorna huyi jaga pala | Tuma hee aadi sundari bala ||\nPralayakala saba nashana hari | Tuma Gauri Shiva Shankara pyari ||\nShiva yogi tumhare guna gavain | Brahma Vishnu tumhain nita dhyavain ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "ચૌપાઈ ૯-૧૨",
+            "gujlish": "Chaupai 9-12",
+            "hi": "चौपाई ૯-૧૨",
+            "sa": "चौपाई ૯-૧૨",
+            "mr": "चौपाई ૯-૧૨",
+            "bn": "চৌপাই ૯-૧૨",
+            "ta": "சௌபாய் ૯-૧૨",
+            "te": "చౌపాయ్ ૯-૧૨",
+            "en": "Chaupai 9-12"
+          },
+          "text": "રૂપ સરસ્વતી કા તુમ ધારા । દે સુબુદ્ધિ ઋષિ મુનિન ઉબારા ॥\nધરા રૂપ નરસિંહ કો અંબા । પરગટ ભયિ ફાડ કે ખંબા ॥\nરક્ષા કર પ્રહ્લાદ બચાયો । હિરણ્યાક્ષ કો સ્વર્ગ પઠાયો ॥\nલક્ષ્મી રૂપ ધરો જગ માહીમ્ । શ્રી નારાયણ અંગ સમાહીમ્ ॥",
+          "textDeva": "रूप सरस्वती का तुम धारा । दे सुबुद्धि ऋषि मुनिन उबारा ॥\nधरा रूप नरसिंह को अंबा । परगट भयि फाड के खंबा ॥\nरक्षा कर प्रह्लाद बचायो । हिरण्याक्ष को स्वर्ग पठायो ॥\nलक्ष्मी रूप धरो जग माहीम् । श्री नारायण अंग समाहीम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Roopa Saraswati ka tuma dhara | De subuddhi rishi munina ubara ||\nDhara roopa Narasimha ko Amba | Paragata bhayi phada ke khamba ||\nRaksha kara Prahlada bachayo | Hiranyaksha ko swarga pathayo ||\nLakshmi roopa dharo jaga maheen | Shri Narayana anga samaheen ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "ચૌપાઈ ૧૩-૧૬",
+            "gujlish": "Chaupai 13-16",
+            "hi": "चौपाई ૧૩-૧૬",
+            "sa": "चौपाई ૧૩-૧૬",
+            "mr": "चौपाई ૧૩-૧૬",
+            "bn": "চৌপাই ૧૩-૧૬",
+            "ta": "சௌபாய் ૧૩-૧૬",
+            "te": "చౌపాయ్ ૧૩-૧૬",
+            "en": "Chaupai 13-16"
+          },
+          "text": "ક્ષીરસિંધુ મેં કરત વિલાસા । દયાસિંધુ દીજૈ મન આસા ॥\nહિંગલાજ મેં તુમ્હીં ભવાની । મહિમા અમિત ન જાત બખાની ॥\nમાતંગી ધૂમાવતિ માતા । ભુવનેશ્વરી બગલા સુખદાતા ॥\nશ્રી ભૈરવ તારા જગ તારિણી । છિન્ન ભાલ ભવ દુઃખ નિવારિણી ॥",
+          "textDeva": "क्षीरसिंधु में करत विलासा । दयासिंधु दीजै मन आसा ॥\nहिंगलाज में तुम्हीं भवानी । महिमा अमित न जात बखानी ॥\nमातंगी धूमावति माता । भुवनेश्वरी बगला सुखदाता ॥\nश्री भैरव तारा जग तारिणी । छिन्न भाल भव दुःख निवारिणी ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ksheerasindhu mein karata vilasa | Dayasindhu deejai mana aasa ||\nHingalaja mein tumheen Bhavani | Mahima amita na jata bakhani ||\nMatangee Dhoomavati Mata | Bhuvaneshwaree Bagala sukhadata ||\nShri Bhairava Tara jaga tarinee | Chhinna bhala bhava dukha nivarinee ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "ચૌપાઈ ૧૭-૨૦",
+            "gujlish": "Chaupai 17-20",
+            "hi": "चौपाई ૧૭-૨૦",
+            "sa": "चौपाई ૧૭-૨૦",
+            "mr": "चौपाई ૧૭-૨૦",
+            "bn": "চৌপাই ૧૭-૨૦",
+            "ta": "சௌபாய் ૧૭-૨૦",
+            "te": "చౌపాయ్ ૧૭-૨૦",
+            "en": "Chaupai 17-20"
+          },
+          "text": "કેહરિ વાહન સોહ ભવાની । લાંગુર વીર ચલત અગવાની ॥\nકર મેં ખપ્પર ખડગ વિરાજે । જાકો દેખ કાલ ડર ભાજે ॥\nસોહૈ કર મેં અસ્ત્ર ત્રિશૂલા । જાતે ઉઠત શત્રુ હિય શૂલા ॥\nનગરકોટિ મેં તુમ્હીં વિરાજત । તિહું લોક મેં ડંકા બાજત ॥",
+          "textDeva": "केहरि वाहन सोह भवानी । लांगुर वीर चलत अगवानी ॥\nकर में खप्पर खडग विराजे । जाको देख काल डर भाजे ॥\nसोहै कर में अस्त्र त्रिशूला । जाते उठत शत्रु हिय शूला ॥\nनगरकोटि में तुम्हीं विराजत । तिहुं लोक में डंका बाजत ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Kehari vahana soha Bhavani | Langura veera chalata agawani ||\nKara mein khappara khadaga viraje | Jako dekha kala dara bhaje ||\nSohai kara mein astra trishoola | Jate uthata shatru hiya shoola ||\nNagarakoti mein tumheen virajata | Tihu loka mein danka bajata ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 6,
+          "label": {
+            "gu": "સમાપન ચોપાઈ",
+            "gujlish": "Closing Chaupai",
+            "hi": "चौपाई સમાપન",
+            "sa": "चौपाई સમાપન",
+            "mr": "चौपाई સમાપન",
+            "bn": "চৌপাই સમાપન",
+            "ta": "சௌபாய் સમાપન",
+            "te": "చౌపాయ్ સમાપન",
+            "en": "Closing Chaupai"
+          },
+          "text": "જૈ જૈ જૈ દુર્ગા મહારાની । આદિશક્તિ જગજનની ભવાની ॥\nદુઃખહરણી સુખદાયિની માતા । અષ્ટસિદ્ધિ નવનિધિ કી દાતા ॥\nજો યહ ચાલીસા ગાવૈ । સબ સુખ ભોગ પરમપદ પાવૈ ॥\nદેવીદાસ શરણ નિજ જાની । કરહુ કૃપા જગદમ્બ ભવાની ॥",
+          "textDeva": "जै जै जै दुर्गा महारानी । आदिशक्ति जगजननी भवानी ॥\nदुःखहरणी सुखदायिनी माता । अष्टसिद्धि नवनिधि की दाता ॥\nजो यह चालीसा गावै । सब सुख भोग परमपद पावै ॥\nदेवीदास शरण निज जानी । करहु कृपा जगदम्ब भवानी ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Jai jai jai Durga Maharanee | Aadishakti jagajananee Bhavani ||\nDukhaharanee sukhadayinee Mata | Ashta siddhi navanidhi ki data ||\nJo yaha chalisa gavai | Saba sukha bhoga paramapada pavai ||\nDevidasa sharana nija janee | Karahu kripa Jagadamba Bhavani ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "mahishasura-mardini-stotram",
+      "slug": "mahishasura-mardini-stotram",
+      "title": {
+        "gu": "મહિષાસુરમર્દિની સ્તોત્રમ્",
+        "gujlish": "Mahishasura Mardini Stotram",
+        "hi": "महिषासुरमर्दिनी स्तोत्रम्",
+        "sa": "महिषासुरमर्दिनिस्तोत्रम्",
+        "mr": "महिषासुरमर्दिनी स्तोत्र",
+        "bn": "মহিষাসুরমর্দিনী স্তোত্রম",
+        "ta": "மகிஷாசுரமர்த்தினி ஸ்தோத்திரம்",
+        "te": "మహిషాసురమర్దిని స్తోత్రం",
+        "en": "Mahishasura Mardini Stotram"
+      },
+      "deityId": "D07",
+      "deity": {
+        "gu": "માતાજી",
+        "gujlish": "Mataji",
+        "hi": "माताजी",
+        "sa": "माता",
+        "mr": "माताजी",
+        "bn": "মাতা দেবী",
+        "ta": "மாதாஜி",
+        "te": "మాతాజీ",
+        "en": "Mataji"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Adi Shankaracharya (8th c.)",
+      "durationMin": 10,
+      "occasionIds": [
+        "tahevar-navratri",
+        "var-shukra",
+        "var-mangal"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અયિ ગિરિનંદિનિ નંદિતમેદિનિ વિશ્વવિનોદિનિ નંદનુતે\nગિરિવરવિંધ્યશિરોધિનિવાસિનિ વિષ્ણુવિલાસિનિ જિષ્ણુનુતે ।\nભગવતિ હે શિતિકંઠકુટુંબિનિ ભૂરિકુટુંબિનિ ભૂરિકૃતે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ॥",
+          "textDeva": "अयि गिरिनंदिनि नंदितमेदिनि विश्वविनोदिनि नंदनुते\nगिरिवरविंध्यशिरोधिनिवासिनि विष्णुविलासिनि जिष्णुनुते ।\nभगवति हे शितिकंठकुटुंबिनि भूरिकुटुंबिनि भूरिकृते\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ayi girinandini nanditamedini vishvavinodini nandanute\nGirivaravindhyashirodhinivasini vishnuvilasini jishnunute |\nBhagavati he shitikanthakutumbini bhoorikutumbini bhoorikrite\nJaya jaya he Mahishasuramardini ramyakapardini shailasute ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक २",
+            "sa": "श्लोकः २",
+            "mr": "श्लोक २",
+            "bn": "শ্লোক ২",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "સુરવરવર્ષિણિ દુર્ધરધર્ષિણિ દુર્મુખમર્ષિણિ હર્ષરતે\nત્રિભુવનપોષિણિ શંકરતોષિણિ કિલ્બિષમોષિણિ ઘોષરતે ।\nદનુજનિરોષિણિ દિતિસુતરોષિણિ દુર્મદશોષિણિ સિંધુસુતે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ॥",
+          "textDeva": "सुरवरवर्षिणि दुर्धरधर्षिणि दुर्मुखमर्षिणि हर्षरते\nत्रिभुवनपोषिणि शंकरतोषिणि किल्बिषमोषिणि घोषरते ।\nदनुजनिरोषिणि दितिसुतरोषिणि दुर्मदशोषिणि सिंधुसुते\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Suravaravarshini durdharadharshini durmukhamarshini harsharate\nTribhuvanaposhini shankaratoshini kilbishamoshini ghosharate |\nDanujaniroshini ditisutaroshini durmadashoshini sindhusute\nJaya jaya he Mahishasuramardini ramyakapardini shailasute ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक ३",
+            "sa": "श्लोकः ३",
+            "mr": "श्लोक ३",
+            "bn": "শ্লোক ৩",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "અયિ જગદંબ મદંબ કદંબવનપ્રિયવાસિનિ હાસરતે\nશિખરિશિરોમણિતુંગહિમાલયશૃંગનિજાલયમધ્યગતે ।\nમધુમધુરે મધુકૈટભગંજિનિ કૈટભભંજિનિ રાસરતે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ॥",
+          "textDeva": "अयि जगदंब मदंब कदंबवनप्रियवासिनि हासरते\nशिखरिशिरोमणितुंगहिमालयशृंगनिजालयमध्यगते ।\nमधुमधुरे मधुकैटभगंजिनि कैटभभंजिनि रासरते\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ayi jagadamba madamba kadambavanapriyavasini hasarate\nShikharishiromanitungahimalayashringanijalayamadhyagate |\nMadhumadhure madhukaitabhaganjini kaitabhabhanjini rasarate\nJaya jaya he Mahishasuramardini ramyakapardini shailasute ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "bhavani-ashtakam",
+      "slug": "bhavani-ashtakam",
+      "title": {
+        "gu": "શ્રી ભવાની અષ્ટકમ્",
+        "gujlish": "Shri Bhavani Ashtakam",
+        "hi": "श्री भवानी अष्टकम्",
+        "sa": "श्रीभवान्यष्टकम्",
+        "mr": "श्री भवानी अष्टक",
+        "bn": "শ্রী ভবানী অষ্টকম",
+        "ta": "ஸ்ரீ பவானி அஷ்டகம்",
+        "te": "శ్రీ భవానీ అష్టకం",
+        "en": "Shri Bhavani Ashtakam"
+      },
+      "deityId": "D07",
+      "deity": {
+        "gu": "માતાજી",
+        "gujlish": "Mataji",
+        "hi": "माताजी",
+        "sa": "माता",
+        "mr": "माताजी",
+        "bn": "মাতা দেবী",
+        "ta": "மாதாஜி",
+        "te": "మాతాజీ",
+        "en": "Mataji"
+      },
+      "formId": "ashtak",
+      "form": {
+        "gu": "અષ્ટક",
+        "gujlish": "Ashtak",
+        "hi": "अष्टक",
+        "sa": "अष्टकम्",
+        "mr": "अष्टक",
+        "bn": "অষ্টক",
+        "ta": "அஷ்டகம்",
+        "te": "అష్టకం",
+        "en": "Ashtak"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Adi Shankaracharya (8th c.)",
+      "durationMin": 5,
+      "occasionIds": [
+        "tahevar-navratri",
+        "var-shukra"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "ન તાતો ન માતા ન બંધુર્ન દાતા ન પુત્રો ન પુત્રી ન ભૃત્યો ન ભર્તા ।\nન જાયા ન વિદ્યા ન વૃત્તિર્મમૈવ ગતિસ્ત્વં ગતિસ્ત્વં ત્વમેકા ભવાનિ ॥",
+          "textDeva": "न तातो न माता न बंधुर्न दाता न पुत्रो न पुत्री न भृत्यो न भर्ता ।\nन जाया न विद्या न वृत्तिर्ममैव गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Na tato na mata na bandhurna data na putro na putri na bhrityo na bharta |\nNa jaya na vidya na vrittirmamaiva gatistvam gatistvam tvameka Bhavani ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक २",
+            "sa": "श्लोकः २",
+            "mr": "श्लोक २",
+            "bn": "শ্লোক ২",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "ભવાબ્ધાવપારે મહાદુઃખભીરુઃ પપાત પ્રકામી પ્રલોભી પ્રમત્તઃ ।\nકુસંસારપાશપ્રબદ્ધઃ સદાહં ગતિસ્ત્વં ગતિસ્ત્વં ત્વમેકા ભવાનિ ॥",
+          "textDeva": "भवाब्धावपारे महादुःखभीरुः पपात प्रकामी प्रलोभी प्रमत्तः ।\nकुसंसारपाशप्रबद्धः सदाहं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Bhavabdhavapare mahaduhkhabheeruh papata prakamee pralobhee pramattah |\nKusansarapashaprabaddhah sadaham gatistvam gatistvam tvameka Bhavani ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक ३",
+            "sa": "श्लोकः ३",
+            "mr": "श्लोक ३",
+            "bn": "শ্লোক ৩",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "ન જાનામિ દાનં ન ચ ધ્યાનયોગં ન જાનામિ તંત્રં ન ચ સ્તોત્રમંત્રમ્ ।\nન જાનામિ પૂજાં ન ચ ન્યાસયોગં ગતિસ્ત્વં ગતિસ્ત્વં ત્વમેકા ભવાનિ ॥",
+          "textDeva": "न जानामि दानं न च ध्यानयोगं न जानामि तंत्रं न च स्तोत्रमंत्रम् ।\nन जानामि पूजां न च न्यासयोगं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Na janami danam na cha dhyanayogam na janami tantram na cha stotramantram |\nNa janami poojam na cha nyasayogam gatistvam gatistvam tvameka Bhavani ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક ૪",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक ४",
+            "sa": "श्लोकः ४",
+            "mr": "श्लोक ४",
+            "bn": "শ্লোক ৪",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "વિવાદે વિષાદે પ્રમાદે પ્રવાસે જલે ચાનલે પર્વતે શત્રુમધ્યે ।\nઅરણ્યે શરણ્યે સદા માં પ્રપાહિ ગતિસ્ત્વં ગતિસ્ત્વં ત્વમેકા ભવાનિ ॥",
+          "textDeva": "विवादे विषादे प्रमादे प्रवासे जले चानले पर्वते शत्रुमध्ये ।\nअरण्ये शरण्ये सदा मां प्रपाहि गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Vivade vishade pramade pravase jale chanale parvate shatrumadhye |\nAranye sharanye sada mam prapahi gatistvam gatistvam tvameka Bhavani ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "શ્લોક ૫",
+            "gujlish": "Shloka 5",
+            "hi": "श्लोक ५",
+            "sa": "श्लोकः ५",
+            "mr": "श्लोक ५",
+            "bn": "শ্লোক ৫",
+            "ta": "ஸ்லோகம் 5",
+            "te": "శ్లోకం 5",
+            "en": "Shloka 5"
+          },
+          "text": "અનાથો દરિદ્રો જરારોગયુક્તો મહાક્ષીણદીનઃ સદા જાડ્યવક્ત્રઃ ।\nવિપત્તૌ પ્રવિષ્ટઃ પ્રનષ્ટઃ સદાહં ગતિસ્ત્વં ગતિસ્ત્વં ત્વમેકા ભવાનિ ॥",
+          "textDeva": "अनाथो दरिद्रो जरारोगयुक्तो महाक्षीणदीनः सदा जाड्यवक्त्रः ।\nविपत्तौ प्रविष्टः प्रनष्टः सदाहं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Anatho daridro jararogayukto mahaksheenadeenah sada jadyavaktrah |\nVipattau pravishtah pranashtah sadaham gatistvam gatistvam tvameka Bhavani ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "mahishasuramardini-stotram",
+      "slug": "mahishasuramardini-stotram",
+      "title": {
+        "gu": "શ્રી મહિષાસુરમર્દિની સ્તોત્રમ્",
+        "gujlish": "Shri Mahishasuramardini Stotram",
+        "hi": "श्री महिषासुरमर्दिनि स्तोत्रम्",
+        "sa": "श्रीमहिषासुरमर्दिनिस्तोत्रम्",
+        "mr": "श्री महिषासुरमर्दिनी स्तोत्र",
+        "bn": "শ্রী মহিষাসুরমর্দিনী স্তোত্রম",
+        "ta": "ஸ்ரீ மஹிஷாசுரமர்த்தினி ஸ்தோத்திரம்",
+        "te": "శ్రీ మహిషాసురమర్దిని స్తోత్రం",
+        "en": "Mahishasuramardini Stotram"
+      },
+      "deityId": "D07",
+      "deity": {
+        "gu": "માતાજી",
+        "gujlish": "Mataji",
+        "hi": "माताजी",
+        "sa": "माता",
+        "mr": "माताजी",
+        "bn": "মাতা দেবী",
+        "ta": "மாதாஜி",
+        "te": "మాతాజీ",
+        "en": "Mataji"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Jagadguru Adi Shankaracharya (788–820 CE)",
+      "durationMin": 5,
+      "occasionIds": [
+        "navratri",
+        "shukravar",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અયિ ગિરિનન્દિનિ નન્દિતમેદિનિ વિશ્વવિનોદિનિ નન્દનુતે\nગિરિવરવિન્ધ્યશિરોઽધિનિવાસિનિ વિષ્ણુવિલાસિનિ જિષ્ણુનુતે ૤\nભગવતિ હે શિતિકણ્ઠકુટુમ્બિનિ ભૂરિકુટુમ્બિનિ ભૂરિકૃતે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ૥ ૧ ૥",
+          "textDeva": "अयि गिरिनन्दिनि नन्दितमेदिनि विश्वविनोदिनि नन्दनुते\nगिरिवरविन्ध्यशिरोऽधिनिवासिनि विष्णुविलासिनि जिष्णुनुते ।\nभगवति हे शितिकण्ठकुटुम्बिनि भूरिकुटुम्बिनि भूरिकृते\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "ayi girinandini nanditamedini viśvavinodini nandanute\ngirivaravindhyaśiro'dhinivāsini viṣṇuvilāsini jiṣṇunute |\nbhagavati he śitikaṇṭhakuṭumbini bhūrikuṭumbini bhūrikṛte\njaya jaya he mahiṣāsuramardini ramyakapardini śailasute || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "સુરવરવર્ષિણિ દુર્ધરધર્ષિણિ દુર્મુખમર્ષિણિ હર્ષરતે\nત્રિભુવનપોષિણિ શંકરતોષિણિ કિલ્બિષમોષિણિ ઘોષરતે ૤\nદનુજનિકોષિણિ દિતિસુતરોષિણિ દુર્મદશોષિણિ સિન્ધુસુતે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ૥ ૨ ૥",
+          "textDeva": "सुरवरवर्षिणि दुर्धरधर्षिणि दुर्मुखमर्षिणि हर्षरते\nत्रिभुवनपोषिणि शंकरतोषिणि किल्बिषमोषिणि घोषरते ।\nदनुजनिकोषिणि दितिसुतरोषिणि दुर्मदशोषिणि सिन्धुसुते\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "suravaravarṣiṇi durdharadharṣiṇi durmukhamarṣiṇi harṣarate\ntribhuvanapoṣiṇi śaṃkaratoṣiṇi kilbiṣamoṣiṇi ghoṣarate |\ndanujanikoṣiṇi ditisutaroṣiṇi durmadaśoṣiṇi sindhusute\njaya jaya he mahiṣāsuramardini ramyakapardini śailasute || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "અયિ જગદમ્બ મદમ્બ કદમ્બવનપ્રિયવાસિનિ હાસરતે\nશિખરિશિરોમણિતુઙ્ગહિમાલયશૃઙ્ગરિજાલયમધ્યગતે ૤\nમધુમધુરે મધુકૈટભગઞ્જિનિ કૈટભભઞ્જિનિ રાસરતે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ૥ ૩ ૥",
+          "textDeva": "अयि जगदम्ब मदम्ब कदम्बवनप्रियवासिनि हासरते\nशिखरिशिरोमणितुङ्गहिमालयशृङ्गरिजालयमध्यगते ।\nमधुमधुरे मधुकैटभगञ्जिनि कैटभभञ्जिनि रासरते\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "ayi jagadamba madamba kadambavanapriyavāsini hāsarate\nśikhariśiromaṇituṅgahimālayaśṛṅgarijālayamadhyagate |\nmadhumadhure madhukaiṭabhagañjini kaiṭabhabhañjini rāsarate\njaya jaya he mahiṣāsuramardini ramyakapardini śailasute || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "કનકલસત્કલસિન્ધુજલૈરનુષિઞ્ચતિ તે ગુણરઙ્ગભુવં\nભજતિ સ કિં ન શચીકુચકુમ્ભતટીપરિરમ્ભસુખાનુકૃતિમ્ ૤\nતવ ચરણં શરણં કરવાણિ નતામરવાણિનિવાસપદે\nજય જય હે મહિષાસુરમર્દિનિ રમ્યકપર્દિનિ શૈલસુતે ૥ ૪ ૥",
+          "textDeva": "कनकलसत्कलसिन्धुजलैरनुषिञ्चति ते गुणरङ्गभुवं\nभजति स किं न शचीकुचकुम्भतटीपरिरम्भसुखानुकृतिम् ।\nतव चरणं शरणं करवाणि नतामरवाणिनिवासपदे\nजय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "kanakalasatkalasindhujalairanuṣiñcati te guṇaraṅgabhuvaṃ\nbhajati sa kiṃ na śacīkucakumbhataṭīparirambhasukhānukṛtim |\ntava caraṇaṃ śaraṇaṃ karavāṇi natāmaravāṇinivāsapade\njaya jaya he mahiṣāsuramardini ramyakapardini śailasute || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "devi-aparadha-kshamapana-stotram",
+      "slug": "devi-aparadha-kshamapana-stotram",
+      "title": {
+        "gu": "દેવી અપરાધ ક્ષમાપન સ્તોત્રમ્",
+        "gujlish": "Devi Aparadha Kshamapana Stotram",
+        "hi": "देवी अपराध क्षमापन स्तोत्रम्",
+        "sa": "देव्यपराधक्षमापनस्तोत्रम्",
+        "mr": "देवी अपराध क्षमापन स्तोत्र",
+        "bn": "দেবী অপরাধ ক্ষমাপন স্তোত্রম",
+        "ta": "தேவி அபராத க்ஷமாபண ஸ்தோத்திரம்",
+        "te": "దేవీ అపరాధ క్షమాపణ స్తోత్రం",
+        "en": "Devi Aparadha Kshamapana Stotram"
+      },
+      "deityId": "D07",
+      "deity": {
+        "gu": "માતાજી",
+        "gujlish": "Mataji",
+        "hi": "माताजी",
+        "sa": "माता",
+        "mr": "माताजी",
+        "bn": "মাতা দেবী",
+        "ta": "மாதாஜி",
+        "te": "మాతాజీ",
+        "en": "Mataji"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Jagadguru Adi Shankaracharya (788–820 CE)",
+      "durationMin": 4,
+      "occasionIds": [
+        "navratri",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "ન મન્ત્રં નો યન્ત્રં તદપિ ચ ન જાને સ્તુતિમહો\nન ચાહ્વાનં ધ્યાનં તદપિ ચ ન જાને સ્તુતિકથાઃ ૤\nન જાને મુદ્રાસ્તે તદપિ ચ ન જાને વિલપનં\nપરં જાને માતસ્ત્વદનુસરણં ક્લેશહરણમ્ ૥ ૧ ૥",
+          "textDeva": "न मन्त्रं नो यन्त्रं तदपि च न जाने स्तुतिमहो\nन चाह्वानं ध्यानं तदपि च न जाने स्तुतिकथाः ।\nन जाने मुद्रास्ते तदपि च न जाने विलपनं\nपरं जाने मातस्त्वदनुसरणं क्लेशहरणम् ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "na mantraṃ no yantraṃ tadapi ca na jāne stutimaho\nna cāhvānaṃ dhyānaṃ tadapi ca na jāne stutikathāḥ |\nna jāne mudrāste tadapi ca na jāne vilapanaṃ\nparaṃ jāne mātastvadanusaraṇaṃ kleśaharaṇam || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "વિધેરજ્ઞાનેન દ્રવિણવિરહેણાલસતયા\nવિધેયાશક્યત્વાત્તવ ચરણયોર્યા ચ્યુતિરભૂત્ ૤\nતદેતત્ ક્ષન્તવ્યં જનનિ સકલોદ્ધારિણિ શિવે\nકુપુત્રો જાયેત ક્વચિદપિ કુમાતા ન ભવતિ ૥ ૨ ૥",
+          "textDeva": "विधेरज्ञानेन द्रविणविरहेणालसतया\nविधेयाशक्यत्वात्तव चरणयोर्या च्युतिरभूत् ।\nतदेतत् क्षन्तव्यं जननि सकलोद्धारिणि शिवे\nकुपुत्रो जायेत क्वचिदपि कुमाता न भवति ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "vidherajñānena draviṇaviraheṇālasatayā\nvidheyāśakyatvāttava caraṇayoryā cyutirabhūt |\ntadetat kṣantavyaṃ janani sakaloddhāriṇi śive\nkuputro jāyeta kvacidapi kumātā na bhavati || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "પૃથિવ્યાં પુત્રાસ્તે જનનિ બહવઃ સન્તિ સરલાઃ\nપરં તેષાં મધ્યે વિરલતરલોઽહં તવ સુતઃ ૤\nમદીયોઽયં ત્યાગઃ સમુચિતમિદં નો તવ શિવે\nકુપુત્રો જાયેત ક્વચિદપિ કુમાતા ન ભવતિ ૥ ૩ ૥",
+          "textDeva": "पृथिव्यां पुत्रास्ते जननि बहवः सन्ति सरलाः\nपरं तेषां मध्ये विरलतरलोऽहं तव सुतः ।\nमदीयोऽयं त्यागः समुचितमिदं नो तव शिवे\nकुपुत्रो जायेत क्वचिदपि कुमाता न भवति ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "pṛthivyāṃ putrāste janani bahavaḥ santi saralāḥ\nparaṃ teṣāṃ madhye viralataralo'haṃ tava sutaḥ |\nmadīyo'yaṃ tyāgaḥ samucitamidaṃ no tava śive\nkuputro jāyeta kvacidapi kumātā na bhavati || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "આપત્સુ મગ્નઃ સ્મરણં ત્વદીયં કરોમિ દુર્ગે કરુણાર્ણવેશિ ૤\nનૈતચ્છઠત્વં મમ ભાવયેથાઃ ક્ષુધાર્તૃષાતઃ જનનીં સ્મરન્તિ ૥ ૪ ૥",
+          "textDeva": "आपत्सु मग्नः स्मरणं त्वदीयं करोमि दुर्गे करुणार्णवेशि ।\nनैतच्छठत्वं मम भावयेथाः क्षुधार्तृषातः जननीं स्मरन्ति ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "āpatsu magnaḥ smaraṇaṃ tvadīyaṃ karomi durge karuṇārṇaveśi |\nnaitacchaṭhatvaṃ mama bhāvayethāḥ kṣudhārtṛṣātaḥ jananīṃ smaranti || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

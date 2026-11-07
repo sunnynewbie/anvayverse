@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /api/shield/
+Disallow: /api/raw_sources/
+
+Sitemap: https://bhajanscapper.vercel.app/sitemap.xml
+

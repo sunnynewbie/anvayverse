@@ -1,0 +1,5 @@
+# Bhakti Vani Express API (read-only, MongoDB Atlas)
+# Do not commit secrets
+.env
+node_modules/
+package-lock.json

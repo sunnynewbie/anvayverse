@@ -1,0 +1,17 @@
+﻿{
+  "deployments": [
+    {
+      "version": "2.4.1",
+      "buildNumber": 108,
+      "deployedAt": "2026-11-07T15:29:03.000Z",
+      "apkFileName": "bhakti-vani-v2.4.1.apk",
+      "apkSizeMb": 55.8,
+      "sha256": "15a0ea051cb22692931c530bac4deafbb27ffa35dd5ddcda5a568823b26164d2",
+      "archivePath": "archive/apks/bhakti-vani-v2.4.1.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v2.4.1",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v2.4.1/bhakti-vani-v2.4.1.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app",
+      "notes": "Initial release with UI zero count fix published to GitHub Releases"
+    }
+  ]
+}

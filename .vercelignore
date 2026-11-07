@@ -1,0 +1,10 @@
+application
+data
+scrapper
+venv
+logs
+server/test-*.js
+server/_verify.js
+server/migrate.js
+server/start-server.js
+server/node_modules

@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "taxonomy-label",
+  "description": "Dual-label rule: every label needs gu + gujlish.",
+  "type": "object",
+  "required": ["id", "gu", "gujlish"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "parentId": {"type": ["string", "null"]},
+    "gu": {"type": "string", "minLength": 1},
+    "gujlish": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": true
+}

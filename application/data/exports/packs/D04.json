@@ -1,0 +1,768 @@
+{
+  "deityId": "D04",
+  "deity": {
+    "id": "D04",
+    "parentId": null,
+    "gu": "રામ",
+    "gujlish": "Ram",
+    "imageUrl": "assets/images/deities/d04_ram.png",
+    "avatarUrl": "assets/images/deities/d04_ram.png",
+    "mediaAssetId": "img_deity_d04_ram",
+    "hi": "राम",
+    "sa": "रामः",
+    "mr": "राम",
+    "bn": "রাম",
+    "ta": "ராமர்",
+    "te": "రాముడు",
+    "en": "Ram"
+  },
+  "workCount": 5,
+  "works": [
+    {
+      "_id": "aarti-kije-ramchandra-ji-ki",
+      "slug": "aarti-kije-ramchandra-ji-ki",
+      "title": {
+        "gu": "આરતી કીજે રામચંદ્ર જી કી",
+        "gujlish": "Aarti Kije Ramchandra Ji Ki",
+        "hi": "आरती कीजै रामचंद्र जी की",
+        "sa": "आरती कीजै रामचन्द्र जी की",
+        "mr": "आरती कीजै रामचंद्र जी की",
+        "bn": "আরতি কীজৈ রামচন্দ্র জী কী",
+        "ta": "ஆரத்தி கீஜை ராமசந்திர ஜீ கீ",
+        "te": "హారతి కీజై రామచంద్ర జీ కీ",
+        "en": "Aarti Kije Ramchandra Ji Ki"
+      },
+      "deityId": "D04",
+      "deity": {
+        "gu": "રામ",
+        "gujlish": "Ram",
+        "hi": "राम",
+        "sa": "रामः",
+        "mr": "राम",
+        "bn": "রাম",
+        "ta": "ராமர்",
+        "te": "రాముడు",
+        "en": "Ram"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Traditional Ramanandi",
+      "durationMin": 4,
+      "occasionIds": [
+        "ramnavmi",
+        "diwali",
+        "dashera"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપંક્તિ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "பல்லவி",
+            "en": "Refrain"
+          },
+          "text": "આરતી કીજે રામચંદ્ર જી કી,\nહરિ હરિ દુષ્ટ દલન સીતાપતિ જી કી.",
+          "textDeva": "आरती कीजे रामचंद्र जी की,\nहरि हरि दुष्ट दलन सीतापति जी की.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Aarti kije Ramchandra ji ki,\nHari Hari dushta dalana Sitapati ji ki.",
+          "meaning": null,
+          "isRefrain": true
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડી ૧",
+            "gujlish": "Kadi 1",
+            "hi": "कड़ी ૧",
+            "sa": "चरणम् ૧",
+            "mr": "कडवे ૧",
+            "bn": "চরণ ૧",
+            "ta": "சரணம் ૧",
+            "te": "చరణం ૧",
+            "en": "Kadi 1"
+          },
+          "text": "પહલી આરતી પુષ્પન કી માલા,\nકાલી નાગ નાથ લાયે ગોપાલા.",
+          "textDeva": "पहली आरती पुष्पन की माला,\nकाली नाग नाथ लाये गोपाला.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Pahali aarti pushpana ki mala,\nKali naga natha laye Gopala.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડી ૨",
+            "gujlish": "Kadi 2",
+            "hi": "कड़ी ૨",
+            "sa": "चरणम् ૨",
+            "mr": "कडवे ૨",
+            "bn": "চরণ ૨",
+            "ta": "சரணம் ૨",
+            "te": "చరణం ૨",
+            "en": "Kadi 2"
+          },
+          "text": "દૂસરી આરતી દેવકી નંદન,\nભક્ત ઉબારન કંસ નિકંદન.",
+          "textDeva": "दूसरी आरती देवकी नंदन,\nभक्त उबारन कंस निकंदन.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Doosari aarti Devaki nandana,\nBhakta ubarana Kansa nikandana.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "કડી ૩",
+            "gujlish": "Kadi 3",
+            "hi": "कड़ी ૩",
+            "sa": "चरणम् ૩",
+            "mr": "कडवे ૩",
+            "bn": "চরণ ૩",
+            "ta": "சரணம் ૩",
+            "te": "చరణం ૩",
+            "en": "Kadi 3"
+          },
+          "text": "તીસરી આરતી ત્રિભુવન મોહે,\nરત્ન સિંહાસન સીતારામ જી સોહે.",
+          "textDeva": "तीसरी आरती त्रिभुवन मोहे,\nरत्न सिंहासन सीताराम जी सोहे.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Teesari aarti tribhuvana mohe,\nRatna sinhasana Sitaram ji sohe.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "કડી ૪",
+            "gujlish": "Kadi 4",
+            "hi": "कड़ी ૪",
+            "sa": "चरणम् ૪",
+            "mr": "कडवे ૪",
+            "bn": "চরণ ૪",
+            "ta": "சரணம் ૪",
+            "te": "చరణం ૪",
+            "en": "Kadi 4"
+          },
+          "text": "ચૌથી આરતી ચહું જુગ પૂજા,\nદેવ નિરંજન સ્વામી ઔર ન દૂજા.",
+          "textDeva": "चौथी आरती चहुं जुग पूजा,\nदेव निरंजन स्वामी और न दूजा.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Chauthi aarti chahun juga pooja,\nDeva niranjana swami aura na dooja.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 6,
+          "label": {
+            "gu": "કડી ૫",
+            "gujlish": "Kadi 5",
+            "hi": "कड़ी ૫",
+            "sa": "चरणम् ૫",
+            "mr": "कडवे ૫",
+            "bn": "চরণ ૫",
+            "ta": "சரணம் ૫",
+            "te": "చరణం ૫",
+            "en": "Kadi 5"
+          },
+          "text": "પાંચવી આરતી રામ કો ભાવે,\nરામજી કા યશ નામદેવ જી ગાવેં.",
+          "textDeva": "पांचवी आरती राम को भावे,\nरामजी का यश नामदेव जी गावें.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Panchavi aarti Rama ko bhave,\nRamji ka yasha Namadeva ji gavein.",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "ram-raksha-stotram",
+      "slug": "ram-raksha-stotram",
+      "title": {
+        "gu": "શ્રી રામરક્ષા સ્તોત્રમ્",
+        "gujlish": "Shri Ram Raksha Stotram",
+        "hi": "श्री रामरक्षा स्तोत्रम्",
+        "sa": "श्रीरामरक्षास्तोत्रम्",
+        "mr": "श्री रामरक्षा स्तोत्र",
+        "bn": "শ্রী রামরক্ষা স্তোত্রম",
+        "ta": "ஸ்ரீ ராமரக்ஷா ஸ்தோத்திரம்",
+        "te": "శ్రీ రామరక్షా స్తోత్రం",
+        "en": "Shri Ram Raksha Stotram"
+      },
+      "deityId": "D04",
+      "deity": {
+        "gu": "રામ",
+        "gujlish": "Ram",
+        "hi": "राम",
+        "sa": "रामः",
+        "mr": "राम",
+        "bn": "রাম",
+        "ta": "ராமர்",
+        "te": "రాముడు",
+        "en": "Ram"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Budha Kaushika Rishi (Ancient Vedic)",
+      "durationMin": 5,
+      "occasionIds": [
+        "ram-navami",
+        "ravivar",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "ચરિતં રઘુનાથસ્ય શતકોટિપ્રવિસ્તરમ્ ૤\nએકૈકમક્ષરં પુંસાં મહાપાતકનાશનમ્ ૥ ૧ ૥",
+          "textDeva": "चरितं रघुनाथस्य शतकोटिप्रविस्तरम् ।\nएकैकमक्षरं पुंसां महापातकनाशनम् ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "caritaṃ raghunāthasya śatakoṭipravistaram |\nekaikamakṣaraṃ puṃsāṃ mahāpātakanāśanam || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "ધ્યાત્વા નીલોત્પલશ્યામં રામં રાજીવલોચનમ્ ૤\nજાનકીલક્ષ્મણોપેતં જટામુકુટમણ્ડિતમ્ ૥ ૨ ૥",
+          "textDeva": "ध्यात्वा नीलोत्पलश्यामं रामं राजीवलोचनम् ।\nजानकीलक्ष्मणोपेतं जटामुकुटमण्डितम् ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "dhyātvā nīlotpalaśyāmaṃ rāmaṃ rājīvalocanam |\njānakīlakṣmaṇopetaṃ jaṭāmukuṭamaṇḍitam || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "શિરો મે રાઘવઃ પાતુ ભાલં દશરથાત્મજઃ ૤\nકૌસલ્યેયો દૃશૌ પાતુ વિશ્વામિત્રપ્રિયઃ શ્રુતી ૥ ૩ ૥",
+          "textDeva": "शिरो मे राघवः पातु भालं दशरथात्मजः ।\nकौसल्येयो दृशौ पातु विश्वामित्रप्रियः श्रुती ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "śiro me rāghavaḥ pātu bhālaṃ daśarathātmajaḥ |\nkausalyeyo dṛśau pātu viśvāmitrapriyaḥ śrutī || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "રામો રાજમણિઃ સદા વિજયતે રામં રમેશં ભજે\nરામેણાભિહતા નિશાચરચમૂ રામાય તસ્મૈ નમઃ ૤\nરામાન્નાસ્તિ પરાયણં પરતરં રામસ્ય દાસોઽસ્મ્યહં\nરામે ચિત્તલયઃ સદા ભવતુ મે ભો રામ મામુદ્ધર ૥ ૪ ૥",
+          "textDeva": "रामो राजमणिः सदा विजयते रामं रमेशं भजे\nरामेणाभिहता निशाचरचमू रामाय तस्मै नमः ।\nरामान्नास्ति परायणं परतरं रामस्य दासोऽस्म्यहं\nरामे चित्तलयः सदा भवतु मे भो राम मामुद्धर ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "rāmo rājamaṇiḥ sadā vijayate rāmaṃ rameśaṃ bhaje\nrāmeṇābhihatā niśācaracamū rāmāya tasmai namaḥ |\nrāmānnāsti parāyaṇaṃ parataraṃ rāmasya dāso'smyahaṃ\nrāme cittalayaḥ sadā bhavatu me bho rāma māmuddhara || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "shri-ramchandra-kripalu-bhajuman",
+      "slug": "shri-ramchandra-kripalu-bhajuman",
+      "title": {
+        "gu": "શ્રીરામચંદ્ર કૃપાલુ ભજુ મન",
+        "gujlish": "Shri Ramchandra Kripalu Bhajuman",
+        "hi": "श्रीरामचन्द्र कृपालु भजु मन",
+        "sa": "श्रीरामचन्द्रकृपालु भजु मन",
+        "mr": "श्रीरामचंद्र कृपालु भजु मन",
+        "bn": "শ্রীরামচন্দ্র কৃপালু ভজু মন",
+        "ta": "ஸ்ரீராமசந்திர கிருபாலு பஜு மன",
+        "te": "శ్రీరామచంద్ర కృపాలు భజు మన",
+        "en": "Shri Ramchandra Kripalu Bhajuman"
+      },
+      "deityId": "D04",
+      "deity": {
+        "gu": "રામ",
+        "gujlish": "Ram",
+        "hi": "राम",
+        "sa": "रामः",
+        "mr": "राम",
+        "bn": "রাম",
+        "ta": "ராமர்",
+        "te": "రాముడు",
+        "en": "Ram"
+      },
+      "formId": "stuti",
+      "form": {
+        "gu": "સ્તુતિ",
+        "gujlish": "Stuti",
+        "hi": "स्तुति",
+        "sa": "स्तुतिः",
+        "mr": "स्तुती",
+        "bn": "স্তুতি",
+        "ta": "துதி",
+        "te": "స్తుతి",
+        "en": "Stuti"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Goswami Tulsidas (Vinaypatrika)",
+      "durationMin": 5,
+      "occasionIds": [
+        "tahevar-ramnavmi",
+        "samay-sandhya"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "પદ ૧",
+            "gujlish": "Pada 1",
+            "hi": "पद १",
+            "sa": "पदम् १",
+            "mr": "पद १",
+            "bn": "পদ ১",
+            "ta": "பதம் 1",
+            "te": "పదం 1",
+            "en": "Pada 1"
+          },
+          "text": "શ્રીરામચંદ્ર કૃપાલુ ભજુ મન હરણ ભવભય દારુણમ્ ।\nનવકંજ લોચન કંજ મુખ કર કંજ પદ કંજારુણમ્ ॥",
+          "textDeva": "श्रीरामचंद्र कृपालु भजु मन हरण भवभय दारुणम् ।\nनवकंज लोचन कंज मुख कर कंज पद कंजारुणम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Shri Ramachandra kripalu bhaju mana harana bhavabhaya darunam |\nNavakanja lochana kanja mukha kara kanja pada kanjarunam ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "પદ ૨",
+            "gujlish": "Pada 2",
+            "hi": "पद २",
+            "sa": "पदम् २",
+            "mr": "पद २",
+            "bn": "পদ ২",
+            "ta": "பதம் 2",
+            "te": "పదం 2",
+            "en": "Pada 2"
+          },
+          "text": "કંદર્પ અગણિત અમિત છવિ નવ નીલ નીરદ સુંદરમ્ ।\nપટપીત માનહુ તડિત રુચિ શુચિ નૌમિ જનક સુતાવરમ્ ॥",
+          "textDeva": "कंदर्प अगणित अमित छवि नव नील नीरद सुंदरम् ।\nपटपीत मानहु तडित रुचि शुचि नौमि जनक सुतावरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Kandarpa aganita amita chhavi nava neela neerada sundaram |\nPatapeeta manahu tadita ruchi shuchi naumi Janaka sutavaram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "પદ ૩",
+            "gujlish": "Pada 3",
+            "hi": "पद ३",
+            "sa": "पदम् ३",
+            "mr": "पद ३",
+            "bn": "পদ ৩",
+            "ta": "பதம் 3",
+            "te": "పదం 3",
+            "en": "Pada 3"
+          },
+          "text": "ભજુ દીન બંધુ દિનેશ દાનવ દૈત્ય વંશ નિકંદનમ્ ।\nરઘુનંદ આનંદકંદ કૌશલ ચંદ દશરથ નંદનમ્ ॥",
+          "textDeva": "भजु दीन बंधु दिनेश दानव दैत्य वंश निकंदनम् ।\nरघुनंद आनंदकंद कौशल चंद दशरथ नंदनम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Bhaju deena bandhu dinesha danava daitya vansha nikandanam |\nRaghunanda aanandakanda Kaushala chanda Dasharatha nandanam ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "પદ ૪",
+            "gujlish": "Pada 4",
+            "hi": "पद ૪",
+            "sa": "पदम् ૪",
+            "mr": "पद ૪",
+            "bn": "পদ ૪",
+            "ta": "பதம் ૪",
+            "te": "పదం ૪",
+            "en": "Pada 4"
+          },
+          "text": "શિર મુકુટ કુંડલ તિલક ચારુ ઉદાર અંગ વિભૂષણમ્ ।\nઆજાનુભુજ સર ચાપધર સંગ્રામ જિત ખરદૂષણમ્ ॥",
+          "textDeva": "शिर मुकुट कुंडल तिलक चारु उदार अंग विभूषणम् ।\nआजानुभुज सर चापधर संग्राम जित खरदूषणम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Shira mukuta kundala tilaka charu udara anga vibhooshanam |\nAajanubhuja sara chapadhara sangrama jita Kharadooshanam ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "પદ ૫",
+            "gujlish": "Pada 5",
+            "hi": "पद ૫",
+            "sa": "पदम् ૫",
+            "mr": "पद ૫",
+            "bn": "পদ ૫",
+            "ta": "பதம் ૫",
+            "te": "పదం ૫",
+            "en": "Pada 5"
+          },
+          "text": "ઇતિ વદતિ તુલસીદાસ શંકર શેષ મુનિ મન રંજનમ્ ।\nમમ હૃદયકંજ નિવાસ કુરુ કામાદિ ખલદલ મંજનમ્ ॥",
+          "textDeva": "इति वदति तुलसीदास शंकर शेष मुनि मन रंजनम् ।\nमम हृदयकंज निवास कुरु कामादि खलदल मंजनम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Iti vadati Tulasidasa Shankara Shesha muni mana ranjanam |\nMama hridayakanja nivasa kuru kamadi khaladala manjanam ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "shri-ramachandra-kripalu",
+      "slug": "shri-ramachandra-kripalu",
+      "title": {
+        "gu": "શ્રી રામચંદ્ર કૃપાલુ ભજુ મન (રામ સ્તુતિ)",
+        "gujlish": "Shri Ramachandra Kripalu Bhajuman (Ram Stuti)",
+        "hi": "श्रीरामचन्द्र कृपालु भजु मन (राम स्तुति)",
+        "sa": "श्रीरामचन्द्रकृपालु भजु मन (रामस्तुतिः)",
+        "mr": "श्रीरामचंद्र कृपालु भजु मन (राम स्तुती)",
+        "bn": "শ্রীরামচন্দ্র কৃপালু ভজু মন (রাম স্তুতি)",
+        "ta": "ஸ்ரீராமசந்திர கிருபாலு பஜு மன (ராம துதி)",
+        "te": "శ్రీరామచంద్ర కృపాలు భజు మన (రామ స్తుతి)",
+        "en": "Shri Ramachandra Kripalu Bhajuman (Ram Stuti)"
+      },
+      "deityId": "D04",
+      "deity": {
+        "gu": "રામ",
+        "gujlish": "Ram",
+        "hi": "राम",
+        "sa": "रामः",
+        "mr": "राम",
+        "bn": "রাম",
+        "ta": "ராமர்",
+        "te": "రాముడు",
+        "en": "Ram"
+      },
+      "formId": "stuti",
+      "form": {
+        "gu": "સ્તુતિ",
+        "gujlish": "Stuti",
+        "hi": "स्तुति",
+        "sa": "स्तुतिः",
+        "mr": "स्तुती",
+        "bn": "স্তুতি",
+        "ta": "துதி",
+        "te": "స్తుతి",
+        "en": "Stuti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "ગોસ્વામી તુલસીદાસ (16th c.)",
+      "durationMin": 6,
+      "occasionIds": [
+        "ram-navami",
+        "sandhya",
+        "mangalvar"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧-૨",
+            "gujlish": "Shloka 1-2",
+            "hi": "श्लोक १-२",
+            "sa": "श्लोकः १-२",
+            "mr": "श्लोक १-२",
+            "bn": "শ্লোক ১-২",
+            "ta": "ஸ்லோகம் 1-2",
+            "te": "శ్లోకం 1-2",
+            "en": "Shloka 1-2"
+          },
+          "text": "શ્રીરામચંદ્ર કૃપાલુ ભજુ મન હરણ ભવભય દારુણં ।\nનવ કંજ લોચન કંજ મુખ કર કંજ પદ કંજારુણં ॥\nકંદર્પ અગણિત અમિત છવિ નવ નીલ નીરદ સુંદરં ।\nપટપીત માનહું તડિત રુચિ શુચિ નૌમિ જનક સુતાવરં ॥",
+          "iast": "śrīrāmacaṃdra kṛpālu bhaju mana haraṇa bhavabhaya dāruṇaṃ |\nnava kaṃja locana kaṃja mukha kara kaṃja pada kaṃjāruṇaṃ ||\nkaṃdarpa agaṇita amita chavi nava nīla nīrada suṃdaraṃ |\npaṭapīta mānahuṃ taḍita ruci śuci naumi janaka sutāvaraṃ ||",
+          "meaning": null,
+          "textDeva": "श्रीरामचंद्र कृपालु भजु मन हरण भवभय दारुणं ।\nनव कंज लोचन कंज मुख कर कंज पद कंजारुणं ॥\nकंदर्प अगणित अमित छवि नव नील नीरद सुंदरं ।\nपटपीत मानहुं तडित रुचि शुचि नौमि जनक सुतावरं ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૩-૪",
+            "gujlish": "Shloka 3-4",
+            "hi": "श्लोक ३-४",
+            "sa": "श्लोकः ३-४",
+            "mr": "श्लोक ३-४",
+            "bn": "শ্লোক ৩-৪",
+            "ta": "ஸ்லோகம் 3-4",
+            "te": "శ్లోకం 3-4",
+            "en": "Shloka 3-4"
+          },
+          "text": "ભજુ દીનબંધુ દિનેશ દાનવ દૈત્ય વંશ નિકંદનં ।\nરઘુનંદ આનંદ કંદ કોસલ ચંદ દશરથ નંદનં ॥\nશિર મુકુટ કુંડલ તિલક ચારુ ઉદાર અંગ વિભૂષણં ।\nઆજાનુ ભુજ શર ચાપ ધર સંગ્રામ જિત ખરદૂષણં ॥",
+          "iast": "bhaju dīnabaṃdhu dineśa dānava daitya vaṃśa nikaṃdanaṃ |\nraghunaṃda ānaṃda kaṃda kosala caṃda daśaratha naṃdanaṃ ||\nśira mukuṭa kuṃḍala tilaka cāru udāra aṃga vibhūṣaṇaṃ |\nājānu bhuja śara cāpa dhara saṃgrāma jita kharadūṣaṇaṃ ||",
+          "meaning": null,
+          "textDeva": "भजु दीनबंधु दिनेश दानव दैत्य वंश निकंदनं ।\nरघुनंद आनंद कंद कोसल चंद दशरथ नंदनं ॥\nशिर मुकुट कुंडल तिलक चारु उदार अंग विभूषणं ।\nआजानु भुज शर चाप धर संग्राम जित खरदूषणं ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૫ (તુલસીદાસ ભાવ)",
+            "gujlish": "Shloka 5 (Tulsidas Bhava)",
+            "hi": "श्लोक ५ (तुलसीदास भाव)",
+            "sa": "श्लोकः ५ (तुलसीदासभावः)",
+            "mr": "श्लोक ५ (तुलसीदास भाव)",
+            "bn": "শ্লোক ৫ (তুলসীদাস ভাব)",
+            "ta": "ஸ்லோகம் 5 (துளசிதாஸ் பாவம்)",
+            "te": "శ్లోకం 5 (తులసీదాస్ భావం)",
+            "en": "Shloka 5 (Tulsidas Bhava)"
+          },
+          "text": "ઇતિ વદતિ તુલસીદાસ શંકર શેષ મુનિ મન રંજનં ।\nમમ હૃદય કંજ નિવાસ કુરુ કામાદિ ખલદલ ગંજનં ॥",
+          "iast": "iti vadati tulasīdāsa śaṃkara śeṣa muni mana raṃjanaṃ |\nmama hṛdaya kaṃja nivāsa kuru kāmādi khaladala gaṃjanaṃ ||",
+          "meaning": null,
+          "textDeva": "इति वदति तुलसीदास शंकर शेष मुनि मन रंजनं ।\nमम हृदय कंज निवास कुरु कामादि खलदल गंजनं ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "સોરઠો",
+            "gujlish": "Sortha",
+            "hi": "सोरठा",
+            "sa": "सोरठा",
+            "mr": "सोरठा",
+            "bn": "সোরঠা",
+            "ta": "சோரதா",
+            "te": "సోరఠా",
+            "en": "Sortha"
+          },
+          "text": "મનુ જાહિ રાચેઉ મિલહિ સો વરુ સહજ સુંદર સાંવરો ।\nકરુણા નિધાન સુજાન સીલુ સનેહુ જાનત રાવરો ॥\nજાની ગૌરી અનુકૂલ સિય હિય હરષુ ન જાઇ કહિ ।\nમંજુલ મંગલ મૂલ વામ અંગ ફરકન લગે ॥",
+          "iast": "manu jāhi rāceu milahi so varu sahaja suṃdara sāṃvaro |\nkaruṇā nidhāna sujāna sīlu sanehu jānata rāvaro ||\njānī gaurī anukūla siya hiya haraṣu na jāi kahi |\nmaṃjula maṃgala mūla vāma aṃga pharakana lage ||",
+          "meaning": null,
+          "textDeva": "मनु जाहि राचेउ मिलहि सो वरु सहज सुंदर सांवरो ।\nकरुणा निधान सुजान सीलु सनेहु जानत रावरो ॥\nजानी गौरी अनुकूल सिय हिय हरषु न जाइ कहि ।\nमंजुल मंगल मूल वाम अंग फरकन लगे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "shri-rama-stotram",
+      "slug": "shri-rama-stotram",
+      "title": {
+        "gu": "શ્રી રામ સ્તોત્રમ્ (અહલ્યા કૃત)",
+        "gujlish": "Shri Rama Stotram (Ahalya Krutam)",
+        "hi": "श्री राम स्तोत्रम् (अहल्या कृत)",
+        "sa": "श्रीरामस्तोत्रम् (अहल्याकृतम्)",
+        "mr": "श्री राम स्तोत्र (अहल्या कृत)",
+        "bn": "শ্রী রাম স্তোত্রম (অহল্যা কৃত)",
+        "ta": "ஸ்ரீ ராம ஸ்தோத்திரம் (அஹல்யா கிருதம்)",
+        "te": "శ్రీ రామ స్తోత్రం (అహల్యా కృతం)",
+        "en": "Shri Rama Stotram (Ahalya Krutam)"
+      },
+      "deityId": "D04",
+      "deity": {
+        "gu": "રામ",
+        "gujlish": "Ram",
+        "hi": "राम",
+        "sa": "रामः",
+        "mr": "राम",
+        "bn": "রাম",
+        "ta": "ராமர்",
+        "te": "రాముడు",
+        "en": "Ram"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Maharshi Vedavyasa (Adhyatma Ramayana)",
+      "durationMin": 4,
+      "occasionIds": [
+        "ram-navami",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અહો ધન્યાઽસ્મ્યહં ધન્યા યત્ત્વયા પાવનં પદમ્ ૤\nધ્યાતં મયા મુદા રામ પાવનાર્થં કૃતં પદમ્ ૥ ૧ ૥",
+          "textDeva": "अहो धन्याऽस्म्यहं धन्या यत्त्वया पावनं पदम् ।\nध्यातं मया मुदा राम पावनार्थं कृतं पदम् ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "aho dhanyā'smyahaṃ dhanyā yattvayā pāvanaṃ padam |\ndhyātaṃ mayā mudā rāma pāvanārthaṃ kṛtaṃ padam || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "રઘુનાથં વરં વન્દ્યં ભક્તાનાં વરદં શુભમ્ ૤\nશરણ્યાકારપરમાનન્દં પ્રણમામિ રઘૂત્તમમ્ ૥ ૨ ૥",
+          "textDeva": "रघुनाथं वरं वन्द्यं भक्तानां वरदं शुभम् ।\nशरण्याकारपरमानन्दं प्रणमामि रघूत्तमम् ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "raghunāthaṃ varaṃ vandyaṃ bhaktānāṃ varadaṃ śubham |\nśaraṇyākāraparamānandaṃ praṇamāmi raghūttamam || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "જગત્પતિં જગન્મૂલં જગદાધારમીશ્વરમ્ ૤\nસર્વજ્ઞં સર્વગં સર્વં રામચન્દ્રં નમામ્યહમ્ ૥ ૩ ૥",
+          "textDeva": "जगत्पतिं जगन्मूलं जगदाधारमीश्वरम् ।\nसर्वज्ञं सर्वगं सर्वं रामचन्द्रं नमाम्यहम् ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "jagatpatiṃ jaganmūlaṃ jagadādhāramīśvaram |\nsarvajñaṃ sarvagaṃ sarvaṃ rāmacandraṃ namāmyaham || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "ઇતિ સ્તુત્વા રઘુપતિં પ્રાપ્ય મોક્ષમનામયમ્ ૤\nદિવ્યં વિમાનમારુહ્ય સા જગામ ત્રિદિવં શુભા ૥ ૪ ૥",
+          "textDeva": "इति स्तुत्वा रघुपतिं प्राप्य मोक्षमनामयम् ।\nदिव्यं विमानमारुह्य सा जगाम त्रिदिवं शुभा ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "iti stutvā raghupatiṃ prāpya mokṣamanāmayam |\ndivyaṃ vimānamāruhya sā jagāma tridivaṃ śubhā || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "deityId": "D19",
+  "deity": {
+    "id": "D19",
+    "parentId": "D07",
+    "gu": "ગંગા માતા",
+    "gujlish": "Ganga Mata",
+    "imageUrl": "assets/images/deities/d19_ganga_avatar.png",
+    "avatarUrl": "assets/images/deities/d19_ganga_avatar.png",
+    "mediaAssetId": "img_deity_d19_ganga_avatar",
+    "hi": "गंगा माता",
+    "sa": "गङ्गा माता",
+    "mr": "गंगा माता",
+    "bn": "গঙ্গা মাতা",
+    "ta": "கங்கா மாதா",
+    "te": "గంగా మాత",
+    "en": "Ganga Mata"
+  },
+  "workCount": 2,
+  "works": [
+    {
+      "_id": "ganga-stotram",
+      "slug": "ganga-stotram",
+      "title": {
+        "gu": "શ્રી ગંગા સ્તોત્રમ્",
+        "gujlish": "Shri Ganga Stotram",
+        "hi": "श्री गंगा स्तोत्रम्",
+        "sa": "श्रीगङ्गास्तोत्रम्",
+        "mr": "श्री गंगा स्तोत्र",
+        "bn": "শ্রী গঙ্গা স্তোত্রম",
+        "ta": "ஸ்ரீ கங்கா ஸ்தோத்திரம்",
+        "te": "శ్రీ గంగా స్తోత్రం",
+        "en": "Shri Ganga Stotram"
+      },
+      "deityId": "D19",
+      "deity": {
+        "gu": "ગંગા માતા",
+        "gujlish": "Ganga Mata",
+        "hi": "गंगा माता",
+        "sa": "गङ्गा माता",
+        "mr": "गंगा माता",
+        "bn": "গঙ্গা মাতা",
+        "ta": "கங்கா மாதா",
+        "te": "గంగా మాత",
+        "en": "Ganga Mata"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Adi Shankaracharya (8th c.)",
+      "durationMin": 5,
+      "occasionIds": [
+        "samay-prabhat",
+        "tithi-punam"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "દેવિ સુરેશ્વરિ ભગવતિ ગંગે ત્રિભુવનતારિણિ તરલતરંગે ।\nશંકરમૌલિ વિહારિણિ વિમલે મમ મતિરાસ્તામ્ તવ પદકમલે ॥",
+          "textDeva": "देवि सुरेश्वरि भगवति गंगे त्रिभुवनतारिणि तरलतरंगे ।\nशंकरमौलि विहारिणि विमले मम मतिरास्ताम् तव पदकमले ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Devi sureshwari bhagawati gange tribhuvanatarini taralatarange |\nShankara mauli viharini vimale mama matirastam tava padakamale ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक २",
+            "sa": "श्लोकः २",
+            "mr": "श्लोक २",
+            "bn": "শ্লোক ২",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "ભાગીરથિ સુખદાયિનિ માતસ્તવ જલમહિમા નિગમે ખ્યાતઃ ।\nનાહં જાને તવ મહિમાનં પાહિ કૃપામયિ મામજ્ઞાનમ્ ॥",
+          "textDeva": "भागीरथि सुखदायिनि मातस्तव जलमहिमा निगमे ख्यातः ।\nनाहं जाने तव महिमानं पाहि कृपामयि मामज्ञानम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Bhagirathi sukhadayini matastava jalamahima nigame khyatah |\nNaham jane tava mahimanam pahi kripamayi mamajnyanam ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक ३",
+            "sa": "श्लोकः ३",
+            "mr": "श्लोक ३",
+            "bn": "শ্লোক ৩",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "હરિપદપદ્મતરંગિણિ ગંગે હિમવચ્છૈલવિહારિણિ ગંગે ।\nશંકરમૌલિ વિહારિણિ વિમલે ભવભયહારિણિ દુર્તિમતે ॥",
+          "textDeva": "हरिपदपद्मतरंगिणि गंगे हिमवच्छैलविहारिणि गंगे ।\nशंकरमौलि विहारिणि विमले भवभयहारिणि दुर्तिमते ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Haripadapadmatarangini gange himavachchhailaviharini gange |\nShankara mauli viharini vimale bhavabhayaharini duritamate ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક ૪",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक ४",
+            "sa": "श्लोकः ४",
+            "mr": "श्लोक ४",
+            "bn": "শ্লোক ৪",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "તવ ચેન્માતઃ સ્રોતઃસ્નાતઃ પુનરપિ જઠરે સોઽપિ ન જાતઃ ।\nનરકનિવારિણિ જાહ્નવિ ગંગે કલુષવિનાશિનિ મહિમાતુંગે ॥",
+          "textDeva": "तव चेन्मातः स्रोतःस्नातः पुनरपि जठरे सोऽपि न जातः ।\nनरकनिवारिणि जाह्नवि गंगे कलुषविनाशिनि महिमातुंगे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Tavachenmatahsrotahsnatah punarapi jathare sopi na jatah |\nNarakani varini jahnavi gange kalushavinashini mahimatunge ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "ganga-stotram-shankara-krutam",
+      "slug": "ganga-stotram-shankara-krutam",
+      "title": {
+        "gu": "શ્રી ગંગા સ્તોત્રમ્",
+        "gujlish": "Shri Ganga Stotram",
+        "hi": "श्री गंगा स्तोत्रम्",
+        "sa": "श्रीगङ्गास्तोत्रम्",
+        "mr": "श्री गंगा स्तोत्र",
+        "bn": "শ্রী গঙ্গা স্তোত্রম",
+        "ta": "ஸ்ரீ கங்கா ஸ்தோத்திரம்",
+        "te": "శ్రీ గంగా స్తోత్రం",
+        "en": "Ganga Stotram"
+      },
+      "deityId": "D19",
+      "deity": {
+        "gu": "ગંગા માતા",
+        "gujlish": "Ganga Mata",
+        "hi": "गंगा माता",
+        "sa": "गङ्गा माता",
+        "mr": "गंगा माता",
+        "bn": "গঙ্গা মাতা",
+        "ta": "கங்கா மாதா",
+        "te": "గంగా మాత",
+        "en": "Ganga Mata"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Jagadguru Adi Shankaracharya (788–820 CE)",
+      "durationMin": 4,
+      "occasionIds": [
+        "ganga-dussehra",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "દેવિ સુરેશ્વરિ ભગવતિ ગઙ્ગે ત્રિભુવનતારિણિ તરલતરઙ્ગે ૤\nશઙ્કરમૌલિવિહારિણિ વિમલે મમ મતિરાસ્તાં તવ પદકમલે ૥ ૧ ૥",
+          "textDeva": "देवि सुरेश्वरि भगवति गङ्गे त्रिभुवनतारिणि तरलतरङ्गे ।\nशङ्करमौलिविहारिणि विमले मम मतिरास्तां तव पदकमले ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "devi sureśvari bhagavati gaṅge tribhuvanatāriṇi taralataraṅge |\nśaṅkaramaulivihāriṇi vimale mama matirāstāṃ tava padakamale || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "ભાગીરથિ સુખદાયિનિ માતસ્તવ જલમહિમા નિગમે ખ્યાતઃ ૤\nનાહં જાને તવ મહિમાનં પાહિ કૃપામયિ મામજ્ઞાનમ્ ૥ ૨ ૥",
+          "textDeva": "भागीरथि सुखदायिनि मातस्तव जलमहिमा निगमे ख्यातः ।\nनाहं जाने तव महिमानं पाहि कृपामयि मामज्ञानम् ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "bhāgīrathi sukhadāyini mātastava jalamahimā nigame khyātaḥ |\nnāhaṃ jāne tava mahimānaṃ pāhi kṛpāmayi māmajñānam || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "હરિપદપદ્મતરઙ્ગિણિ ગઙ્ગે હિમવિધુમુક્તાધવલતરઙ્ગે ૤\nદૂરીકુરુ મમ દુષ્કૃતભારં કુરુ કૃપયા ભવસાગરપારમ્ ૥ ૩ ૥",
+          "textDeva": "हरिपदपद्मतरङ्गिणि गङ्गे हिमविधुमुक्ताधवलतरङ्गे ।\nदूरीकुरु मम दुष्कृतभारं कुरु कृपया भवसागरपारम् ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "haripadapadmataraṅgiṇi gaṅge himavidhumuktādhavalataraṅge |\ndūrīkuru mama duṣkṛtabhāraṃ kuru kṛpayā bhavasāgarapāram || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "ગઙ્ગાસ્તોત્રમિદં શુભદં યઃ પઠતિ પ્રત્યહં નિત્યમ્ ૤\nસ સર્વપાપવિનિર્મુક્તો યાતિ વિષ્ણોઃ પરં પદમ્ ૥ ૪ ૥",
+          "textDeva": "गङ्गास्तोत्रमिदं शुभदं यः पठति प्रत्यहं नित्यम् ।\nस सर्वपापविनिर्मुक्तो याति विष्णोः परं पदम् ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "gaṅgāstotramidaṃ śubhadaṃ yaḥ paṭhati pratyahaṃ nityam |\nsa sarvapāpavinirmukto yāti viṣṇoḥ paraṃ padam || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}
