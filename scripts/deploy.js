@@ -1,4 +1,4 @@
-﻿const fs = require('fs');
+const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { execSync } = require('child_process');
@@ -34,7 +34,7 @@ function readJson(filePath, defaultValue = null) {
   }
 }
 
-// CLI Arguments
+// Parse CLI Arguments
 const args = process.argv.slice(2);
 
 // Check if user requested --history
@@ -42,7 +42,7 @@ if (args.includes('--history') || args.includes('-h') || args.includes('history'
   console.log('========================================================================================');
   console.log('  BhaktiVani APK Deployment & GitHub Releases History');
   console.log('========================================================================================');
-  
+
   const data = readJson(deploymentsFilePath, { deployments: [] });
   const list = (data && data.deployments) || [];
   if (list.length === 0) {
@@ -53,13 +53,13 @@ if (args.includes('--history') || args.includes('-h') || args.includes('history'
   console.table(
     list.map((d, index) => ({
       '#': index + 1,
-      Version: `v${d.version}`,
-      Build: d.buildNumber,
+      Version: `v${d.version || 'N/A'}`,
+      Build: d.buildNumber || 'N/A',
+      Type: d.type || (d.apkFileName ? 'Mobile + Vercel' : 'Vercel Only'),
       'Deployed At': new Date(d.deployedAt).toLocaleString(),
-      'APK File': d.apkFileName,
-      Size: `${d.apkSizeMb} MB`,
-      'GitHub Release': d.githubReleaseUrl ? '✓ Published' : 'Local Only',
-      'SHA-256': d.sha256 ? `${d.sha256.substring(0, 10)}...` : 'N/A',
+      'APK File': d.apkFileName || '(none)',
+      Size: d.apkSizeMb ? `${d.apkSizeMb} MB` : 'N/A',
+      'GitHub Release': d.githubReleaseUrl ? '✓ Published' : 'N/A',
     }))
   );
   console.log(`\nGitHub Releases:    ${gitRepoUrl}/releases`);
@@ -67,29 +67,185 @@ if (args.includes('--history') || args.includes('-h') || args.includes('history'
   process.exit(0);
 }
 
-console.log('================================================================');
-console.log('  BhaktiVani Automated Release Pipeline (GitHub + Vercel)');
-console.log('================================================================');
-console.log(`Root Directory: ${rootDir}`);
+// Parse custom flags
+const forceVercelOnly = args.includes('--vercel-only') || args.includes('--server-only') || args.includes('--backend-only');
+const forceAppBuild = args.includes('--app') || args.includes('--mobile') || args.includes('--force-apk');
+const isDryRun = args.includes('--dry-run');
 
-// 1. Version Management
-let versionData = readJson(versionFilePath, {
-  version: '0.1',
-  buildNumber: 1,
-  isFirstDeployment: true,
-});
-
-// Parse CLI flags (e.g. --version 0.2 or 0.2)
 let targetVersion = null;
+let customNotes = null;
+
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--version' || args[i] === '-v') {
     targetVersion = args[i + 1];
+    i++;
+  } else if (args[i] === '--notes' || args[i] === '--changelog' || args[i] === '-m') {
+    customNotes = args[i + 1];
     i++;
   } else if (!args[i].startsWith('-') && /^\d+(\.\d+)+$/.test(args[i])) {
     targetVersion = args[i];
   }
 }
 
+console.log('================================================================');
+console.log('  BhaktiVani Automated Release Pipeline (Smart CI/CD)');
+console.log('================================================================');
+console.log(`Root Directory: ${rootDir}`);
+
+// Read current version state
+const versionData = readJson(versionFilePath, {
+  version: '0.1',
+  buildNumber: 1,
+  isFirstDeployment: false,
+});
+const currentVersion = versionData.version || '0.1';
+const currentTag = `v${currentVersion}`;
+
+// Helper: check if frontend/application has changes
+function detectApplicationChanges(tag) {
+  try {
+    // 1. Uncommitted working-tree changes in application/
+    const uncommitted = execSync('git status --porcelain application/', { cwd: rootDir, encoding: 'utf8' }).trim();
+    if (uncommitted.length > 0) {
+      return { hasChanges: true, reason: 'Uncommitted changes in application/' };
+    }
+
+    // 2. Check if tag exists in repo
+    let tagExists = false;
+    try {
+      execSync(`git rev-parse --verify ${tag}`, { cwd: rootDir, stdio: 'pipe' });
+      tagExists = true;
+    } catch (_) {}
+
+    // 3. Diff against tag or last commit
+    let diffCmd = tagExists
+      ? `git diff --name-only ${tag}..HEAD application/`
+      : 'git diff --name-only HEAD~1 application/';
+
+    const diff = execSync(diffCmd, { cwd: rootDir, encoding: 'utf8' }).trim();
+    if (diff.length > 0) {
+      const fileCount = diff.split('\n').filter(Boolean).length;
+      return { hasChanges: true, reason: `${fileCount} file(s) changed in application/ since ${tagExists ? tag : 'HEAD~1'}` };
+    }
+
+    return { hasChanges: false, reason: `No changes in application/ since ${tagExists ? tag : 'HEAD~1'}` };
+  } catch (err) {
+    return { hasChanges: false, reason: `Git diff check skipped (${err.message})` };
+  }
+}
+
+// Helper: extract commit messages for changelog
+function getApplicationChangelog(tag) {
+  if (customNotes) {
+    return customNotes;
+  }
+  try {
+    let tagExists = false;
+    try {
+      execSync(`git rev-parse --verify ${tag}`, { cwd: rootDir, stdio: 'pipe' });
+      tagExists = true;
+    } catch (_) {}
+
+    let logCmd = tagExists
+      ? `git log ${tag}..HEAD --oneline application/`
+      : 'git log -n 5 --oneline application/';
+
+    const log = execSync(logCmd, { cwd: rootDir, encoding: 'utf8' }).trim();
+    if (!log) {
+      return 'Maintenance, performance updates, and devotional content enrichments.';
+    }
+    return log.split('\n').map(line => `- ${line}`).join('\n');
+  } catch (_) {
+    return 'Maintenance, performance updates, and devotional content enrichments.';
+  }
+}
+
+// Decide deployment mode
+let shouldBuildApk = false;
+let changeReason = '';
+
+if (forceVercelOnly) {
+  shouldBuildApk = false;
+  changeReason = 'Explicitly requested Vercel-only deploy (--vercel-only)';
+} else if (forceAppBuild || targetVersion) {
+  shouldBuildApk = true;
+  changeReason = targetVersion
+    ? `Target version v${targetVersion} explicitly specified`
+    : 'Mobile APK build explicitly requested (--app / --mobile)';
+} else {
+  // Auto-detection
+  const detection = detectApplicationChanges(currentTag);
+  shouldBuildApk = detection.hasChanges;
+  changeReason = detection.reason;
+}
+
+console.log(`\nDeployment Mode Evaluation:`);
+console.log(`  Target Mobile Version: v${currentVersion}`);
+console.log(`  Frontend Status:       ${changeReason}`);
+console.log(`  Build Mobile APK:      ${shouldBuildApk ? 'YES (Mobile changes present)' : 'NO (Backend/Server only)'}`);
+
+// ============================================================================
+// MODE A: BACKEND / VERCEL ONLY (NO FRONTEND CHANGES)
+// ============================================================================
+if (!shouldBuildApk) {
+  console.log(`\n----------------------------------------------------------------`);
+  console.log(`  Deploying Backend/API & Web Portal to Vercel Only`);
+  console.log(`  (Preserving existing Mobile Release: v${currentVersion})`);
+  console.log(`----------------------------------------------------------------`);
+
+  if (isDryRun) {
+    console.log(`\n[DRY-RUN] Would execute: vercel --prod --yes`);
+    console.log(`[DRY-RUN] No APK build, no version bump, no GitHub Release.`);
+    process.exit(0);
+  }
+
+  // Push to Git remote if there are commits
+  try {
+    const currentBranch = execSync('git branch --show-current', { cwd: rootDir, encoding: 'utf8' }).trim() || 'main';
+    console.log(`\n[1/2] Syncing branch '${currentBranch}' with remote origin...`);
+    execSync(`git push origin ${currentBranch}`, { cwd: rootDir, stdio: 'inherit' });
+  } catch (err) {
+    console.warn(`  Warning: Git push skipped or up-to-date (${err.message})`);
+  }
+
+  // Deploy to Vercel
+  console.log(`\n[2/2] Deploying to Vercel Production...`);
+  try {
+    execSync('vercel --prod --yes', { cwd: rootDir, stdio: 'inherit' });
+  } catch (err) {
+    console.error(`\nERROR: Vercel deployment failed! Ensure 'vercel' CLI is logged in.`);
+    process.exit(1);
+  }
+
+  // Record deployment in deployments.json
+  const historyData = readJson(deploymentsFilePath, { deployments: [] });
+  historyData.deployments = historyData.deployments || [];
+  historyData.deployments.push({
+    version: currentVersion,
+    type: 'Vercel API & Portal (Backend Only)',
+    deployedAt: new Date().toISOString(),
+    notes: 'Backend/API and web portal update. Mobile app APK unchanged.',
+    vercelProductionUrl: 'https://bhajanscapper.vercel.app',
+  });
+  fs.writeFileSync(deploymentsFilePath, JSON.stringify(historyData, null, 2), 'utf8');
+
+  console.log('\n================================================================');
+  console.log('  BACKEND & VERCEL DEPLOYMENT COMPLETE!');
+  console.log('================================================================');
+  console.log(`  Live URL:              https://bhajanscapper.vercel.app`);
+  console.log(`  Active Mobile Release: v${currentVersion} (Unchanged, no unnecessary APK rebuild)`);
+  console.log('================================================================\n');
+  process.exit(0);
+}
+
+// ============================================================================
+// MODE B: FULL MOBILE APK BUILD & GITHUB RELEASE + VERCEL DEPLOY
+// ============================================================================
+console.log(`\n----------------------------------------------------------------`);
+console.log(`  Starting Full Mobile Release (Flutter APK + GitHub + Vercel)`);
+console.log(`----------------------------------------------------------------`);
+
+// 1. Calculate Version & Build Number
 let nextVersion;
 let nextBuildNumber;
 
@@ -100,7 +256,6 @@ if (targetVersion) {
   nextVersion = versionData.version || '0.1';
   nextBuildNumber = versionData.buildNumber || 1;
 } else {
-  // Increment minor/patch version (e.g., 0.1 -> 0.2, or 0.1.0 -> 0.1.1)
   const parts = (versionData.version || '0.1').split('.').map(n => parseInt(n, 10));
   if (parts.length >= 2) {
     parts[parts.length - 1] += 1;
@@ -111,9 +266,20 @@ if (targetVersion) {
   nextBuildNumber = (versionData.buildNumber || 1) + 1;
 }
 
-console.log(`\n[1/5] Version Configuration:`);
-console.log(`  App Version:  v${nextVersion}`);
-console.log(`  Build Number: ${nextBuildNumber}`);
+const changelog = getApplicationChangelog(currentTag);
+
+console.log(`\n[1/5] Version & Changelog:`);
+console.log(`  New Version:    v${nextVersion}`);
+console.log(`  Build Number:   ${nextBuildNumber}`);
+console.log(`  Changelog:\n${changelog}\n`);
+
+if (isDryRun) {
+  console.log(`[DRY-RUN] Would update pubspec.yaml to v${nextVersion}+${nextBuildNumber}`);
+  console.log(`[DRY-RUN] Would run: flutter build apk --release`);
+  console.log(`[DRY-RUN] Would create GitHub Release: v${nextVersion}`);
+  console.log(`[DRY-RUN] Would deploy to Vercel.`);
+  process.exit(0);
+}
 
 // Update pubspec.yaml
 const semver3Parts = nextVersion.split('.').length === 2 ? `${nextVersion}.0` : nextVersion;
@@ -149,14 +315,10 @@ console.log(`  APK SHA-256 Checksum:   ${sha256Hash}`);
 
 // 3. Update Web Assets & Vercel Config & Archive
 console.log(`\n[3/5] Updating Web Portal Assets, Archive, and Vercel Config...`);
-if (!fs.existsSync(downloadsDir)) {
-  fs.mkdirSync(downloadsDir, { recursive: true });
-}
-if (!fs.existsSync(archiveDir)) {
-  fs.mkdirSync(archiveDir, { recursive: true });
-}
+if (!fs.existsSync(downloadsDir)) fs.mkdirSync(downloadsDir, { recursive: true });
+if (!fs.existsSync(archiveDir)) fs.mkdirSync(archiveDir, { recursive: true });
 
-// Clean old APKs from public/downloads (to prevent bloating Vercel upload)
+// Clean old APKs from public/downloads
 const existingFiles = fs.readdirSync(downloadsDir);
 for (const file of existingFiles) {
   if (file.endsWith('.apk')) {
@@ -176,18 +338,9 @@ const archiveApkPath = path.join(archiveDir, targetApkName);
 fs.copyFileSync(builtApkPath, archiveApkPath);
 console.log(`  Archived APK -> archive/apks/${targetApkName}`);
 
-// Also update bhajan-vaani.apk in outputs
-const alternateApkPath = path.join(appDir, 'build', 'app', 'outputs', 'flutter-apk', 'bhajan-vaani.apk');
-try {
-  fs.copyFileSync(builtApkPath, alternateApkPath);
-} catch (_) {}
-
 // Update vercel.json
 let vercelJson = fs.readFileSync(vercelJsonPath, 'utf8');
-vercelJson = vercelJson.replace(
-  /filename=\\"bhakti-vani-v.*?\.apk\\"/g,
-  `filename=\\"${targetApkName}\\"`
-);
+vercelJson = vercelJson.replace(/filename=\\"bhakti-vani-v.*?\.apk\\"/g, `filename=\\"${targetApkName}\\"`);
 fs.writeFileSync(vercelJsonPath, vercelJson, 'utf8');
 console.log(`  Updated vercel.json download filename -> ${targetApkName}`);
 
@@ -208,28 +361,16 @@ indexHtml = indexHtml.replace(
   `<span data-i18n="btnDownloadApkCard">Download APK (v${nextVersion} • ${sizeMb} MB)</span>`
 );
 fs.writeFileSync(indexHtmlPath, indexHtml, 'utf8');
-console.log(`  Updated public/index.html download links and version labels`);
+console.log(`  Updated public/index.html download links and labels`);
 
 // Update public/js/app.js
 let appJs = fs.readFileSync(appJsPath, 'utf8');
-appJs = appJs.replace(
-  /btnDownloadApk:\s*'Download APK \(v.*?\)'/g,
-  `btnDownloadApk: 'Download APK (v${nextVersion})'`
-);
-appJs = appJs.replace(
-  /btnDownloadApkCard:\s*'Download APK \(v.*? • .*? MB\)'/g,
-  `btnDownloadApkCard: 'Download APK (v${nextVersion} • ${sizeMb} MB)'`
-);
-appJs = appJs.replace(
-  /filename:\s*'bhakti-vani-v.*?\.apk'/g,
-  `filename: '${targetApkName}'`
-);
-appJs = appJs.replace(
-  /version:\s*'[\d\.]+'/g,
-  `version: '${nextVersion}'`
-);
+appJs = appJs.replace(/btnDownloadApk:\s*'Download APK \(v.*?\)'/g, `btnDownloadApk: 'Download APK (v${nextVersion})'`);
+appJs = appJs.replace(/btnDownloadApkCard:\s*'Download APK \(v.*? • .*? MB\)'/g, `btnDownloadApkCard: 'Download APK (v${nextVersion} • ${sizeMb} MB)'`);
+appJs = appJs.replace(/filename:\s*'bhakti-vani-v.*?\.apk'/g, `filename: '${targetApkName}'`);
+appJs = appJs.replace(/version:\s*'[\d\.]+'/g, `version: '${nextVersion}'`);
 fs.writeFileSync(appJsPath, appJs, 'utf8');
-console.log(`  Updated public/js/app.js translation dictionaries and analytics metadata`);
+console.log(`  Updated public/js/app.js translation dictionaries`);
 
 // 4. Git Commit & Push + GitHub Release
 console.log(`\n[4/5] Publishing Release to GitHub...`);
@@ -237,36 +378,37 @@ let githubReleaseUrl = `${gitRepoUrl}/releases/tag/v${nextVersion}`;
 let githubDownloadUrl = `${gitRepoUrl}/releases/download/v${nextVersion}/${targetApkName}`;
 
 try {
-  // Commit updated version metadata
+  const currentBranch = execSync('git branch --show-current', { cwd: rootDir, encoding: 'utf8' }).trim() || 'main';
   execSync('git add .', { cwd: rootDir, stdio: 'inherit' });
-  const commitMsg = `chore(release): bump version to v${nextVersion} (build ${nextBuildNumber})`;
+  const commitMsg = `chore(release): bump mobile version to v${nextVersion} (build ${nextBuildNumber})`;
   try {
     execSync(`git commit -m "${commitMsg}"`, { cwd: rootDir, stdio: 'inherit' });
-  } catch (_) {
-    // nothing new to commit
-  }
-  execSync('git push origin main', { cwd: rootDir, stdio: 'inherit' });
-  console.log(`  Pushed version update to GitHub (main)`);
+  } catch (_) {}
+  execSync(`git push origin ${currentBranch}`, { cwd: rootDir, stdio: 'inherit' });
+  console.log(`  Pushed version update to branch: ${currentBranch}`);
 
-  // Publish Release on GitHub with attached APK
-  const ghReleaseCmd = `gh release create v${nextVersion} "${archiveApkPath}" --title "Bhakti Vani v${nextVersion}" --notes "Automated release v${nextVersion} (Build ${nextBuildNumber}). Download verified APK below."`;
-  console.log(`  Publishing GitHub Release: v${nextVersion}...`);
+  // Create GitHub Release with changelog
+  const formattedChangelog = changelog.replace(/"/g, '\\"');
+  const ghReleaseCmd = `gh release create v${nextVersion} "${archiveApkPath}" --title "Bhakti Vani v${nextVersion} (Build ${nextBuildNumber})" --notes "${formattedChangelog}"`;
+  console.log(`  Publishing GitHub Release v${nextVersion}...`);
   execSync(ghReleaseCmd, { cwd: rootDir, stdio: 'inherit' });
   console.log(`  GitHub Release Published: ${githubReleaseUrl}`);
 } catch (ghErr) {
   console.warn(`  Warning: GitHub Release step encountered an issue: ${ghErr.message}`);
 }
 
-// Record in deployments.json history
+// 5. Record deployment & update version.json
 let historyData = readJson(deploymentsFilePath, { deployments: [] });
 const deploymentRecord = {
   version: nextVersion,
   buildNumber: nextBuildNumber,
+  type: 'Mobile APK + Vercel Portal',
   deployedAt: new Date().toISOString(),
   apkFileName: targetApkName,
   apkSizeBytes: apkStats.size,
   apkSizeMb: parseFloat(sizeMb),
   sha256: sha256Hash,
+  notes: changelog,
   archivePath: `archive/apks/${targetApkName}`,
   githubReleaseUrl: githubReleaseUrl,
   githubDownloadUrl: githubDownloadUrl,
@@ -276,9 +418,7 @@ const deploymentRecord = {
 historyData.deployments = historyData.deployments || [];
 historyData.deployments.push(deploymentRecord);
 fs.writeFileSync(deploymentsFilePath, JSON.stringify(historyData, null, 2), 'utf8');
-console.log(`  Updated deployments.json (entry #${historyData.deployments.length})`);
 
-// Save updated version.json
 const updatedVersionData = {
   version: nextVersion,
   buildNumber: nextBuildNumber,
@@ -290,14 +430,13 @@ const updatedVersionData = {
   githubReleaseUrl: githubReleaseUrl,
 };
 fs.writeFileSync(versionFilePath, JSON.stringify(updatedVersionData, null, 2), 'utf8');
-console.log(`  Updated version.json`);
 
-// 5. Deploy to Vercel
+// 6. Deploy to Vercel
 console.log(`\n[5/5] Deploying to Vercel Production...`);
 try {
   execSync('vercel --prod --yes', { cwd: rootDir, stdio: 'inherit' });
   console.log('\n================================================================');
-  console.log('  SUCCESSFULLY DEPLOYED TO GITHUB RELEASES & VERCEL!');
+  console.log('  SUCCESSFULLY DEPLOYED MOBILE APK & VERCEL PORTAL!');
   console.log('================================================================');
   console.log(`  App Version:     v${nextVersion} (Build ${nextBuildNumber})`);
   console.log(`  GitHub Release:  ${githubReleaseUrl}`);

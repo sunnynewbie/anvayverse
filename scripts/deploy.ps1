@@ -1,6 +1,10 @@
-﻿param (
+param (
     [string]$TargetVersion = "",
-    [switch]$History
+    [string]$Notes = "",
+    [switch]$VercelOnly,
+    [switch]$ForceApp,
+    [switch]$History,
+    [switch]$DryRun
 )
 
 $ErrorActionPreference = "Stop"
@@ -14,10 +18,16 @@ if (-not (Test-Path (Join-Path $RootDir "vercel.json"))) {
 
 $NodeScript = Join-Path $RootDir "scripts\deploy.js"
 
+$cmdArgs = @()
+
 if ($History) {
-    node $NodeScript --history
-} elseif ($TargetVersion -ne "") {
-    node $NodeScript --version $TargetVersion
+    $cmdArgs += "--history"
 } else {
-    node $NodeScript
+    if ($VercelOnly) { $cmdArgs += "--vercel-only" }
+    if ($ForceApp) { $cmdArgs += "--app" }
+    if ($DryRun) { $cmdArgs += "--dry-run" }
+    if ($TargetVersion -ne "") { $cmdArgs += @("--version", $TargetVersion) }
+    if ($Notes -ne "") { $cmdArgs += @("--notes", $Notes) }
 }
+
+node $NodeScript @cmdArgs
