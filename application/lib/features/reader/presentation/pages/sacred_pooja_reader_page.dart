@@ -4,7 +4,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 import '../../../../core/constants/app_colors.dart';
-import '../../../../core/constants/app_strings.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_locale.dart';
 import '../../../../core/localization/app_localizations.dart';
@@ -187,7 +186,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Semantics(
-            label: AppStrings.semanticsBack,
+            label: AppLocalizations.of(context).semanticsBack,
             button: true,
             child: InkWell(
               onTap: () => context.pop(),
@@ -298,8 +297,9 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
 
   Widget _buildScriptButton(BuildContext context, String label, ScriptMode mode, ScriptMode activeMode) {
     final isActive = mode == activeMode;
+    final l10n = AppLocalizations.of(context);
     return Semantics(
-      label: 'લિપિ પસંદ કરો: $label, Select script: $label',
+      label: '${l10n.semanticsSelectScript}: $label',
       selected: isActive,
       button: true,
       child: InkWell(
@@ -349,7 +349,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     }
 
     return Semantics(
-      label: '$label, શ્લોક $stanzaNumber of $totalCount: $localizedScriptText',
+      label: '$label, ${AppLocalizations.of(context).shlok} $stanzaNumber / $totalCount: $localizedScriptText',
       container: true,
       child: Container(
         margin: const EdgeInsets.only(bottom: 12),
@@ -497,7 +497,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
           children: [
             // Auto-scroll toggle
             Semantics(
-              label: isAutoScrolling ? AppStrings.semanticsAutoScrollPause : AppStrings.semanticsAutoScrollPlay,
+              label: isAutoScrolling ? l10n.semanticsAutoScrollPause : l10n.semanticsAutoScrollPlay,
               button: true,
               child: ElevatedButton.icon(
                 onPressed: () {
@@ -526,7 +526,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
               child: Row(
                 children: [
                   Semantics(
-                    label: AppStrings.semanticsFontDecrease,
+                    label: l10n.semanticsFontDecrease,
                     button: true,
                     child: IconButton(
                       icon: const Icon(Icons.remove, size: 14, color: AppColors.textSecondary),
@@ -540,7 +540,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                     style: const TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: AppColors.saffron),
                   ),
                   Semantics(
-                    label: AppStrings.semanticsFontIncrease,
+                    label: l10n.semanticsFontIncrease,
                     button: true,
                     child: IconButton(
                       icon: const Icon(Icons.add, size: 14, color: AppColors.textSecondary),

@@ -25,6 +25,7 @@ class ReaderState extends Equatable {
 
   ReaderState copyWith({
     WorkEntity? activeWork,
+    bool clearActiveWork = false,
     ScriptMode? scriptMode,
     double? fontSize,
     bool? isAutoScrolling,
@@ -35,7 +36,7 @@ class ReaderState extends Equatable {
     bool clearError = false,
   }) {
     return ReaderState(
-      activeWork: activeWork ?? this.activeWork,
+      activeWork: clearActiveWork ? null : (activeWork ?? this.activeWork),
       scriptMode: scriptMode ?? this.scriptMode,
       fontSize: fontSize ?? this.fontSize,
       isAutoScrolling: isAutoScrolling ?? this.isAutoScrolling,

@@ -68,3 +68,7 @@ class UpdateShlokaProgressEvent extends ReaderEvent {
   List<Object?> get props => [index];
 }
 
+class ClearActiveWorkEvent extends ReaderEvent {
+  const ClearActiveWorkEvent();
+}
+

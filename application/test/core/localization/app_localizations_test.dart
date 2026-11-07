@@ -41,6 +41,30 @@ void main() {
         expect(l10n.retry.isNotEmpty, isTrue);
         expect(l10n.unableToLoadWork.isNotEmpty, isTrue);
       });
+
+      test('Language [$code] provides localized semantics labels and hints', () {
+        final l10n = AppLocalizations(Locale(code));
+        expect(l10n.semanticsTabHome.isNotEmpty, isTrue);
+        expect(l10n.semanticsTabDeities.isNotEmpty, isTrue);
+        expect(l10n.semanticsTabLibrary.isNotEmpty, isTrue);
+        expect(l10n.semanticsTabNiyam.isNotEmpty, isTrue);
+        expect(l10n.semanticsTabSearch.isNotEmpty, isTrue);
+        expect(l10n.semanticsTabSettings.isNotEmpty, isTrue);
+        expect(l10n.readWorkHint.isNotEmpty, isTrue);
+        expect(l10n.openReaderHint.isNotEmpty, isTrue);
+        expect(l10n.pauseRecitation.isNotEmpty, isTrue);
+        expect(l10n.playRecitation.isNotEmpty, isTrue);
+        expect(l10n.clearOngoingLabel.isNotEmpty, isTrue);
+        expect(l10n.clearOngoingHint.isNotEmpty, isTrue);
+        expect(l10n.selectLanguageHint.isNotEmpty, isTrue);
+        expect(l10n.viewDeityWorksHint.isNotEmpty, isTrue);
+        expect(l10n.semanticsAutoScrollPlay.isNotEmpty, isTrue);
+        expect(l10n.semanticsAutoScrollPause.isNotEmpty, isTrue);
+        expect(l10n.semanticsFontDecrease.isNotEmpty, isTrue);
+        expect(l10n.semanticsFontIncrease.isNotEmpty, isTrue);
+        expect(l10n.semanticsBack.isNotEmpty, isTrue);
+        expect(l10n.semanticsSelectScript.isNotEmpty, isTrue);
+      });
     }
 
     test('AppLocalizations.getLocalizedString returns translation for given locale', () {

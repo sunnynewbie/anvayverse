@@ -17,9 +17,15 @@ class WorkCardTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final langCode = Localizations.localeOf(context).languageCode;
+    final title = work.title.forLocale(langCode);
+    final deity = work.deity.forLocale(langCode);
+    final form = work.form.forLocale(langCode);
+
     return Semantics(
-      label: '${work.title.gu}, ${work.title.gujlish}, ઇષ્ટદેવ: ${work.deity.gu}, પ્રકાર: ${work.form.gu}, સમય: ${work.durationMin ?? 5} મિનિટ',
-      hint: 'સંપૂર્ણ પાઠ વાંચવા માટે ડબલ ટેપ કરો, Double tap to read work',
+      label: '$title, ${work.title.gujlish}, $deity, $form, ${work.durationMin ?? 5} ${l10n.durationMin}',
+      hint: l10n.readWorkHint,
       button: true,
       child: Container(
         margin: const EdgeInsets.only(bottom: 8),

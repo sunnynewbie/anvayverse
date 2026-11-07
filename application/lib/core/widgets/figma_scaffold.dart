@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../constants/app_colors.dart';
-import '../constants/app_strings.dart';
 import '../constants/app_typography.dart';
 import '../localization/app_localizations.dart';
 import '../router/app_router.dart';
@@ -88,6 +87,11 @@ class FigmaScaffold extends StatelessWidget {
                         onTogglePlay: () {
                           context.read<ReaderBloc>().add(
                                 const ToggleAutoScrollEvent(),
+                              );
+                        },
+                        onClear: () {
+                          context.read<ReaderBloc>().add(
+                                const ClearActiveWorkEvent(),
                               );
                         },
                       ),
@@ -281,7 +285,7 @@ class FigmaScaffold extends StatelessWidget {
             children: [
               AccessibleIconButton(
                 icon: const Icon(Icons.search, size: 18, color: AppColors.textSecondary),
-                semanticLabel: AppStrings.semanticsTabSearch,
+                semanticLabel: l10n.semanticsTabSearch,
                 onTap: () {
                   context.read<NavigationBloc>().add(const ChangeTabEvent(AppTab.search));
                   context.go(AppRoutes.search);
@@ -290,7 +294,7 @@ class FigmaScaffold extends StatelessWidget {
               const SizedBox(width: 6),
               AccessibleIconButton(
                 icon: const Icon(Icons.bookmarks_outlined, size: 18, color: AppColors.textSecondary),
-                semanticLabel: AppStrings.semanticsTabNiyam,
+                semanticLabel: l10n.semanticsTabNiyam,
                 onTap: () {
                   context.read<NavigationBloc>().add(const ChangeTabEvent(AppTab.niyam));
                   context.go(AppRoutes.niyam);
@@ -299,7 +303,7 @@ class FigmaScaffold extends StatelessWidget {
               const SizedBox(width: 6),
               AccessibleIconButton(
                 icon: const Icon(Icons.settings_outlined, size: 18, color: AppColors.textSecondary),
-                semanticLabel: 'સેટિંગ્સ ખોલો, Open settings',
+                semanticLabel: l10n.semanticsTabSettings,
                 onTap: () {
                   context.read<NavigationBloc>().add(const ChangeTabEvent(AppTab.settings));
                   context.go(AppRoutes.settings);

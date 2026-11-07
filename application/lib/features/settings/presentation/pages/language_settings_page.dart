@@ -298,7 +298,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
     return Semantics(
       button: true,
       label: '${item.nativeName}, ${item.englishName}',
-      hint: 'ભાષા પસંદ કરવા માટે ડબલ ટેપ કરો, Double tap to select language',
+      hint: l10n.selectLanguageHint,
       child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(12),

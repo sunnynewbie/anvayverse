@@ -24,7 +24,7 @@ class PrivacyPolicyPage extends StatelessWidget {
         elevation: 0,
         scrolledUnderElevation: 0,
         leading: Semantics(
-          label: '${l10n.back} (Go back)',
+          label: l10n.semanticsBack,
           button: true,
           child: IconButton(
             icon: const Icon(Icons.arrow_back_ios_new, size: 18, color: AppColors.textPrimary),
@@ -433,7 +433,7 @@ class PrivacyPolicyPage extends StatelessWidget {
               // Export Data button
               Expanded(
                 child: Semantics(
-                  label: '${l10n.exportDataBtn} (Export Data)',
+                  label: l10n.exportDataBtn,
                   button: true,
                   child: InkWell(
                     onTap: () => _handleExportData(context, l10n),
@@ -482,7 +482,7 @@ class PrivacyPolicyPage extends StatelessWidget {
               // Clear Data button
               Expanded(
                 child: Semantics(
-                  label: '${l10n.clearDataBtn} (Clear Data)',
+                  label: l10n.clearDataBtn,
                   button: true,
                   child: InkWell(
                     onTap: () => _showClearDataDialog(context, l10n),
@@ -766,7 +766,7 @@ class PrivacyPolicyPage extends StatelessWidget {
                   ],
                 ),
                 Semantics(
-                  label: '${l10n.copyEmail} (Copy Email)',
+                  label: l10n.copyEmail,
                   button: true,
                   child: InkWell(
                     onTap: () {
