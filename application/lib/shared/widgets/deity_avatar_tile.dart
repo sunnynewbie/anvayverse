@@ -23,7 +23,7 @@ class DeityAvatarTile extends StatelessWidget {
 
     return Semantics(
       label: '$deityName, ${deity.gujlish}',
-      hint: '$deityName ${l10n.viewDeity}',
+      hint: l10n.viewDeityWorksHint,
       button: true,
       child: InkWell(
         onTap: onTap,

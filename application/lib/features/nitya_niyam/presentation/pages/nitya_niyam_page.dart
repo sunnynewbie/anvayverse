@@ -214,7 +214,7 @@ class _NityaNiyamPageState extends State<NityaNiyamPage>
     final localizedTitle = work.title.forLocale(Localizations.localeOf(context).languageCode);
     return Semantics(
       label: '$order. $localizedTitle, ${work.durationMin ?? 5} ${l10n.durationMin}',
-      hint: 'વાંચવા માટે ડબલ ટેપ કરો, Double tap to read',
+      hint: l10n.readWorkHint,
       button: true,
       child: Container(
         margin: const EdgeInsets.only(bottom: 6),

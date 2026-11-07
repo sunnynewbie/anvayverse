@@ -163,6 +163,25 @@ void main() {
       );
     });
 
+    test('ReaderBloc clears active work when ClearActiveWorkEvent is added', () async {
+      final readerBloc = ReaderBloc(libraryRepository: fakeLibraryRepo);
+      fakeLibraryRepo.shouldFail = false;
+      readerBloc.add(const OpenWorkBySlugEvent('shiv-tandav-stotram'));
+      await expectLater(
+        readerBloc.stream,
+        emitsInOrder([
+          predicate<ReaderState>((s) => s.isLoading == true),
+          predicate<ReaderState>((s) => s.activeWork?.slug == 'shiv-tandav-stotram' && !s.isLoading),
+        ]),
+      );
+
+      readerBloc.add(const ClearActiveWorkEvent());
+      await expectLater(
+        readerBloc.stream,
+        emits(predicate<ReaderState>((s) => s.activeWork == null && !s.isAutoScrolling)),
+      );
+    });
+
     test('SearchBloc handles init, suggestions and query searching', () async {
       final suggestionsUseCase = GetSearchSuggestionsUseCase(fakeLibraryRepo);
       final searchBloc = SearchBloc(

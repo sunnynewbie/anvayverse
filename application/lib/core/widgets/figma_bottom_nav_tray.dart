@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import '../constants/app_colors.dart';
-import '../constants/app_strings.dart';
 import '../constants/app_typography.dart';
 import '../localization/app_localizations.dart';
 import '../../features/navigation/presentation/bloc/navigation_event.dart';
@@ -45,31 +44,31 @@ class FigmaBottomNavTray extends StatelessWidget {
               tab: AppTab.home,
               icon: '🪔',
               label: l10n.tabHome,
-              semanticLabel: AppStrings.semanticsTabHome,
+              semanticLabel: l10n.semanticsTabHome,
             ),
             _buildTabItem(
               tab: AppTab.deities,
               icon: '🕉️',
               label: l10n.tabDeities,
-              semanticLabel: AppStrings.semanticsTabDeities,
+              semanticLabel: l10n.semanticsTabDeities,
             ),
             _buildTabItem(
               tab: AppTab.library,
               icon: '📖',
               label: l10n.tabLibrary,
-              semanticLabel: AppStrings.semanticsTabLibrary,
+              semanticLabel: l10n.semanticsTabLibrary,
             ),
             _buildTabItem(
               tab: AppTab.niyam,
               icon: '📿',
               label: l10n.tabNiyam,
-              semanticLabel: AppStrings.semanticsTabNiyam,
+              semanticLabel: l10n.semanticsTabNiyam,
             ),
             _buildTabItem(
               tab: AppTab.search,
               icon: '🔍',
               label: l10n.tabSearch,
-              semanticLabel: AppStrings.semanticsTabSearch,
+              semanticLabel: l10n.semanticsTabSearch,
             ),
           ],
         ),

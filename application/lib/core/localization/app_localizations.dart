@@ -174,6 +174,27 @@ class AppLocalizations {
       'notificationPermDesc': 'નિત્ય નિયમ સમય અને તિથિ સૂચના માટે જરૂરી છે.',
       'foregroundAudioPerm': 'બેકગ્રાઉન્ડ શ્રવણ સેવા',
       'foregroundAudioPermDesc': 'સ્તોત્ર શ્રવણ ચાલુ રાખવા માટે જ્યારે એપ બેકગ્રાઉન્ડમાં હોય.',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'ગૃહ પૃષ્ઠ',
+      'semanticsTabDeities': 'સર્વ દેવ દર્શન',
+      'semanticsTabLibrary': 'સંપૂર્ણ સંગ્રહ',
+      'semanticsTabNiyam': 'દૈનિક નિત્ય નિયમ',
+      'semanticsTabSearch': 'શોધ પૃષ્ઠ',
+      'semanticsTabSettings': 'સેટિંગ્સ',
+      'readWorkHint': 'સંપૂર્ણ પાઠ વાંચવા માટે',
+      'openReaderHint': 'સંપૂર્ણ વાંચન મોડ ખોલવા માટે',
+      'pauseRecitation': 'પાઠ થોભો',
+      'playRecitation': 'પાઠ શરૂ કરો',
+      'clearOngoingLabel': 'પાઠ સમાપ્ત કરો',
+      'clearOngoingHint': 'ચાલુ પાઠ દૂર કરવા માટે',
+      'selectLanguageHint': 'ભાષા પસંદ કરવા માટે',
+      'viewDeityWorksHint': 'રચનાઓ જોવા માટે',
+      'semanticsAutoScrollPlay': 'ઓટો-સ્ક્રોલ શરૂ કરો',
+      'semanticsAutoScrollPause': 'ઓટો-સ્ક્રોલ થોભો',
+      'semanticsFontDecrease': 'અક્ષરનું કદ નાનું કરો',
+      'semanticsFontIncrease': 'અક્ષરનું કદ મોટું કરો',
+      'semanticsBack': 'પાછા જાઓ',
+      'semanticsSelectScript': 'લિપિ પસંદ કરો',
     },
     'hi': {
       'appName': 'भक्ति वाणी',
@@ -329,6 +350,27 @@ class AppLocalizations {
       'notificationPermDesc': 'नित्य नियम समय और पावन तिथि सूचना के लिए आवश्यक।',
       'foregroundAudioPerm': 'पृष्ठभूमि श्रवण सेवा (Foreground Audio)',
       'foregroundAudioPermDesc': 'ऐप बंद होने पर भी स्तोत्र ऑडियो निरंतर सुनने के लिए।',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'गृह पृष्ठ',
+      'semanticsTabDeities': 'सर्व देव दर्शन',
+      'semanticsTabLibrary': 'सम्पूर्ण संग्रह',
+      'semanticsTabNiyam': 'दैनिक नित्य नियम',
+      'semanticsTabSearch': 'खोज पृष्ठ',
+      'semanticsTabSettings': 'सेटिंग्स',
+      'readWorkHint': 'सम्पूर्ण पाठ पढ़ने के लिए',
+      'openReaderHint': 'पूर्ण पठन मोड खोलने के लिए',
+      'pauseRecitation': 'पाठ रोकें',
+      'playRecitation': 'पाठ शुरू करें',
+      'clearOngoingLabel': 'पाठ समाप्त करें',
+      'clearOngoingHint': 'जारी पाठ हटाने के लिए',
+      'selectLanguageHint': 'भाषा चुनने के लिए',
+      'viewDeityWorksHint': 'रचनाएं देखने के लिए',
+      'semanticsAutoScrollPlay': 'ऑटो-स्क्रॉल शुरू करें',
+      'semanticsAutoScrollPause': 'ऑटो-स्क्रॉल रोकें',
+      'semanticsFontDecrease': 'अक्षर आकार घटाएं',
+      'semanticsFontIncrease': 'अक्षर आकार बढ़ाएं',
+      'semanticsBack': 'वापस जाएं',
+      'semanticsSelectScript': 'लिपि चुनें',
     },
     'sa': {
       'appName': 'भक्ति वाणी',
@@ -484,6 +526,27 @@ class AppLocalizations {
       'notificationPermDesc': 'नित्यनियमसमयस्य पावनतिथिसूचनायै आवश्यकम्।',
       'foregroundAudioPerm': 'पृष्ठभूमि-श्रावणसेवा (Foreground Audio)',
       'foregroundAudioPermDesc': 'यदा याचना पृष्ठभूमौ भवति तदापि स्तोत्रश्रवणं निरन्तरं कर्तुम्।',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'गृहपृष्ठम्',
+      'semanticsTabDeities': 'सर्वदेवदर्शनम्',
+      'semanticsTabLibrary': 'सम्पूर्णसङ्ग्रहः',
+      'semanticsTabNiyam': 'दैनिकनित्यनियमः',
+      'semanticsTabSearch': 'अन्वेषणपृष्ठम्',
+      'semanticsTabSettings': 'संस्थापनानि',
+      'readWorkHint': 'सम्पूर्णपाठं पठितुम्',
+      'openReaderHint': 'पूर्णपठनमोडम् उद्घाटयितुम्',
+      'pauseRecitation': 'पाठं स्थगयतु',
+      'playRecitation': 'पाठं प्रारभताम्',
+      'clearOngoingLabel': 'पाठं समापयतु',
+      'clearOngoingHint': 'प्रचलितं पाठम् अपनयितुम्',
+      'selectLanguageHint': 'भाषां चेतुम्',
+      'viewDeityWorksHint': 'रचनाः द्रष्टुम्',
+      'semanticsAutoScrollPlay': 'स्वयंचलितपठनं प्रारभताम्',
+      'semanticsAutoScrollPause': 'स्वयंचलितपठनं स्थगयतु',
+      'semanticsFontDecrease': 'अक्षराकारं ह्रासयतु',
+      'semanticsFontIncrease': 'अक्षराकारं वर्धयतु',
+      'semanticsBack': 'प्रतिनिवर्तताम्',
+      'semanticsSelectScript': 'लिपिं चिनोतु',
     },
     'mr': {
       'appName': 'भक्ती वाणी',
@@ -639,6 +702,27 @@ class AppLocalizations {
       'notificationPermDesc': 'नित्य नियम वेळ आणि तिथीच्या सूचनांसाठी आवश्यक.',
       'foregroundAudioPerm': 'पार्श्वभूमी ऑडिओ सेवा (Foreground Audio)',
       'foregroundAudioPermDesc': 'अ‍ॅप बॅकग्राउंडमध्ये असतानाही स्तोत्र ऑडिओ ऐकण्यासाठी.',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'गृह पृष्ठ',
+      'semanticsTabDeities': 'सर्व देव दर्शन',
+      'semanticsTabLibrary': 'संपूर्ण संग्रह',
+      'semanticsTabNiyam': 'दैनिक नित्य नियम',
+      'semanticsTabSearch': 'शोध पृष्ठ',
+      'semanticsTabSettings': 'सेटिंग्ज',
+      'readWorkHint': 'संपूर्ण पाठ वाचण्यासाठी',
+      'openReaderHint': 'पूर्ण वाचन मोड उघडण्यासाठी',
+      'pauseRecitation': 'पाठ थांबवा',
+      'playRecitation': 'पाठ सुरू करा',
+      'clearOngoingLabel': 'पाठ समाप्त करा',
+      'clearOngoingHint': 'सुरू असलेला पाठ काढण्यासाठी',
+      'selectLanguageHint': 'भाषा निवडण्यासाठी',
+      'viewDeityWorksHint': 'रचना पाहण्यासाठी',
+      'semanticsAutoScrollPlay': 'ऑटो-स्क्रोल सुरू करा',
+      'semanticsAutoScrollPause': 'ऑटो-स्क्रोल थांबवा',
+      'semanticsFontDecrease': 'फॉन्ट आकार कमी करा',
+      'semanticsFontIncrease': 'फॉन्ट आकार वाढवा',
+      'semanticsBack': 'मागे जा',
+      'semanticsSelectScript': 'लिपी निवडा',
     },
     'bn': {
       'appName': 'ভক্তি বাণী',
@@ -794,6 +878,27 @@ class AppLocalizations {
       'notificationPermDesc': 'নিত্য নিয়ম সময় ও তিথির বিজ্ঞপ্তির জন্য প্রয়োজনীয়।',
       'foregroundAudioPerm': 'ব্যাকগ্রাউন্ড অডিও সেবা (Foreground Audio)',
       'foregroundAudioPermDesc': 'অ্যাপ ব্যাকগ্রাউন্ডে থাকলেও স্তোত্র অডিও নিরবচ্ছিন্ন শোনার জন্য।',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'হোম পেজ',
+      'semanticsTabDeities': 'সর্ব দেব দর্শন',
+      'semanticsTabLibrary': 'সম্পূর্ণ সংগ্রহ',
+      'semanticsTabNiyam': 'দৈনিক নিত্য নিয়ম',
+      'semanticsTabSearch': 'অনুসন্ধান পেজ',
+      'semanticsTabSettings': 'সেটিংস',
+      'readWorkHint': 'সম্পূর্ণ পাঠ পড়ার জন্য',
+      'openReaderHint': 'সম্পূর্ণ পঠন মোড খোলার জন্য',
+      'pauseRecitation': 'পাঠ থামান',
+      'playRecitation': 'পাঠ শুরু করুন',
+      'clearOngoingLabel': 'পাঠ সমাপ্ত করুন',
+      'clearOngoingHint': 'চলমান পাঠ সরানোর জন্য',
+      'selectLanguageHint': 'ভাষা নির্বাচন করার জন্য',
+      'viewDeityWorksHint': 'রচনা দেখার জন্য',
+      'semanticsAutoScrollPlay': 'অটো-স্ক্রোল শুরু করুন',
+      'semanticsAutoScrollPause': 'অটো-স্ক্রোল থামান',
+      'semanticsFontDecrease': 'হরফের আকার ছোট করুন',
+      'semanticsFontIncrease': 'হরফের আকার বড় করুন',
+      'semanticsBack': 'ফিরে যান',
+      'semanticsSelectScript': 'লিপি নির্বাচন করুন',
     },
     'ta': {
       'appName': 'பக்தி வாணி',
@@ -949,6 +1054,27 @@ class AppLocalizations {
       'notificationPermDesc': 'நித்ய நியம நேரம் மற்றும் திதி அறிவிப்புகளுக்கு தேவைப்படுகிறது.',
       'foregroundAudioPerm': 'பின்னணி ஆடியோ சேவை (Foreground Audio)',
       'foregroundAudioPermDesc': 'பயன்பாடு பின்னணியில் இருக்கும்போதும் ஸ்தோத்திர ஆடியோவைக் கேட்க.',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'முகப்புப் பக்கம்',
+      'semanticsTabDeities': 'அனைத்து தெய்வ தரிசனம்',
+      'semanticsTabLibrary': 'முழுமையான தொகுப்பு',
+      'semanticsTabNiyam': 'தினசரி நித்ய நியமம்',
+      'semanticsTabSearch': 'தேடல் பக்கம்',
+      'semanticsTabSettings': 'அமைப்புகள்',
+      'readWorkHint': 'முழுப் பாராயணத்தைப் படிக்க',
+      'openReaderHint': 'முழு வாசிப்பு பயன்முறையைத் திறக்க',
+      'pauseRecitation': 'பாராயணத்தை இடைநிறுத்துக',
+      'playRecitation': 'பாராயணத்தைத் தொடங்கு',
+      'clearOngoingLabel': 'பாராயணத்தை முடிக்கவும்',
+      'clearOngoingHint': 'நடப்பு பாராயணத்தை அகற்ற',
+      'selectLanguageHint': 'மொழியைத் தேர்ந்தெடுக்க',
+      'viewDeityWorksHint': 'படைப்புகளைப் பார்க்க',
+      'semanticsAutoScrollPlay': 'தானியங்கி உருளலைத் தொடங்கு',
+      'semanticsAutoScrollPause': 'தானியங்கி உருளலை இடைநிறுத்துக',
+      'semanticsFontDecrease': 'எழுத்து அளவைக் குறைக்கவும்',
+      'semanticsFontIncrease': 'எழுத்து அளவை அதிகரிக்கவும்',
+      'semanticsBack': 'பின்செல்க',
+      'semanticsSelectScript': 'எழுத்துமுறையைத் தேர்ந்தெடுக்கவும்',
     },
     'te': {
       'appName': 'భక్తి వాణి',
@@ -1104,6 +1230,27 @@ class AppLocalizations {
       'notificationPermDesc': 'నిత్య నియమ సమయం మరియు తిథి నోటిఫికేషన్‌ల కోసం అవసరం.',
       'foregroundAudioPerm': 'బ్యాక్‌గ్రౌండ్ ఆడియో సేవ (Foreground Audio)',
       'foregroundAudioPermDesc': 'యాప్ బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పుడు కూడా స్తోత్ర ఆడియో వినడానికి.',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'హోమ్ పేజీ',
+      'semanticsTabDeities': 'సర్వ దైవ దర్శనం',
+      'semanticsTabLibrary': 'పూర్తి సేకరణ',
+      'semanticsTabNiyam': 'రోజువారీ నిత్య నియమం',
+      'semanticsTabSearch': 'శోధన పేజీ',
+      'semanticsTabSettings': 'సెట్టింగ్‌లు',
+      'readWorkHint': 'పూర్తి పాఠం చదవడానికి',
+      'openReaderHint': 'పూర్తి పఠన మోడ్‌ను తెరవడానికి',
+      'pauseRecitation': 'పారాయణాన్ని పాజ్ చేయండి',
+      'playRecitation': 'పారాయణాన్ని ప్రారంభించండి',
+      'clearOngoingLabel': 'పారాయణాన్ని ముగించండి',
+      'clearOngoingHint': 'కొనసాగుతున్న పారాయణాన్ని తీసివేయడానికి',
+      'selectLanguageHint': 'భాషను ఎంచుకోవడానికి',
+      'viewDeityWorksHint': 'రచనలను చూడటానికి',
+      'semanticsAutoScrollPlay': 'ఆటో-స్క్రోల్ ప్రారంభించండి',
+      'semanticsAutoScrollPause': 'ఆటో-స్క్రోల్ పాజ్ చేయండి',
+      'semanticsFontDecrease': 'ఫాంట్ పరిమాణాన్ని తగ్గించండి',
+      'semanticsFontIncrease': 'ఫాంట్ పరిమాణాన్ని పెంచండి',
+      'semanticsBack': 'వెనుకకు వెళ్లండి',
+      'semanticsSelectScript': 'లిపిని ఎంచుకోండి',
     },
     'en': {
       'appName': 'Bhakti Vani',
@@ -1259,6 +1406,27 @@ class AppLocalizations {
       'notificationPermDesc': 'Used strictly for scheduled prayers and nitya niyam routine alerts.',
       'foregroundAudioPerm': 'Background Audio Service',
       'foregroundAudioPermDesc': 'Keeps stotra playback alive when the app is minimized or the screen is off.',
+      // Semantics Labels & Action Hints
+      'semanticsTabHome': 'Home screen',
+      'semanticsTabDeities': 'Deity Explorer',
+      'semanticsTabLibrary': 'Library and Works',
+      'semanticsTabNiyam': 'Daily Prayer Routine',
+      'semanticsTabSearch': 'Search',
+      'semanticsTabSettings': 'Settings',
+      'readWorkHint': 'To read full work',
+      'openReaderHint': 'To open full reader',
+      'pauseRecitation': 'Pause recitation',
+      'playRecitation': 'Play recitation',
+      'clearOngoingLabel': 'Clear ongoing recitation',
+      'clearOngoingHint': 'To dismiss ongoing recitation',
+      'selectLanguageHint': 'To select language',
+      'viewDeityWorksHint': 'To view works',
+      'semanticsAutoScrollPlay': 'Start auto-scroll',
+      'semanticsAutoScrollPause': 'Pause auto-scroll',
+      'semanticsFontDecrease': 'Decrease font size',
+      'semanticsFontIncrease': 'Increase font size',
+      'semanticsBack': 'Go back',
+      'semanticsSelectScript': 'Select script',
     },
   };
 
@@ -1486,6 +1654,28 @@ class AppLocalizations {
   String get notificationPermDesc => translate('notificationPermDesc');
   String get foregroundAudioPerm => translate('foregroundAudioPerm');
   String get foregroundAudioPermDesc => translate('foregroundAudioPermDesc');
+
+  // Semantics & Accessibility
+  String get semanticsTabHome => translate('semanticsTabHome');
+  String get semanticsTabDeities => translate('semanticsTabDeities');
+  String get semanticsTabLibrary => translate('semanticsTabLibrary');
+  String get semanticsTabNiyam => translate('semanticsTabNiyam');
+  String get semanticsTabSearch => translate('semanticsTabSearch');
+  String get semanticsTabSettings => translate('semanticsTabSettings');
+  String get readWorkHint => translate('readWorkHint');
+  String get openReaderHint => translate('openReaderHint');
+  String get pauseRecitation => translate('pauseRecitation');
+  String get playRecitation => translate('playRecitation');
+  String get clearOngoingLabel => translate('clearOngoingLabel');
+  String get clearOngoingHint => translate('clearOngoingHint');
+  String get selectLanguageHint => translate('selectLanguageHint');
+  String get viewDeityWorksHint => translate('viewDeityWorksHint');
+  String get semanticsAutoScrollPlay => translate('semanticsAutoScrollPlay');
+  String get semanticsAutoScrollPause => translate('semanticsAutoScrollPause');
+  String get semanticsFontDecrease => translate('semanticsFontDecrease');
+  String get semanticsFontIncrease => translate('semanticsFontIncrease');
+  String get semanticsBack => translate('semanticsBack');
+  String get semanticsSelectScript => translate('semanticsSelectScript');
 }
 
 class AppLocalizationsDelegate

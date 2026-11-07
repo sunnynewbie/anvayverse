@@ -11,6 +11,7 @@ class PersistentMiniPlayer extends StatelessWidget {
   final bool isPlaying;
   final VoidCallback onTap;
   final VoidCallback onTogglePlay;
+  final VoidCallback? onClear;
 
   const PersistentMiniPlayer({
     super.key,
@@ -20,13 +21,16 @@ class PersistentMiniPlayer extends StatelessWidget {
     this.isPlaying = true,
     required this.onTap,
     required this.onTogglePlay,
+    this.onClear,
   });
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+
     return Semantics(
-      label: 'સક્રિય પાઠ: $titleGu ($titleEng), $snippet',
-      hint: 'વાંચન મોડ ખોલવા માટે ડબલ ટેપ કરો, Double tap to open full reader',
+      label: '${l10n.pathActive}: $titleGu ($titleEng), $snippet',
+      hint: l10n.openReaderHint,
       button: true,
       child: Container(
         margin: const EdgeInsets.symmetric(horizontal: 12),
@@ -113,7 +117,7 @@ class PersistentMiniPlayer extends StatelessWidget {
 
                   // Play/Pause Action
                   Semantics(
-                    label: isPlaying ? 'પાઠ થોભો, Pause recitation' : 'પાઠ શરૂ કરો, Play recitation',
+                    label: isPlaying ? l10n.pauseRecitation : l10n.playRecitation,
                     button: true,
                     child: InkWell(
                       onTap: onTogglePlay,
@@ -138,6 +142,39 @@ class PersistentMiniPlayer extends StatelessWidget {
                       ),
                     ),
                   ),
+
+                  // Clear / Dismiss Ongoing Recitation Action
+                  if (onClear != null) ...[
+                    const SizedBox(width: 2),
+                    Semantics(
+                      label: l10n.clearOngoingLabel,
+                      hint: l10n.clearOngoingHint,
+                      button: true,
+                      child: InkWell(
+                        onTap: onClear,
+                        borderRadius: BorderRadius.circular(20),
+                        child: Container(
+                          constraints: const BoxConstraints(minWidth: 40, minHeight: 48),
+                          alignment: Alignment.center,
+                          child: Container(
+                            width: 28,
+                            height: 28,
+                            decoration: BoxDecoration(
+                              color: AppColors.cardAlt,
+                              shape: BoxShape.circle,
+                              border: Border.all(color: AppColors.border),
+                            ),
+                            alignment: Alignment.center,
+                            child: const Icon(
+                              Icons.close_rounded,
+                              size: 16,
+                              color: AppColors.textMuted,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
                 ],
               ),
             ),

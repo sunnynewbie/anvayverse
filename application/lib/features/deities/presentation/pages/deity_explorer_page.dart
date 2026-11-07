@@ -152,7 +152,7 @@ class _DeityExplorerPageState extends State<DeityExplorerPage>
                       );
                       return Semantics(
                         label: '$deityName, ${deity.gujlish}',
-                        hint: 'Double tap to view works',
+                        hint: AppLocalizations.of(context).viewDeityWorksHint,
                         button: true,
                         child: Container(
                           margin: const EdgeInsets.only(bottom: 8),

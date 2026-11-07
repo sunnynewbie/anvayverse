@@ -86,5 +86,13 @@ class ReaderBloc extends Bloc<ReaderEvent, ReaderState> {
     on<UpdateShlokaProgressEvent>((event, emit) {
       emit(state.copyWith(currentShlokaIndex: event.index));
     });
+
+    on<ClearActiveWorkEvent>((event, emit) {
+      emit(state.copyWith(
+        clearActiveWork: true,
+        isAutoScrolling: false,
+        currentShlokaIndex: 0,
+      ));
+    });
   }
 }
