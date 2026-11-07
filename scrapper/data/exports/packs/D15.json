@@ -1,0 +1,156 @@
+{
+  "deityId": "D15",
+  "deity": {
+    "id": "D15",
+    "parentId": null,
+    "gu": "સ્વામિનારાયણ",
+    "gujlish": "Swaminarayan",
+    "hi": "स्वामिनारायण",
+    "sa": "स्वामिनारायणः",
+    "mr": "स्वामीनारायण",
+    "bn": "স্বামীনারায়ণ",
+    "ta": "சுவாமிநாராயண்",
+    "te": "స్వామినారాయణ్",
+    "en": "Swaminarayan"
+  },
+  "workCount": 1,
+  "works": [
+    {
+      "_id": "jay-sadguru-swami-aarti",
+      "slug": "jay-sadguru-swami-aarti",
+      "title": {
+        "gu": "જય સદ્ગુરુ સ્વામી (સ્વામિનારાયણ આરતી)",
+        "gujlish": "Jay Sadguru Swami (Swaminarayan Aarti)",
+        "hi": "जय सद्गुरु स्वामी (स्वामिनारायण आरती)",
+        "sa": "जय सद्गुरु स्वामिन् (स्वामिनारायण आरती)",
+        "mr": "जय सद्गुरु स्वामी (स्वामीनारायण आरती)",
+        "bn": "জয় সদগুরু স্বামী (স্বামীনারায়ণ আরতি)",
+        "ta": "ஜெய் சத்குரு சுவாமி (சுவாமிநாராயண் ஆரத்தி)",
+        "te": "జై సద్గురు స్వామి (స్వామినారాయణ్ హారతి)",
+        "en": "Jay Sadguru Swami (Swaminarayan Aarti)"
+      },
+      "deityId": "D15",
+      "deity": {
+        "gu": "સ્વામિનારાયણ",
+        "gujlish": "Swaminarayan",
+        "hi": "स्वामिनारायण",
+        "sa": "स्वामिनारायणः",
+        "mr": "स्वामीनारायण",
+        "bn": "স্বামীনারায়ণ",
+        "ta": "சுவாமிநாராயண்",
+        "te": "స్వామినారాయణ్",
+        "en": "Swaminarayan"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "મુક્તાનંદ સ્વામી (Muktanand Swami, 1802 CE)",
+      "durationMin": 6,
+      "occasionIds": [
+        "sandhya",
+        "sarva-var",
+        "ekadashi"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપદ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "పల్లవి",
+            "en": "Refrain"
+          },
+          "text": "જય સદ્ગુરુ સ્વામી, પ્રભુ જય સદ્ગુરુ સ્વામી ।\nસહજાનંદ દયાળુ, બળવંત બહુનામી ॥ જય સદ્ગુરુ સ્વામી...",
+          "iast": "jaya sadguru svāmī, prabhu jaya sadguru svāmī |\nsahajānaṃda dayāḻu, baḻavaṃta bahunāmī || jaya sadguru svāmī...",
+          "meaning": null,
+          "textDeva": "जय सद्गुरु स्वामी, प्रभु जय सद्गुरु स्वामी ।\nसहजानंद दयाळु, बळवंत बहुनामी ॥ जय सद्गुरु स्वामी...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડવું ૧",
+            "gujlish": "Kadavu 1",
+            "hi": "कड़ी १",
+            "sa": "चरणम् १",
+            "mr": "कडवे १",
+            "bn": "চরণ ১",
+            "ta": "சரணம் 1",
+            "te": "చరణం 1",
+            "en": "Stanza 1"
+          },
+          "text": "ચરણસરોજ તમારાં વંદુ કર જોડી, પ્રભુ વંદુ કર જોડી ।\nચરણે ચિત્ત ધર્યાથી, દુઃખ નાખ્યાં તોડી ॥ જય સદ્ગુરુ સ્વામી...",
+          "iast": "caraṇasaroja tamārāṃ vaṃdu kara joḍī, prabhu vaṃdu kara joḍī |\ncaraṇe citta dharyāthī, duḥkha nākhyāṃ toḍī || jaya sadguru svāmī...",
+          "meaning": null,
+          "textDeva": "चरणसरोज तमारां वंदु कर जोडी, प्रभु वंदु कर जोडी ।\nचरणे चित्त धर्याथी, दुःख नाख्यां तोडी ॥ जय सद्गुरु स्वामी...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડવું ૨",
+            "gujlish": "Kadavu 2",
+            "hi": "कड़ी २",
+            "sa": "चरणम् २",
+            "mr": "कडवे २",
+            "bn": "চরণ ২",
+            "ta": "சரணம் 2",
+            "te": "చరణం 2",
+            "en": "Stanza 2"
+          },
+          "text": "નારાયણ સુખદાતા, દ્વિજકુલ તનુ ધારી, પ્રભુ દ્વિજકુલ તનુ ધારી ।\nકૃપા કરી અવતર્યા, ભક્તજનો તારી ॥ જય સદ્ગુરુ સ્વામી...",
+          "iast": "nārāyaṇa sukhadātā, dvijakula tanu dhārī, prabhu dvijakula tanu dhārī |\nkṛpā karī avataryā, bhaktajano tārī || jaya sadguru svāmī...",
+          "meaning": null,
+          "textDeva": "नारायण सुखदाता, द्विजकुल तनु धारी, प्रभु द्विजकुल तनु धारी ।\nकृपा करी अवतर्या, भक्तजनो तारी ॥ जय सद्गुरु स्वामी...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "કડવું ૩",
+            "gujlish": "Kadavu 3",
+            "hi": "कड़ी ३",
+            "sa": "चरणम् ३",
+            "mr": "कडवे ३",
+            "bn": "চরণ ৩",
+            "ta": "சரணம் 3",
+            "te": "చరణం 3",
+            "en": "Stanza 3"
+          },
+          "text": "એકવીસ અબજ તાર્યા, મુક્તાનંદ કહે સાચા, પ્રભુ મુક્તાનંદ કહે સાચા ।\nઅક્ષરધામ નિવાસી, પ્રભુ સૌના વહાલા ॥ જય સદ્ગુરુ સ્વામી...",
+          "iast": "ekavīsa abaja tāryā, muktānaṃda kahe sācā, prabhu muktānaṃda kahe sācā |\nakṣaradhāma nivāsī, prabhu saunā vahālā || jaya sadguru svāmī...",
+          "meaning": null,
+          "textDeva": "एकवीस अबज तार्या, मुक्तानंद कहे साचा, प्रभु मुक्तानंद कहे साचा ।\nअक्षरधाम निवासी, प्रभु सौना वहाला ॥ जय सद्गुरु स्वामी...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

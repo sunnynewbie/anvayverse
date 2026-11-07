@@ -1,0 +1,20 @@
+{
+  "name": "api-shield-node",
+  "version": "1.0.0",
+  "description": "Production-grade API response encryption and anti-scraping shield middleware for Express / Node.js.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "api-shield",
+    "aes-gcm",
+    "payload-encryption",
+    "anti-scraping",
+    "hmac",
+    "express-middleware"
+  ],
+  "author": "Bhakti Vani Security Architecture",
+  "license": "MIT"
+}
+

@@ -1,0 +1,1411 @@
+{
+  "deityId": "D05",
+  "deity": {
+    "id": "D05",
+    "parentId": null,
+    "gu": "કૃષ્ણ",
+    "gujlish": "Krishna",
+    "imageUrl": "assets/images/deities/d05_krishna.png",
+    "avatarUrl": "assets/images/deities/d05_krishna_avatar.png",
+    "mediaAssetId": "img_deity_d05_krishna",
+    "hi": "कृष्ण",
+    "sa": "कृष्णः",
+    "mr": "कृष्ण",
+    "bn": "কৃষ্ণ",
+    "ta": "கிருஷ்ணர்",
+    "te": "కృష్ణుడు",
+    "en": "Krishna"
+  },
+  "workCount": 8,
+  "works": [
+    {
+      "_id": "aarti-kunj-bihari-ki",
+      "slug": "aarti-kunj-bihari-ki",
+      "title": {
+        "gu": "આરતી કુંજ બિહારી કી",
+        "gujlish": "Aarti Kunj Bihari Ki",
+        "hi": "आरती कुंजबिहारी की",
+        "sa": "आरती कुञ्जबिहारी की",
+        "mr": "आरती कुंजबिहारी की",
+        "bn": "আরতি কুঞ্জবিহারী কী",
+        "ta": "ஆரத்தி குஞ்சபிஹாரி கீ",
+        "te": "హారతి కుంజబిహారీ కీ",
+        "en": "Aarti Kunj Bihari Ki"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Swami Haridas (Traditional)",
+      "durationMin": 5,
+      "occasionIds": [
+        "janmashtami",
+        "sharad-punam",
+        "guruvar"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપંક્તિ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "பல்லவி",
+            "en": "Refrain"
+          },
+          "text": "આરતી કુંજ બિહારી કી, શ્રી ગિરિધર કૃષ્ણ મુરારી કી.\nઆરતી કુંજ બિહારી કી, શ્રી ગિરિધર કૃષ્ણ મુરારી કી.",
+          "textDeva": "आरती कुंज बिहारी की, श्री गिरिधर कृष्ण मुरारी की.\nआरती कुंज बिहारी की, श्री गिरिधर कृष्ण मुरारी की.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Aarti Kunj Bihari ki, Shri Giridhara Krishna Murari ki.\nAarti Kunj Bihari ki, Shri Giridhara Krishna Murari ki.",
+          "meaning": null,
+          "isRefrain": true
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડી ૧",
+            "gujlish": "Kadi 1",
+            "hi": "कड़ी ૧",
+            "sa": "चरणम् ૧",
+            "mr": "कडवे ૧",
+            "bn": "চরণ ૧",
+            "ta": "சரணம் ૧",
+            "te": "చరణం ૧",
+            "en": "Kadi 1"
+          },
+          "text": "ગલે મેં બૈજંતી માલા, બજાવૈ મુરલી મધુર બાલા.\nશ્રવણ મેં કુંડલ ઝલકાલા, નંદ કે આનંદ નંદલાલા.",
+          "textDeva": "गले में बैजंती माला, बजावै मुरली मधुर बाला.\nश्रवण में कुंडल झलकाला, नंद के आनंद नंदलाला.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Gale mein baijanti mala, bajavai murali madhura bala.\nShravana mein kundala jhalakala, Nanda ke ananda Nandalala.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડી ૨",
+            "gujlish": "Kadi 2",
+            "hi": "कड़ी ૨",
+            "sa": "चरणम् ૨",
+            "mr": "कडवे ૨",
+            "bn": "চরণ ૨",
+            "ta": "சரணம் ૨",
+            "te": "చరణం ૨",
+            "en": "Kadi 2"
+          },
+          "text": "ગગન સમ અંગ કાંતિ કાલી, રાધિકા ચમક રહી આલી.\nલતન મેં ઠાઢે બનમાલી,\nભ્રમર સી અલક, કસ્તૂરી તિલક, ચંદ્ર સી ઝલક,\nલલિત છવિ શ્યામા પ્યારી કી, શ્રી ગિરિધર કૃષ્ણ મુરારી કી.",
+          "textDeva": "गगन सम अंग कांति काली, राधिका चमक रही आली.\nलतन में ठाढे बनमाली,\nभ्रमर सी अलक, कस्तूरी तिलक, चंद्र सी झलक,\nललित छवि श्यामा प्यारी की, श्री गिरिधर कृष्ण मुरारी की.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Gagana sama anga kanti kali, Radhika chamaka rahi aali.\nLatana mein thadhe banamali,\nBhramara see alaka, kastoori tilaka, chandra see jhalaka,\nLalita chhavi Shyama pyari ki, Shri Giridhara Krishna Murari ki.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "કડી ૩",
+            "gujlish": "Kadi 3",
+            "hi": "कड़ी ૩",
+            "sa": "चरणम् ૩",
+            "mr": "कडवे ૩",
+            "bn": "চরণ ૩",
+            "ta": "சரணம் ૩",
+            "te": "చరణం ૩",
+            "en": "Kadi 3"
+          },
+          "text": "કનકમય મોર મુકુટ બિલસૈ, દેવતા દરશન કો તરસૈં.\nગગન સોં સુમન રાસિ બરસૈ.\nબજે મુરચંગ, મધુર મિરદંગ, ગ્વાલિન સંગ,\nઅતુલ રતિ ગોપ કુમારી કી, શ્રી ગિરિધર કૃષ્ણ મુરારી કી.",
+          "textDeva": "कनकमय मोर मुकुट बिलसै, देवता दरशन को तरसैं.\nगगन सों सुमन रासि बरसै.\nबजे मुरचंग, मधुर मिरदंग, ग्वालिन संग,\nअतुल रति गोप कुमारी की, श्री गिरिधर कृष्ण मुरारी की.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Kanakamaya mora mukuta bilasai, devata darashana ko tarasain.\nGagana son sumana rasi barasai.\nBaje murachanga, madhura miradanga, gwalina sanga,\nAtula rati gopa kumari ki, Shri Giridhara Krishna Murari ki.",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "કડી ૪",
+            "gujlish": "Kadi 4",
+            "hi": "कड़ी ૪",
+            "sa": "चरणम् ૪",
+            "mr": "कडवे ૪",
+            "bn": "চরণ ૪",
+            "ta": "சரணம் ૪",
+            "te": "చరణం ૪",
+            "en": "Kadi 4"
+          },
+          "text": "જહાં તે પ્રકટ ભઈ ગંગા, સકલ મન હારિણિ શ્રી ગંગા.\nસ્મરન તે હોત મોહ ભંગા.\nબસી શિવ સીસ, જટા કે બીચ, હરૈ અઘ કીચ,\nચરન છવિ શ્રીબનવારી કી, શ્રી ગિરિધર કૃષ્ણ મુરારી કી.",
+          "textDeva": "जहां ते प्रकट भई गंगा, सकल मन हारिणि श्री गंगा.\nस्मरन ते होत मोह भंगा.\nबसी शिव सीस, जटा के बीच, हरै अघ कीच,\nचरन छवि श्रीबनवारी की, श्री गिरिधर कृष्ण मुरारी की.",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Jahan te prakata bhai Ganga, sakala mana harini Shri Ganga.\nSmarana te hota moha bhanga.\nBasi Shiva seesa, jata ke beecha, harai agha keecha,\nCharana chhavi Shri Banavari ki, Shri Giridhara Krishna Murari ki.",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "madhurashtakam",
+      "slug": "madhurashtakam",
+      "title": {
+        "gu": "શ્રી મધુરાષ્ટકમ્",
+        "gujlish": "Shri Madhurashtakam",
+        "hi": "श्री मधुराष्टकम्",
+        "sa": "श्रीमधुराष्टकम्",
+        "mr": "श्री मधुराष्टक",
+        "bn": "শ্রী মধুরাষ্টকম",
+        "ta": "ஸ்ரீ மதுராஷ்டகம்",
+        "te": "శ్రీ మధురాష్టకం",
+        "en": "Shri Madhurashtakam"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "ashtak",
+      "form": {
+        "gu": "અષ્ટક",
+        "gujlish": "Ashtak",
+        "hi": "अष्टक",
+        "sa": "अष्टकम्",
+        "mr": "अष्टक",
+        "bn": "অষ্টক",
+        "ta": "அஷ்டகம்",
+        "te": "అష్టకం",
+        "en": "Ashtak"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Mahaprabhu Vallabhacharya (15th c.)",
+      "durationMin": 5,
+      "occasionIds": [
+        "janmashtami",
+        "guruvar",
+        "sharad-punam"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અધરં મધુરં વદનં મધુરં નયનં મધુરં હસિતં મધુરમ્ ।\nહૃદયં મધુરં ગમનં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "अधरं मधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरम् ।\nहृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Adharam madhuram vadanam madhuram nayanam madhuram hasitam madhuram |\nHridayam madhuram gamanam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक २",
+            "sa": "श्लोकः २",
+            "mr": "श्लोक २",
+            "bn": "শ্লোক ২",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "વચનં મધુરં ચરિતં મધુરં વસનં મધુરં વલિતં મધુરમ્ ।\nચલિતં મધુરં ભ્રમિતં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरम् ।\nचलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Vachanam madhuram charitam madhuram vasanam madhuram valitam madhuram |\nChalitam madhuram bhramitam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक ३",
+            "sa": "श्लोकः ३",
+            "mr": "श्लोक ३",
+            "bn": "শ্লোক ৩",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "વેણુર્મધુરો રેણુર્મધુરઃ પાણિર્મધુરઃ પાદૌ મધુરૌ ।\nનૃત્યં મધુરં સખ્યં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।\nनृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Venurmadhuro renurmadhurah panirmadhurah padau madhurau |\nNrityam madhuram sakhyam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક ૪",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक ४",
+            "sa": "श्लोकः ४",
+            "mr": "श्लोक ४",
+            "bn": "শ্লোক ৪",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "ગીતં મધુરં પીતં મધુરં ભુક્તં મધુરં સુપ્તં મધુરમ્ ।\nરૂપં મધુરં તિલકં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरम् ।\nरूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Geetam madhuram peetam madhuram bhuktam madhuram suptam madhuram |\nRoopam madhuram tilakam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "શ્લોક ૫",
+            "gujlish": "Shloka 5",
+            "hi": "श्लोक ५",
+            "sa": "श्लोकः ५",
+            "mr": "श्लोक ५",
+            "bn": "শ্লোক ৫",
+            "ta": "ஸ்லோகம் 5",
+            "te": "శ్లోకం 5",
+            "en": "Shloka 5"
+          },
+          "text": "કરણં મધુરં તરણં મધુરં હરણં મધુરં રમણં મધુરમ્ ।\nવમિતં મધુરં શમિતં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरम् ।\nवमितं मधुरं शमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Karanam madhuram taranam madhuram haranam madhuram ramanam madhuram |\nVamitam madhuram shamitam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 6,
+          "label": {
+            "gu": "શ્લોક ૬",
+            "gujlish": "Shloka 6",
+            "hi": "श्लोक ૬",
+            "sa": "श्लोकः ૬",
+            "mr": "श्लोक ૬",
+            "bn": "শ্লোক ૬",
+            "ta": "ஸ்லோகம் ૬",
+            "te": "శ్లోకం ૬",
+            "en": "Shloka 6"
+          },
+          "text": "ગુંજા મધુરા માલા મધુરા યમુના મધુરા વીચી મધુરા ।\nસલિલં મધુરં કમલં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "गुंजा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा ।\nसलिलं मधुरं कमलं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Gunja madhura mala madhura Yamuna madhura veechee madhura |\nSalilam madhuram kamalam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 7,
+          "label": {
+            "gu": "શ્લોક ૭",
+            "gujlish": "Shloka 7",
+            "hi": "श्लोक ૭",
+            "sa": "श्लोकः ૭",
+            "mr": "श्लोक ૭",
+            "bn": "শ্লোক ૭",
+            "ta": "ஸ்லோகம் ૭",
+            "te": "శ్లోకం ૭",
+            "en": "Shloka 7"
+          },
+          "text": "ગોપી મધુરા લીલા મધુરા યુક્તં મધુરં મુક્તં મધુરમ્ ।\nદૃષ્ટં મધુરં શિષ્ટં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "गोपी मधुरा लीला मधुरा युक्तं मधुरं मुक्तं मधुरम् ।\nदृष्टं मधुरं शिष्टं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Gopee madhura leela madhura yuktam madhuram muktam madhuram |\nDrishtam madhuram shishtam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 8,
+          "label": {
+            "gu": "શ્લોક ૮",
+            "gujlish": "Shloka 8",
+            "hi": "श्लोक ૮",
+            "sa": "श्लोकः ૮",
+            "mr": "श्लोक ૮",
+            "bn": "শ্লোক ૮",
+            "ta": "ஸ்லோகம் ૮",
+            "te": "శ్లోకం ૮",
+            "en": "Shloka 8"
+          },
+          "text": "ગોપા મધુરા ગાવો મધુરા યષ્ટિર્મધુરા સૃષ્ટિર્મધુરા ।\nદલિતં મધુરં ફલિતં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ॥",
+          "textDeva": "गोपा मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा ।\nदलितं मधुरं फलितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Gopa madhura gavo madhura yashtirmadhura srishtirmadhura |\nDalitam madhuram phalitam madhuram madhuradhipaterakhilam madhuram ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "achyutashtakam",
+      "slug": "achyutashtakam",
+      "title": {
+        "gu": "શ્રી અચ્યુતાષ્ટકમ્",
+        "gujlish": "Shri Achyutashtakam",
+        "hi": "श्री अच्युताष्टकम्",
+        "sa": "श्रीअच्युताष्टकम्",
+        "mr": "श्री अच्युताष्टक",
+        "bn": "শ্রী অচ্যুতাষ্টকম",
+        "ta": "ஸ்ரீ அச்சுதாஷ்டகம்",
+        "te": "శ్రీ అచ్యుతాష్టకం",
+        "en": "Shri Achyutashtakam"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "ashtak",
+      "form": {
+        "gu": "અષ્ટક",
+        "gujlish": "Ashtak",
+        "hi": "अष्टक",
+        "sa": "अष्टकम्",
+        "mr": "अष्टक",
+        "bn": "অষ্টক",
+        "ta": "அஷ்டகம்",
+        "te": "అష్టకం",
+        "en": "Ashtak"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Adi Shankaracharya (8th c.)",
+      "durationMin": 6,
+      "occasionIds": [
+        "janmashtami",
+        "guruvar",
+        "ekadashi"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અચ્યુતં કેશવં રામનારાયણં કૃષ્ણદામોદરં વાસુદેવં હરિમ્ ।\nશ્રીધરં માધવં ગોપિકાવલ્લભં જાનકીનાયકં રામચન્દ્રં ભજે ॥",
+          "textDeva": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम् ।\nश्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Achyutam Keshavam Ramanarayanam Krishnadamodaram Vasudevam Harim |\nShridharam Madhavam Gopikavallabham Janakinayakam Ramachandram bhaje ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक २",
+            "sa": "श्लोकः २",
+            "mr": "श्लोक २",
+            "bn": "শ্লোক ২",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "અચ્યુતં કેશવં સત્યભામાધવં માધવં શ્રીધરં રાધિકારાધિતમ્ ।\nઇન્દિરામન્દિરં ચેતસા સુન્દરં દેવકીનન્દનં નન્દજં સન્દધે ॥",
+          "textDeva": "अच्युतं केशवं सत्यभामाधवं माधवं श्रीधरं राधिकाराधितम् ।\nइन्दिरामन्दिरं चेतसा सुन्दरं देवकीनन्दनं नन्दजं सन्दधे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Achyutam Keshavam Satyabhamadhavam Madhavam Shridharam Radhikaradhitam |\nIndiramandiram chetasa sundaram Devakinandanam Nandajam sandadhe ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक ३",
+            "sa": "श्लोकः ३",
+            "mr": "श्लोक ३",
+            "bn": "শ্লোক ৩",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "વિષ્ણવે જિષ્ણવે શઙ્ખિને ચક્રિણે રુક્મિણીરાગિણે જાનકીજાનયે ।\nવલ્લવીવલ્લભાયાર્ચિતાયાત્મને કંપવિધ્વંસિને વંશિને તે નમઃ ॥",
+          "textDeva": "विष्णवे जिष्णवे शङ्खिने चक्रिणे रुक्मिणीरागिणे जानकीजानये ।\nवल्लवीवल्लभायार्चितायात्मने कंपविध्वंसिने वंशिने ते नमः ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Vishnave jishnave shankhine chakrine Rukmineeragine Janakeejanaye |\nVallaveevallabhayarchitayatmane kampavidhvansine vanshine te namah ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક ૪",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक ४",
+            "sa": "श्लोकः ४",
+            "mr": "श्लोक ४",
+            "bn": "শ্লোক ৪",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "કૃષ્ણ ગોવિન્દ હે રામ નારાયણ શ્રીપતે વાસુદેવાજિત શ્રીનિધે ।\nઅચ્યુતાનંત હે માધવાધોક્ષજ દ્વારકાનાયક દ્રૌપદીરક્ષક ॥",
+          "textDeva": "कृष्ण गोविन्द हे राम नारायण श्रीपते वासुदेवाजित श्रीनिधे ।\nअच्युतानंत हे माधवाधोक्षज द्वारकानायक द्रौपदीरक्षक ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Krishna Govinda he Rama Narayana Shripate Vasudevajita Shrinidhe |\nAchyutananta he Madhavadhokshaja Dwarakanayaka Draupadeerakshaka ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "શ્લોક ૫",
+            "gujlish": "Shloka 5",
+            "hi": "श्लोक ५",
+            "sa": "श्लोकः ५",
+            "mr": "श्लोक ५",
+            "bn": "শ্লোক ৫",
+            "ta": "ஸ்லோகம் 5",
+            "te": "శ్లోకం 5",
+            "en": "Shloka 5"
+          },
+          "text": "રાક્ષસક્ષોભિતઃ સીતયા શોભિતો દંડકારણ્યભૂ પુણ્યતાકારણઃ ।\nલક્ષ્મણેનાન્વિતો વાનરૈઃ સેવિતોઽગસ્ત્યસંપૂજિતો રાઘવઃ પાતુ મામ્ ॥",
+          "textDeva": "राक्षसक्षोभितः सीतया शोभितो दंडकारण्यभू पुण्यताकारणः ।\nलक्ष्मणेनान्वितो वानरैः सेवितोऽगस्त्यसंपूजितो राघवः पातु माम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Rakshasakshobhitah Seetaya shobhito Dandakaranyabhoo punyatakaranah |\nLakshmanenanvito vanaraih sevito-gastyasampoojito Raghavah patu mam ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 6,
+          "label": {
+            "gu": "શ્લોક ૬",
+            "gujlish": "Shloka 6",
+            "hi": "श्लोक ૬",
+            "sa": "श्लोकः ૬",
+            "mr": "श्लोक ૬",
+            "bn": "শ্লোক ૬",
+            "ta": "ஸ்லோகம் ૬",
+            "te": "శ్లోకం ૬",
+            "en": "Shloka 6"
+          },
+          "text": "ધેનુકારિષ્ટકોઽનિષ્ટકૃદ્દ્વેષિણાં કેશિહા કંસહૃદ્વંશિકાવાદકઃ ।\nપૂતનાકોપકઃ સૂરજાખેલનો બાલગોપાલકઃ પાતુ માં સર્વદા ॥",
+          "textDeva": "धेनुकारिष्टकोऽनिष्टकृद्द्वेषिणां केशिहा कंसहृद्वंशिकावादकः ।\nपूतनाकोपकः सूरजाखेलनो बालगोपालकः पातु मां सर्वदा ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Dhenukarishtako-nishtakriddveshinam Kesiha Kansahrudvanshikavadakah |\nPootanakopakah Soorajakhelano Balagopālakah patu mam sarvada ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 7,
+          "label": {
+            "gu": "શ્લોક ૭",
+            "gujlish": "Shloka 7",
+            "hi": "श्लोक ૭",
+            "sa": "श्लोकः ૭",
+            "mr": "श्लोक ૭",
+            "bn": "শ্লোক ૭",
+            "ta": "ஸ்லோகம் ૭",
+            "te": "శ్లోకం ૭",
+            "en": "Shloka 7"
+          },
+          "text": "વિદ્યુદુદ્યોતવત્પ્રસ્ફુરદ્વાસસં પ્રાવૃડંભોદવત્પ્રોલ્લસદ્વિગ્રહમ્ ।\nવન્યયા માલયા શોભિતોરઃસ્થલં લોહિતાંઘ્રિદ્વયં વારિજાક્ષં ભજે ॥",
+          "textDeva": "विद्युदुद्योतवत्प्रस्फुरद्वाससं प्रावृडंभोदवत्प्रोल्लसद्विग्रहम् ।\nवन्यया मालया शोभितोरःस्थलं लोहितांघ्रिद्वयं वारिजाक्षं भजे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Vidyududyotavatprasphuradvasasam pravrudambhodavatprollasadvigraham |\nVanyaya malaya shobhitorahsthalam lohitanghridwayam varijaksham bhaje ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 8,
+          "label": {
+            "gu": "શ્લોક ૮",
+            "gujlish": "Shloka 8",
+            "hi": "श्लोक ૮",
+            "sa": "श्लोकः ૮",
+            "mr": "श्लोक ૮",
+            "bn": "শ্লোক ૮",
+            "ta": "ஸ்லோகம் ૮",
+            "te": "శ్లోకం ૮",
+            "en": "Shloka 8"
+          },
+          "text": "કુંચિતૈઃ કુંતલૈ ભ્રાજમાનાનનં રત્નમૌળિં લસત્કુંડલં ગંડયોઃ ।\nહારકેયૂરકં કંકણપ્રોજ્જ્વલં કિંકિણીમંજુલં શ્યામલં તં ભજે ॥",
+          "textDeva": "कुंचितैः कुंतलै भ्राजमानाननं रत्नमौळिं लसत्कुंडलं गंडयोः ।\nहारकेयूरकं कंकणप्रोज्ज्वलं किंकिणीमंजुलं श्यामलं तं भजे ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Kunchitaih kuntalaih bhrajamanananam ratnamaulim lasatkundalam gandayoh |\nHarakeyoorakam kankanaprojjwalam kinkineemanjulam shyamalam tam bhaje ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 9,
+          "label": {
+            "gu": "ફલશ્રુતિ",
+            "gujlish": "Phalashruti",
+            "hi": "फलश्रुति",
+            "sa": "फलश्रुतिः",
+            "mr": "फलश्रुती",
+            "bn": "ফলশ্রুতি",
+            "ta": "பலஸ்ருதி",
+            "te": "ఫలశ్రుతి",
+            "en": "Phalashruti"
+          },
+          "text": "અચ્યુતસ્યાષ્ટકં યઃ પઠેદિષ્ટદં પ્રેમતઃ પ્રત્યહં પૂરુષઃ સસ્પૃહમ્ ।\nવૃતં વિષ્ણુલોકે તદા ગચ્છતિ જ્ઞાનસેવાદિયુક્તઃ સ ધન્યઃ સદા ॥",
+          "textDeva": "अच्युतस्याष्टकं यः पठेदिष्टदं प्रेमतः प्रत्यहं पूरुषः सस्पृहम् ।\nवृतं विष्णुलोके तदा गच्छति ज्ञानसेवादियुक्तः स धन्यः सदा ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Achyutasyashtakam yah pathedishtadam prematah pratyaham poorushah saspruham |\nVritam Vishnuloke tada gachhati jnanasevadiyuktah sa dhanyah sada ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "krishnashtakam",
+      "slug": "krishnashtakam",
+      "title": {
+        "gu": "શ્રી કૃષ્ણાષ્ટકમ્",
+        "gujlish": "Shri Krishnashtakam",
+        "hi": "श्री कृष्णाष्टकम्",
+        "sa": "श्रीकृष्णाष्टकम्",
+        "mr": "श्री कृष्णाष्टक",
+        "bn": "শ্রী কৃষ্ণাষ্টকম",
+        "ta": "ஸ்ரீ கிருஷ்ணாஷ்டகம்",
+        "te": "శ్రీ కృష్ణాష్టకం",
+        "en": "Shri Krishnashtakam"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "ashtak",
+      "form": {
+        "gu": "અષ્ટક",
+        "gujlish": "Ashtak",
+        "hi": "अष्टक",
+        "sa": "अष्टकम्",
+        "mr": "अष्टक",
+        "bn": "অষ্টক",
+        "ta": "அஷ்டகம்",
+        "te": "అష్టకం",
+        "en": "Ashtak"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Adi Shankaracharya (8th c.)",
+      "durationMin": 6,
+      "occasionIds": [
+        "tahevar-janmashtami",
+        "tithi-ekadashi",
+        "var-budh"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "વસુદેવસુતં દેવં કંસચાણૂરમર્દનમ્ ।\nદેવકીપરમાનંદં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "वसुदेवसुतं देवं कंसचाणूरमर्दनम् ।\nदेवकीपरमानंदं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Vasudevasutam devam Kamsachanuramardanam |\nDevakeeparamanandam Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक २",
+            "sa": "श्लोकः २",
+            "mr": "श्लोक २",
+            "bn": "শ্লোক ২",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "અતસીપુષ્પસંકાશં હારનૂપુરશોભિતમ્ ।\nરત્નકંકણકેયૂરં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "अतसीपुष्पसंकाशं हारनूपुरशोभितम् ।\nरत्नकंकणकेयूरं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Ataseepushpasankasham haranoopurashobhitam |\nRatnakankanakeyuram Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक ३",
+            "sa": "श्लोकः ३",
+            "mr": "श्लोक ३",
+            "bn": "শ্লোক ৩",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "કુટિલાલકસંયુક્તં પૂર્ણચંદ્રનિભાનનમ્ ।\nવિલસત્કુંડલધરં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "कुटिलालकसंयुक्तं पूर्णचंद्रनिभाननम् ।\nविलसत्कुंडलधरं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Kutilalakasamyuktam poornachandranibhananam |\nVilasatkundaladharam Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક ૪",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक ४",
+            "sa": "श्लोकः ४",
+            "mr": "श्लोक ४",
+            "bn": "শ্লোক ৪",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "મંદારગંધસંયુક્તં ચારુહાસં ચતુર્ભુજમ્ ।\nબર્હિપિંચ્છાવચૂડાંગં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "मंदारगंधसंयुक्तं चारुहासं चतुर्भुजम् ।\nबर्हिपिंच्छावचूडांगं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Mandaragandhasamyuktam charuhasam chaturbhujam |\nBarhipinchhavachoodangam Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "શ્લોક ૫",
+            "gujlish": "Shloka 5",
+            "hi": "श्लोक ५",
+            "sa": "श्लोकः ५",
+            "mr": "श्लोक ५",
+            "bn": "শ্লোক ৫",
+            "ta": "ஸ்லோகம் 5",
+            "te": "శ్లోకం 5",
+            "en": "Shloka 5"
+          },
+          "text": "ઉત્ફુલ્લપદ્મપત્રાક્ષં નીલજીમૂતસન્નિભમ્ ।\nયાદવાનાં શિરોરત્નં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "उत्फुल्लपद्मपत्राक्षं नीलजीमूतसन्निभम् ।\nयादवानां शिरोरत्नं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Utphullapadmapatraksham neelajeemutasannibham |\nYadavanam shiroratnam Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 6,
+          "label": {
+            "gu": "શ્લોક ૬",
+            "gujlish": "Shloka 6",
+            "hi": "श्लोक ૬",
+            "sa": "श्लोकः ૬",
+            "mr": "श्लोक ૬",
+            "bn": "শ্লোক ૬",
+            "ta": "ஸ்லோகம் ૬",
+            "te": "శ్లోకం ૬",
+            "en": "Shloka 6"
+          },
+          "text": "રુક્મિણીકેલિસંયુક્તં પીતાંબરસુશોભિતમ્ ।\nઅવાપ્તતુલસીગંધં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "रुक्मिणीकेलिसंयुक्तं पीतांबरसुशोभितम् ।\nअवाप्ततुलसीगंधं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Rukmineekelisamyuktam peetambarasushobhitam |\nAvaaptatulasheegandham Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 7,
+          "label": {
+            "gu": "શ્લોક ૭",
+            "gujlish": "Shloka 7",
+            "hi": "श्लोक ૭",
+            "sa": "श्लोकः ૭",
+            "mr": "श्लोक ૭",
+            "bn": "শ্লোক ૭",
+            "ta": "ஸ்லோகம் ૭",
+            "te": "శ్లోకం ૭",
+            "en": "Shloka 7"
+          },
+          "text": "ગોપિકાનાં કુચદ્વંદ્વ કુંકુમાંકિતવક્ષસમ્ ।\nશ્રીનિકેતં મહેશ્વાસં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "गोपिकानां कुचद्वंद्व कुंकुमांकितवक्षसम् ।\nश्रीनिकेतं महेश्वासं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Gopikanam kuchadvandva kunkumankitavakshasam |\nShrineketam maheshwasam Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 8,
+          "label": {
+            "gu": "શ્લોક ૮",
+            "gujlish": "Shloka 8",
+            "hi": "श्लोक ૮",
+            "sa": "श्लोकः ૮",
+            "mr": "श्लोक ૮",
+            "bn": "শ্লোক ૮",
+            "ta": "ஸ்லோகம் ૮",
+            "te": "శ్లోకం ૮",
+            "en": "Shloka 8"
+          },
+          "text": "શ્રીવત્સાંકં મહોરસ્કં વનમાલાવિરાજિતમ્ ।\nશંખચક્રધરં દેવં કૃષ્ણં વંદે જગદ્ગુરુમ્ ॥",
+          "textDeva": "श्रीवत्सांकं महोरस्कं वनमालाविराजितम् ।\nशंखचक्रधरं देवं कृष्णं वंदे जगद्गुरुम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Shrivatsankam mahoraskam vanamalavirajitam |\nShankhachakradharam devam Krishnam vande jagadgurum ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 9,
+          "label": {
+            "gu": "ફલશ્રુતિ",
+            "gujlish": "Phalashruti",
+            "hi": "फलश्रुति",
+            "sa": "फलश्रुतिः",
+            "mr": "फलश्रुती",
+            "bn": "ফলশ্রুতি",
+            "ta": "பலஸ்ருதி",
+            "te": "ఫలశ్రుతి",
+            "en": "Phalashruti"
+          },
+          "text": "કૃષ્ણાષ્ટકમિદં પુણ્યં પ્રાતરુત્થાય યઃ પઠેત્ ।\nકોટિજન્મકૃતં પાપં સ્મરણાદેવ નશ્યતિ ॥",
+          "textDeva": "कृष्णाष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत् ।\nकोटिजन्मकृतं पापं स्मरणादेव नश्यति ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "Krishnashtakamidam punyam pratarutthaya yah pathet |\nKotijanmakritam papam smaranadeva nashyati ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "jagne-jadva-prabhatiya",
+      "slug": "jagne-jadva-prabhatiya",
+      "title": {
+        "gu": "જાગને જાદવા કૃષ્ણ ગોવાળિયા (પ્રભાતિયું)",
+        "gujlish": "Jagne Jadva Krishna Govaliya (Prabhatiya)",
+        "hi": "जागने जादवा कृष्ण ग्वालिया (प्रभातिया)",
+        "sa": "प्राभातिकम् (श्रीकृष्ण जागरणम्)",
+        "mr": "जागने जादवा कृष्ण गोपाळा (भूपाळी)",
+        "bn": "জাগনে যাদবা কৃষ্ণ গোয়ালিয়া (প্রভাতী)",
+        "ta": "ஜாக்னே ஜாத்வா கிருஷ்ண கோவாலியா (சுப்ரபாதம்)",
+        "te": "జాగ్‌నే జాద్వా కృష్ణ గోవాళియా (ప్రభాతీయం)",
+        "en": "Jagne Jadva (Narsinh Mehta Morning Prabhatiya)"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "prabhatiya",
+      "form": {
+        "gu": "પ્રભાતિયું",
+        "gujlish": "Prabhatiya",
+        "hi": "प्रभातिया",
+        "sa": "प्राभातिकम्",
+        "mr": "भूपाळी",
+        "bn": "প্রভাতী",
+        "ta": "காலை பாடல்",
+        "te": "సుప్రభాతం",
+        "en": "Prabhatiya"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "આદિ કવિ નરસિંહ મહેતા (15th c.)",
+      "durationMin": 6,
+      "occasionIds": [
+        "prabhat",
+        "janmashtami",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "કડવું ૧",
+            "gujlish": "Kadavu 1",
+            "hi": "कड़ी १",
+            "sa": "चरणम् १",
+            "mr": "कडवे १",
+            "bn": "চরণ ১",
+            "ta": "சரணம் 1",
+            "te": "చరణం 1",
+            "en": "Stanza 1"
+          },
+          "text": "જાગને જાદવા કૃષ્ણ ગોવાળિયા, તુજ વિના ધેનુમાં કોણ જાશે ?\nત્રણસેં ને સાઠ ગોવાળ ટોળે વળ્યા, વડો રે ગોવાળિયો કોણ થાશે ? ॥ જાગને જાદવા... ॥",
+          "iast": "jāgane jādavā kṛṣṇa govāḻiyā, tuja vinā dhenumāṃ koṇa jāśe ?\ntraṇaseṃ ne sāṭha govāḻa ṭoḻe vaḻyā, vaḍo re govāḻiyo koṇa thāśe ? || jāgane jādavā... ||",
+          "meaning": null,
+          "textDeva": "जागने जादवा कृष्ण गोवाळिया, तुज विना धेनुमां कोण जाशे ?\nत्रणसें ने साठ गोवाळ टोळे वळ्या, वडो रे गोवाळियो कोण थाशे ? ॥ जागने जादवा... ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડવું ૨",
+            "gujlish": "Kadavu 2",
+            "hi": "कड़ी २",
+            "sa": "चरणम् २",
+            "mr": "कडवे २",
+            "bn": "চরণ ২",
+            "ta": "சரணம் 2",
+            "te": "చరణం 2",
+            "en": "Stanza 2"
+          },
+          "text": "દહીં તણાં દહીંથરાં ઘી તણાં ઘેવરાં, કઢિયેલાં દૂધ તે કોણ પીશે ?\nહરિ તારે હાથિયે વેણુ ને વાંસળી, શિંગી રે રવાળિયો કોણ લેશ ? ॥ જાગને જાદવા... ॥",
+          "iast": "dahīṃ taṇāṃ dahīṃtharāṃ ghī taṇāṃ ghevarāṃ, kaḍhiyelāṃ dūdha te koṇa pīśe ?\nhari tāre hāthiye veṇu ne vāṃsaḻī, śiṃgī re ravāḻiyo koṇa leśa ? || jāgane jādavā... ||",
+          "meaning": null,
+          "textDeva": "दहीं तणां दहींथरां घी तणां घेवरां, कढियेलां दूध ते कोण पीशे ?\nहरि तारे हाथिये वेणु ने वांसळी, शिंगी रे रवाळियो कोण लेश ? ॥ जागने जादवा... ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડવું ૩ (નરસૈંયાનો સ્વામી)",
+            "gujlish": "Kadavu 3 (Narasaiyo)",
+            "hi": "कड़ी ३ (नरसैंया के स्वामी)",
+            "sa": "चरणम् ३ (नरसिंहनाथः)",
+            "mr": "कडवे ३ (नरसींचा स्वामी)",
+            "bn": "চরণ ৩ (নরসিংহের স্বামী)",
+            "ta": "சரணம் 3 (நரசிம்ம ஸ்வாமி)",
+            "te": "చరణం 3 (నరసయ్య స్వామి)",
+            "en": "Stanza 3 (Narasaiyo)"
+          },
+          "text": "પીળી પીછોડી ને જરકસી જામા, કમળની માળા તે કોણ પ્હેરે ?\nભણે નરસૈંયો તારે ગુણ ગાઇ રીઝીએ, જમુનાને કાંઠે તે કોણ ખેલે ? ॥ જાગને જાદવા... ॥",
+          "iast": "pīḻī pīchoḍī ne jarakasī jāmā, kamaḻanī māḻā te koṇa phere ?\nbhaṇe narasaiṃyo tāre guṇa gāi rījhīe, jamunāne kāṃṭhe te koṇa khele ? || jāgane jādavā... ||",
+          "meaning": null,
+          "textDeva": "पीळी पीछोडी ने जरकसी जामा, कमळनी माळा ते कोण प्हेरे ?\nभणे नरसैंयो तारे गुण गाइ रीझीए, जमुनाने कांठे ते कोण खेले ? ॥ जागने जादवा... ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "krishna-ashtakam-stotram",
+      "slug": "krishna-ashtakam-stotram",
+      "title": {
+        "gu": "શ્રી કૃષ્ણાષ્ટક સ્તોત્રમ્",
+        "gujlish": "Shri Krishna Ashtakam Stotram",
+        "hi": "श्री कृष्णाष्टक स्तोत्रम्",
+        "sa": "श्रीकृष्णाष्टकस्तोत्रम्",
+        "mr": "श्री कृष्णाष्टक स्तोत्र",
+        "bn": "শ্রী কৃষ্ণাষ্টক স্তোত্রম",
+        "ta": "ஸ்ரீ கிருஷ்ணாஷ்டக ஸ்தோத்திரம்",
+        "te": "శ్రీ కృష్ణాష్టక స్తోత్రం",
+        "en": "Krishna Ashtakam Stotram"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Jagadguru Adi Shankaracharya (788–820 CE)",
+      "durationMin": 4,
+      "occasionIds": [
+        "janmashtami",
+        "guruvar",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "વસુદેવસુતં દેવં કંસચાણૂરમર્દનમ્ ૤\nદેવકીપરમાનન્દં કૃષ્ણં વન્દે જગદ્ગુરુમ્ ૥ ૧ ૥",
+          "textDeva": "वसुदेवसुतं देवं कंसचाणूरमर्दनम् ।\nदेवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम् ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "vasudevasutaṃ devaṃ kaṃsacāṇūramardanam |\ndevakīparamānandaṃ kṛṣṇaṃ vande jagadgurum || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "અતસીપુષ્પસંકાશં હારનૂપુરશોભિતમ્ ૤\nરત્નકઙ્કણકેયૂરં કૃષ્ણં વન્દે જગદ્ગુરુમ્ ૥ ૨ ૥",
+          "textDeva": "अतसीपुष्पसंकाशं हारनूपुरशोभितम् ।\nरत्नकङ्कणकेयूरं कृष्णं वन्दे जगद्गुरुम् ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "atasīpuṣpasaṃkāśaṃ hāranūpuraśobhitam |\nratnakaṅkaṇakeyūraṃ kṛṣṇaṃ vande jagadgurum || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "કુટિલાલકસંયુક્તં પૂર્ણચન્દ્રનિભાનનમ્ ૤\nવિલસત્કુણ્ડલં દેવં કૃષ્ણં વન્દે જગદ્ગુરુમ્ ૥ ૩ ૥",
+          "textDeva": "कुटिलालकसंयुक्तं पूर्णचन्द्रनिभाननम् ।\nविलसत्कुण्डलं देवं कृष्णं वन्दे जगद्गुरुम् ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "kuṭilālakasaṃyuktaṃ pūrṇacandranibhānanam |\nvilasatkuṇḍalaṃ devaṃ kṛṣṇaṃ vande jagadgurum || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "કૃષ્ણાષ્ટકમિદં પુણ્યં પ્રાતરુત્થાય યઃ પઠેત્ ૤\nકોટિજન્મકૃતં પાપં સ્મરણેન વિનશ્યતિ ૥ ૪ ૥",
+          "textDeva": "कृष्णाष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत् ।\nकोटिजन्मकृतं पापं स्मरणेन विनश्यति ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "kṛṣṇāṣṭakamidaṃ puṇyaṃ prātarutthāya yaḥ paṭhet |\nkoṭijanmakṛtaṃ pāpaṃ smaraṇena vinaśyati || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "madhurashtakam-stotram",
+      "slug": "madhurashtakam-stotram",
+      "title": {
+        "gu": "શ્રી મધુરાષ્ટક સ્તોત્રમ્",
+        "gujlish": "Shri Madhurashtakam Stotram",
+        "hi": "श्री मधुराष्टक स्तोत्रम्",
+        "sa": "श्रीमधुराष्टकस्तोत्रम्",
+        "mr": "श्री मधुराष्टक स्तोत्र",
+        "bn": "শ্রী মধুরাষ্টক স্তোত্রম",
+        "ta": "ஸ்ரீ மதுராஷ்டக ஸ்தோத்திரம்",
+        "te": "శ్రీ మధురాష్టక స్తోత్రం",
+        "en": "Madhurashtakam Stotram"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Mahaprabhu Vallabhacharya (1479–1531)",
+      "durationMin": 4,
+      "occasionIds": [
+        "janmashtami",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અધરં મધુરં વદનં મધુરં નયનં મધુરં હસિતં મધુરમ્ ૤\nહૃદયં મધુરં ગમનં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ૥ ૧ ૥",
+          "textDeva": "अधरं मधुरं वदनं मधुरं नयनं मधुरં हसितं मधुरम् ।\nहृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "adharaṃ madhuraṃ vadanaṃ madhuraṃ nayanaṃ madhuraં hasitaṃ madhuram |\nhṛdayaṃ madhuraṃ gamanaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "વચનં મધુરં ચરિતં મધુરં વસનં મધુરં વલિતં મધુરમ્ ૤\nચલિતં મધુરં ભ્રમિતં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ૥ ૨ ૥",
+          "textDeva": "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरम् ।\nचलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "vacanaṃ madhuraṃ caritaṃ madhuraṃ vasanaṃ madhuraṃ valitaṃ madhuram |\ncalitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "વેણુર્મધુરો રેણુર્મધુરઃ પાણિર્મધુરઃ પાદૌ મધુરૌ ૤\nનૃત્યં મધુરં સખ્યં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ૥ ૩ ૥",
+          "textDeva": "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।\nनृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "veṇurmadhuro reṇurmadhuraḥ pāṇirmadhuraḥ pādau madhurau |\nnṛtyaṃ madhuraṃ sakhyaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "ગીતં મધુરં પીતં મધુરં ભુક્તં મધુરં સુપ્તં મધુરમ્ ૤\nરૂપં મધુરં તિલકં મધુરં મધુરાધિપતેરખિલં મધુરમ્ ૥ ૪ ૥",
+          "textDeva": "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरम् ।\nरूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "gītaṃ madhuraṃ pītaṃ madhuraṃ bhuktaṃ madhuraṃ suptaṃ madhuram |\nrūpaṃ madhuraṃ tilakaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "achyutashtakam-stotram",
+      "slug": "achyutashtakam-stotram",
+      "title": {
+        "gu": "શ્રી અચ્યુતાષ્ટક સ્તોત્રમ્",
+        "gujlish": "Shri Achyutashtakam Stotram",
+        "hi": "श्री अच्युताष्टक स्तोत्रम्",
+        "sa": "श्रीअच्युताष्टकस्तोत्रम्",
+        "mr": "श्री अच्युताष्टक स्तोत्र",
+        "bn": "শ্রী অচ্যুতাষ্টক স্তোত্রম",
+        "ta": "ஸ்ரீ அச்யுதாஷ்டக ஸ்தோத்திரம்",
+        "te": "శ్రీ అచ్యుతాష్టక స్తోత్రం",
+        "en": "Achyutashtakam Stotram"
+      },
+      "deityId": "D05",
+      "deity": {
+        "gu": "કૃષ્ણ",
+        "gujlish": "Krishna",
+        "hi": "कृष्ण",
+        "sa": "कृष्णः",
+        "mr": "कृष्ण",
+        "bn": "কৃষ্ণ",
+        "ta": "கிருஷ்ணர்",
+        "te": "కృష్ణుడు",
+        "en": "Krishna"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Jagadguru Adi Shankaracharya (788–820 CE)",
+      "durationMin": 4,
+      "occasionIds": [
+        "guruvar",
+        "ekadashi",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "અચ્યુતં કેશવં રામનારાયણં કૃષ્ણદામોદરં વાસુદેવં હરિમ્ ૤\nશ્રીધરં માધવં ગોપિકાવલ્લભં જાનકીનાયકં રામચન્દ્રં ભજે ૥ ૧ ૥",
+          "textDeva": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम् ।\nश्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "acyutaṃ keśavaṃ rāmanārāyaṇaṃ kṛṣṇadāmodaraṃ vāsudevaṃ harim |\nśrīdharaṃ mādhavaṃ gopikāvallabhaṃ jānakīnāyakaṃ rāmacandraṃ bhaje || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "અચ્યુતં કેશવં સત્યભામાધવં માધવં શ્રીધરં રાધિકામન્દિરમ્ ૤\nઇન્દિરામન્દિરં ચેતસા સુન્દરં દેવકીનન્દનં નન્દજં સંદધે ૥ ૨ ૥",
+          "textDeva": "अच्युतं केशवं सत्यभामाधवं माधवं श्रीधरं राधिकामन्दिरम् ।\nइन्दिरामन्दिरं चेतसा सुन्दरं देवकीनन्दनं नन्दजं संदधे ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "acyutaṃ keśavaṃ satyabhāmādhavaṃ mādhavaṃ śrīdharaṃ rādhikāmandiram |\nindirāmandiraṃ cetasā sundaraṃ devakīnandanaṃ nandajaṃ saṃdadhe || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "વિષ્ણવે જિષ્ણવે શઙ્ખિને ચક્રિણે રુક્મિણીરાગિણે જાનકીજાનયે ૤\nબલ્લવીવલ્લભાયાર્ચિતાયાત્મને કંસવિધ્વંસિને વંશિને તે નમઃ ૥ ૩ ૥",
+          "textDeva": "विष्णवे जिष्णवे शङ्खिने चक्रिणे रुक्मिणीरागिणे जानकीजानये ।\nबल्लवीवल्लभायार्चितायात्मने कंसविध्वंसिने वंशिने ते नमः ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "viṣṇave jiṣṇave śaṅkhine cakriṇe rukmiṇīrāgiṇe jānakījānaye |\nballavīvallabhāyārcitāyātmane kaṃsavidhvaṃsine vaṃśine te namaḥ || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "અચ્યુતસ્યાષ્ટકં યઃ પઠેદિષ્ટદં પ્રેમતઃ પ્રત્યહં પૂરુષઃ સસ્પૃહમ્ ૤\nવૃત્તતઃ સુન્દરં કર્તૃવિશ્વંભરં તસ્ય વશ્યો હરિર્જાયતે સત્વરમ્ ૥ ૪ ૥",
+          "textDeva": "अच्युतस्याष्टकं यः पठेदिष्टदं प्रेमतः प्रत्यहं पूरुषः सस्पृहम् ।\nवृत्ततः सुन्दरं कर्तृविश्वंभरं तस्य वश्यो हरिर्जायते सत्वरम् ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "acyutasyāṣṭakaṃ yaḥ paṭhediṣṭadaṃ premataḥ pratyahaṃ pūruṣaḥ saspṛham |\nvṛttataḥ sundaraṃ kartṛviśvaṃbharaṃ tasya vaśyo harirjāyate satvaram || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

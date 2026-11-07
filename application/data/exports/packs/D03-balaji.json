@@ -1,0 +1,292 @@
+{
+  "deityId": "D03-balaji",
+  "deity": {
+    "id": "D03-balaji",
+    "parentId": "D03",
+    "gu": "શ્રી વેંકટેશ્વર બાલાજી",
+    "gujlish": "Sri Venkateswara Balaji",
+    "hi": "श्री वेंकटेश्वर बालाजी",
+    "sa": "श्रीवेङ्कटेश्वरबालाजी",
+    "mr": "श्री व्यंकटेश बालाजी",
+    "bn": "শ্রী ভেঙ্কটেশ্বর বালাজী",
+    "ta": "ஸ்ரீ வெங்கடேஸ்வர பாலாஜி",
+    "te": "శ్రీ వేంకటేశ్వర బాలాజీ",
+    "en": "Sri Venkateswara Balaji"
+  },
+  "workCount": 2,
+  "works": [
+    {
+      "_id": "venkateswara-suprabhatam",
+      "slug": "venkateswara-suprabhatam",
+      "title": {
+        "gu": "શ્રી વેંકટેશ્વર સુપ્રભાતમ્ (તિરુપતિ બાલાજી)",
+        "gujlish": "Sri Venkateswara Suprabhatam",
+        "hi": "श्री वेंकटेश्वर सुप्रभातम् (तिरुपति बालाजी)",
+        "sa": "श्रीवेङ्कटेश्वरसुप्रभातम्",
+        "mr": "श्री व्यंकटेश सुप्रभात (तिरुपती बालाजी)",
+        "bn": "শ্রী ভেঙ্কটেশ্বর সুপ্রভাতম (তিরুপতি বালাজী)",
+        "ta": "ஸ்ரீ வெங்கடேஸ்வர சுப்ரபாதம் (திருப்பதி பாலாஜி)",
+        "te": "శ్రీ వేంకటేశ్వర సుప్రభాతం (తిరుపతి బాలాజీ)",
+        "en": "Sri Venkateswara Suprabhatam (Tirupati Balaji)"
+      },
+      "deityId": "D03-balaji",
+      "deity": {
+        "gu": "શ્રી વેંકટેશ્વર બાલાજી",
+        "gujlish": "Sri Venkateswara Balaji",
+        "hi": "श्री वेंकटेश्वर बालाजी",
+        "sa": "श्रीवेङ्कटेश्वरबालाजी",
+        "mr": "श्री व्यंकटेश बालाजी",
+        "bn": "শ্রী ভেঙ্কটেশ্বর বালাজী",
+        "ta": "ஸ்ரீ வெங்கடேஸ்வர பாலாஜி",
+        "te": "శ్రీ వేంకటేశ్వర బాలాజీ",
+        "en": "Sri Venkateswara Balaji"
+      },
+      "formId": "prabhatiya",
+      "form": {
+        "gu": "પ્રભાતિયું",
+        "gujlish": "Prabhatiya",
+        "hi": "प्रभातिया",
+        "sa": "प्राभातिकम्",
+        "mr": "भूपाळी",
+        "bn": "প্রভাতী",
+        "ta": "காலை பாடல்",
+        "te": "సుప్రభాతం",
+        "en": "Prabhatiya"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "પ્રતિવાદી ભયંકરમ અણ્ણન (15th c.)",
+      "durationMin": 8,
+      "occasionIds": [
+        "prabhat",
+        "shanivar",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "કૌસલ્યા સુપ્રજા રામ (શ્લોક ૧-૨)",
+            "gujlish": "Kausalya Supraja (1-2)",
+            "hi": "कौसल्या सुप्रजा राम (श्लोक १-२)",
+            "sa": "कौसल्या सुप्रजा राम (श्लोकः १-२)",
+            "mr": "कौसल्या सुप्रजा राम (श्लोक १-२)",
+            "bn": "কৌসল্যা সুপ্রজা রাম (শ্লোক ১-২)",
+            "ta": "கௌசல்யா சுப்ரஜா ராம (ஸ்லோகம் 1-2)",
+            "te": "కౌసల్యా సుప్రజా రామ (శ్లోకం 1-2)",
+            "en": "Kausalya Supraja Rama (Shloka 1-2)"
+          },
+          "text": "કૌસલ્યા સુપ્રજા રામ પૂર્વા સંધ્યા પ્રવર્તતે ।\nઉત્તિષ્ઠ નરશાર્દૂલ કર્તવ્યં દૈવમાહ્નિકમ્ ॥ ૧ ॥\nઉત્તિષ્ઠોત્તિષ્ઠ ગોવિંદ ઉત્તિષ્ઠ ગરુડધ્વજ ।\nઉત્તિષ્ઠ કમલાકાંત ત્રૈલોક્યં મંગલં કુરુ ॥ ૨ ॥",
+          "iast": "kausalyā suprajā rāma pūrvā saṃdhyā pravartate |\nuttiṣṭha naraśārdūla kartavyaṃ daivamāhnikam || 1 ||\nuttiṣṭhottiṣṭha goviṃda uttiṣṭha garuḍadhvaja |\nuttiṣṭha kamalākāṃta trailokyaṃ maṃgalaṃ kuru || 2 ||",
+          "meaning": null,
+          "textDeva": "कौसल्या सुप्रजा राम पूर्वा संध्या प्रवर्तते ।\nउत्तिष्ठ नरशार्दूल कर्तव्यं दैवमाह्निकम् ॥ १ ॥\nउत्तिष्ठोत्तिष्ठ गोविंद उत्तिष्ठ गरुडध्वज ।\nउत्तिष्ठ कमलाकांत त्रैलोक्यं मंगलं कुरु ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૩-૪ (માતઃ સમસ્તજગતામ્)",
+            "gujlish": "Shloka 3-4 (Matas Samasta Jagatam)",
+            "hi": "श्लोक ३-४ (मातः समस्तजगताम्)",
+            "sa": "श्लोकः ३-४ (मातः समस्तजगताम्)",
+            "mr": "श्लोक ३-४ (मातः समस्तजगताम्)",
+            "bn": "শ্লোক ৩-৪ (মাতঃ সমস্তজগাতাম)",
+            "ta": "ஸ்லோகம் 3-4 (மாதஹ் சமஸ்தஜகதாம்)",
+            "te": "శ్లోకం 3-4 (మాతః సమస్తజగతామ్)",
+            "en": "Shloka 3-4 (Matas Samasta Jagatam)"
+          },
+          "text": "માતઃ સમસ્તજગતાં મધુકૈટભારેઃ વક્ષોવિહારિણિ મનોહરદિવ્યમૂર્તે ।\nશ્રીસ્વામિનિ શ્રિતજનપ્રિયદાનશીલે શ્રીવેંકટેશદયિતે તવ સુપ્રભાતમ્ ॥ ૩ ॥\nતવ સુપ્રભાતમરવિંદલોચને ભવતુ પ્રસન્નમુખચંદ્રમંડલે ।\nવિધિશંકરેન્દ્રવનિતાભિરર્ચિતે વૃષશૈલનાથદયિતે દયાનિધે ॥ ૪ ॥",
+          "iast": "mātaḥ samastajagatāṃ madhukaiṭabhāreḥ vakṣovihāriṇi manoharadivyamūrte |\nśrīsvāmini śritajanapriyadānaśīle śrīveṃkaṭeśadayite tava suprabhātam || 3 ||\ntava suprabhātamaraviṃdalocane bhavatu prasannamukhacaṃdramaṃḍale |\nvidhiśaṃkarendravanitābhirarcite vṛṣaśailanāthadayite dayānidhe || 4 ||",
+          "meaning": null,
+          "textDeva": "मातः समस्तजगतां मधुकैटभारेः वक्षोविहारिणि मनोहरदिव्यमूर्ते ।\nश्रीस्वामिनि श्रितजनप्रियदानशीले श्रीवेंकटेशदयिते तव सुप्रभातम् ॥ ३ ॥\nतव सुप्रभातमरविंदलोचने भवतु प्रसन्नमुखचंद्रमंडले ।\nविधिशंकरेन्द्रवनिताभिरर्चिते वृषशैलनाथदयिते दयानिधे ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શેષાદ્રિશિખર પ્રભાત (શ્લોક ૫-૬)",
+            "gujlish": "Sheshadri Prabhat (5-6)",
+            "hi": "शेषाद्रिशिखर प्रभात (श्लोक ५-६)",
+            "sa": "शेषाद्रिशिखरप्रभातम् (श्लोकः ५-६)",
+            "mr": "शेषाद्रिशिखर प्रभात (श्लोक ५-६)",
+            "bn": "শেষাদ্রিশিখর প্রভাত (শ্লোক ৫-৬)",
+            "ta": "சேஷாத்ரிசிகர பிரபாதம் (ஸ்லோகம் 5-6)",
+            "te": "శేషాద్రిశిఖర ప్రభాతం (శ్లోకం 5-6)",
+            "en": "Sheshadri Prabhat (Shloka 5-6)"
+          },
+          "text": "અત્ર્યાદિસપ્તઋષયઃ સમુપાસ્ય સંધ્યાં આકાશસિંધુકમલાનિ મનોહરાણિ ।\nઆદાય પાદયુગમર્ચયિતું પ્રપન્નાઃ શેષાદ્રિશેખરવિભો તવ સુપ્રભાતમ્ ॥ ૫ ॥\nપંચાનનાબ્જભવષણ્મુખવાસવાઘાઃ ત્રૈવિક્રમાદિચરિતં વિબુધાઃ સ્તુવન્તિ ।\nભાષાપતિઃ પઠતિ વાસરશુદ્ધિમારાત્ શેષાદ્રિશેખરવિભો તવ સુપ્રભાતમ્ ॥ ૬ ॥",
+          "iast": "atryādisaptaṛṣayaḥ samupāsya saṃdhyāṃ ākāśasiṃdhukamalāni manoharāṇi |\nādāya pādayugamarcayituṃ prapannāḥ śeṣādriśekharavibho tava suprabhātam || 5 ||\npaṃcānanābjabhavaṣaṇmukhavāsavāghāḥ traivikramādicaritaṃ vibudhāḥ stuvanti |\nbhāṣāpatiḥ paṭhati vāsaraśuddhimārāt śeṣādriśekharavibho tava suprabhātam || 6 ||",
+          "meaning": null,
+          "textDeva": "अत्र्यादिसप्तऋषयः समुपास्य संध्यां आकाशसिंधुकमलानि मनोहराणि ।\nआदाय पादयुगमर्चयितुं प्रपन्नाः शेषाद्रिशेखरविभो तव सुप्रभातम् ॥ ५ ॥\nपंचाननाब्जभवषण्मुखवासवाघाः त्रैविक्रमादिचरितं विबुधाः स्तुवन्ति ।\nभाषापतिः पठति वासरशुद्धिमारात् शेषाद्रिशेखरविभो तव सुप्रभातम् ॥ ६ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "પ્રપત્તિ મંગલ શ્લોક",
+            "gujlish": "Prapatti Mangalam",
+            "hi": "प्रपत्ति मंगल श्लोक",
+            "sa": "प्रपत्तिमङ्गलश्लोकः",
+            "mr": "प्रपत्ती मंगल श्लोक",
+            "bn": "প্রপত্তি মঙ্গল শ্লোক",
+            "ta": "பிரபத்தி மங்கல ஸ்லோகம்",
+            "te": "ప్రపత్తి మంగళ శ్లోకం",
+            "en": "Prapatti Mangalam Shloka"
+          },
+          "text": "શ્રીમન્ કૃપાજલનિધે કૃતસર્વલોક સર્વજ્ઞ શક્ત નતવત્સલ સર્વશેષિન્ ।\nસ્વામિન્ સુશીલ સુલભાર્તિહરાત્મબંધો શ્રીવેંકટેશચરણૌ શરણં પ્રપદ્યે ॥\nશ્રીયઃ કાંતાય કલ્યાણનિધયે નિધયેઽર્થિનામ્ ।\nશ્રીવેંકટનિવાસાય શ્રીનિવાસાય મંગલમ્ ॥",
+          "iast": "śrīman kṛpājalanidhe kṛtasarvaloka sarvajña śakta natavatsala sarvaśeṣin |\nsvāmin suśīla sulabhārtiharātmabaṃdho śrīveṃkaṭeśacaraṇau śaraṇaṃ prapadye ||\nśrīyaḥ kāṃtāya kalyāṇanidhaye nidhaye'rthinām |\nśrīveṃkaṭanivāsāya śrīnivāsāya maṃgalam ||",
+          "meaning": null,
+          "textDeva": "श्रीमन् कृपाजलनिधे कृतसर्वलोक सर्वज्ञ शक्त नतवत्सल सर्वशेषिन् ।\nस्वामिन् सुशील सुलभार्तिहरात्मबंधो श्रीवेंकटेशचरणौ शरणं प्रपद्ये ॥\nश्रीयः कांताय कल्याणनिधये निधयेऽर्थिनाम् ।\nश्रीवेंकटनिवासाय श्रीनिवासाय मंगलम् ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "venkateswara-stotram",
+      "slug": "venkateswara-stotram",
+      "title": {
+        "gu": "શ્રી વેંકટેશ્વર સ્તોત્રમ્",
+        "gujlish": "Shri Venkateswara Stotram",
+        "hi": "श्री वेंकटेश्वर स्तोत्रम्",
+        "sa": "श्रीवेङ्कटेश्वरस्तोत्रम्",
+        "mr": "श्री व्यंकटेश स्तोत्र",
+        "bn": "শ্রী ভেঙ্কটেশ্বর স্তোত্রম",
+        "ta": "ஸ்ரீ வெங்கடேஸ்வர ஸ்தோத்திரம்",
+        "te": "శ్రీ వేంకటేశ్వర స్తోత్రం",
+        "en": "Venkateswara Stotram"
+      },
+      "deityId": "D03-balaji",
+      "deity": {
+        "gu": "શ્રી વેંકટેશ્વર બાલાજી",
+        "gujlish": "Sri Venkateswara Balaji",
+        "hi": "श्री वेंकटेश्वर बालाजी",
+        "sa": "श्रीवेङ्कटेश्वरबालाजी",
+        "mr": "श्री व्यंकटेश बालाजी",
+        "bn": "শ্রী ভেঙ্কটেশ্বর বালাজী",
+        "ta": "ஸ்ரீ வெங்கடேஸ்வர பாலாஜி",
+        "te": "శ్రీ వేంకటేశ్వర బాలాజీ",
+        "en": "Sri Venkateswara Balaji"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Pratitivadi Bhayankaram Annan (15th c.)",
+      "durationMin": 4,
+      "occasionIds": [
+        "shanivar",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "કમલાકુચચૂચુકકુઙ્કુમતો નિયતારુણિતાતુલનીલતનો ૤\nકમલાયતલોચન લોકપતે વિજયી ભવ વેઙ્કટશૈલપતે ૥ ૧ ૥",
+          "textDeva": "कमलाकुचचूचुककुङ्कुमतो नियतारुणितातुलनीलतनो ।\nकमलायतलोचन लोकपते विजयी भव वेङ्कटशैलपते ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "kamalākucacūcukakuṅkumato niyatāruṇitātulanīlatano |\nkamalāyatalocana lokapate vijayī bhava veṅkaṭaśailapate || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "સચતુર્મુખષણ્મુખપઞ્ચમુખપ્રમુખાખિલદૈવતમૌલમણે ૤\nશરણાગતવત્સલ સારનિધે પરિપાલય માં વૃષશૈલપતે ૥ ૨ ૥",
+          "textDeva": "सचतुर्मुखषण्मुखपञ्चमुखप्रमुखाखिलदैवतमौलमणे ।\nशरणागतवत्सल सारनिधे परिपालय मां वृषशैलपते ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "sacaturmukhaṣaṇmukhapañcamukhapramukhākhiladaivatamaulamaṇe |\nśaraṇāgatavatsala sāranidhe paripālaya māṃ vṛṣaśailapate || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "અતિવેલતયા તવ દુર્વિષહૈરનુવેલકૃતૈરપરાધશતૈઃ ૤\nભરિતં ત્વરિતં વૃષશૈલપતે પરયા કૃપયા પરિપાહિ હરે ૥ ૩ ૥",
+          "textDeva": "अतिवेलतया तव दुर्विषहैरनुवेलकृतैरपराधशतैः ।\nभरितं त्वरितं वृषशैलपते परया कृपया परिपाहि हरे ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "ativelatayā tava durviṣahairanuvelakṛtairaparādhaśataiḥ |\nbharitaṃ tvaritaṃ vṛṣaśailapate parayā kṛpayā paripāhi hare || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "વેઙ્કટેશસ્તોત્રમિદં પ્રાતરુત્થાય યઃ પઠેત્ ૤\nસર્વાન્કામાનવાપ્નોતિ વૈકુણ્ઠં ચ સ ગચ્છતિ ૥ ૪ ૥",
+          "textDeva": "वेङ्कटेशस्तोत्रमिदं प्रातरुत्थाय यः पठेत् ।\nसर्वान्कामानवाप्नोति वैकुण्ठं च स गच्छति ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "veṅkaṭeśastotramidaṃ prātarutthāya yaḥ paṭhet |\nsarvānkāmānavāpnoti vaikuṇṭhaṃ ca sa gacchati || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

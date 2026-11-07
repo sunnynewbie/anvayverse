@@ -1,0 +1,135 @@
+{
+  "deityId": "D07-khodiyar",
+  "deity": {
+    "id": "D07-khodiyar",
+    "parentId": "D07",
+    "gu": "ખોડિયાર",
+    "gujlish": "Khodiyar",
+    "hi": "खोड़ियार",
+    "sa": "खोड़ियार",
+    "mr": "खोडीयार",
+    "bn": "খোড়িয়ার",
+    "ta": "கோடியார்",
+    "te": "ఖోడియార్",
+    "en": "Khodiyar"
+  },
+  "workCount": 1,
+  "works": [
+    {
+      "_id": "khodiyar-bavni",
+      "slug": "khodiyar-bavni",
+      "title": {
+        "gu": "શ્રી ખોડિયાર બાવની",
+        "gujlish": "Shri Khodiyar Bavni",
+        "hi": "श्री खोड़ियार बावनी",
+        "sa": "श्रीखोड़ियारबावनी",
+        "mr": "श्री खोडीयार बावनी",
+        "bn": "শ্রী খোড়িয়ার বাবলী",
+        "ta": "ஸ்ரீ கோடியார் பாவனி",
+        "te": "శ్రీ ఖోడియార్ బావనీ",
+        "en": "Shri Khodiyar Bavni"
+      },
+      "deityId": "D07-khodiyar",
+      "deity": {
+        "gu": "ખોડિયાર",
+        "gujlish": "Khodiyar",
+        "hi": "खोड़ियार",
+        "sa": "खोड़ियार",
+        "mr": "खोडीयार",
+        "bn": "খোড়িয়ার",
+        "ta": "கோடியார்",
+        "te": "ఖోడియార్",
+        "en": "Khodiyar"
+      },
+      "formId": "chalisa",
+      "form": {
+        "gu": "ચાલીસા",
+        "gujlish": "Chalisa",
+        "hi": "चालीसा",
+        "sa": "चालीसा",
+        "mr": "चालीसा",
+        "bn": "চালীসা",
+        "ta": "சாலிசா",
+        "te": "చాలీసా",
+        "en": "Chalisa"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "ચારણી સાહિત્ય પરંપરા (Traditional Charani)",
+      "durationMin": 7,
+      "occasionIds": [
+        "mangalvar",
+        "ravivar",
+        "navratri"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "પ્રારંભ સ્તુતિ",
+            "gujlish": "Opening Stuti",
+            "hi": "प्रारंभ स्तुति",
+            "sa": "प्रारम्भस्तुतिः",
+            "mr": "आरंभ स्तुती",
+            "bn": "প্রারম্ভ স্তুতি",
+            "ta": "தொடக்க துதி",
+            "te": "ప్రారంభ స్తుతి",
+            "en": "Opening Stuti"
+          },
+          "text": "ગૌરી સુતને કરી પ્રણામ, ઝૂકી સરસ્વતીને કરી યાદ ।\nઆરંભું ખોડિયાર મહિમાય, સહાય થજો શ્રીહરિ કૃપાળ ॥\nસૌરાષ્ટ્ર પ્રદેશ રંગપુર ગામ, મા ખોડિયાર પ્રગટ્યાં તે ઠામ ।\nચારણ મામડિયો છે તાત, મીણબાઈ નામે છે માત ॥",
+          "iast": "gaurī sutane karī praṇāma, jhūkī sarasvatīne karī yāda |\nāraṃbhuṃ khoḍiyāra mahimāya, sahāya thajo śrīhari kṛpāḻa ||\nsaurāṣṭra pradeśa raṃgapura gāma, mā khoḍiyāra pragaṭyāṃ te ṭhāma |\ncāraṇa māmaḍiyo che tāta, mīṇabāī nāme che māta ||",
+          "meaning": null,
+          "textDeva": "गौरी सुतने करी प्रणाम, झूकी सरस्वतीने करी याद ।\nआरंभुं खोडियार महिमाय, सहाय थजो श्रीहरि कृपाळ ॥\nसौराष्ट्र प्रदेश रंगपुर गाम, मा खोडियार प्रगट्यां ते ठाम ।\nचारण मामडियो छे तात, मीणबाई नामे छे मात ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "ખોડલ પ્રાગટ્ય વર્ણન",
+            "gujlish": "Khodal Pragatya",
+            "hi": "खोडल प्राकट्य वर्णन",
+            "sa": "खोडलप्राकट्यवर्णनम्",
+            "mr": "खोडीयार प्रगट वर्णन",
+            "bn": "খোড়িয়ার প্রাকট্য",
+            "ta": "கோடியார் பிரகடனம்",
+            "te": "ఖోడియార్ ప్రాకట్యం",
+            "en": "Khodal Pragatya Description"
+          },
+          "text": "સાત બહેનડીઓ જન્મી સાથ, તેમાં નાની તે ખોડિયાર ।\nમાતા જોગણીનો અવતાર, ખમકારી ખોડિયાર સાક્ષાત ॥\nખોડ ખાંપણની તે હરનાર, તેથી નામ પડ્યું ખોડિયાર ।\nમગર અસવારી માવડી, ભક્તોની કરે રખવાળી ॥",
+          "iast": "sāta bahenaḍīo janmī sātha, temāṃ nānī te khoḍiyāra |\nmātā jogaṇīno avatāra, khamakārī khoḍiyāra sākṣāta ||\nkhoḍa khāṃpaṇanī te haranāra, tethī nāma paḍyuṃ khoḍiyāra |\nmagara asavārī māvaḍī, bhaktonī kare rakhavāḻī ||",
+          "meaning": null,
+          "textDeva": "सात बहेनडीओ जन्मी साथ, तेमां नानी ते खोडियार ।\nमाता जोगणीनो अवतार, खमकारी खोडियार साक्षात ॥\nखोड खांपणनी ते हरनार, तेथी नाम पड्युं खोडियार ।\nमगर असवारी मावडी, भक्तोनी करे रखवाळी ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "રાજપરા-માટેલ વાસ",
+            "gujlish": "Matel-Rajpara Dhyanam",
+            "hi": "राजपरा-माटेल ध्यान",
+            "sa": "राजपरामाटेलध्यानम्",
+            "mr": "राजपरा-माटेल ध्यान",
+            "bn": "রাজপরা ধ্যান",
+            "ta": "ராஜபரா-மாட்டல் தியானம்",
+            "te": "రాజ్‌పరా-మాటేల్ ధ్యానం",
+            "en": "Matel-Rajpara Dhyanam"
+          },
+          "text": "માટેલ ધરામાં ધૂણો ધખે, રાજપરામાં બેઠી માવડી ।\nદુખિયાંનાં દુઃખડાં કાપતી, જય આઈ ખોડલ ખમકારી ॥",
+          "iast": "māṭela dharāmāṃ dhūṇo dhakhe, rājaparāmāṃ beṭhī māvaḍī |\ndukhiyāṃnāṃ duḥkhaḍāṃ kāpatī, jaya āī khoḍala khamakārī ||",
+          "meaning": null,
+          "textDeva": "माटेल धरामां धूणो धखे, राजपरामां बेठी मावडी ।\nदुखियांनां दुःखडां कापती, जय आई खोडल खमकारी ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

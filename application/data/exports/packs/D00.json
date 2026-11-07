@@ -1,0 +1,483 @@
+{
+  "deityId": "D00",
+  "deity": {
+    "id": "D00",
+    "parentId": null,
+    "gu": "સર્વ દેવતા / સાર્વત્રિક (કોમન)",
+    "gujlish": "Sarva Devta / Common",
+    "hi": "सर्व देवता / सामान्य (कॉमन)",
+    "sa": "सर्वदेवाः / सामान्यम्",
+    "mr": "सर्व देव / सामान्य",
+    "bn": "সর্ব দেবতা / সাধারণ",
+    "ta": "அனைத்து தெய்வங்கள் / பொதுவானது",
+    "te": "సర్వ దేవతలు / సాధారణం",
+    "en": "Universal / Common Category"
+  },
+  "workCount": 4,
+  "works": [
+    {
+      "_id": "shanti-path-mangalacharan",
+      "slug": "shanti-path-mangalacharan",
+      "title": {
+        "gu": "શાંતિ પાઠ અને મંગલાચરણ",
+        "gujlish": "Shanti Path & Mangalacharan",
+        "hi": "शान्ति पाठ एवं मंगलाचरण",
+        "sa": "शान्तिपाठः मङ्गलाचरणं च",
+        "mr": "शांती पाठ आणि मंगलाचरण",
+        "bn": "শান্তি পাঠ ও মঙ্গলাচরণ",
+        "ta": "சாந்தி பாடம் மற்றும் மங்கலாசரணம்",
+        "te": "శాంతి పాఠం మరియు మంగళాచరణం",
+        "en": "Vedic Shanti Path & Mangalacharan"
+      },
+      "deityId": "D00",
+      "deity": {
+        "gu": "સર્વ દેવતા / સાર્વત્રિક (કોમન)",
+        "gujlish": "Sarva Devta / Common",
+        "hi": "सर्व देवता / सामान्य (कॉमन)",
+        "sa": "सर्वदेवाः / सामान्यम्",
+        "mr": "सर्व देव / सामान्य",
+        "bn": "সর্ব দেবতা / সাধারণ",
+        "ta": "அனைத்து தெய்வங்கள் / பொதுவானது",
+        "te": "సర్వ దేవతలు / సాధారణం",
+        "en": "Universal / Common Category"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "ઉપનિષદ્ વૈદિક પરંપરા (Upanishadic Tradition)",
+      "durationMin": 3,
+      "occasionIds": [
+        "sarva-var",
+        "prabhat",
+        "sandhya"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "સહ નાવવતુ મંત્ર",
+            "gujlish": "Saha Navavatu",
+            "hi": "सह नाववतु मंत्र",
+            "sa": "ॐ सह नाववतु मन्त्रः",
+            "mr": "सह नाववतु मंत्र",
+            "bn": "সহ নাববতু মন্ত্র",
+            "ta": "ஸஹ நாவவது மந்திரம்",
+            "te": "సహ నావవతు మంత్రం",
+            "en": "Saha Navavatu Shanti Mantra"
+          },
+          "text": "ઓમ સહ નાવવતુ । સહ નૌ ભુનક્તુ । સહ વીર્યં કરવાવહૈ ।\nતેજસ્વિ નાવધીતમસ્તુ મા વિદ્વિષાવહૈ ।\nઓમ શાંતિઃ શાંતિઃ શાંતિઃ ॥",
+          "iast": "oma saha nāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai |\ntejasvi nāvadhītamastu mā vidviṣāvahai |\noma śāṃtiḥ śāṃtiḥ śāṃtiḥ ||",
+          "meaning": null,
+          "textDeva": "ओम सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै ।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै ।\nओम शांतिः शांतिः शांतिः ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "સર્વે ભવન્તુ સુખિનઃ",
+            "gujlish": "Sarve Bhavantu Sukhinah",
+            "hi": "सर्वे भवन्तु सुखिनः",
+            "sa": "सर्वे भवन्तु सुखिनः मन्त्रः",
+            "mr": "सर्वे भवन्तु सुखिनः",
+            "bn": "সর্বে ভবন্তু সুখিনঃ",
+            "ta": "ஸர்வே பவந்து சுகினஹ",
+            "te": "సర్వే భవంతు సుఖినః",
+            "en": "Sarve Bhavantu Sukhinah Prayer"
+          },
+          "text": "સર્વે ભવન્તુ સુખિનઃ સર્વે સન્તુ નિરામયાઃ ।\nસર્વે ભદ્રાણિ પશ્યન્તુ મા કશ્ચિદ્દુઃખભાગ્ભવેત્ ॥\nઓમ શાંતિઃ શાંતિઃ શાંતિઃ ॥",
+          "iast": "sarve bhavantu sukhinaḥ sarve santu nirāmayāḥ |\nsarve bhadrāṇi paśyantu mā kaścidduḥkhabhāgbhavet ||\noma śāṃtiḥ śāṃtiḥ śāṃtiḥ ||",
+          "meaning": null,
+          "textDeva": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।\nसर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत् ॥\nओम शांतिः शांतिः शांतिः ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "purusha-suktam",
+      "slug": "purusha-suktam",
+      "title": {
+        "gu": "પુરુષ સૂક્તમ્ (વિશ્વ બ્રહ્માંડ સૂક્ત)",
+        "gujlish": "Purusha Suktam (Cosmic Hymn)",
+        "hi": "पुरुष सूक्तम् (विराट पुरुष सूક્ત)",
+        "sa": "पुरुषसूक्तम् (ऋग्वेदोक्तम्)",
+        "mr": "पुरुष सूक्त (ऋग्वेदोक्त विराट सूक्त)",
+        "bn": "পুরুষ সূক্তম (মহাজাগতিক স্তোত্র)",
+        "ta": "புருஷ சூக்தம் (பிரபஞ்ச ஸ்தோத்திரம்)",
+        "te": "పురుష సూక్తం (విరాట్ పురుష సూక్తం)",
+        "en": "Purusha Suktam (Cosmic Purusha Hymn)"
+      },
+      "deityId": "D00",
+      "deity": {
+        "gu": "સર્વ દેવતા / સાર્વત્રિક (કોમન)",
+        "gujlish": "Sarva Devta / Common",
+        "hi": "सर्व देवता / सामान्य (कॉमन)",
+        "sa": "सर्वदेवाः / सामान्यम्",
+        "mr": "सर्व देव / सामान्य",
+        "bn": "সর্ব দেবতা / সাধারণ",
+        "ta": "அனைத்து தெய்வங்கள் / பொதுவானது",
+        "te": "సర్వ దేవతలు / సాధారణం",
+        "en": "Universal / Common Category"
+      },
+      "formId": "suktam",
+      "form": {
+        "gu": "સૂક્તમ્",
+        "gujlish": "Suktam",
+        "hi": "सूक्तम्",
+        "sa": "सूक्तम्",
+        "mr": "सूक्त",
+        "bn": "সূক্ত",
+        "ta": "சூக்தம்",
+        "te": "సూక్తం",
+        "en": "Suktam"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "ઋગ્વેદ સંહિતા (મંડલ ૧૦, સૂક્ત ૯૦)",
+      "durationMin": 8,
+      "occasionIds": [
+        "prabhat",
+        "sarva-var",
+        "punam"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શાંતિ મંત્ર",
+            "gujlish": "Shanti Mantra",
+            "hi": "शान्ति मंत्र",
+            "sa": "शान्तिमन्त्रः",
+            "mr": "शांती मंत्र",
+            "bn": "শান্তি মন্ত্র",
+            "ta": "சாந்தி மந்திரம்",
+            "te": "శాంతి మంత్రం",
+            "en": "Vedic Shanti Mantra"
+          },
+          "text": "ૐ તચ્છં યોરાવૃણીમહે । ગાતું યજ્ઞાય । ગાતું યજ્ઞપતયે ।\nદૈવી સ્વસ્તિરસ્તુ નઃ । સ્વસ્તિર્માાનુષેભ્યઃ ।\nઊર્ધ્વં જિગાતુ ભેષજમ્ । શં નો અસ્તુ દ્વિપદે । શં ચતુષ્પદે ॥\nૐ શાંતિઃ શાંતિઃ શાંતિઃ ॥",
+          "iast": "oṃ tacchaṃ yorāvṛṇīmahe | gātuṃ yajñāya | gātuṃ yajñapataye |\ndaivī svastirastu naḥ | svastirmāānuṣebhyaḥ |\nūrdhvaṃ jigātu bheṣajam | śaṃ no astu dvipade | śaṃ catuṣpade ||\noṃ śāṃtiḥ śāṃtiḥ śāṃtiḥ ||",
+          "meaning": null,
+          "textDeva": "ॐ तच्छं योरावृणीमहे । गातुं यज्ञाय । गातुं यज्ञपतये ।\nदैवी स्वस्तिरस्तु नः । स्वस्तिर्माानुषेभ्यः ।\nऊर्ध्वं जिगातु भेषजम् । शं नो अस्तु द्विपदे । शं चतुष्पदे ॥\nॐ शांतिः शांतिः शांतिः ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "ઋચા ૧-૨ (વિરાટ પુરુષ)",
+            "gujlish": "Richa 1-2 (Cosmic Purusha)",
+            "hi": "ऋचा १-२ (विराट पुरुष)",
+            "sa": "ऋचा १-२ (विराट्पुरुषः)",
+            "mr": "ऋचा १-२ (विराट पुरुष)",
+            "bn": "ঋচা ১-২ (বিরাট পুরুষ)",
+            "ta": "ரிச்சா 1-2 (விராட் புருஷன்)",
+            "te": "ఋచా 1-2 (విరాట్ పురుష)",
+            "en": "Richa 1-2 (Cosmic Purusha)"
+          },
+          "text": "ૐ સહસ્રશીર્ષા પુરુષઃ સહસ્રાક્ષઃ સહસ્રપાત્ ।\nસ ભૂમિં વિશ્વતો વૃત્વાઽત્યતિષ્ઠદ્દશાંગુલમ્ ॥\nપુરુષ એવેદં સર્વં યદ્ભૂતં યચ્ચ ભવ્યમ્ ।\nઉતામૃતત્વસ્યેશાનો યદન્નેનાતિરોહતિ ॥",
+          "iast": "oṃ sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt |\nsa bhūmiṃ viśvato vṛtvā'tyatiṣṭhaddaśāṃgulam ||\npuruṣa evedaṃ sarvaṃ yadbhūtaṃ yacca bhavyam |\nutāmṛtatvasyeśāno yadannenātirohati ||",
+          "meaning": null,
+          "textDeva": "ॐ सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।\nस भूमिं विश्वतो वृत्वाऽत्यतिष्ठद्दशांगुलम् ॥\nपुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम् ।\nउतामृतत्वस्येशानो यदन्नेनातिरोहति ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "ઋચા ૩-૪ (મહિમા)",
+            "gujlish": "Richa 3-4 (Glory)",
+            "hi": "ऋचा ३-૪ (महिमा)",
+            "sa": "ऋचा ३-४ (महिमावर्णनम्)",
+            "mr": "ऋचा ३-४ (महिमा)",
+            "bn": "ঋচা ৩-৪ (মহিমা)",
+            "ta": "ரிச்சா 3-4 (மகிமை)",
+            "te": "ఋచా 3-4 (మహిమ)",
+            "en": "Richa 3-4 (Glory)"
+          },
+          "text": "એતાવાનસ્ય મહિમાઽતો જ્યાયાંશ્ચ પૂરુષઃ ।\nપાદોઽસ્ય વિશ્વા ભૂતાનિ ત્રિપાદસ્યામૃતં દિવિ ॥\nત્રિપાદૂર્ધ્વ ઉદૈત્પુરુષઃ પાદોઽસ્યેહાઽભવત્પુનઃ ।\nતતો વિષ્વઙ્વ્યક્રામત્સાશનાનશને અભિ ॥",
+          "iast": "etāvānasya mahimā'to jyāyāṃśca pūruṣaḥ |\npādo'sya viśvā bhūtāni tripādasyāmṛtaṃ divi ||\ntripādūrdhva udaitpuruṣaḥ pādo'syehā'bhavatpunaḥ |\ntato viṣvaṅvyakrāmatsāśanānaśane abhi ||",
+          "meaning": null,
+          "textDeva": "एतावानस्य महिमाऽतो ज्यायांश्च पूरुषः ।\nपादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि ॥\nत्रिपादूर्ध्व उदैत्पुरुषः पादोऽस्येहाऽभवत्पुनः ।\nततो विष्वङ्व्यक्रामत्साशनानशने अभि ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "યજ્ઞ સંકલ્પ શ્લોક",
+            "gujlish": "Yajna Sankalpa",
+            "hi": "यज्ञ संकल्प श्लोक",
+            "sa": "यज्ञसङ्कल्पश्लोकः",
+            "mr": "यज्ञ संकल्प श्लोक",
+            "bn": "যজ্ঞ সংকল্প শ্লোক",
+            "ta": "யக்ஞ சங்கல்ப ஸ்லோகம்",
+            "te": "యజ్ఞ సంకల్ప శ్లోకం",
+            "en": "Yajna Sankalpa Shloka"
+          },
+          "text": "યજ્ઞેન યજ્ઞમયજન્ત દેવાસ્તાનિ ધર્માણિ પ્રથમાન્યાસન્ ।\nતે હ નાકં મહિમાનઃ સચન્ત યત્ર પૂર્વે સાધ્યાઃ સન્તિ દેવાઃ ॥",
+          "iast": "yajñena yajñamayajanta devāstāni dharmāṇi prathamānyāsan |\nte ha nākaṃ mahimānaḥ sacanta yatra pūrve sādhyāḥ santi devāḥ ||",
+          "meaning": null,
+          "textDeva": "यज्ञेन यज्ञमयजन्त देवास्तानि धर्माणि प्रथमान्यासन् ।\nते ह नाकं महिमानः सचन्त यत्र पूर्वे साध्याः सन्ति देवाः ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "pasayadan",
+      "slug": "pasayadan",
+      "title": {
+        "gu": "પસાયદાન (વિશ્વકલ્યાણ શાંતિ પ્રાર્થના)",
+        "gujlish": "Pasayadan (Universal Peace Prayer)",
+        "hi": "पसायदान (संत ज्ञानेश्वर विश्वकल्याण प्रार्थना)",
+        "sa": "पसायदानम् (विश्वकल्याणप्रार्थना)",
+        "mr": "पसायदान (संत ज्ञानेश्वर माउली)",
+        "bn": "পসায়দান (বিশ্বকল্যাণ প্রার্থনা)",
+        "ta": "பசாயதான் (உலக அமைதி பிரார்த்தனை)",
+        "te": "పసాయదాన్ (విశ్వ శాంతి ప్రార్థన)",
+        "en": "Pasayadan (Universal Blessing & Peace Prayer)"
+      },
+      "deityId": "D00",
+      "deity": {
+        "gu": "સર્વ દેવતા / સાર્વત્રિક (કોમન)",
+        "gujlish": "Sarva Devta / Common",
+        "hi": "सर्व देवता / सामान्य (कॉमन)",
+        "sa": "सर्वदेवाः / सामान्यम्",
+        "mr": "सर्व देव / सामान्य",
+        "bn": "সর্ব দেবতা / সাধারণ",
+        "ta": "அனைத்து தெய்வங்கள் / பொதுவானது",
+        "te": "సర్వ దేవతలు / సాధారణం",
+        "en": "Universal / Common Category"
+      },
+      "formId": "pada",
+      "form": {
+        "gu": "પદ / સંતવાણી",
+        "gujlish": "Pada / Sant Vani",
+        "hi": "पद / संतवाणी",
+        "sa": "पदम् / सन्तवाणी",
+        "mr": "पद / अभंग / संतवाणी",
+        "bn": "পদাবলী / সন্তবাণী",
+        "ta": "பதம் / பக்தி பாடல்",
+        "te": "పదం / సంత్ వాణి",
+        "en": "Pada / Sant Vani"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "સંત જ્ઞાનેશ્વર (13th c. - Sant Dnyaneshwar)",
+      "durationMin": 5,
+      "occasionIds": [
+        "prabhat",
+        "sandhya",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "પદ ૧-૨ (વિશ્વ પ્રાર્થના)",
+            "gujlish": "Pada 1-2 (Universal Prayer)",
+            "hi": "पद १-२ (विश्व प्रार्थना)",
+            "sa": "पदम् १-२ (विश्वप्रार्थना)",
+            "mr": "पद १-२ (विश्व प्रार्थना)",
+            "bn": "পদ ১-২ (বিশ্ব প্রার্থনা)",
+            "ta": "பதம் 1-2 (உலக பிரார்த்தனை)",
+            "te": "పదం 1-2 (విశ్వ ప్రార్థన)",
+            "en": "Pada 1-2 (Universal Prayer)"
+          },
+          "text": "આતા વિશ્વાત્મકેં દેવેં । યેણે વાગ્યજ્ઞેં તોષાવેં ।\nતોષોનિ મજ દ્યાવેં । પસાયદાન હેં ॥ ૧ ॥\nજે ખળાંચી વ્યંકટી સાંડો । તયા સત્કર્મીં રતી વાઢો ।\nભૂતાં પરસ્પરે પડો । મૈત્ર જીવાંચેં ॥ ૨ ॥",
+          "iast": "ātā viśvātmakeṃ deveṃ | yeṇe vāgyajñeṃ toṣāveṃ |\ntoṣoni maja dyāveṃ | pasāyadāna heṃ || 1 ||\nje khaḻāṃcī vyaṃkaṭī sāṃḍo | tayā satkarmīṃ ratī vāḍho |\nbhūtāṃ paraspare paḍo | maitra jīvāṃceṃ || 2 ||",
+          "meaning": null,
+          "textDeva": "आता विश्वात्मकें देवें । येणे वाग्यज्ञें तोषावें ।\nतोषोनि मज द्यावें । पसायदान हें ॥ १ ॥\nजे खळांची व्यंकटी सांडो । तया सत्कर्मीं रती वाढो ।\nभूतां परस्परे पडो । मैत्र जीवांचें ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "પદ ૩-૪ (કલ્યાણ ભાવ)",
+            "gujlish": "Pada 3-4 (Universal Goodwill)",
+            "hi": "पद ३-४ (कल्याण भाव)",
+            "sa": "पदम् ३-४ (कल्याणभावः)",
+            "mr": "पद ३-४ (कल्याण भाव)",
+            "bn": "পদ ৩-৪ (কল্যাণ ভাব)",
+            "ta": "பதம் 3-4 (நன்மை பாவம்)",
+            "te": "పదం 3-4 (కళ్యాణ భావం)",
+            "en": "Pada 3-4 (Universal Goodwill)"
+          },
+          "text": "દુરિતાંચેં તિમિર જાઓ । વિશ્વ સ્વધર્મ સૂર્યેં પાહો ।\nજો જે વાંચ્છિલ તો તે લાહો । પ્રાણિજાત ॥ ૩ ॥\nવર્ષત સકળમંગળીં । ઈશ્વરનિષ્ઠાંચી માંદિયાળી ।\nઅનવરત ભૂમંડળીં । ભેટતુ ભૂતાં ॥ ૪ ॥",
+          "iast": "duritāṃceṃ timira jāo | viśva svadharma sūryeṃ pāho |\njo je vāṃcchila to te lāho | prāṇijāta || 3 ||\nvarṣata sakaḻamaṃgaḻīṃ | īśvaraniṣṭhāṃcī māṃdiyāḻī |\nanavarata bhūmaṃḍaḻīṃ | bheṭatu bhūtāṃ || 4 ||",
+          "meaning": null,
+          "textDeva": "दुरितांचें तिमिर जाओ । विश्व स्वधर्म सूर्यें पाहो ।\nजो जे वांच्छिल तो ते लाहो । प्राणिजात ॥ ३ ॥\nवर्षत सकळमंगळीं । ईश्वरनिष्ठांची मांदियाळी ।\nअनवरत भूमंडळीं । भेटतु भूतां ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "પદ ૫-૬ (આશીર્વાદ)",
+            "gujlish": "Pada 5-6 (Blessings)",
+            "hi": "पद ५-६ (आशीर्वाद)",
+            "sa": "पदम् ५-६ (आशीर्वादः)",
+            "mr": "पद ५-६ (आशीर्वाद)",
+            "bn": "পদ ৫-৬ (আশীর্বাদ)",
+            "ta": "பதம் 5-6 (ஆசீர்வாதம்)",
+            "te": "పదం 5-6 (ఆశీర్వాదం)",
+            "en": "Pada 5-6 (Blessings)"
+          },
+          "text": "ચલાં કલ્પતરુંચે આરવ । ચેતના ચિંતામણીંચે ગાવ ।\nબોલતે જે અર્ણવ । પીયૂષાંચે ॥ ૫ ॥\nચંદ્રમે જે અલાંછન । માર્તંડ જે તાપહીન ।\nતે સર્વાંહી સદા સજ્જન । સોયરે હોતુ ॥ ૬ ॥\nયેથે મ્હણે શ્રીવિશ્વેશ્વરાવો । હા હોયિલ દાનપસાવો ।\nયેણે વરેં જ્ઞાનદેવો । સુખી ઝાલા ॥ ૭ ॥",
+          "iast": "calāṃ kalpataruṃce ārava | cetanā ciṃtāmaṇīṃce gāva |\nbolate je arṇava | pīyūṣāṃce || 5 ||\ncaṃdrame je alāṃchana | mārtaṃḍa je tāpahīna |\nte sarvāṃhī sadā sajjana | soyare hotu || 6 ||\nyethe mhaṇe śrīviśveśvarāvo | hā hoyila dānapasāvo |\nyeṇe vareṃ jñānadevo | sukhī jhālā || 7 ||",
+          "meaning": null,
+          "textDeva": "चलां कल्पतरुंचे आरव । चेतना चिंतामणींचे गाव ।\nबोलते जे अर्णव । पीयूषांचे ॥ ५ ॥\nचंद्रमे जे अलांछन । मार्तंड जे तापहीन ।\nते सर्वांही सदा सज्जन । सोयरे होतु ॥ ६ ॥\nयेथे म्हणे श्रीविश्वेश्वरावो । हा होयिल दानपसावो ।\nयेणे वरें ज्ञानदेवो । सुखी झाला ॥ ७ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "moko-kahan-dhundhe-re-bande",
+      "slug": "moko-kahan-dhundhe-re-bande",
+      "title": {
+        "gu": "મોકો કહાં ઢૂંઢે રે બંદે (સંત કબીર પદ)",
+        "gujlish": "Moko Kahan Dhundhe Re Bande (Kabir Pada)",
+        "hi": "मोको कहां ढूंढे रे बंदे (संत कबीर पद)",
+        "sa": "सन्त कबीर पदम् (सर्वव्यापेश्वरम्)",
+        "mr": "मोको कहां ढूंढे रे बंदे (संत कबीर पद)",
+        "bn": "মোকো কাহাঁ ঢুঁঢ়ে রে বন্দে (সন্ত কবির পদ)",
+        "ta": "மோகோ கஹான் தூண்டே ரே பந்தே (கபீர் பதம்)",
+        "te": "మోకో కహాఁ దూండే రే బందే (సంత్ కబీర్ పదం)",
+        "en": "Moko Kahan Dhundhe Re Bande (Sant Kabir Pada)"
+      },
+      "deityId": "D00",
+      "deity": {
+        "gu": "સર્વ દેવતા / સાર્વત્રિક (કોમન)",
+        "gujlish": "Sarva Devta / Common",
+        "hi": "सर्व देवता / सामान्य (कॉमन)",
+        "sa": "सर्वदेवाः / सामान्यम्",
+        "mr": "सर्व देव / सामान्य",
+        "bn": "সর্ব দেবতা / সাধারণ",
+        "ta": "அனைத்து தெய்வங்கள் / பொதுவானது",
+        "te": "సర్వ దేవతలు / సాధారణం",
+        "en": "Universal / Common Category"
+      },
+      "formId": "pada",
+      "form": {
+        "gu": "પદ / સંતવાણી",
+        "gujlish": "Pada / Sant Vani",
+        "hi": "पद / संतवाणी",
+        "sa": "पदम् / सन्तवाणी",
+        "mr": "पद / अभंग / संतवाणी",
+        "bn": "পদাবলী / সন্তবাণী",
+        "ta": "பதம் / பக்தி பாடல்",
+        "te": "పదం / సంత్ వాణి",
+        "en": "Pada / Sant Vani"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "સંત કબીર (15th c. - Sant Kabir)",
+      "durationMin": 5,
+      "occasionIds": [
+        "prabhat",
+        "sandhya",
+        "sarva-var"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપદ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "పల్లవి",
+            "en": "Refrain"
+          },
+          "text": "મોકો કહાં ઢૂંઢે રે બંદે, મૈં તો તેરે પાસ મેં ।\nના મૈં દેવલ ના મૈં મસજિદ, ના કાબે કૈલાસ મેં ॥\nના તો કૌનો ક્રિયા-કર્મ મેં, ના હી જોગ-બૈરાગ મેં ।\nખોજી હોય તો તુરતૈ મિલિહૌં, એક પલ કી તલાશ મેં ॥ મોકો કહાં ઢૂંઢે...",
+          "iast": "moko kahāṃ ḍhūṃḍhe re baṃde, maiṃ to tere pāsa meṃ |\nnā maiṃ devala nā maiṃ masajida, nā kābe kailāsa meṃ ||\nnā to kauno kriyā-karma meṃ, nā hī joga-bairāga meṃ |\nkhojī hoya to turatai milihauṃ, eka pala kī talāśa meṃ || moko kahāṃ ḍhūṃḍhe...",
+          "meaning": null,
+          "textDeva": "मोको कहां ढूंढे रे बंदे, मैं तो तेरे पास में ।\nना मैं देवल ना मैं मसजिद, ना काबे कैलास में ॥\nना तो कौनो क्रिया-कर्म में, ना ही जोग-बैराग में ।\nखोजी होय तो तुरतै मिलिहौं, एक पल की तलाश में ॥ मोको कहां ढूंढे...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "પદ ૧",
+            "gujlish": "Pada 1",
+            "hi": "पद १",
+            "sa": "पदम् १",
+            "mr": "पद १",
+            "bn": "পদ ১",
+            "ta": "பதம் 1",
+            "te": "పదం 1",
+            "en": "Pada 1"
+          },
+          "text": "ના મૈં પવન ના મૈં પાની, ના મૈં ધરતી આકાશ મેં ।\nના મૈં ગુફા કી ચુપ્પી મેં, ના હી સુર-તાલ કી રાગ મેં ॥ મોકો કહાં ઢૂંઢે...",
+          "iast": "nā maiṃ pavana nā maiṃ pānī, nā maiṃ dharatī ākāśa meṃ |\nnā maiṃ guphā kī cuppī meṃ, nā hī sura-tāla kī rāga meṃ || moko kahāṃ ḍhūṃḍhe...",
+          "meaning": null,
+          "textDeva": "ना मैं पवन ना मैं पानी, ना मैं धरती आकाश में ।\nना मैं गुफा की चुप्पी में, ना ही सुर-ताल की राग में ॥ मोको कहां ढूंढे...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "પદ ૨ (કબીર સાખી)",
+            "gujlish": "Pada 2 (Kabir Sakhi)",
+            "hi": "पद ૨ (कबीर साखी)",
+            "sa": "पदम् २ (कबीरशाखी)",
+            "mr": "पद २ (कबीर साखी)",
+            "bn": "পদ ২ (কবীর সখী)",
+            "ta": "பதம் 2 (கபீர் சாக்கி)",
+            "te": "పదం 2 (కబీర్ సాఖీ)",
+            "en": "Pada 2 (Kabir Sakhi)"
+          },
+          "text": "કહૈ કબીર સુનો ભાઈ સાધો, સબ સાઁસોં કી સાઁસ મેં ।\nઘટ-ઘટ મેં વો હી વિરાજે, મૈં તો તેરે પાસ મેં ॥ મોકો કહાં ઢૂંઢે...",
+          "iast": "kahai kabīra suno bhāī sādho, saba sā~soṃ kī sā~sa meṃ |\nghaṭa-ghaṭa meṃ vo hī virāje, maiṃ to tere pāsa meṃ || moko kahāṃ ḍhūṃḍhe...",
+          "meaning": null,
+          "textDeva": "कहै कबीर सुनो भाई साधो, सब साँसों की साँस में ।\nघट-घट में वो ही विराजे, मैं तो तेरे पास में ॥ मोको कहां ढूंढे...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "deityId": "D05-dwarkadhish",
+  "deity": {
+    "id": "D05-dwarkadhish",
+    "parentId": "D05",
+    "gu": "દ્વારકાધીશ",
+    "gujlish": "Dwarkadhish",
+    "hi": "द्वारकाधीश",
+    "sa": "द्वारकाधीशः",
+    "mr": "द्वारकाधीश",
+    "bn": "দ্বারকাধীশ",
+    "ta": "துவாரகாதீசர்",
+    "te": "ద్వారకాధీశుడు",
+    "en": "Dwarkadhish"
+  },
+  "workCount": 2,
+  "works": [
+    {
+      "_id": "dwarkadhish-aarti",
+      "slug": "dwarkadhish-aarti",
+      "title": {
+        "gu": "શ્રી દ્વારકાધીશની આરતી",
+        "gujlish": "Shri Dwarkadhish Aarti",
+        "hi": "श्री द्वारकाधीश की आरती",
+        "sa": "श्रीद्वारकाधीशारती",
+        "mr": "श्री द्वारकाधीश आरती",
+        "bn": "শ্রী দ্বারকাধীশ আরতি",
+        "ta": "ஸ்ரீ துவாரகாதீசர் ஆரத்தி",
+        "te": "శ్రీ ద్వారకాధీశ హారతి",
+        "en": "Shri Dwarkadhish Aarti"
+      },
+      "deityId": "D05-dwarkadhish",
+      "deity": {
+        "gu": "દ્વારકાધીશ",
+        "gujlish": "Dwarkadhish",
+        "hi": "द्वारकाधीश",
+        "sa": "द्वारकाधीशः",
+        "mr": "द्वारकाधीश",
+        "bn": "দ্বারকাধীশ",
+        "ta": "துவாரகாதீசர்",
+        "te": "ద్వారకాధీశుడు",
+        "en": "Dwarkadhish"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "પરંપરાગત પુષ્ટિ-દ્વારકા પરંપરા (Traditional)",
+      "durationMin": 6,
+      "occasionIds": [
+        "sandhya",
+        "ekadashi",
+        "janmashtami"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપદ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "పల్లవి",
+            "en": "Refrain"
+          },
+          "text": "આરતી કીજે શ્રી દ્વારકાધીશ કી, જગપતિ જગતારણ પ્રભુ જગદીશ કી ॥\nકનક સિંહાસન રાજિત પ્યારા, રત્નજડિત મુકુટ મનોહર શીશ કી ॥ આરતી કીજે...",
+          "iast": "āratī kīje śrī dvārakādhīśa kī, jagapati jagatāraṇa prabhu jagadīśa kī ||\nkanaka siṃhāsana rājita pyārā, ratnajaḍita mukuṭa manohara śīśa kī || āratī kīje...",
+          "meaning": null,
+          "textDeva": "आरती कीजे श्री द्वारकाधीश की, जगपति जगतारण प्रभु जगदीश की ॥\nकनक सिंहासन राजित प्यारा, रत्नजडित मुकुट मनोहर शीश की ॥ आरती कीजे...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડવું ૧",
+            "gujlish": "Kadavu 1",
+            "hi": "कड़ी १",
+            "sa": "चरणम् १",
+            "mr": "कडवे १",
+            "bn": "চরণ ১",
+            "ta": "சரணம் 1",
+            "te": "చరణం 1",
+            "en": "Stanza 1"
+          },
+          "text": "શંખ ચક્ર ગદા પદ્મ વિરાજિત, ભક્તજનો કે સંકટ કાપિત ।\nગોમતી તીર બિરાજત સુંદર, શોભા અપરંપાર પ્રભુ ઈશ કી ॥ આરતી કીજે...",
+          "iast": "śaṃkha cakra gadā padma virājita, bhaktajano ke saṃkaṭa kāpita |\ngomatī tīra birājata suṃdara, śobhā aparaṃpāra prabhu īśa kī || āratī kīje...",
+          "meaning": null,
+          "textDeva": "शंख चक्र गदा पद्म विराजित, भक्तजनो के संकट कापित ।\nगोमती तीर बिराजत सुंदर, शोभा अपरंपार प्रभु ईश की ॥ आरती कीजे...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડવું ૨",
+            "gujlish": "Kadavu 2",
+            "hi": "कड़ी २",
+            "sa": "चरणम् २",
+            "mr": "कडवे २",
+            "bn": "চরণ ২",
+            "ta": "சரணம் 2",
+            "te": "చరణం 2",
+            "en": "Stanza 2"
+          },
+          "text": "જય જય દ્વારકાનાથ દયાળુ, શરણાગત વત્સલ કૃપાળુ ।\nદર્શન કરત પાપ સબ છૂટે, જય હો જય ગોકુળ કે ઈશ કી ॥ આરતી કીજે...",
+          "iast": "jaya jaya dvārakānātha dayāḻu, śaraṇāgata vatsala kṛpāḻu |\ndarśana karata pāpa saba chūṭe, jaya ho jaya gokuḻa ke īśa kī || āratī kīje...",
+          "meaning": null,
+          "textDeva": "जय जय द्वारकानाथ दयाळु, शरणागत वत्सल कृपाळु ।\nदर्शन करत पाप सब छूटे, जय हो जय गोकुळ के ईश की ॥ आरती कीजे...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "dwarkadhish-stotram",
+      "slug": "dwarkadhish-stotram",
+      "title": {
+        "gu": "શ્રી દ્વારકાધીશ સ્તોત્રમ્",
+        "gujlish": "Shri Dwarkadhish Stotram",
+        "hi": "श्री द्वारकाधीश स्तोत्रम्",
+        "sa": "श्रीद्वारकाधीशस्तोत्रम्",
+        "mr": "श्री द्वारकाधीश स्तोत्र",
+        "bn": "শ্রী দ্বারকাধীশ স্তোত্রম",
+        "ta": "ஸ்ரீ துவாரகாதீசர் ஸ்தோத்திரம்",
+        "te": "శ్రీ ద్వారకాధీశ స్తోత్రం",
+        "en": "Dwarkadhish Stotram"
+      },
+      "deityId": "D05-dwarkadhish",
+      "deity": {
+        "gu": "દ્વારકાધીશ",
+        "gujlish": "Dwarkadhish",
+        "hi": "द्वारकाधीश",
+        "sa": "द्वारकाधीशः",
+        "mr": "द्वारकाधीश",
+        "bn": "দ্বারকাধীশ",
+        "ta": "துவாரகாதீசர்",
+        "te": "ద్వారకాధీశుడు",
+        "en": "Dwarkadhish"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Skanda Purana Classical Vaishnava Tradition",
+      "durationMin": 4,
+      "occasionIds": [
+        "janmashtami",
+        "guruvar"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "દ્વારકાનાથ દેવેશ ભક્તાનામભયપ્રદ ૤\nગોમતીતીરવાસિન્સ્ત્વં પાહિ માં શરણાગતમ્ ૥ ૧ ૥",
+          "textDeva": "द्वारकानाथ देवेश भक्तानामभयप्रद ।\nगोमतीतीरवासिन्स्त्वं पाहि मां शरणागतम् ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "dvārakānātha deveśa bhaktānāmabhayaprada |\ngomatītīravāsinstvaṃ pāhi māṃ śaraṇāgatam || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "શઙ્ખચક્રગદાપદ્મધારિણં પીતવાસસમ્ ૤\nચતુર્ભુજં જગન્નાથં દ્વારકાધીશમાશ્રયે ૥ ૨ ૥",
+          "textDeva": "शङ्खचक्रगदापद्मधारिणं पीतवाससम् ।\nचतुर्भुजं जगन्नाथं द्वारकाधीशमाश्रये ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "śaṅkhacakragadāpadmadhāriṇaṃ pītavāsasam |\ncaturbhujaṃ jagannāthaṃ dvārakādhīśamāśraye || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "રુક્મિણીસત્યભામાભ્યાં સંસેવિતપદામ્બુજમ્ ૤\nઆનન્દકન્દં શ્રીકૃષ્ણાં વન્દે દ્વારવતીપતિમ્ ૥ ૩ ૥",
+          "textDeva": "रुक्मिणीसत्यभामाभ्यां संसेवितपदाम्बुजम् ।\nआनन्दकन्दं श्रीकृष्णां वन्दे द्वारवतीपतिम् ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "rukmiṇīsatyabhāmābhyāṃ saṃsevitapadāmbujam |\nānandakandaṃ śrīkṛṣṇāṃ vande dvāravatīpatim || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "દ્વારકાધીશસ્તોત્રમિદં યઃ પઠેદ્ભક્તિભાવિતઃ ૤\nસર્વાન્કામાનવાપ્નોતિ વિષ્ણોઃ સાયુજ્યમાપ્નુયાત્ ૥ ૪ ૥",
+          "textDeva": "द्वारकाधीशस्तोत्रमिदं यः पठेद्भक्तिभावितः ।\nसर्वान्कामानवाप्नोति विष्णोः सायुज्यमाप्नुयात् ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "dvārakādhīśastotramidaṃ yaḥ paṭhedbhaktibhāvitaḥ |\nsarvānkāmānavāpnoti viṣṇoḥ sāyujyamāpnuyāt || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

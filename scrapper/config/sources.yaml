@@ -1,0 +1,95 @@
+# Tier 1 sources only (MVP). Tier 2 requires item-level human check.
+sources:
+  - name: wikidata
+    apiUrl: https://www.wikidata.org/w/api.php
+    siteUrl: https://www.wikidata.org
+    robotsUrl: https://www.wikidata.org/robots.txt
+    licence: CC0
+    termsUrl: https://www.wikidata.org/wiki/Wikidata:About
+    tier: 1
+    allowed: true
+    use: Authors, death years (P570), entities
+  - name: gu-wikisource
+    apiUrl: https://gu.wikisource.org/w/api.php
+    siteUrl: https://gu.wikisource.org
+    robotsUrl: https://gu.wikisource.org/robots.txt
+    licence: CC BY-SA
+    termsUrl: https://gu.wikisource.org/wiki/વિકિસ્રોત:હક્કો
+    tier: 1
+    allowed: true
+    use: Verse text of public-domain works (keep attribution)
+  - name: sa-wikisource
+    apiUrl: https://sa.wikisource.org/w/api.php
+    siteUrl: https://sa.wikisource.org
+    robotsUrl: https://sa.wikisource.org/robots.txt
+    licence: CC BY-SA
+    termsUrl: https://sa.wikisource.org/wiki/विकिस्रोतस्:स्वत्वाधिकारः
+    tier: 1
+    allowed: true
+    use: Sanskrit verse text of public-domain works
+  - name: hi-wikisource
+    apiUrl: https://hi.wikisource.org/w/api.php
+    siteUrl: https://hi.wikisource.org
+    robotsUrl: https://hi.wikisource.org/robots.txt
+    licence: CC BY-SA
+    termsUrl: https://hi.wikisource.org/wiki/विकिस्रोत:कॉपीराइट
+    tier: 1
+    allowed: true
+    use: Hindi verse text of public-domain works
+  - name: commons
+    apiUrl: https://commons.wikimedia.org/w/api.php
+    siteUrl: https://commons.wikimedia.org
+    robotsUrl: https://commons.wikimedia.org/robots.txt
+    licence: PD/CC0 per-file
+    termsUrl: https://commons.wikimedia.org/wiki/Commons:Licensing
+    tier: 1
+    allowed: true
+    use: Only files explicitly marked PD/CC0 (no audio ingestion yet)
+  - name: sanskritdocuments
+    apiUrl: ""
+    siteUrl: https://sanskritdocuments.org
+    robotsUrl: https://sanskritdocuments.org/robots.txt
+    licence: TBD per-item
+    termsUrl: https://sanskritdocuments.org/
+    tier: 2
+    allowed: false
+    use: Sanskrit stotras with -gu.pdf Gujarati-script files (verify rights per item)
+    note: ITX source + proofread credits per doc; prefer -gu.pdf (no conversion risk)
+  - name: vignanam
+    apiUrl: ""
+    siteUrl: https://vignanam.org
+    robotsUrl: https://vignanam.org/robots.txt
+    robotsNote: "User-agent * Allow / with Crawl-delay 10 (checked 2026-10-03)"
+    licence: TBD (no licence statement found on content pages; footer only branding)
+    termsUrl: https://vignanam.org/gujarati/hanuman-chalisa.html
+    tier: 2
+    allowed: false
+    use: Stotras/bhajans fully in Gujarati script, numbered verses, deity/author categories (fetch only after licence confirmed)
+    note: Full Hanuman Chalisa gu verse verified present (40 chaupais + doha); held as fallback until licence clears
+  - name: archive-dli-shiv-kirtanavali
+    apiUrl: https://archive.org/metadata/in.ernet.dli.2015.319234
+    siteUrl: https://archive.org/details/in.ernet.dli.2015.319234
+    fileUrl: https://archive.org/download/in.ernet.dli.2015.319234/2015.319234.Shiv-Kirtanavali_djvu.txt
+    fileSha1: 72ebe6641c462a160fadab97ef0a42f1a2beaf8c
+    robotsUrl: https://archive.org/robots.txt
+    licence: TBD-pending-gate (DLI scan; book year/author to confirm from text)
+    termsUrl: https://archive.org/details/in.ernet.dli.2015.319234
+    tier: 2
+    allowed: true
+    use: Year-only test (first 5 songs); writer skipped, book print year required from text
+    note: Human approved test 2026-10-03. OCR tesseract -l guj (rough, review flags on). DLI 86 pages.
+  - name: archive-dli-bhajan-sasindhu
+    apiUrl: https://archive.org/metadata/in.ernet.dli.2015.537647
+    siteUrl: https://archive.org/details/in.ernet.dli.2015.537647
+    fileUrl: https://archive.org/download/in.ernet.dli.2015.537647/2015.537647.Bhajan-Sasindhu_djvu.txt
+    fileSha1: a43a5955480dc6761e7af75ed29105d5284c27cd
+    robotsUrl: https://archive.org/robots.txt
+    licence: public domain
+    licenceNote: "Human confirmed 2026-10-03: 1942 DLI print, traditional songs, no modern author shown"
+    termsUrl: https://archive.org/details/in.ernet.dli.2015.537647
+    tier: 2
+    allowed: true
+    use: Volume batch (all songs); compiler Patel R. Mandanbhai (collection); broken OCR kept + flagged, reference fix later
+    knownYear: 1942
+    yearNote: "DLI dc.date.citation 1942 (publisher: Kutch Kumar Gyati Prakashan)"
+    note: Human approved batch 2026-10-03. 1351 pages, tesseract -l guj. Famous forms focus (bhajan/aarti/chalisa/garba/stotra).

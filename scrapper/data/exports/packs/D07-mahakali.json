@@ -1,0 +1,135 @@
+{
+  "deityId": "D07-mahakali",
+  "deity": {
+    "id": "D07-mahakali",
+    "parentId": "D07",
+    "gu": "મહાકાળી",
+    "gujlish": "Mahakali",
+    "hi": "महाकाली",
+    "sa": "महाकाली",
+    "mr": "महाकाली",
+    "bn": "মহাকালী",
+    "ta": "மகாகாளி",
+    "te": "మహాకాళి",
+    "en": "Mahakali"
+  },
+  "workCount": 1,
+  "works": [
+    {
+      "_id": "mahakali-pavagadh-aarti",
+      "slug": "mahakali-pavagadh-aarti",
+      "title": {
+        "gu": "પાવાવાળી મહાકાળી માતાની આરતી",
+        "gujlish": "Pavawali Mahakali Mata Aarti",
+        "hi": "पावागढ़ महाकाली माता आरती",
+        "sa": "श्रीपावागढमहाकालीआरती",
+        "mr": "पावागड महाकाळी माता आरती",
+        "bn": "মহাকালী মাতা আরতি",
+        "ta": "மகாகாளி மாதா ஆரத்தி",
+        "te": "మహాకాళి మాతా హారతి",
+        "en": "Pavagadh Mahakali Mata Aarti"
+      },
+      "deityId": "D07-mahakali",
+      "deity": {
+        "gu": "મહાકાળી",
+        "gujlish": "Mahakali",
+        "hi": "महाकाली",
+        "sa": "महाकाली",
+        "mr": "महाकाली",
+        "bn": "মহাকালী",
+        "ta": "மகாகாளி",
+        "te": "మహాకాళి",
+        "en": "Mahakali"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "પરંપરાગત પાવાગઢ શક્તિપીઠ (Traditional)",
+      "durationMin": 6,
+      "occasionIds": [
+        "shanivar",
+        "navratri",
+        "ashtami"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપદ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "పల్లవి",
+            "en": "Refrain"
+          },
+          "text": "મા પાવા તે ગઢથી ઉતર્યા મહાકાળી રે, વસાવ્યું ચાંપાનેર મહાકાળી રે ।\nધન્ય ધન્ય પાવાગઢની રાય, મા કાળિકા દર્શન સુખદાય ॥",
+          "iast": "mā pāvā te gaḍhathī utaryā mahākāḻī re, vasāvyuṃ cāṃpānera mahākāḻī re |\ndhanya dhanya pāvāgaḍhanī rāya, mā kāḻikā darśana sukhadāya ||",
+          "meaning": null,
+          "textDeva": "मा पावा ते गढथी उतर्या महाकाळी रे, वसाव्युं चांपानेर महाकाळी रे ।\nधन्य धन्य पावागढनी राय, मा काळिका दर्शन सुखदाय ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડવું ૧",
+            "gujlish": "Kadavu 1",
+            "hi": "कड़ी १",
+            "sa": "चरणम् १",
+            "mr": "कडवे १",
+            "bn": "চরণ ১",
+            "ta": "சரணம் 1",
+            "te": "చరణం 1",
+            "en": "Stanza 1"
+          },
+          "text": "ખપ્પર ત્રિશૂળ કર ધારી, રક્તબીજ સિંહાસન હારી ।\nગળામાં મુણ્ડમાળા સોહે, ભક્તજનોનાં મન મોહે ॥ ધન્ય ધન્ય પાવાગઢની રાય...",
+          "iast": "khappara triśūḻa kara dhārī, raktabīja siṃhāsana hārī |\ngaḻāmāṃ muṇḍamāḻā sohe, bhaktajanonāṃ mana mohe || dhanya dhanya pāvāgaḍhanī rāya...",
+          "meaning": null,
+          "textDeva": "खप्पर त्रिशूळ कर धारी, रक्तबीज सिंहासन हारी ।\nगळामां मुण्डमाळा सोहे, भक्तजनोनां मन मोहे ॥ धन्य धन्य पावागढनी राय...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડવું ૨",
+            "gujlish": "Kadavu 2",
+            "hi": "कड़ी २",
+            "sa": "चरणम् २",
+            "mr": "कडवे २",
+            "bn": "চরণ ২",
+            "ta": "சரணம் 2",
+            "te": "చరణం 2",
+            "en": "Stanza 2"
+          },
+          "text": "જે કોઈ નર-નારી પાવાગઢ આવે, શ્રદ્ધાથી શીશ નમાવે ।\nતેનાં સઘળાં દુઃખડાં ભાંગે, કાળિકા માત વહારે ધાવે ॥ ધન્ય ધન્ય પાવાગઢની રાય...",
+          "iast": "je koī nara-nārī pāvāgaḍha āve, śraddhāthī śīśa namāve |\ntenāṃ saghaḻāṃ duḥkhaḍāṃ bhāṃge, kāḻikā māta vahāre dhāve || dhanya dhanya pāvāgaḍhanī rāya...",
+          "meaning": null,
+          "textDeva": "जे कोई नर-नारी पावागढ आवे, श्रद्धाथी शीश नमावे ।\nतेनां सघळां दुःखडां भांगे, काळिका मात वहारे धावे ॥ धन्य धन्य पावागढनी राय...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

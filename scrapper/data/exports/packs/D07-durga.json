@@ -1,0 +1,313 @@
+{
+  "deityId": "D07-durga",
+  "deity": {
+    "id": "D07-durga",
+    "parentId": "D07",
+    "gu": "દુર્ગા",
+    "gujlish": "Durga",
+    "hi": "दुर्गा",
+    "sa": "दुर्गा",
+    "mr": "दुर्गा",
+    "bn": "দুর্গা",
+    "ta": "துர்க்கை",
+    "te": "దుర్గ",
+    "en": "Durga"
+  },
+  "workCount": 2,
+  "works": [
+    {
+      "_id": "durga-saptashloki",
+      "slug": "durga-saptashloki",
+      "title": {
+        "gu": "શ્રી દુર્ગા સપ્તશ્લોકી",
+        "gujlish": "Shri Durga Saptashloki",
+        "hi": "श्री दुर्गा सप्तश्लोकी",
+        "sa": "श्रीदुर्गासप्तश्लोकी",
+        "mr": "श्री दुर्गा सप्तश्लोकी",
+        "bn": "শ্রী দুর্গা সপ্তশ্লোকী",
+        "ta": "ஸ்ரீ துர்க்கா சப்தஸ்லோகீ",
+        "te": "శ్రీ దుర్గా సప్తశ్లోకీ",
+        "en": "Shri Durga Saptashloki"
+      },
+      "deityId": "D07-durga",
+      "deity": {
+        "gu": "દુર્ગા",
+        "gujlish": "Durga",
+        "hi": "दुर्गा",
+        "sa": "दुर्गा",
+        "mr": "दुर्गा",
+        "bn": "দুর্গা",
+        "ta": "துர்க்கை",
+        "te": "దుర్గ",
+        "en": "Durga"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "શ્રી દુર્ગા સપ્તશતી પરંપરા (Puranic Tradition)",
+      "durationMin": 5,
+      "occasionIds": [
+        "navratri",
+        "shukravar",
+        "ashtami"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક ૧",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक १",
+            "sa": "श्लोकः १",
+            "mr": "श्लोक १",
+            "bn": "শ্লোক ১",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "જ્ઞાનિનામપિ ચેતાંસિ દેવી ભગવતી હિ સા ।\nબલાદાકૃષ્ય મોહાય મહામાયા પ્રયચ્છતિ ॥ ૧ ॥",
+          "iast": "jñānināmapi cetāṃsi devī bhagavatī hi sā |\nbalādākṛṣya mohāya mahāmāyā prayacchati || 1 ||",
+          "meaning": null,
+          "textDeva": "ज्ञानिनामपि चेतांसि देवी भगवती हि सा ।\nबलादाकृष्य मोहाय महामाया प्रयच्छति ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક ૨ (દુર્ગે સ્મૃતા)",
+            "gujlish": "Shloka 2 (Durge Smrita)",
+            "hi": "श्लोक २ (दुर्गे स्मृता)",
+            "sa": "श्लोकः २ (दुर्गे स्मृता)",
+            "mr": "श्लोक २ (दुर्गे स्मृता)",
+            "bn": "শ্লোক ২ (দুর্গে স্মৃতা)",
+            "ta": "ஸ்லோகம் 2 (துர்கே ஸ்மிருதா)",
+            "te": "శ్లోకం 2 (దుర్గే స్మృతా)",
+            "en": "Shloka 2 (Durge Smrita)"
+          },
+          "text": "દુર્ગે સ્મૃતા હરસિ ભીતિમશેષજન્તોઃ સ્વસ્થૈઃ સ્મૃતા મતિમતીવ શુભાં દદાતિ ।\nદારિદ્ર્યદુઃખભયહારિણિ કા ત્વદન્યા સર્વોપકારકરણાય સદાર્દ્રચિત્તા ॥ ૨ ॥",
+          "iast": "durge smṛtā harasi bhītimaśeṣajantoḥ svasthaiḥ smṛtā matimatīva śubhāṃ dadāti |\ndāridryaduḥkhabhayahāriṇi kā tvadanyā sarvopakārakaraṇāya sadārdracittā || 2 ||",
+          "meaning": null,
+          "textDeva": "दुर्गे स्मृता हरसि भीतिमशेषजन्तोः स्वस्थैः स्मृता मतिमतीव शुभां ददाति ।\nदारिद्र्यदुःखभयहारिणि का त्वदन्या सर्वोपकारकरणाय सदार्द्रचित्ता ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક ૩ (સર્વમંગલ માંગલ્યે)",
+            "gujlish": "Shloka 3 (Sarva Mangala)",
+            "hi": "श्लोक ३ (सर्वमंगल मांगल्ये)",
+            "sa": "श्लोकः ३ (सर्वमङ्गलमाङ्गल्ये)",
+            "mr": "श्लोक ३ (सर्वमंगल मांगल्ये)",
+            "bn": "শ্লোক ৩ (সর্বমঙ্গল মাঙ্গল্যে)",
+            "ta": "ஸ்லோகம் 3 (சர்வமங்கள மாங்கல்யே)",
+            "te": "శ్లోకం 3 (సర్వమంగళ మాంగల్యే)",
+            "en": "Shloka 3 (Sarva Mangala)"
+          },
+          "text": "સર્વમંગલ માંગલ્યે શિવે સર્વાર્થસાધિકે ।\nશરણ્યે ત્ર્યંબકે ગૌરિ નારાયણિ નમોસ્તુ તે ॥ ૩ ॥",
+          "iast": "sarvamaṃgala māṃgalye śive sarvārthasādhike |\nśaraṇye tryaṃbake gauri nārāyaṇi namostu te || 3 ||",
+          "meaning": null,
+          "textDeva": "सर्वमंगल मांगल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यंबके गौरि नारायणि नमोस्तु ते ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક ૪ (શરણાગત દીનાર્ત)",
+            "gujlish": "Shloka 4 (Sharanagata Dinarta)",
+            "hi": "श्लोक ४ (शरणागत दीनार्त)",
+            "sa": "श्लोकः ४ (शरणागतदीनार्त)",
+            "mr": "श्लोक ४ (शरणागत दीनार्त)",
+            "bn": "শ্লোক ৪ (শরণাগত দীনার্ত)",
+            "ta": "ஸ்லோகம் 4 (சரணாகத தீனார்த்த)",
+            "te": "శ్లోకం 4 (శరణాగత దీనార్త)",
+            "en": "Shloka 4 (Sharanagata Dinarta)"
+          },
+          "text": "શરણાગતદીનાર્તપરિત્રાણપરાયણે ।\nસર્વસ્યાર્તિહરે દેવિ નારાયણિ નમોસ્તુ તે ॥ ૪ ॥",
+          "iast": "śaraṇāgatadīnārtaparitrāṇaparāyaṇe |\nsarvasyārtihare devi nārāyaṇi namostu te || 4 ||",
+          "meaning": null,
+          "textDeva": "शरणागतदीनार्तपरित्राणपरायणे ।\nसर्वस्यार्तिहरे देवि नारायणि नमोस्तु ते ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 5,
+          "label": {
+            "gu": "શ્લોક ૫ (સર્વસ્વરૂપે સર્વેશે)",
+            "gujlish": "Shloka 5 (Sarvasvaroope)",
+            "hi": "श्लोक ५ (सर्वस्वरूपे सर्वेशे)",
+            "sa": "श्लोकः ५ (सर्वस्वरूपे सर्वेशे)",
+            "mr": "श्लोक ५ (सर्वस्वरूपे सर्वेशे)",
+            "bn": "শ্লোক ৫ (সর্বস্বরূপে সর্বেশে)",
+            "ta": "ஸ்லோகம் 5 (சர்வஸ்வரூபே சர்வேசே)",
+            "te": "శ్లోకం 5 (సర్వస్వరూపే సర్వేశే)",
+            "en": "Shloka 5 (Sarvasvaroope)"
+          },
+          "text": "સર્વસ્વરૂપે સર્વેશે સર્વશક્તિસમન્વિતે ।\nભયેભ્યસ્ત્રાહિ નો દેવિ દુર્ગે દેવિ નમોસ્તુ તે ॥ ૫ ॥",
+          "iast": "sarvasvarūpe sarveśe sarvaśaktisamanvite |\nbhayebhyastrāhi no devi durge devi namostu te || 5 ||",
+          "meaning": null,
+          "textDeva": "सर्वस्वरूपे सर्वेशे सर्वशक्तिसमन्विते ।\nभयेभ्यस्त्राहि नो देवि दुर्गे देवि नमोस्तु ते ॥ ५ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    },
+    {
+      "_id": "durga-dvatrimshannaamavali-stotram",
+      "slug": "durga-dvatrimshannaamavali-stotram",
+      "title": {
+        "gu": "શ્રી દુર્ગા દ્વાત્રિંશન્નામાવલી સ્તોત્રમ્",
+        "gujlish": "Shri Durga Dvatrimshannaamavali Stotram",
+        "hi": "श्री दुर्गा द्वात्रिंशन्नामावली स्तोत्रम्",
+        "sa": "श्रीदुर्गाद्वात्रिंशन्नामावलीस्तोत्रम्",
+        "mr": "श्री दुर्गा द्वात्रिंशन्नामावली स्तोत्र",
+        "bn": "শ্রী দুর্গা দ্বাত্রিংশন্নামাবলী স্তোত্রম",
+        "ta": "ஸ்ரீ துர்க்கா த்வாத்ரிம்சந்நாமாவலி ஸ்தோத்திரம்",
+        "te": "శ్రీ దుర్గా ద్వాత్రింశన్నామావళి స్తోత్రం",
+        "en": "Durga Dvatrimshannaamavali Stotram"
+      },
+      "deityId": "D07-durga",
+      "deity": {
+        "gu": "દુર્ગા",
+        "gujlish": "Durga",
+        "hi": "दुर्गा",
+        "sa": "दुर्गा",
+        "mr": "दुर्गा",
+        "bn": "দুর্গা",
+        "ta": "துர்க்கை",
+        "te": "దుర్గ",
+        "en": "Durga"
+      },
+      "formId": "stotra",
+      "form": {
+        "gu": "સ્તોત્ર",
+        "gujlish": "Stotra",
+        "hi": "स्तोत्र",
+        "sa": "स्तोत्रम्",
+        "mr": "स्तोत्र",
+        "bn": "স্তোত্র",
+        "ta": "ஸ்தோத்திரம்",
+        "te": "స్తోత్రం",
+        "en": "Stotra"
+      },
+      "language": "sa",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "Maharshi Vedavyasa (Markandeya Purana)",
+      "durationMin": 4,
+      "occasionIds": [
+        "navratri",
+        "shukravar"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "શ્લોક 1",
+            "gujlish": "Shloka 1",
+            "hi": "श्लोक 1",
+            "sa": "श्लोकः 1",
+            "mr": "श्लोक 1",
+            "bn": "শ্লোক 1",
+            "ta": "ஸ்லோகம் 1",
+            "te": "శ్లోకం 1",
+            "en": "Shloka 1"
+          },
+          "text": "દુર્ગા દુર્ગાર્તિશમની દુર્ગાપદ્વિનિવારિણી ૤\nદુર્ગમચ્છેદિની દુર્ગસાધિની દુર્ગનાશિની ૥ ૧ ૥",
+          "textDeva": "दुर्गा दुर्गार्तिशमनी दुर्गापद्विनिवारिणी ।\nदुर्गमच्छेदिनी दुर्गसाधिनी दुर्गनाशिनी ॥ १ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "durgā durgārtiśamanī durgāpadvinivāriṇī |\ndurgamacchedinī durgasādhinī durganāśinī || १ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "શ્લોક 2",
+            "gujlish": "Shloka 2",
+            "hi": "श्लोक 2",
+            "sa": "श्लोकः 2",
+            "mr": "श्लोक 2",
+            "bn": "শ্লোক 2",
+            "ta": "ஸ்லோகம் 2",
+            "te": "శ్లోకం 2",
+            "en": "Shloka 2"
+          },
+          "text": "દુર્ગતોદ્ધારિણી દુર્ગનિહન્ત્રી દુર્ગમાપહા ૤\nદુર્ગમજ્ઞાનદા દુર્ગદૈત્યલોકદવાનલા ૥ ૨ ૥",
+          "textDeva": "दुर्गतोद्धारिणी दुर्गनिहन्त्री दुर्गमापहा ।\nदुर्गमज्ञानदा दुर्गदैत्यलोकदवानला ॥ २ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "durgatoddhāriṇī durganihantrī durgamāpahā |\ndurgamajñānadā durgadaityalokadavānalā || २ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "શ્લોક 3",
+            "gujlish": "Shloka 3",
+            "hi": "श्लोक 3",
+            "sa": "श्लोकः 3",
+            "mr": "श्लोक 3",
+            "bn": "শ্লোক 3",
+            "ta": "ஸ்லோகம் 3",
+            "te": "శ్లోకం 3",
+            "en": "Shloka 3"
+          },
+          "text": "દુર્ગમા દુર્ગમાલોકા દુર્ગમાત્મસ્વરૂપિણી ૤\nદુર્ગમાર્ગપ્રદા દુર્ગમવિદ્યા દુર્ગમાશ્રિતા ૥ ૩ ૥",
+          "textDeva": "दुर्गमा दुर्गमालोका दुर्गमात्मस्वरूपिणी ।\nदुर्गमार्गप्रदा दुर्गमविद्या दुर्गमाश्रिता ॥ ३ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "durgamā durgamālokā durgamātmasvarūpiṇī |\ndurgamārgapradā durgamavidyā durgamāśritā || ३ ||",
+          "meaning": null,
+          "isRefrain": false
+        },
+        {
+          "order": 4,
+          "label": {
+            "gu": "શ્લોક 4",
+            "gujlish": "Shloka 4",
+            "hi": "श्लोक 4",
+            "sa": "श्लोकः 4",
+            "mr": "श्लोक 4",
+            "bn": "শ্লোক 4",
+            "ta": "ஸ்லோகம் 4",
+            "te": "శ్లోకం 4",
+            "en": "Shloka 4"
+          },
+          "text": "દ્વાત્રિંશન્નામમાલાં તુ દુર્ગાયા યો જપેન્નરઃ ૤\nસર્વભયાદ્વિમુક્તઃ સ્યાત્સર્વત્ર વિજયી ભવેત્ ૥ ૪ ૥",
+          "textDeva": "द्वात्रिंशन्नाममालां तु दुर्गाया यो जपेन्नरः ।\nसर्वभयाद्विमुक्तः स्यात्सर्वत्र विजयी भवेत् ॥ ४ ॥",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "iast": "dvātriṃśannāmamālāṃ tu durgāyā yo japennaraḥ |\nsarvabhayādvimuktaḥ syātsarvatra vijayī bhavet || ४ ||",
+          "meaning": null,
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}

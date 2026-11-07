@@ -1,0 +1,135 @@
+{
+  "deityId": "D07-meldi",
+  "deity": {
+    "id": "D07-meldi",
+    "parentId": "D07",
+    "gu": "મેલડી",
+    "gujlish": "Meldi",
+    "hi": "मेलडी",
+    "sa": "मेलडी",
+    "mr": "मेलडी",
+    "bn": "মেলডি",
+    "ta": "மெல்டி",
+    "te": "మెల్డీ",
+    "en": "Meldi"
+  },
+  "workCount": 1,
+  "works": [
+    {
+      "_id": "meldi-mata-aarti",
+      "slug": "meldi-mata-aarti",
+      "title": {
+        "gu": "શ્રી મેલડી માતાની આરતી",
+        "gujlish": "Shri Meldi Mata Aarti",
+        "hi": "श्री मेलडी माता आरती",
+        "sa": "श्रीमेलडीमातारती",
+        "mr": "श्री मेलडी माता आरती",
+        "bn": "শ্রী মেলডি মাতা আরতি",
+        "ta": "ஸ்ரீ மெல்டி மாதா ஆரத்தி",
+        "te": "శ్రీ మెల్డీ మాతా హారతి",
+        "en": "Shri Meldi Mata Aarti"
+      },
+      "deityId": "D07-meldi",
+      "deity": {
+        "gu": "મેલડી",
+        "gujlish": "Meldi",
+        "hi": "मेलडी",
+        "sa": "मेलडी",
+        "mr": "मेलडी",
+        "bn": "মেলডি",
+        "ta": "மெல்டி",
+        "te": "మెల్డీ",
+        "en": "Meldi"
+      },
+      "formId": "aarti",
+      "form": {
+        "gu": "આરતી",
+        "gujlish": "Aarti",
+        "hi": "आरती",
+        "sa": "नीराजनम्",
+        "mr": "आरती",
+        "bn": "আরতি",
+        "ta": "ஆரத்தி",
+        "te": "హారతి",
+        "en": "Aarti"
+      },
+      "language": "gu",
+      "script": "gu",
+      "status": "public_domain",
+      "version": 1,
+      "authorId": null,
+      "authorName": "પરંપરાગત ગુજરાત લોકસાહિત્ય (Traditional)",
+      "durationMin": 5,
+      "occasionIds": [
+        "mangalvar",
+        "ravivar",
+        "navratri"
+      ],
+      "stanzas": [
+        {
+          "order": 1,
+          "label": {
+            "gu": "ધ્રુવપદ",
+            "gujlish": "Refrain",
+            "hi": "ध्रुवपद",
+            "sa": "ध्रुवपदम्",
+            "mr": "ध्रुवपद",
+            "bn": "ধ্রুবপদ",
+            "ta": "பல்லவி",
+            "te": "పల్లవి",
+            "en": "Refrain"
+          },
+          "text": "ઓમ જય મેલડી માતા, મૈયા જય મેલડી માતા ।\nસેવક જનના સંકટ, પળમાં તું હરતા ॥ ઓમ જય મેલડી માતા...",
+          "iast": "oma jaya melaḍī mātā, maiyā jaya melaḍī mātā |\nsevaka jananā saṃkaṭa, paḻamāṃ tuṃ haratā || oma jaya melaḍī mātā...",
+          "meaning": null,
+          "textDeva": "ओम जय मेलडी माता, मैया जय मेलडी माता ।\nसेवक जनना संकट, पळमां तुं हरता ॥ ओम जय मेलडी माता...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 2,
+          "label": {
+            "gu": "કડવું ૧",
+            "gujlish": "Kadavu 1",
+            "hi": "कड़ी १",
+            "sa": "चरणम् १",
+            "mr": "कडवे १",
+            "bn": "চরণ ১",
+            "ta": "சரணம் 1",
+            "te": "చరణం 1",
+            "en": "Stanza 1"
+          },
+          "text": "બકરા વાહન માવડી, ખોળાનો આધાર ।\nદીનદુખિયાંની વહારે ધાતી, જય હો તારણહાર ॥ ઓમ જય મેલડી માતા...",
+          "iast": "bakarā vāhana māvaḍī, khoḻāno ādhāra |\ndīnadukhiyāṃnī vahāre dhātī, jaya ho tāraṇahāra || oma jaya melaḍī mātā...",
+          "meaning": null,
+          "textDeva": "बकरा वाहन मावडी, खोळानो आधार ।\nदीनदुखियांनी वहारे धाती, जय हो तारणहार ॥ ओम जय मेलडी माता...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        },
+        {
+          "order": 3,
+          "label": {
+            "gu": "કડવું ૨",
+            "gujlish": "Kadavu 2",
+            "hi": "कड़ी २",
+            "sa": "चरणम् २",
+            "mr": "कडवे २",
+            "bn": "চরণ ২",
+            "ta": "சரணம் 2",
+            "te": "చరణం 2",
+            "en": "Stanza 2"
+          },
+          "text": "ભાવ ધરી જે સેવે, તેને ફળ આપતી ।\nમેલડી માત દયાળુ, કુળની રક્ષા કરતી ॥ ઓમ જય મેલડી માતા...",
+          "iast": "bhāva dharī je seve, tene phaḻa āpatī |\nmelaḍī māta dayāḻu, kuḻanī rakṣā karatī || oma jaya melaḍī mātā...",
+          "meaning": null,
+          "textDeva": "भाव धरी जे सेवे, तेने फळ आपती ।\nमेलडी मात दयाळु, कुळनी रक्षा करती ॥ ओम जय मेलडी माता...",
+          "script": "gu",
+          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "isRefrain": false
+        }
+      ]
+    }
+  ]
+}
