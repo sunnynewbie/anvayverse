@@ -1,5 +1,10 @@
 {
   "version": "0.1",
   "buildNumber": 1,
-  "isFirstDeployment": true
+  "isFirstDeployment": false,
+  "lastDeployedAt": "2026-11-07T10:46:45.911Z",
+  "apkFileName": "bhakti-vani-v0.1.apk",
+  "apkSizeMb": 55.8,
+  "sha256": "4eb7f6d6b382a6c9ffdfc619bf658a348077cdf991f963c1c7e75c2422916d85",
+  "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.1"
 }

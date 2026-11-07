@@ -1,3 +1,7 @@
+process.env.NODE_ENV = 'test';
+process.env.API_USER = process.env.API_USER || 'mock_test_user';
+process.env.API_PASSWORD = process.env.API_PASSWORD || 'mock_test_pass';
+
 const http = require('http');
 const app = require('./src/server');
 
@@ -74,7 +78,7 @@ function simulateRequest(method, url, headers = {}, body = null) {
   console.log('4. GET /api/works (bad creds):', bad.statusCode, JSON.parse(bad.body).error);
 
   // 5. 404 handler
-  const notFound = await simulateRequest('GET', '/api/non-existent-route', { authorization: basic('bhakt', 'vani123') });
+  const notFound = await simulateRequest('GET', '/api/non-existent-route', { authorization: basic(process.env.API_USER, process.env.API_PASSWORD) });
   console.log('5. GET /api/non-existent-route (404 test):', notFound.statusCode, JSON.parse(notFound.body).error);
 
   // 6. Multilingual languages endpoint check

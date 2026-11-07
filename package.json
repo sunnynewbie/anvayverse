@@ -6,7 +6,9 @@
   "scripts": {
     "start": "node server/src/server.js",
     "dev": "node server/src/server.js",
-    "deploy:app": "node scripts/deploy.js",
+    "deploy": "node scripts/deploy.js",
+    "deploy:vercel": "node scripts/deploy.js --vercel-only",
+    "deploy:app": "node scripts/deploy.js --app",
     "deploy:history": "node scripts/deploy.js --history"
   },
   "dependencies": {

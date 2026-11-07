@@ -1,3 +1,7 @@
+process.env.NODE_ENV = 'test';
+process.env.API_USER = process.env.API_USER || 'mock_test_user';
+process.env.API_PASSWORD = process.env.API_PASSWORD || 'mock_test_pass';
+
 const assert = require('assert');
 const path = require('path');
 
@@ -345,13 +349,15 @@ async function runTests() {
   authenticate({ headers: { authorization: 'Basic ' + Buffer.from('bad:creds').toString('base64') } }, res, () => { nextCalled = true; });
   assert.strictEqual(res.statusCode, 401);
 
-  // Auth: Valid credentials (default bhakt:vani123)
+  // Auth: Valid credentials from environment
   res = mockRes();
   let authenticatedUser = null;
-  const mockReq = { headers: { authorization: 'Basic ' + Buffer.from('bhakt:vani123').toString('base64') } };
+  const testUser = process.env.API_USER;
+  const testPass = process.env.API_PASSWORD;
+  const mockReq = { headers: { authorization: 'Basic ' + Buffer.from(`${testUser}:${testPass}`).toString('base64') } };
   authenticate(mockReq, res, () => { nextCalled = true; authenticatedUser = mockReq.user; });
   assert.strictEqual(nextCalled, true);
-  assert.strictEqual(authenticatedUser.username, 'bhakt');
+  assert.strictEqual(authenticatedUser.username, testUser);
   console.log('  ✓ Content Versions and Auth Middleware passed');
 
   console.log('\n======================================================');

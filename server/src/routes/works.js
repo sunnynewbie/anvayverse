@@ -26,23 +26,34 @@ function formatWork(work, targetLang) {
         labelMap = buildLocalizedLabel(englishLabel);
       }
 
-      // Canonical text
-      const textEn = st.text_en || st.iast || st.text || '';
-      const textGu = st.text || transliterate(textEn, 'gu');
-      const textDeva = st.textDeva || transliterate(textEn, 'hi');
+      // Canonical text fields
+      const textEn = st.text_en || st.iast || '';
+      const textGu = st.text || '';
+      const textDeva = st.textDeva || '';
 
       // If specific targetLang requested in query
-      let dynamicText = textGu;
+      let dynamicText = textGu || textDeva || textEn;
       if (targetLang) {
-        dynamicText = transliterate(textEn, targetLang);
+        const lang = targetLang.toLowerCase();
+        if (lang === 'en' || lang === 'gujlish') {
+          dynamicText = textEn || textGu || textDeva;
+        } else if (lang === 'gu') {
+          dynamicText = textGu || (textDeva ? transliterate(textDeva, 'gu') : transliterate(textEn, 'gu'));
+        } else if (lang === 'hi' || lang === 'sa' || lang === 'mr') {
+          dynamicText = textDeva || (textGu ? transliterate(textGu, 'hi') : transliterate(textEn, 'hi'));
+        } else {
+          // bn, te, ta
+          const sourceText = textGu || textDeva || textEn;
+          dynamicText = transliterate(sourceText, lang);
+        }
       }
 
       return {
         order: st.order !== undefined ? st.order : idx + 1,
         label: labelMap,
         text: dynamicText,
-        textDeva: textDeva,
-        script: targetLang || st.script || 'gu',
+        textDeva: textDeva || (textGu ? transliterate(textGu, 'hi') : transliterate(textEn, 'hi')),
+        script: targetLang || st.script || (textDeva ? 'deva' : 'gu'),
         transliteratedBy: st.transliteratedBy || 'Bhakti Vani Verified Transliteration Engine',
         iast: textEn,
         text_en: textEn,
@@ -112,7 +123,7 @@ async function listWorks(req, res) {
     const page = Math.max(parseInt(req.query.page, 10) || 1, 1);
     const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 20, 1), 100);
     const filter = buildFilter(req.query);
-    const targetLang = req.query.locale || req.query.language || null;
+    const targetLang = req.query?.locale || req.query?.language || null;
 
     // Data minimization: omit stanzas in bulk list queries for efficiency & security.
     const projectOptions = req.query.includeStanzas === 'true' ? {} : { projection: { stanzas: 0 } };
@@ -147,7 +158,7 @@ async function listWorks(req, res) {
 async function getWork(req, res) {
   try {
     const db = getDb();
-    const targetLang = req.query.locale || req.query.language || null;
+    const targetLang = req.query?.locale || req.query?.language || null;
     const work = await db.collection(getCollectionName('works')).findOne({ slug: req.params.slug });
     if (!work) {
       return res.status(404).json({ error: `Work not found with slug: ${req.params.slug}` });
