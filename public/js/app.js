@@ -40,7 +40,7 @@ class LocalizationService {
         heroTitle: 'ભક્તિ વાણી – ભક્તિ, શ્રદ્ધા અને સંસ્કૃતિનો સંગમ',
         heroSubtitle: 'તમારી રોજિંદી પૂજા, પ્રાર્થના અને ભક્તિને બનાવો વધુ સરળ અને આનંદમય.',
         heroDesc: 'ભજન, આરતી, ચાલીસા, સ્તોત્ર અને પવિત્ર મંત્રોનો સુંદર સંગ્રહ હવે તમારા મોબાઇલમાં. આપણી પરંપરા અને સંસ્કૃતિ સાથે જોડાયેલા રહેવાનો એક સરળ માર્ગ.',
-        btnDownloadApk: 'Download APK (v2.4.1)',
+        btnDownloadApk: 'Download APK (v0.1)',
         btnExplore: 'Explore Bhakti Vani',
         hlWorks: '૪૫+ ભક્તિ રચનાઓ',
         hlCollections: '૧૬ વિવિધ સંગ્રહ',
@@ -159,7 +159,7 @@ class LocalizationService {
         downloadDesc: 'તમારી રોજિંદી પ્રાર્થના અને પવિત્ર પાઠને વધુ સરળ બનાવો. તમારા પ્રિય ભજનો, આરતી, ચાલીસા અને સ્તોત્રો હવે હંમેશાં તમારી સાથે રાખો.',
         dlApkTitle: 'Direct APK Installation (Android 8.0+)',
         dlApkDesc: 'સીધા તમારા એન્ડ્રોઇડ સ્માર્ટફોન, ટેબ્લેટ કે હોમ મંદિર ડિસ્પ્લેમાં ઇન્સ્ટોલ કરો. ૧૦૦% સુરક્ષિત અને જાહેરાત મુક્ત.',
-        btnDownloadApkCard: 'Download APK (v2.4.1 • 52.6 MB)',
+        btnDownloadApkCard: 'Download APK (v0.1 • 55.8 MB)',
         step1Title: '૧. ડાઉનલોડ કરો',
         step1Desc: 'બટન પર ક્લિક કરી સુરક્ષિત APK ફાઇલ મેળવો.',
         step2Title: '૨. ઇન્સ્ટોલ કરો',
@@ -213,7 +213,7 @@ class LocalizationService {
         heroTitle: 'Bhakti Vani – Devotion, Faith & Timeless Heritage',
         heroSubtitle: 'Make your daily worship, prayer, and devotion simpler and more joyful.',
         heroDesc: 'A beautiful sanctuary of bhajans, aartis, chalisas, stotras, and sacred mantras now on your mobile. A graceful way to stay connected with our timeless heritage and culture.',
-        btnDownloadApk: 'Download APK (v2.4.1)',
+        btnDownloadApk: 'Download APK (v0.1)',
         btnExplore: 'Explore Bhakti Vani',
         hlWorks: '45+ Sacred Works',
         hlCollections: '16 Collections',
@@ -332,7 +332,7 @@ class LocalizationService {
         downloadDesc: 'Make your daily prayer routine effortless. Keep your cherished bhajans, aartis, chalisas, and stotras always by your side.',
         dlApkTitle: 'Direct APK Installation (Android 8.0+)',
         dlApkDesc: 'Install directly on your Android phone, tablet, or home mandir screen. 100% offline and zero ads.',
-        btnDownloadApkCard: 'Download APK (v2.4.1 • 52.6 MB)',
+        btnDownloadApkCard: 'Download APK (v0.1 • 55.8 MB)',
         step1Title: '1. Download APK',
         step1Desc: 'Click the button to download the verified APK package.',
         step2Title: '2. Install File',
@@ -386,7 +386,7 @@ class LocalizationService {
         heroTitle: 'भक्ति वाणी – भक्ति, श्रद्धा और संस्कृति का संगम',
         heroSubtitle: 'अपनी दैनिक पूजा, प्रार्थना और भक्ति को बनाएं अधिक सरल और आनंदमय।',
         heroDesc: 'भजन, आरती, चालीसा, स्तोत्र और पवित्र मंत्रों का सुंदर संग्रह अब आपके मोबाइल में। हमारी परंपरा और संस्कृति से जुड़े रहने का एक सरल मार्ग।',
-        btnDownloadApk: 'Download APK (v2.4.1)',
+        btnDownloadApk: 'Download APK (v0.1)',
         btnExplore: 'भक्ति वाणी एक्सप्लोर करें',
         hlWorks: '४५+ भक्ति रचनाएँ',
         hlCollections: '१६ विभिन्न संग्रह',
@@ -505,7 +505,7 @@ class LocalizationService {
         downloadDesc: 'अपनी दैनिक प्रार्थना और पवित्र पाठ को और भी सरल बनाएं। अपने प्रिय भजन, आरती, चालीसा और स्तोत्र सदैव अपने साथ रखें।',
         dlApkTitle: 'डायरेक्ट APK इंस्टॉलेशन (Android 8.0+)',
         dlApkDesc: 'सीधे अपने एंड्रॉइड स्मार्टफोन, टैबलेट या होम मंदिर स्क्रीन में इंस्टॉल करें। १००% सुरक्षित और विज्ञापन-मुक्त।',
-        btnDownloadApkCard: 'Download APK (v2.4.1 • 52.6 MB)',
+        btnDownloadApkCard: 'Download APK (v0.1 • 55.8 MB)',
         step1Title: '१. डाउनलोड करें',
         step1Desc: 'बटन पर क्लिक करके सुरक्षित APK फ़ाइल प्राप्त करें।',
         step2Title: '२. इंस्टॉल करें',
@@ -559,7 +559,7 @@ class LocalizationService {
         heroTitle: 'भक्ति वाणी – भक्तिः, श्रद्धा, संस्कृतेः सङ्गमश्च',
         heroSubtitle: 'भवतः नित्यपूजां, प्रार्थनां, भक्तिं च अधिकं सरलाम् आनन्दमयीं च कुर्वन्तु।',
         heroDesc: 'भजनानि, आरार्तिकाः, चालीसाः, स्तोत्राणि, पवित्राः मन्त्राश्च अधुना भवतां चलदूरभाषे। अस्माकं परम्परया संस्कृत्या च सह सम्बद्धतायाः सरलः मार्गः।',
-        btnDownloadApk: 'Download APK (v2.4.1)',
+        btnDownloadApk: 'Download APK (v0.1)',
         btnExplore: 'भक्ति वाणी अन्वेषणं कुर्वन्तु',
         hlWorks: '४५+ भक्तिरचनाः',
         hlCollections: '१६ विविधाः सङ्ग्रहाः',
@@ -678,7 +678,7 @@ class LocalizationService {
         downloadDesc: 'भवतः दैनिकप्रार्थनां पावनपाठं च अधिकं सुलभं कुर्वन्तु। स्वप्रियाणि भजनानि, आरार्तिकाः, चालीसाः स्तोत्राणि च सर्वदा स्वसह स्थापयन्तु।',
         dlApkTitle: 'साक्षात् APK संस्थापनम् (Android 8.0+)',
         dlApkDesc: 'साक्षात् स्वस्य एण्ड्रोइड् चलदूरभाषे, पट्टिकायां वा संस्थापयन्तु। १००% सुरक्षितं विज्ञापनरहितं च।',
-        btnDownloadApkCard: 'Download APK (v2.4.1 • 52.6 MB)',
+        btnDownloadApkCard: 'Download APK (v0.1 • 55.8 MB)',
         step1Title: '१. डाउनलोड कुर्वन्तु',
         step1Desc: 'पिञ्जं नुत्वा सुरक्षितां APK सञ्चिकां प्राप्नुवन्तु।',
         step2Title: '२. संस्थापयन्तु',
@@ -990,8 +990,8 @@ class UINavigationService {
         const source = link.getAttribute('data-download-source') || link.className || 'web_portal';
         this.trackEvent('apk_download', 'download', {
           source,
-          filename: 'bhakti-vani-v2.4.1.apk',
-          version: '2.4.1'
+          filename: 'bhakti-vani-v0.1.apk',
+          version: '0.1'
         });
       });
     });
