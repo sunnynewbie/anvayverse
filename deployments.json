@@ -55,6 +55,21 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.3",
       "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.3/anvay-v0.3.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.4",
+      "buildNumber": 4,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-09T10:07:55.369Z",
+      "apkFileName": "anvay-v0.4.apk",
+      "apkSizeBytes": 59547044,
+      "apkSizeMb": 56.8,
+      "sha256": "fb8444d5ecb2a9a6a20555dae80a8a8e268d863ae21103d4a9129839dd753aee",
+      "notes": "- 9ad4afa perf(application): reduce local data footprint from 44.7MB to 753KB and add sync script",
+      "archivePath": "archive/apks/anvay-v0.4.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.4",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.4/anvay-v0.4.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }
