@@ -49,3 +49,9 @@ application/scratch/
 archive/apks/
 public/downloads/*.apk
 !public/downloads/.gitkeep
+
+# Exclude backend scraper artifacts from mobile client bundle
+application/data/csv/
+application/data/review/
+application/data/raw/
+application/data/seed/

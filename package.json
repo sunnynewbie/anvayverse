@@ -9,7 +9,8 @@
     "deploy": "node scripts/deploy.js",
     "deploy:vercel": "node scripts/deploy.js --vercel-only",
     "deploy:app": "node scripts/deploy.js --app",
-    "deploy:history": "node scripts/deploy.js --history"
+    "deploy:history": "node scripts/deploy.js --history",
+    "sync:data": "node scripts/sync_and_reduce_data.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
