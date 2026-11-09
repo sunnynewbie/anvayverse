@@ -40,6 +40,21 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.2",
       "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.2/bhakti-vani-v0.2.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.3",
+      "buildNumber": 3,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-09T08:41:32.039Z",
+      "apkFileName": "anvay-v0.3.apk",
+      "apkSizeBytes": 59557796,
+      "apkSizeMb": 56.8,
+      "sha256": "3d9e5cea3da5dd700113cfcc14fe722a7af5fad8755ae776b8dbe546b475f596",
+      "notes": "- 5b54ad2 feat: update app icons & latest figma screen suite and complete ANVAY rebranding",
+      "archivePath": "archive/apks/anvay-v0.3.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.3",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.3/anvay-v0.3.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }
