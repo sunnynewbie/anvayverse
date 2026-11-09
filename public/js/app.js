@@ -1,5 +1,5 @@
 /**
- * Bhakti Vani (ભક્તિ વાણી) — Canonical Web Portal & Devotee Sanctuary
+ * ANVAY अन्वय — Canonical Web Portal & Devotee Sanctuary
  * Multi-Language Localization (L10n) Engine & Privacy-Preserving Telemetry
  */
 
@@ -18,15 +18,15 @@ class LocalizationService {
     ];
 
     this.currentLang = 'en';
-    this.storageKey = 'bhaktivani_portal_language';
+    this.storageKey = 'anvay_portal_language';
 
     this.dictionary = {
       // ----------------------------------------------------------------------
       // GUJARATI (Primary Canonical Source Text)
       // ----------------------------------------------------------------------
       gu: {
-        pageTitle: 'ભક્તિ વાણી (Bhakti Vani) — તમારી રોજની ભક્તિનો સાથી',
-        appName: 'ભક્તિ વાણી',
+        pageTitle: 'અન્વય (ANVAY) — તમારી રોજની ભક્તિનો સાથી',
+        appName: 'અન્વય (ANVAY)',
         appTagline: 'તમારી રોજની ભક્તિનો સાથી',
         navHome: 'હોમ',
         navFeatures: 'વિશેષતાઓ',
@@ -37,11 +37,11 @@ class LocalizationService {
 
         // Hero Section
         heroTag: 'ભક્તિ, શ્રદ્ધા અને સંસ્કૃતિનો સંગમ',
-        heroTitle: 'ભક્તિ વાણી – ભક્તિ, શ્રદ્ધા અને સંસ્કૃતિનો સંગમ',
+        heroTitle: 'અન્વય – ભક્તિ, શ્રદ્ધા અને સંસ્કૃતિનો સંગમ',
         heroSubtitle: 'તમારી રોજિંદી પૂજા, પ્રાર્થના અને ભક્તિને બનાવો વધુ સરળ અને આનંદમય.',
         heroDesc: 'ભજન, આરતી, ચાલીસા, સ્તોત્ર અને પવિત્ર મંત્રોનો સુંદર સંગ્રહ હવે તમારા મોબાઇલમાં. આપણી પરંપરા અને સંસ્કૃતિ સાથે જોડાયેલા રહેવાનો એક સરળ માર્ગ.',
         btnDownloadApk: 'Download APK (v0.2)',
-        btnExplore: 'Explore Bhakti Vani',
+        btnExplore: 'Explore ANVAY',
         statWorksCount: '૪૫+',
         statCollectionsCount: '૧૬',
         statOfflineCount: '૧૦૦%',
@@ -72,7 +72,7 @@ class LocalizationService {
         // 4. Your Daily Spiritual Companion
         companionTag: 'YOUR DAILY SPIRITUAL COMPANION',
         companionTitle: 'દરેક દિવસની શરૂઆત ભક્તિ સાથે',
-        companionDesc: 'તમારી સવારની પ્રાર્થના હોય કે સાંજની આરતી, ભક્તિ વાણી તમારી સાથે છે.',
+        companionDesc: 'તમારી સવારની પ્રાર્થના હોય કે સાંજની આરતી, અન્વય તમારી સાથે છે.',
         compNum1: '૦૧',
         compNum2: '૦૨',
         compNum3: '૦૩',
@@ -89,7 +89,7 @@ class LocalizationService {
         // 5. A Reading Experience Made for Everyone
         expTag: 'A READING EXPERIENCE MADE FOR EVERYONE',
         expTitle: 'તમારી ભાષા, તમારી ભક્તિ',
-        expDesc: 'ભક્તિ વાણી દરેક વયના લોકો માટે સરળ અને અનુકૂળ રીતે તૈયાર કરવામાં આવી છે.',
+        expDesc: 'અન્વય દરેક વયના લોકો માટે સરળ અને અનુકૂળ રીતે તૈયાર કરવામાં આવી છે.',
         expLangTitle: 'ગુજરાતી અને સંસ્કૃત',
         expLangDesc: 'ગુજરાતી અને સંસ્કૃતની પવિત્ર રચનાઓ વાંચો.',
         expPronounceTitle: 'સરળ ઉચ્ચારણ',
@@ -108,7 +108,7 @@ class LocalizationService {
         screensSectionDesc: 'Figma દ્વારા પ્રમાણિત ૭ પવિત્ર સ્ક્રીન્સ — વડીલો અને યુવાનો માટે સહજ અને સરળ અનુભવ.',
         screensBadge: '૭ પ્રમાણિત ફિગ્મા ફ્રેમ્સ • ફ્લટર ક્લીન આર્કિટેક્ચર',
         screen1Title: 'Screen 01 • પવિત્ર ગૃહ (Home)',
-        screen1CapTitle: 'Bhakti Vani Home (પવિત્ર ગૃહ)',
+        screen1CapTitle: 'ANVAY Home (પવિત્ર ગૃહ)',
         screen1CapDesc: 'સૂર્યોદય તિથિ, સંધ્યા કાળ વિશેષ પાઠ, દેવ દર્શન કેરોયુઝલ અને ત્વરિત આરતી લોન્ચર.',
         screen2Title: 'Screen 02 • દેવ દર્શન (Deity Explorer)',
         screen2CapTitle: 'Deity Explorer (દેવ દર્શન)',
@@ -125,9 +125,12 @@ class LocalizationService {
         screen6Title: 'Screen 06 • નિત્ય નિયમ (Nitya Niyam)',
         screen6CapTitle: 'Nitya Niyam & Daily Streaks (નિત્ય નિયમ)',
         screen6CapDesc: 'રોજિંદા સંકલ્પ, ૭-દિવસ સાધના પ્રગતિ, સંધ્યા પાઠ રિમાઇન્ડર અને શૂન્ય ડેટા ઑફલાઇન સિંક.',
-        screen7Title: 'Screen 07 • ભાષા પસંદગી (Language & Settings)',
-        screen7CapTitle: 'Language & Settings (ભાષા અને પસંદગીઓ)',
-        screen7CapDesc: 'ગુજરાતી, હિન્દી, સંસ્કૃત સહિત ભાષાઓમાં સરળ સ્વિચ અને ૧૦૦% શૂન્ય જાહેરાત મુક્તિ સંકલ્પ.',
+        screen7Title: 'Screen 07 • ગોપનીયતા અને સેટિંગ્સ (Privacy & Compliance)',
+        screen7CapTitle: 'Privacy & Play Store Compliance (ગોપનીયતા)',
+        screen7CapDesc: 'શૂન્ય ટેલિમેટ્રી, ૧૦૦% ઑફલાઇન સુરક્ષિત ડેટા, ટાર્ગેટ API 34+ પ્રમાણપત્ર અને ગોપનીયતા સંકલ્પ.',
+        screen8Title: 'Screen 08 • અવિરત કથા વાંચન (Story Stream)',
+        screen8CapTitle: 'Seamless Story Stream (અવિરત વાંચન)',
+        screen8CapDesc: 'શાંતિપૂર્ણ અવિરત કથા પઠન, ગતિશીલ ફોન્ટ સ્કેલિંગ, સંસ્કૃત શ્લોક કાર્ડ્સ અને અધ્યાય નેવિગેશન.',
 
         // 7. Our Promise to You
         promiseTag: 'OUR PROMISE TO YOU',
@@ -147,7 +150,7 @@ class LocalizationService {
         heritageTitle: 'આપણી સંસ્કૃતિ, આપણી અમૂલ્ય ધરોહર',
         heritageP1: 'ભારતીય ભક્તિ પરંપરા સદીઓથી આપણને શ્રદ્ધા, સંસ્કાર અને જીવનમૂલ્યોનો માર્ગ બતાવતી આવી છે.',
         heritageP2: 'ભગવાનના ભજનો, સંતોની વાણી, પવિત્ર સ્તોત્રો અને ધાર્મિક રચનાઓ માત્ર શબ્દો નથી – તે આપણી સંસ્કૃતિ અને વારસાનો અમૂલ્ય ભાગ છે.',
-        heritageP3: 'ભક્તિ વાણીનો હેતુ આ અમૂલ્ય વારસાને સરળતાથી લોકો સુધી પહોંચાડવાનો અને નવી પેઢીને તેની સાથે જોડવાનો છે.',
+        heritageP3: 'અન્વયનો હેતુ આ અમૂલ્ય વારસાને સરળતાથી લોકો સુધી પહોંચાડવાનો અને નવી પેઢીને તેની સાથે જોડવાનો છે.',
 
         // 9. Explore Our Sacred Literature
         litTag: 'EXPLORE OUR SACRED LITERATURE',
@@ -167,7 +170,7 @@ class LocalizationService {
 
         // 10. Download Section
         downloadTag: 'DOWNLOAD APP',
-        downloadTitle: 'તમારી ભક્તિનો સાથી – ભક્તિ વાણી',
+        downloadTitle: 'તમારી ભક્તિનો સાથી – અન્વય',
         downloadDesc: 'તમારી રોજિંદી પ્રાર્થના અને પવિત્ર પાઠને વધુ સરળ બનાવો. તમારા પ્રિય ભજનો, આરતી, ચાલીસા અને સ્તોત્રો હવે હંમેશાં તમારી સાથે રાખો.',
         downloadBadge: 'એન્ડ્રોઇડ સંસ્કરણ ૦.૧ (બિલ્ડ ૧)',
         dlApkTitle: 'Direct APK Installation (Android 8.0+)',
@@ -202,28 +205,28 @@ class LocalizationService {
         footerPrivacy: 'ગોપનીયતા નીતિ',
         footerContact: 'સંપર્ક કરો',
         footerDownload: 'એપ્લિકેશન ડાઉનલોડ કરો',
-        footerRights: '© Bhakti Vani. All Rights Reserved.',
+        footerRights: '© ANVAY. All Rights Reserved.',
         footerMotto: 'શ્રદ્ધા • ભક્તિ • સંસ્કૃતિ',
 
         // Privacy Modal
         modalPrivacyTitle: 'ગોપનીયતા નીતિ અને ભક્ત સુરક્ષા સંકલ્પ (Privacy Policy)',
         modalTitle: 'ભાષા પસંદ કરો (Select Language)',
-        modalPledge: '🛡️ ૧૦૦% શૂન્ય જાહેરાત અને શૂન્ય ટ્રેકર સંકલ્પ: ભક્તિ વાણી કોઈપણ ભક્તનો અંગત ડેટા, ફોન નંબર, ઈમેલ કે લોકેશન એકત્રિત કરતું નથી.',
+        modalPledge: '🛡️ ૧૦૦% શૂન્ય જાહેરાત અને શૂન્ય ટ્રેકર સંકલ્પ: અન્વય કોઈપણ ભક્તનો અંગત ડેટા, ફોન નંબર, ઈમેલ કે લોકેશન એકત્રિત કરતું નથી.',
         modalSec1Title: '૧. માહિતી સંગ્રહ અને ઉપયોગ',
         modalSec1Desc: 'અમારી એપ્લિકેશન અને વેબસાઇટ ભક્તોની સંપૂર્ણ ગોપનીયતાનું સન્માન કરે છે. અમે કોઈપણ તૃતીય પક્ષની જાહેરાત નેટવર્ક્સ (AdMob, Facebook) નો ઉપયોગ કરતા નથી. તમારા તમામ બુકમાર્ક્સ અને વાંચન પ્રગતિ તમારા ફોનમાં સુરક્ષિત રહે છે.',
         modalSec2Title: '૨. Google Play Data Safety પ્રમાણપત્ર',
-        modalSec2Desc: 'ગૂગલ પ્લે સ્ટોર ડેટા સેફ્ટી નીતિ અનુસાર, ભક્તિ વાણી \'No Data Collected or Shared\' અંતર્ગત પ્રમાણિત છે.',
+        modalSec2Desc: 'ગૂગલ પ્લે સ્ટોર ડેટા સેફ્ટી નીતિ અનુસાર, અન્વય \'No Data Collected or Shared\' અંતર્ગત પ્રમાણિત છે.',
         modalSec3Title: '૩. ઑફલાઇન સ્વાયત્તતા',
         modalSec3Desc: 'એકવાર એપ્લિકેશન ડાઉનલોડ કર્યા પછી, તમામ સ્તોત્રો, આરતી અને ચાલીસા ઇન્ટરનેટ વગર સંપૂર્ણ ઑફલાઇન ચાલે છે.',
-        modalContact: 'સંપર્ક: privacy@bhaktivani.org • સંસ્કરણ: ૨.૪.૧ (Build 108)'
+        modalContact: 'સંપર્ક: privacy@anvay.org • સંસ્કરણ: ૨.૪.૧ (Build 108)'
       },
 
       // ----------------------------------------------------------------------
       // ENGLISH
       // ----------------------------------------------------------------------
       en: {
-        pageTitle: 'Bhakti Vani — Your Daily Spiritual Companion',
-        appName: 'Bhakti Vani',
+        pageTitle: 'ANVAY अन्वय — Your Daily Spiritual Companion',
+        appName: 'ANVAY अन्वय',
         appTagline: 'Your Daily Spiritual Companion',
         navHome: 'Home',
         navFeatures: 'Features',
@@ -234,11 +237,11 @@ class LocalizationService {
 
         // Hero Section
         heroTag: 'Devotion, Faith & Sacred Culture',
-        heroTitle: 'Bhakti Vani – Devotion, Faith & Timeless Heritage',
+        heroTitle: 'ANVAY – Devotion, Faith & Timeless Heritage',
         heroSubtitle: 'Make your daily worship, prayer, and devotion simpler and more joyful.',
         heroDesc: 'A beautiful sanctuary of bhajans, aartis, chalisas, stotras, and sacred mantras now on your mobile. A graceful way to stay connected with our timeless heritage and culture.',
         btnDownloadApk: 'Download APK (v0.2)',
-        btnExplore: 'Explore Bhakti Vani',
+        btnExplore: 'Explore ANVAY',
         statWorksCount: '45+',
         statCollectionsCount: '16',
         statOfflineCount: '100%',
@@ -269,7 +272,7 @@ class LocalizationService {
         // 4. Your Daily Spiritual Companion
         companionTag: 'YOUR DAILY SPIRITUAL COMPANION',
         companionTitle: 'Begin Every Day in Sacred Harmony',
-        companionDesc: 'Whether your morning prarthana or evening sandhya aarti, Bhakti Vani is always beside you.',
+        companionDesc: 'Whether your morning prarthana or evening sandhya aarti, ANVAY is always beside you.',
         compNum1: '01',
         compNum2: '02',
         compNum3: '03',
@@ -286,7 +289,7 @@ class LocalizationService {
         // 5. A Reading Experience Made for Everyone
         expTag: 'A READING EXPERIENCE MADE FOR EVERYONE',
         expTitle: 'Your Language, Your Devotion',
-        expDesc: 'Bhakti Vani is ergonomically designed for devotees of all generations.',
+        expDesc: 'ANVAY is ergonomically designed for devotees of all generations.',
         expLangTitle: 'Gujarati & Sanskrit',
         expLangDesc: 'Read authentic sacred scriptures in authentic Gujarati and Sanskrit scripts.',
         expPronounceTitle: 'Easy Pronunciation',
@@ -305,7 +308,7 @@ class LocalizationService {
         screensSectionDesc: '7 Verified Production Screens — Sacred, accessible, and distraction-free design.',
         screensBadge: '7 Verified Figma Frames • Flutter Clean Arch',
         screen1Title: 'Screen 01 • Home (પવિત્ર ગૃહ)',
-        screen1CapTitle: 'Bhakti Vani Home',
+        screen1CapTitle: 'ANVAY Home',
         screen1CapDesc: 'Sunrise tithi calculation, evening Sandhya special prayer, deity carousel, and instant aarti launcher.',
         screen2Title: 'Screen 02 • Deity Explorer (દેવ દર્શન)',
         screen2CapTitle: 'Deity Explorer',
@@ -322,9 +325,12 @@ class LocalizationService {
         screen6Title: 'Screen 06 • Nitya Niyam & Daily Streaks (નિત્ય નિયમ)',
         screen6CapTitle: 'Nitya Niyam & Daily Streaks',
         screen6CapDesc: 'Astronomical Hindu calendar, 7-day sadhana streak tracking, and 16-pack offline synchronization.',
-        screen7Title: 'Screen 07 • Language & Settings (ભાષા પસંદગી)',
-        screen7CapTitle: 'Language & Settings',
-        screen7CapDesc: 'Dynamic Unicode engine supporting Gujarati, Hindi, Sanskrit, and English with zero-ads seva pledge.',
+        screen7Title: 'Screen 07 • Settings & Privacy (ગોપનીયતા)',
+        screen7CapTitle: 'Privacy & Compliance',
+        screen7CapDesc: 'Zero telemetry, 100% offline local storage, Target API 34+ permissions disclosure, and privacy pledge.',
+        screen8Title: 'Screen 08 • Infinite Story Reader (અવિરત વાંચન)',
+        screen8CapTitle: 'Seamless Story Stream',
+        screen8CapDesc: 'Distraction-free continuous katha recitation, dynamic font scaling, Sanskrit shloka cards, and chapter navigation.',
 
         // 7. Our Promise to You
         promiseTag: 'OUR PROMISE TO YOU',
@@ -344,7 +350,7 @@ class LocalizationService {
         heritageTitle: 'Our Culture, Our Invaluable Heritage',
         heritageP1: 'For centuries, the Indian devotional tradition has illuminated the sacred path of faith, virtuous values, and righteous living.',
         heritageP2: 'Divine hymns, saintly utterances, sacred stotras, and spiritual compositions are not mere words – they are an immortal pillar of our living culture.',
-        heritageP3: 'The mission of Bhakti Vani is to make this sacred heritage effortlessly accessible to devotees and inspire the rising generation.',
+        heritageP3: 'The mission of ANVAY is to make this sacred heritage effortlessly accessible to devotees and inspire the rising generation.',
 
         // 9. Explore Our Sacred Literature
         litTag: 'EXPLORE OUR SACRED LITERATURE',
@@ -364,7 +370,7 @@ class LocalizationService {
 
         // 10. Download Section
         downloadTag: 'DOWNLOAD APP',
-        downloadTitle: 'Your Devotional Companion – Bhakti Vani',
+        downloadTitle: 'Your Devotional Companion – ANVAY',
         downloadDesc: 'Make your daily prayer routine effortless. Keep your cherished bhajans, aartis, chalisas, and stotras always by your side.',
         downloadBadge: 'Android Version 0.1 (Build 1)',
         dlApkTitle: 'Direct APK Installation (Android 8.0+)',
@@ -399,28 +405,28 @@ class LocalizationService {
         footerPrivacy: 'Privacy Policy',
         footerContact: 'Contact Us',
         footerDownload: 'Download App',
-        footerRights: '© Bhakti Vani. All Rights Reserved.',
+        footerRights: '© ANVAY. All Rights Reserved.',
         footerMotto: 'Faith • Devotion • Heritage',
 
         // Privacy Modal
         modalPrivacyTitle: 'Devotee Privacy Policy & Data Safety Pledge',
         modalTitle: 'Select App Language',
-        modalPledge: '🛡️ 100% Zero-Ads & Zero-Trackers Pledge: Bhakti Vani never collects any devotee personal data, phone number, email, or location.',
+        modalPledge: '🛡️ 100% Zero-Ads & Zero-Trackers Pledge: ANVAY never collects any devotee personal data, phone number, email, or location.',
         modalSec1Title: '1. Information Collection & Usage',
         modalSec1Desc: 'Our application and portal respect total devotee privacy. We do not integrate third-party ad networks (AdMob, Facebook). All your bookmarks and reading progress stay safely on your local device.',
         modalSec2Title: '2. Google Play Data Safety Certification',
-        modalSec2Desc: 'In compliance with Google Play Data Safety policies, Bhakti Vani is certified under "No Data Collected or Shared".',
+        modalSec2Desc: 'In compliance with Google Play Data Safety policies, ANVAY is certified under "No Data Collected or Shared".',
         modalSec3Title: '3. 100% Offline Autonomy',
         modalSec3Desc: 'Once the application is downloaded, all stotras, aartis, and chalisas operate completely offline without requiring internet access.',
-        modalContact: 'Contact: privacy@bhaktivani.org • Version: 2.4.1 (Build 108)'
+        modalContact: 'Contact: privacy@anvay.org • Version: 2.4.1 (Build 108)'
       },
 
       // ----------------------------------------------------------------------
       // HINDI
       // ----------------------------------------------------------------------
       hi: {
-        pageTitle: 'भक्ति वाणी (Bhakti Vani) — आपका दैनिक भक्ति साथी',
-        appName: 'भक्ति वाणी',
+        pageTitle: 'अन्वय (ANVAY) — आपका दैनिक भक्ति साथी',
+        appName: 'अन्वय (ANVAY)',
         appTagline: 'आपका दैनिक भक्ति साथी',
         navHome: 'होम',
         navFeatures: 'विशेषताएँ',
@@ -431,11 +437,11 @@ class LocalizationService {
 
         // Hero Section
         heroTag: 'भक्ति, श्रद्धा और संस्कृति का संगम',
-        heroTitle: 'भक्ति वाणी – भक्ति, श्रद्धा और संस्कृति का संगम',
+        heroTitle: 'अन्वय – भक्ति, श्रद्धा और संस्कृति का संगम',
         heroSubtitle: 'अपनी दैनिक पूजा, प्रार्थना और भक्ति को बनाएं अधिक सरल और आनंदमय।',
         heroDesc: 'भजन, आरती, चालीसा, स्तोत्र और पवित्र मंत्रों का सुंदर संग्रह अब आपके मोबाइल में। हमारी परंपरा और संस्कृति से जुड़े रहने का एक सरल मार्ग।',
         btnDownloadApk: 'Download APK (v0.2)',
-        btnExplore: 'भक्ति वाणी एक्सप्लोर करें',
+        btnExplore: 'अन्वय एक्सप्लोर करें',
         statWorksCount: '४५+',
         statCollectionsCount: '१६',
         statOfflineCount: '१००%',
@@ -466,7 +472,7 @@ class LocalizationService {
         // 4. Companion
         companionTag: 'YOUR DAILY SPIRITUAL COMPANION',
         companionTitle: 'प्रत्येक दिन की शुरुआत भक्ति के साथ',
-        companionDesc: 'आपकी सुबह की प्रार्थना हो या शाम की आरती, भक्ति वाणी सदैव आपके साथ है।',
+        companionDesc: 'आपकी सुबह की प्रार्थना हो या शाम की आरती, अन्वय सदैव आपके साथ है।',
         compNum1: '०१',
         compNum2: '०२',
         compNum3: '०૩',
@@ -483,7 +489,7 @@ class LocalizationService {
         // 5. Experience
         expTag: 'A READING EXPERIENCE MADE FOR EVERYONE',
         expTitle: 'आपकी भाषा, आपकी भक्ति',
-        expDesc: 'भक्ति वाणी हर आयु वर्ग के श्रद्धालुओं के लिए सरल और सुगम बनाई गई है।',
+        expDesc: 'अन्वय हर आयु वर्ग के श्रद्धालुओं के लिए सरल और सुगम बनाई गई है।',
         expLangTitle: 'गुजराती और संस्कृत',
         expLangDesc: 'गुजराती और संस्कृत की पावन रचनाएँ मूल रूप में पढ़ें।',
         expPronounceTitle: 'सरल उच्चारण',
@@ -502,7 +508,7 @@ class LocalizationService {
         screensSectionDesc: 'फिग्मा प्रमाणित ७ पावन स्क्रीन — बुजुर्गों और युवाओं के लिए सहज अनुभव।',
         screensBadge: '७ प्रमाणित फिग्मा फ्रेम्स • फ़्लटर क्लीन आर्किटेक्चर',
         screen1Title: 'Screen 01 • गृह (Home)',
-        screen1CapTitle: 'Bhakti Vani Home',
+        screen1CapTitle: 'ANVAY Home',
         screen1CapDesc: 'सूर्योदय तिथि, संध्या विशेष पाठ, देव दर्शन और त्वरित आरती लांचर।',
         screen2Title: 'Screen 02 • देव दर्शन (Deity Explorer)',
         screen2CapTitle: 'Deity Explorer',
@@ -519,9 +525,12 @@ class LocalizationService {
         screen6Title: 'Screen 06 • नित्य नियम (Nitya Niyam)',
         screen6CapTitle: 'Nitya Niyam & Daily Streaks',
         screen6CapDesc: 'दैनिक पूजा संकल्प, ७ दिवसीय साधना प्रगति, संध्या पाठ स्मरण और १००% ऑफलाइन रिकॉर्ड।',
-        screen7Title: 'Screen 07 • भाषा एवं सेटिंग्स (Settings)',
-        screen7CapTitle: 'Language & Settings',
-        screen7CapDesc: '८ भाषाओं में सुगम बदलाव, वरिष्ठों के अनुकूल फ़ॉन्ट आकार और शून्य विज्ञापन सेवा संकल्प।',
+        screen7Title: 'Screen 07 • गोपनीयता एवं सेटिंग्स (Privacy & Settings)',
+        screen7CapTitle: 'Privacy & Compliance',
+        screen7CapDesc: 'शून्य टेलीमेट्री, १००% ऑफ़लाइन सुरक्षित डेटा, प्ले स्टोर अनुपालन और पूर्ण गोपनीयता संकल्प।',
+        screen8Title: 'Screen 08 • अनवरत कथा वाचन (Story Stream)',
+        screen8CapTitle: 'Seamless Story Stream',
+        screen8CapDesc: 'शांत अविरल कथा पाठ, स्पष्ट फ़ॉन्ट आकार, संस्कृत श्लोक कार्ड और अध्याय नेविगेशन।',
 
         // 7. Promise
         promiseTag: 'OUR PROMISE TO YOU',
@@ -541,7 +550,7 @@ class LocalizationService {
         heritageTitle: 'हमारी संस्कृति, हमारी अमूल्य धरोहर',
         heritageP1: 'भारतीय भक्ति परंपरा सदियों से हमें श्रद्धा, संस्कार और जीवन मूल्यों का मार्ग दिखाती आ रही है।',
         heritageP2: 'भगवान के भजन, संतों की वाणी, पवित्र स्तोत्र और धार्मिक रचनाएँ केवल शब्द नहीं – वे हमारी संस्कृति और विरासत का अमूल्य हिस्सा हैं।',
-        heritageP3: 'भक्ति वाणी का उद्देश्य इस अमूल्य विरासत को सरलता से जन-जन तक पहुँचाना और नई पीढ़ी को इससे जोड़ना है।',
+        heritageP3: 'अन्वय का उद्देश्य इस अमूल्य विरासत को सरलता से जन-जन तक पहुँचाना और नई पीढ़ी को इससे जोड़ना है।',
 
         // 9. Literature
         litTag: 'EXPLORE OUR SACRED LITERATURE',
@@ -561,7 +570,7 @@ class LocalizationService {
 
         // 10. Download
         downloadTag: 'DOWNLOAD APP',
-        downloadTitle: 'आपका भक्ति साथी – भक्ति वाणी',
+        downloadTitle: 'आपका भक्ति साथी – अन्वय',
         downloadDesc: 'अपनी दैनिक प्रार्थना और पवित्र पाठ को और भी सरल बनाएं। अपने प्रिय भजन, आरती, चालीसा और स्तोत्र सदैव अपने साथ रखें।',
         downloadBadge: 'एंड्रॉइड संस्करण ०.१ (बिल्ड १)',
         dlApkTitle: 'डायरेक्ट APK इंस्टॉलेशन (Android 8.0+)',
@@ -596,28 +605,28 @@ class LocalizationService {
         footerPrivacy: 'गोपनीयता नीति',
         footerContact: 'संपर्क करें',
         footerDownload: 'ऐप डाउनलोड करें',
-        footerRights: '© Bhakti Vani. सर्वाधिकार सुरक्षित।',
+        footerRights: '© ANVAY. सर्वाधिकार सुरक्षित।',
         footerMotto: 'श्रद्धा • भक्ति • संस्कृति',
 
         // Privacy Modal
         modalPrivacyTitle: 'भक्त गोपनीयता नीति एवं डेटा सुरक्षा संकल्प',
         modalTitle: 'भाषा चुनें (Select Language)',
-        modalPledge: '🛡️ १००% शून्य विज्ञापन और शून्य ट्रैकर संकल्प: भक्ति वाणी किसी भी भक्त का व्यक्तिगत डेटा, फोन नंबर, ईमेल या लोकेशन एकत्र नहीं करती है।',
+        modalPledge: '🛡️ १००% शून्य विज्ञापन और शून्य ट्रैकर संकल्प: अन्वय किसी भी भक्त का व्यक्तिगत डेटा, फोन नंबर, ईमेल या लोकेशन एकत्र नहीं करती है।',
         modalSec1Title: '१. सूचना संग्रह एवं उपयोग',
         modalSec1Desc: 'हमारा ऐप और पोर्टल भक्तों की पूर्ण गोपनीयता का सम्मान करता है। हम किसी भी तृतीय-पक्ष विज्ञापन नेटवर्क (AdMob, Facebook) का उपयोग नहीं करते हैं। आपके सभी बुकमार्क और पठन प्रगति आपके डिवाइस पर सुरक्षित रहती है।',
         modalSec2Title: '२. Google Play Data Safety प्रमाणन',
-        modalSec2Desc: 'गूगल प्ले स्टोर डेटा सुरक्षा नीति के अनुसार, भक्ति वाणी \'No Data Collected or Shared\' के अंतर्गत प्रमाणित है।',
+        modalSec2Desc: 'गूगल प्ले स्टोर डेटा सुरक्षा नीति के अनुसार, अन्वय \'No Data Collected or Shared\' के अंतर्गत प्रमाणित है।',
         modalSec3Title: '३. १००% ऑफलाइन स्वायत्तता',
         modalSec3Desc: 'एक बार ऐप डाउनलोड हो जाने के बाद, सभी स्तोत्र, आरती और चालीसा बिना इंटरनेट के पूरी तरह ऑफलाइन काम करते हैं।',
-        modalContact: 'संपर्क: privacy@bhaktivani.org • संस्करण: २.४.१ (Build 108)'
+        modalContact: 'संपर्क: privacy@anvay.org • संस्करण: २.४.१ (Build 108)'
       },
 
       // ----------------------------------------------------------------------
       // SANSKRIT (Authentic Devanagari Sanskrit)
       // ----------------------------------------------------------------------
       sa: {
-        pageTitle: 'भक्ति वाणी (Bhakti Vani) — भवतः नित्यभक्तिसहचरः',
-        appName: 'भक्ति वाणी',
+        pageTitle: 'अन्वय (ANVAY) — भवतः नित्यभक्तिसहचरः',
+        appName: 'अन्वय (ANVAY)',
         appTagline: 'भवतः नित्यभक्तिसहचरः',
         navHome: 'गृहम्',
         navFeatures: 'वैशिष्ट्यानि',
@@ -628,11 +637,11 @@ class LocalizationService {
 
         // Hero Section
         heroTag: 'भक्तिः, श्रद्धा, संस्कृतेः सङ्गमश्च',
-        heroTitle: 'भक्ति वाणी – भक्तिः, श्रद्धा, संस्कृतेः सङ्गमश्च',
+        heroTitle: 'अन्वय – भक्तिः, श्रद्धा, संस्कृतेः सङ्गमश्च',
         heroSubtitle: 'भवतः नित्यपूजां, प्रार्थनां, भक्तिं च अधिकं सरलाम् आनन्दमयीं च कुर्वन्तु।',
         heroDesc: 'भजनानि, आरार्तिकाः, चालीसाः, स्तोत्राणि, पवित्राः मन्त्राश्च अधुना भवतां चलदूरभाषे। अस्माकं परम्परया संस्कृत्या च सह सम्बद्धतायाः सरलः मार्गः।',
         btnDownloadApk: 'Download APK (v0.2)',
-        btnExplore: 'भक्ति वाणी अन्वेषणं कुर्वन्तु',
+        btnExplore: 'अन्वय अन्वेषणं कुर्वन्तु',
         statWorksCount: '४५+',
         statCollectionsCount: '१६',
         statOfflineCount: '१००%',
@@ -663,7 +672,7 @@ class LocalizationService {
         // 4. Companion
         companionTag: 'YOUR DAILY SPIRITUAL COMPANION',
         companionTitle: 'प्रत्येकदिवसस्य आरम्भः भक्त्या सह',
-        companionDesc: 'भवतः प्रातःप्रार्थना भवतु अथवा सायमारार्तिका, भक्ति वाणी सर्वदा भवद्भिः सह अस्ति।',
+        companionDesc: 'भवतः प्रातःप्रार्थना भवतु अथवा सायमारार्तिका, अन्वय सर्वदा भवद्भिः सह अस्ति।',
         compNum1: '०१',
         compNum2: '०२',
         compNum3: '०૩',
@@ -680,7 +689,7 @@ class LocalizationService {
         // 5. Experience
         expTag: 'A READING EXPERIENCE MADE FOR EVERYONE',
         expTitle: 'भवतः भाषा, भवतः भक्तिः',
-        expDesc: 'भक्ति वाणी सर्वेषां वयोवर्गाणां भक्तानां कृते सरला सुगमा च रचिता अस्ति।',
+        expDesc: 'अन्वय सर्वेषां वयोवर्गाणां भक्तानां कृते सरला सुगमा च रचिता अस्ति।',
         expLangTitle: 'गुजराती संस्कृतं च',
         expLangDesc: 'गुजराती संस्कृतयोः पवित्राः रचनाः पठन्तु।',
         expPronounceTitle: 'सरलम् उच्चारणम्',
@@ -699,7 +708,7 @@ class LocalizationService {
         screensSectionDesc: 'फिग्मा-प्रमाणिताः ७ पवित्राः प्रदर्शिकाः — ज्येष्ठेभ्यः युवेभ्यश्च सहजः अनुभवः।',
         screensBadge: '७ प्रमाणितानि फिग्मा-चित्राणि • फ्लटर-रचना',
         screen1Title: 'Screen 01 • गृहम् (Home)',
-        screen1CapTitle: 'Bhakti Vani Home',
+        screen1CapTitle: 'ANVAY Home',
         screen1CapDesc: 'सूर्योदयतिथिः, सन्ध्याविशेषपाठः, देवदर्शनं त्वरितारार्तिका च।',
         screen2Title: 'Screen 02 • देवदर्शनम् (Deity Explorer)',
         screen2CapTitle: 'Deity Explorer',
@@ -716,9 +725,12 @@ class LocalizationService {
         screen6Title: 'Screen 06 • नित्यनियमः (Nitya Niyam)',
         screen6CapTitle: 'Nitya Niyam & Daily Streaks',
         screen6CapDesc: 'दैनिकसङ्कल्पः, ७-दिवसीयसाधनाप्रगतिः, सन्ध्यापाठस्मरणं १००% सम्पर्कविहीना प्रगतिश्च।',
-        screen7Title: 'Screen 07 • भाषा विन्यासाश्च (Settings)',
-        screen7CapTitle: 'Language & Settings',
-        screen7CapDesc: 'भाषासु सुलभः परिवर्तनम्, ज्येष्ठानुकूलानि अक्षराणि शून्यविज्ञापनसङ्कल्पश्च।',
+        screen7Title: 'Screen 07 • गोपनीयता विन्यासाश्च (Privacy & Settings)',
+        screen7CapTitle: 'Privacy & Compliance',
+        screen7CapDesc: 'शून्य-दूरमितिः, १००% सम्पर्कविहीन-सुरक्षित-दत्तांशः गोपनीयता-सङ्कल्पश्च।',
+        screen8Title: 'Screen 08 • अविरत-कथा-वाचनम् (Story Stream)',
+        screen8CapTitle: 'Seamless Story Stream',
+        screen8CapDesc: 'प्रशान्तम् अनवरतं कथापठनं, गत्यात्मक-अक्षरप्रमाणं श्लोकविभागाश्च।',
 
         // 7. Promise
         promiseTag: 'OUR PROMISE TO YOU',
@@ -738,7 +750,7 @@ class LocalizationService {
         heritageTitle: 'अस्माकं संस्कृतिः, अस्माकं अमूल्या धरोहरः',
         heritageP1: 'भारतीया भक्तिपरम्परा शताब्दिभ्यः अस्मान् श्रद्धायाः, संस्काराणां, जीवनमूल्यानां च मार्गं दर्शयति।',
         heritageP2: 'भगवतः भजनानि, सन्तानां वाणी, पवित्राणि स्तोत्राणि च न केवलं शब्दाः – अस्माकं संस्कृतेः विरासतस्य च अमूल्यः भागः अस्ति।',
-        heritageP3: 'भक्ति वाण्याः उद्देश्यम् इमम् अमूल्यं वारसं सुलभतया जनेभ्यः प्रापणं नवीनां पीढीं च अनेन सह योजनम् अस्ति।',
+        heritageP3: 'अन्वयस्य उद्देश्यम् इमम् अमूल्यं वारसं सुलभतया जनेभ्यः प्रापणं नवीनां पीढीं च अनेन सह योजनम् अस्ति।',
 
         // 9. Literature
         litTag: 'EXPLORE OUR SACRED LITERATURE',
@@ -758,7 +770,7 @@ class LocalizationService {
 
         // 10. Download
         downloadTag: 'DOWNLOAD APP',
-        downloadTitle: 'भवतः भक्तिसहचरः – भक्ति वाणी',
+        downloadTitle: 'भवतः भक्तिसहचरः – अन्वय',
         downloadDesc: 'भवतः दैनिकप्रार्थनां पावनपाठं च अधिकं सुलभं कुर्वन्तु। स्वप्रियाणि भजनानि, आरार्तिकाः, चालीसाः स्तोत्राणि च सर्वदा स्वसह स्थापयन्तु।',
         downloadBadge: 'एण्ड्रोइड् संस्करणम् ०.१ (बिल्ड १)',
         dlApkTitle: 'साक्षात् APK संस्थापनम् (Android 8.0+)',
@@ -793,20 +805,20 @@ class LocalizationService {
         footerPrivacy: 'गोपनीयतानीतिः',
         footerContact: 'सम्पर्कं कुर्वन्तु',
         footerDownload: 'अनुप्रयोगं प्राप्नुवन्तु',
-        footerRights: '© Bhakti Vani. सर्वाधिकारः सुरक्षितः।',
+        footerRights: '© ANVAY. सर्वाधिकारः सुरक्षितः।',
         footerMotto: 'श्रद्धा • भक्तिः • संस्कृतिः',
 
         // Privacy Modal
         modalPrivacyTitle: 'भक्तगोपनीयतानीतिः दत्तसुरक्षासङ्कल्पश्च',
         modalTitle: 'भाषां चिनोतु (Select Language)',
-        modalPledge: '🛡️ १००% शून्य-विज्ञापनं शून्य-अनुगमक-सङ्कल्पः: भक्ति वाणी कस्यापि भक्तस्य व्यक्तिगतं दत्तं, चलदूरभाषसंख्यां, ईमेल वा न गृह्णाति।',
+        modalPledge: '🛡️ १००% शून्य-विज्ञापनं शून्य-अनुगमक-सङ्कल्पः: अन्वय कस्यापि भक्तस्य व्यक्तिगतं दत्तं, चलदूरभाषसंख्यां, ईमेल वा न गृह्णाति।',
         modalSec1Title: '१. सूचनासङ्ग्रहः उपयोगश्च',
         modalSec1Desc: 'अस्माकं अनुप्रयोगः भक्तानां पूर्णगोपनीयतायाः आदरं करोति। वयं कस्यापि तृतीयपक्षविज्ञापनजालस्य उपयोगं न कुर्मः।',
         modalSec2Title: '२. Google Play Data Safety प्रमाणनम्',
-        modalSec2Desc: 'गूगल प्ले स्टोर नीत्यनुसारं, भक्ति वाणी \'No Data Collected or Shared\' इत्यन्तर्गतं प्रमाणिता अस्ति।',
+        modalSec2Desc: 'गूगल प्ले स्टोर नीत्यनुसारं, अन्वय \'No Data Collected or Shared\' इत्यन्तर्गतं प्रमाणिता अस्ति।',
         modalSec3Title: '३. सम्पर्कविहीना स्वायत्तता',
         modalSec3Desc: 'अनुप्रयोगं प्राप्य सर्वाणि स्तोत्राणि अन्तर्जालं विना पूर्णतया कार्यं कुर्वन्ति।',
-        modalContact: 'सम्पर्कः: privacy@bhaktivani.org • संस्करणम्: २.४.१ (Build 108)'
+        modalContact: 'सम्पर्कः: privacy@anvay.org • संस्करणम्: २.४.१ (Build 108)'
       }
     };
   }
@@ -853,8 +865,9 @@ class LocalizationService {
 
     // Trigger anonymous telemetry for language change
     try {
-      if (window.bhaktiTelemetry) {
-        window.bhaktiTelemetry.trackEvent('language_changed', 'preferences', { language: langCode });
+      const telemetry = window.anvayTelemetry || window.bhaktiTelemetry;
+      if (telemetry) {
+        telemetry.trackEvent('language_changed', 'preferences', { language: langCode });
       }
     } catch (_) {}
   }
@@ -1090,7 +1103,7 @@ class UINavigationService {
         const source = link.getAttribute('data-download-source') || link.className || 'web_portal';
         this.trackEvent('apk_download', 'download', {
           source,
-          filename: 'bhakti-vani-v0.2.apk',
+          filename: 'anvay-v0.2.apk',
           version: '0.2'
         });
       });
@@ -1134,5 +1147,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const nav = new UINavigationService();
   nav.init();
 
+  window.anvayTelemetry = nav;
   window.bhaktiTelemetry = nav;
 });

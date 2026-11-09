@@ -4,7 +4,7 @@ const app = require('./src/server');
 const { ApiShield } = require('../packages/api_shield_node');
 
 const shield = new ApiShield({
-  secret: 'bhaktivani_secure_master_key_2026_xyz',
+  secret: 'anvay_secure_master_key_2026_xyz',
 });
 
 function makeRequest(server, options, body = null) {
@@ -45,7 +45,7 @@ async function runTests() {
     const healthRes = await makeRequest(server, { path: '/api/health' });
     assert.strictEqual(healthRes.status, 200, 'Health endpoint must be 200');
     assert.strictEqual(healthRes.body.ok, true);
-    assert.strictEqual(healthRes.body.service, 'bhaktivani-api');
+    assert.strictEqual(healthRes.body.service, 'anvay-api');
     assert.strictEqual(healthRes.body.shield, undefined, 'Health should not be encrypted');
     console.log('✓ Scenario 1: /api/health returned raw JSON unshielded');
 

@@ -1,6 +1,6 @@
-# Bhakti Vani API — Flutter Integration Guide (Fetch-Only)
+# ANVAY API — Flutter Integration Guide (Fetch-Only)
 
-This guide documents how the Bhakti Vani Flutter mobile application connects to the Express REST API to **fetch and display data**.
+This guide documents how the ANVAY Flutter mobile application connects to the Express REST API to **fetch and display data**.
 
 > **Architecture Principle:** The mobile application is **fetch-only (read-only)**. All content creation, scraping, validation, and curation occur in the backend pipeline. The Flutter app only queries the API to browse, search, and download devotional works, taxonomy, lyrics, and metadata for online and offline use.
 
@@ -388,7 +388,7 @@ class MediaAsset {
 
 ---
 
-## 5. Fetch-Only Bhakti Vani Client (Dart)
+## 5. Fetch-Only ANVAY Client (Dart)
 
 Add `http: ^1.1.0` to your `pubspec.yaml`:
 
@@ -399,7 +399,7 @@ dependencies:
   http: ^1.1.0
 ```
 
-Implementation of `BhaktiVaniClient`:
+Implementation of `AnvayClient`:
 
 ```dart
 import 'dart:convert';
@@ -412,13 +412,13 @@ import 'models/rights.dart';
 import 'models/taxonomy_item.dart';
 import 'models/work.dart';
 
-class BhaktiVaniClient {
+class AnvayClient {
   final String baseUrl;
   final String username;
   final String password;
   final http.Client _client;
 
-  BhaktiVaniClient({
+  AnvayClient({
     required this.baseUrl,
     required this.username,
     required this.password,
@@ -641,7 +641,7 @@ class BhaktiVaniClient {
 
 ### Example 1: Loading Deities Grid (Home Screen)
 ```dart
-final client = BhaktiVaniClient(
+final client = AnvayClient(
   baseUrl: 'http://10.0.2.2:6500',
   username: 'bhakt',
   password: 'vani123',

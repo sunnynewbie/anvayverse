@@ -113,13 +113,13 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Bhakti Vani'**
+  /// **'ANVAY'**
   String get appName;
 
   /// No description provided for @appNameSub.
   ///
   /// In en, this message translates to:
-  /// **'Sacred Hymns'**
+  /// **'अन्वय'**
   String get appNameSub;
 
   /// No description provided for @appTagline.

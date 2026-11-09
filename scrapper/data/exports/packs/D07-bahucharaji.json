@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D07-bahucharaji",
   "deity": {
     "id": "D07-bahucharaji",
@@ -84,7 +84,7 @@
           "meaning": null,
           "textDeva": "गणपति सरस्वती शारदा, चरणे शीश नमाय ।\nबहुचर मातनी बावनी, हरखे गुण गवाय ॥\nशंखलपुर छे धाम तारुं, चुंवाळ पंथक सार ।\nबहुचर बाळी बाळा तुं, जगनो छे आधार ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -105,7 +105,7 @@
           "meaning": null,
           "textDeva": "कूकडा वाहन मावडी, त्रिशूल कर सोहाय ।\nभक्तजनोना संकटो, पळमां दूर थाय ॥\nआनंद मंगल आपती, बहुचरी मात विशाळ ।\nजे जन शरणे आविया, तेने करे न्याल ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         }
       ]

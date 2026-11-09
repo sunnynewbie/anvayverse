@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D19",
   "deity": {
     "id": "D19",
@@ -84,7 +84,7 @@
           "text": "દેવિ સુરેશ્વરિ ભગવતિ ગંગે ત્રિભુવનતારિણિ તરલતરંગે ।\nશંકરમૌલિ વિહારિણિ વિમલે મમ મતિરાસ્તામ્ તવ પદકમલે ॥",
           "textDeva": "देवि सुरेश्वरि भगवति गंगे त्रिभुवनतारिणि तरलतरंगे ।\nशंकरमौलि विहारिणि विमले मम मतिरास्ताम् तव पदकमले ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Devi sureshwari bhagawati gange tribhuvanatarini taralatarange |\nShankara mauli viharini vimale mama matirastam tava padakamale ||",
           "meaning": null,
           "isRefrain": false
@@ -105,7 +105,7 @@
           "text": "ભાગીરથિ સુખદાયિનિ માતસ્તવ જલમહિમા નિગમે ખ્યાતઃ ।\nનાહં જાને તવ મહિમાનં પાહિ કૃપામયિ મામજ્ઞાનમ્ ॥",
           "textDeva": "भागीरथि सुखदायिनि मातस्तव जलमहिमा निगमे ख्यातः ।\nनाहं जाने तव महिमानं पाहि कृपामयि मामज्ञानम् ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Bhagirathi sukhadayini matastava jalamahima nigame khyatah |\nNaham jane tava mahimanam pahi kripamayi mamajnyanam ||",
           "meaning": null,
           "isRefrain": false
@@ -126,7 +126,7 @@
           "text": "હરિપદપદ્મતરંગિણિ ગંગે હિમવચ્છૈલવિહારિણિ ગંગે ।\nશંકરમૌલિ વિહારિણિ વિમલે ભવભયહારિણિ દુર્તિમતે ॥",
           "textDeva": "हरिपदपद्मतरंगिणि गंगे हिमवच्छैलविहारिणि गंगे ।\nशंकरमौलि विहारिणि विमले भवभयहारिणि दुर्तिमते ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Haripadapadmatarangini gange himavachchhailaviharini gange |\nShankara mauli viharini vimale bhavabhayaharini duritamate ||",
           "meaning": null,
           "isRefrain": false
@@ -147,7 +147,7 @@
           "text": "તવ ચેન્માતઃ સ્રોતઃસ્નાતઃ પુનરપિ જઠરે સોઽપિ ન જાતઃ ।\nનરકનિવારિણિ જાહ્નવિ ગંગે કલુષવિનાશિનિ મહિમાતુંગે ॥",
           "textDeva": "तव चेन्मातः स्रोतःस्नातः पुनरपि जठरे सोऽपि न जातः ।\nनरकनिवारिणि जाह्नवि गंगे कलुषविनाशिनि महिमातुंगे ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Tavachenmatahsrotahsnatah punarapi jathare sopi na jatah |\nNarakani varini jahnavi gange kalushavinashini mahimatunge ||",
           "meaning": null,
           "isRefrain": false
@@ -220,7 +220,7 @@
           "text": "દેવિ સુરેશ્વરિ ભગવતિ ગઙ્ગે ત્રિભુવનતારિણિ તરલતરઙ્ગે ૤\nશઙ્કરમૌલિવિહારિણિ વિમલે મમ મતિરાસ્તાં તવ પદકમલે ૥ ૧ ૥",
           "textDeva": "देवि सुरेश्वरि भगवति गङ्गे त्रिभुवनतारिणि तरलतरङ्गे ।\nशङ्करमौलिविहारिणि विमले मम मतिरास्तां तव पदकमले ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "devi sureśvari bhagavati gaṅge tribhuvanatāriṇi taralataraṅge |\nśaṅkaramaulivihāriṇi vimale mama matirāstāṃ tava padakamale || १ ||",
           "meaning": null,
           "isRefrain": false
@@ -241,7 +241,7 @@
           "text": "ભાગીરથિ સુખદાયિનિ માતસ્તવ જલમહિમા નિગમે ખ્યાતઃ ૤\nનાહં જાને તવ મહિમાનં પાહિ કૃપામયિ મામજ્ઞાનમ્ ૥ ૨ ૥",
           "textDeva": "भागीरथि सुखदायिनि मातस्तव जलमहिमा निगमे ख्यातः ।\nनाहं जाने तव महिमानं पाहि कृपामयि मामज्ञानम् ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "bhāgīrathi sukhadāyini mātastava jalamahimā nigame khyātaḥ |\nnāhaṃ jāne tava mahimānaṃ pāhi kṛpāmayi māmajñānam || २ ||",
           "meaning": null,
           "isRefrain": false
@@ -262,7 +262,7 @@
           "text": "હરિપદપદ્મતરઙ્ગિણિ ગઙ્ગે હિમવિધુમુક્તાધવલતરઙ્ગે ૤\nદૂરીકુરુ મમ દુષ્કૃતભારં કુરુ કૃપયા ભવસાગરપારમ્ ૥ ૩ ૥",
           "textDeva": "हरिपदपद्मतरङ्गिणि गङ्गे हिमविधुमुक्ताधवलतरङ्गे ।\nदूरीकुरु मम दुष्कृतभारं कुरु कृपया भवसागरपारम् ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "haripadapadmataraṅgiṇi gaṅge himavidhumuktādhavalataraṅge |\ndūrīkuru mama duṣkṛtabhāraṃ kuru kṛpayā bhavasāgarapāram || ३ ||",
           "meaning": null,
           "isRefrain": false
@@ -283,7 +283,7 @@
           "text": "ગઙ્ગાસ્તોત્રમિદં શુભદં યઃ પઠતિ પ્રત્યહં નિત્યમ્ ૤\nસ સર્વપાપવિનિર્મુક્તો યાતિ વિષ્ણોઃ પરં પદમ્ ૥ ૪ ૥",
           "textDeva": "गङ्गास्तोत्रमिदं शुभदं यः पठति प्रत्यहं नित्यम् ।\nस सर्वपापविनिर्मुक्तो याति विष्णोः परं पदम् ॥ ४ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "gaṅgāstotramidaṃ śubhadaṃ yaḥ paṭhati pratyahaṃ nityam |\nsa sarvapāpavinirmukto yāti viṣṇoḥ paraṃ padam || ४ ||",
           "meaning": null,
           "isRefrain": false

@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D07-ambaji",
   "deity": {
     "id": "D07-ambaji",
@@ -84,7 +84,7 @@
           "meaning": null,
           "textDeva": "आई आज मुंने आनंद, वाध्यो अति घणो मा ।\nगावा गरबा छंद, बहुचर मात तणो मा ॥ १ ॥\nअळवे आळ पंपाळ, अपेक्षा ज आणी मा ।\nछो इच्छा प्रतिपाळ, द्यो अमृतवाणी मा ॥ २ ॥\nस्वर्ग मृत्यु पाताळ, वास सकळ तहारो मा ।\nबाळ करी संभाळ, कर झालो म्हारो मा ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -105,7 +105,7 @@
           "meaning": null,
           "textDeva": "आरासुर निवास, अंबा आद्य वदे मा ।\nचोसठ जोगणी साथ, रमे गब्बर शिखरे मा ॥\nजे कोई गाये स्नेहथी, आनंदनो आ गरबो मा ।\nरिद्धिसिद्धि सुख पामे, टळे सकळ संकट मा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         }
       ]

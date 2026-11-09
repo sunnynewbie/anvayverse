@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D05-balkrishna",
   "deity": {
     "id": "D05-balkrishna",
@@ -83,7 +83,7 @@
           "meaning": null,
           "textDeva": "करारविंदेन पदारविंदं मुखारविंदे विनिवेशयंतम् ।\nवटस्य पत्रस्य पुटे शयानं बालं मुकुंदं मनसा स्मरामि ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -104,7 +104,7 @@
           "meaning": null,
           "textDeva": "संहृत्य लोकान्वटपत्रमध्ये शयानमाद्यंतविहीनरूपम् ।\nसर्वेश्वरं सर्वहितावतारं बालं मुकुंदं मनसा स्मरामि ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -125,7 +125,7 @@
           "meaning": null,
           "textDeva": "इंदीवरश्यामलकोमलांगमिंद्रापिदेवारिचतपादपद्मम् ।\nसंतानकल्पद्रुममाश्रितानां बालं मुकुंदं मनसा स्मरामि ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         }
       ]

@@ -1,6 +1,6 @@
-# Bhakti Vani API
+# ANVAY API
 
-Express REST API with full CRUD capabilities for Bhakti Vani devotional works, taxonomy, rights records, candidate works, and raw sources backed by MongoDB Atlas.
+Express REST API with full CRUD capabilities for ANVAY devotional works, taxonomy, rights records, candidate works, and raw sources backed by MongoDB Atlas.
 
 ## Overview & Scrapper Alignment
 

@@ -1,4 +1,4 @@
-# Bhakti Vani Data Pipeline — Step 1 (Foundations)
+# ANVAY Data Pipeline — Step 1 (Foundations)
 
 Backend data layer for Gujarati/English devotional lyrics.
 Spec: `project.md`. Sacred-text rules apply: accuracy + rights > speed.

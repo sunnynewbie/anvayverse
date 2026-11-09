@@ -536,7 +536,7 @@ class PrivacyPolicyPage extends StatelessWidget {
 
   void _handleExportData(BuildContext context, AppLocalizations l10n) {
     final exportJson = jsonEncode({
-      'app': 'Bhakti Vani',
+      'app': 'ANVAY',
       'version': '2.4.1',
       'exportedAt': DateTime.now().toIso8601String(),
       'backupType': 'User Preferences & Nitya Niyam Settings',
@@ -720,7 +720,7 @@ class PrivacyPolicyPage extends StatelessWidget {
   }
 
   Widget _buildContactCard(BuildContext context, AppLocalizations l10n) {
-    const contactEmail = 'privacy@bhaktivani.org';
+    const contactEmail = 'privacy@anvay.org';
 
     return AppContainer.card(
       padding: const EdgeInsets.all(14),
@@ -804,7 +804,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           const SizedBox(height: 14),
           Center(
             child: Text(
-              'Bhakti Vani • Version 2.4.1 (Build 108) • Play Store Approved',
+              'ANVAY • Version 2.4.1 (Build 108) • Play Store Approved',
               style: AppTypography.cardSubtitle.copyWith(fontSize: 9),
             ),
           ),

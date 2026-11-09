@@ -9,10 +9,10 @@ class AppLocalizationsTa extends AppLocalizations {
   AppLocalizationsTa([String locale = 'ta']) : super(locale);
 
   @override
-  String get appName => 'பக்தி வாணி';
+  String get appName => 'அன்வய';
 
   @override
-  String get appNameSub => 'Bhakti Vani';
+  String get appNameSub => 'ANVAY';
 
   @override
   String get appTagline =>

@@ -4,9 +4,9 @@ const options = {
   definition: {
     openapi: '3.0.3',
     info: {
-      title: 'Bhakti Vani API',
+      title: 'ANVAY API',
       version: '1.1.0',
-      description: 'REST API with full CRUD capabilities for Bhakti Vani devotional works, taxonomy, rights records, candidate works, and raw sources. Endpoints except /api/health and /api/docs require HTTP Basic Auth (Authorization: Basic <base64 username:password>).',
+      description: 'REST API with full CRUD capabilities for ANVAY devotional works, taxonomy, rights records, candidate works, and raw sources. Endpoints except /api/health and /api/docs require HTTP Basic Auth (Authorization: Basic <base64 username:password>).',
     },
     servers: [
       { url: 'http://localhost:6500', description: 'Local development server' },

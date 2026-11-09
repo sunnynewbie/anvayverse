@@ -146,12 +146,12 @@ class _SplashPageState extends State<SplashPage>
                     ),
                     const SizedBox(height: 3),
                     const Text(
-                      'B H A K T I   V A N I',
+                      'A N V A Y',
                       style: TextStyle(
                         fontSize: 10,
                         fontWeight: FontWeight.w600,
                         color: AppColors.saffron,
-                        letterSpacing: 2.4,
+                        letterSpacing: 3.5,
                       ),
                     ),
                     const SizedBox(height: 12),

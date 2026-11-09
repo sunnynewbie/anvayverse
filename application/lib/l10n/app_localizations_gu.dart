@@ -9,10 +9,10 @@ class AppLocalizationsGu extends AppLocalizations {
   AppLocalizationsGu([String locale = 'gu']) : super(locale);
 
   @override
-  String get appName => 'ભક્તિ વાણી';
+  String get appName => 'અન્વય';
 
   @override
-  String get appNameSub => 'Bhakti Vani';
+  String get appNameSub => 'ANVAY';
 
   @override
   String get appTagline => 'શાશ્વત મંત્રો, સ્તોત્ર અને આરતી ભંડાર';

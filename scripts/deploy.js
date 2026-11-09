@@ -40,7 +40,7 @@ const args = process.argv.slice(2);
 // Check if user requested --history
 if (args.includes('--history') || args.includes('-h') || args.includes('history')) {
   console.log('========================================================================================');
-  console.log('  BhaktiVani APK Deployment & GitHub Releases History');
+  console.log('  ANVAY APK Deployment & GitHub Releases History');
   console.log('========================================================================================');
 
   const data = readJson(deploymentsFilePath, { deployments: [] });
@@ -88,7 +88,7 @@ for (let i = 0; i < args.length; i++) {
 }
 
 console.log('================================================================');
-console.log('  BhaktiVani Automated Release Pipeline (Smart CI/CD)');
+console.log('  ANVAY Automated Release Pipeline (Smart CI/CD)');
 console.log('================================================================');
 console.log(`Root Directory: ${rootDir}`);
 
@@ -328,7 +328,7 @@ for (const file of existingFiles) {
 }
 
 // Copy new APK to public/downloads
-const targetApkName = `bhakti-vani-v${nextVersion}.apk`;
+const targetApkName = `anvay-v${nextVersion}.apk`;
 const destApkPath = path.join(downloadsDir, targetApkName);
 fs.copyFileSync(builtApkPath, destApkPath);
 console.log(`  Copied APK -> public/downloads/${targetApkName}`);
@@ -340,14 +340,14 @@ console.log(`  Archived APK -> archive/apks/${targetApkName}`);
 
 // Update vercel.json
 let vercelJson = fs.readFileSync(vercelJsonPath, 'utf8');
-vercelJson = vercelJson.replace(/filename=\\"bhakti-vani-v.*?\.apk\\"/g, `filename=\\"${targetApkName}\\"`);
+vercelJson = vercelJson.replace(/filename=\\"anvay-v.*?\.apk\\"/g, `filename=\\"${targetApkName}\\"`);
 fs.writeFileSync(vercelJsonPath, vercelJson, 'utf8');
 console.log(`  Updated vercel.json download filename -> ${targetApkName}`);
 
 // Update public/index.html
 let indexHtml = fs.readFileSync(indexHtmlPath, 'utf8');
-indexHtml = indexHtml.replace(/\/downloads\/bhakti-vani-v.*?\.apk/g, `/downloads/${targetApkName}`);
-indexHtml = indexHtml.replace(/download="bhakti-vani-v.*?\.apk"/g, `download="${targetApkName}"`);
+indexHtml = indexHtml.replace(/\/downloads\/anvay-v.*?\.apk/g, `/downloads/${targetApkName}`);
+indexHtml = indexHtml.replace(/download="anvay-v.*?\.apk"/g, `download="${targetApkName}"`);
 indexHtml = indexHtml.replace(
   /<span data-i18n="btnDownloadApk">Download APK \(v.*?\)<\/span>/g,
   `<span data-i18n="btnDownloadApk">Download APK (v${nextVersion})</span>`
@@ -367,7 +367,7 @@ console.log(`  Updated public/index.html download links and labels`);
 let appJs = fs.readFileSync(appJsPath, 'utf8');
 appJs = appJs.replace(/btnDownloadApk:\s*'Download APK \(v.*?\)'/g, `btnDownloadApk: 'Download APK (v${nextVersion})'`);
 appJs = appJs.replace(/btnDownloadApkCard:\s*'Download APK \(v.*? • .*? MB\)'/g, `btnDownloadApkCard: 'Download APK (v${nextVersion} • ${sizeMb} MB)'`);
-appJs = appJs.replace(/filename:\s*'bhakti-vani-v.*?\.apk'/g, `filename: '${targetApkName}'`);
+appJs = appJs.replace(/filename:\s*'anvay-v.*?\.apk'/g, `filename: '${targetApkName}'`);
 appJs = appJs.replace(/version:\s*'[\d\.]+'/g, `version: '${nextVersion}'`);
 fs.writeFileSync(appJsPath, appJs, 'utf8');
 console.log(`  Updated public/js/app.js translation dictionaries`);
@@ -389,7 +389,7 @@ try {
 
   // Create GitHub Release with changelog
   const formattedChangelog = changelog.replace(/"/g, '\\"');
-  const ghReleaseCmd = `gh release create v${nextVersion} "${archiveApkPath}" --title "Bhakti Vani v${nextVersion} (Build ${nextBuildNumber})" --notes "${formattedChangelog}"`;
+  const ghReleaseCmd = `gh release create v${nextVersion} "${archiveApkPath}" --title "ANVAY v${nextVersion} (Build ${nextBuildNumber})" --notes "${formattedChangelog}"`;
   console.log(`  Publishing GitHub Release v${nextVersion}...`);
   execSync(ghReleaseCmd, { cwd: rootDir, stdio: 'inherit' });
   console.log(`  GitHub Release Published: ${githubReleaseUrl}`);

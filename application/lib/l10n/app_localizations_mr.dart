@@ -9,10 +9,10 @@ class AppLocalizationsMr extends AppLocalizations {
   AppLocalizationsMr([String locale = 'mr']) : super(locale);
 
   @override
-  String get appName => 'भक्ती वाणी';
+  String get appName => 'अन्वय';
 
   @override
-  String get appNameSub => 'Bhakti Vani';
+  String get appNameSub => 'ANVAY';
 
   @override
   String get appTagline => 'शाश्वत मंत्र, स्तोत्रे आणि आरती संग्रह';

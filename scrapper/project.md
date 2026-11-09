@@ -1,4 +1,4 @@
-# AGENTS.md — Bhakti Vani Data Pipeline
+# AGENTS.md — ANVAY Data Pipeline
 
 Instructions for the coding agent (opencode). Read this whole file before doing any task. Follow it in order. When a rule says STOP, stop and ask the human.
 
@@ -6,7 +6,7 @@ Instructions for the coding agent (opencode). Read this whole file before doing 
 
 ## 1. Project goal
 
-Build the **backend data layer** for Bhakti Vani, a lyrics-first Gujarati/English devotional app.
+Build the **backend data layer** for ANVAY, a lyrics-first Gujarati/English devotional app.
 
 Priority order: **data first**, then API. We collect only **open, public-domain or openly licensed** devotional text, classify it, store it in **MongoDB**, and generate offline packs.
 

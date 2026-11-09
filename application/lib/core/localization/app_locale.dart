@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Representation of a supported devotional language in Bhakti Vani
+/// Representation of a supported devotional language in ANVAY
 class AppLocaleItem {
   final String code;
   final String nativeName;

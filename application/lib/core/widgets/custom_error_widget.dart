@@ -3,7 +3,7 @@ import '../constants/app_colors.dart';
 import '../localization/app_localizations.dart';
 
 /// A custom widget to display when an uncaught Flutter error occurs.
-/// It replaces the default red error screen with a user‑friendly UI matching Bhakti Vani.
+/// It replaces the default red error screen with a user‑friendly UI matching ANVAY.
 class CustomErrorWidget extends StatelessWidget {
   final FlutterErrorDetails details;
 

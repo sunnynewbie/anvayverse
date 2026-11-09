@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D07-mahakali",
   "deity": {
     "id": "D07-mahakali",
@@ -84,7 +84,7 @@
           "meaning": null,
           "textDeva": "मा पावा ते गढथी उतर्या महाकाळी रे, वसाव्युं चांपानेर महाकाळी रे ।\nधन्य धन्य पावागढनी राय, मा काळिका दर्शन सुखदाय ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -105,7 +105,7 @@
           "meaning": null,
           "textDeva": "खप्पर त्रिशूळ कर धारी, रक्तबीज सिंहासन हारी ।\nगळामां मुण्डमाळा सोहे, भक्तजनोनां मन मोहे ॥ धन्य धन्य पावागढनी राय...",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -126,7 +126,7 @@
           "meaning": null,
           "textDeva": "जे कोई नर-नारी पावागढ आवे, श्रद्धाथी शीश नमावे ।\nतेनां सघळां दुःखडां भांगे, काळिका मात वहारे धावे ॥ धन्य धन्य पावागढनी राय...",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         }
       ]

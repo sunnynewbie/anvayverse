@@ -1,7 +1,7 @@
 abstract final class AppStrings {
   // App Identity
-  static const String appNameGu = 'ભક્તિ વાણી';
-  static const String appNameEng = 'Bhakti Vani';
+  static const String appNameGu = 'અન્વય';
+  static const String appNameEng = 'ANVAY';
   static const String appTagline = 'શાશ્વત મંત્રો, સ્તોત્ર અને આરતી ભંડાર';
 
   // Navigation Tray (Figma 1:1) — fallback constants (prefer AppLocalizations.of(context) in UI)

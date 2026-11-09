@@ -9,10 +9,10 @@ class AppLocalizationsTe extends AppLocalizations {
   AppLocalizationsTe([String locale = 'te']) : super(locale);
 
   @override
-  String get appName => 'భక్తి వాణి';
+  String get appName => 'అన్వయ';
 
   @override
-  String get appNameSub => 'Bhakti Vani';
+  String get appNameSub => 'ANVAY';
 
   @override
   String get appTagline => 'శాశ్వత మంత్రాలు, స్తోత్రాలు మరియు ఆరతుల భాండాగారం';

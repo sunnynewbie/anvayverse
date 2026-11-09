@@ -9,10 +9,10 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'Bhakti Vani';
+  String get appName => 'ANVAY';
 
   @override
-  String get appNameSub => 'Sacred Hymns';
+  String get appNameSub => 'अन्वय';
 
   @override
   String get appTagline => 'Eternal Mantras, Stotras and Aarti Treasury';

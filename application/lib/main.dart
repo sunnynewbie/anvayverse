@@ -26,12 +26,12 @@ void main() async {
   await initServiceLocator();
   // Anonymous privacy-first session & first-run telemetry
   sl<AppAnalyticsService>().initSessionAndCheckFirstInstall();
-  runApp(const BhaktiVaniApp());
+  runApp(const AnvayApp());
 
 }
 
-class BhaktiVaniApp extends StatelessWidget {
-  const BhaktiVaniApp({super.key});
+class AnvayApp extends StatelessWidget {
+  const AnvayApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -103,5 +103,5 @@ class BhaktiVaniApp extends StatelessWidget {
       ),
     ),
   );
-}
+  }
 }

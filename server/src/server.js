@@ -26,13 +26,12 @@ const PORT = process.env.PORT || 6500;
 
 // Initialize ApiShield Enterprise Protection
 const shield = new ApiShield({
-  secret: process.env.API_SHIELD_SECRET || 'bhaktivani_secure_master_key_2026_xyz',
+  secret: process.env.API_SHIELD_SECRET || 'anvay_secure_master_key_2026_xyz',
   excludePaths: [
     /^\/$/,
     /^\/api$/,
     /^\/api\/health/,
     /^\/api\/docs/,
-    /^\/api\/languages/,
     /^\/api\/events/,
     /^\/api\/shield\/handshake/,
     /^\/favicon\.ico/,
@@ -100,7 +99,7 @@ app.get('/', (req, res) => {
 app.get('/api', (req, res) => {
   res.json({
     ok: true,
-    service: 'bhaktivani-api',
+    service: 'anvay-api',
     status: 'online',
     endpoints: {
       health: '/api/health',
@@ -123,7 +122,7 @@ app.get('/api/health', async (req, res) => {
   } catch (e) {
     // MongoDB unavailable - report degraded state
   }
-  res.json({ ok: true, service: 'bhaktivani-api', db: dbOk ? 'mongodb' : 'unavailable' });
+  res.json({ ok: true, service: 'anvay-api', db: dbOk ? 'mongodb' : 'unavailable' });
 });
 
 // ApiShield handshake verification (public diagnostic endpoint)
@@ -246,7 +245,7 @@ app.use('/api', (req, res) => {
 // Start server if executed directly
 if (require.main === module) {
   app.listen(PORT, () => {
-    console.log(`Bhakti Vani API listening on http://localhost:${PORT}`);
+    console.log(`ANVAY API listening on http://localhost:${PORT}`);
   });
 }
 

@@ -377,8 +377,8 @@ void main() {
       expect(find.byType(Image), findsOneWidget);
 
       // Verify spiritual titles
-      expect(find.text('ભક્તિ વાણી'), findsOneWidget);
-      expect(find.text('B H A K T I   V A N I'), findsOneWidget);
+      expect(find.text('અન્વય'), findsOneWidget);
+      expect(find.text('A N V A Y'), findsOneWidget);
       expect(find.text('॥ ॐ नमः शिवाय ॥'), findsOneWidget);
       expect(find.byType(CircularProgressIndicator), findsOneWidget);
     });

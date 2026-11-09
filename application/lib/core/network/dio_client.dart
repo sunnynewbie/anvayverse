@@ -19,7 +19,7 @@ class DioClient {
             ApiShieldClient(
               secret: const String.fromEnvironment(
                 'API_SHIELD_SECRET',
-                defaultValue: 'bhaktivani_secure_master_key_2026_xyz',
+                defaultValue: 'anvay_secure_master_key_2026_xyz',
               ),
             ),
         dio = customDio ??
@@ -32,7 +32,7 @@ class DioClient {
                 headers: {
                   'Accept': 'application/json',
                   'Content-Type': 'application/json',
-                  'X-Requested-With': 'BhaktiVaniMobileApp',
+                  'X-Requested-With': 'AnvayMobileApp',
                   'Accept-Language': 'en',
                 },
                 responseType: ResponseType.json,

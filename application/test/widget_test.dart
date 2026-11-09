@@ -17,7 +17,7 @@ void main() {
     await sl.reset();
   });
 
-  testWidgets('Bhakti Vani smoke test initializes and renders app', (WidgetTester tester) async {
+  testWidgets('ANVAY smoke test initializes and renders app', (WidgetTester tester) async {
     await initServiceLocator();
 
     // Replace live network with synchronous fakes to prevent hanging timers
@@ -28,7 +28,7 @@ void main() {
     sl.unregister<DeityRepository>();
     sl.registerLazySingleton<DeityRepository>(() => FakeDeityRepository());
 
-    await tester.pumpWidget(const BhaktiVaniApp());
+    await tester.pumpWidget(const AnvayApp());
     await tester.pumpAndSettle();
 
     expect(find.byType(MaterialApp), findsOneWidget);

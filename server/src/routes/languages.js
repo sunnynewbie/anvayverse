@@ -1,4 +1,4 @@
-// Bhakti Vani - Multilingual Localization Registry & Controller
+// ANVAY - Multilingual Localization Registry & Controller
 // 7 Indian Languages + English (Total 8 Supported Locales)
 
 const SUPPORTED_LANGUAGES = [
@@ -86,8 +86,8 @@ const SUPPORTED_LANGUAGES = [
 
 const TRANSLATIONS = {
   gu: {
-    appName: 'ભક્તિ વાણી',
-    appNameSub: 'Bhakti Vani',
+    appName: 'અન્વય',
+    appNameSub: 'ANVAY',
     appTagline: 'શાશ્વત મંત્રો, સ્તોત્ર અને આરતી ભંડાર',
     tabHome: 'ગૃહ',
     tabDeities: 'દેવ દર્શન',
@@ -122,8 +122,8 @@ const TRANSLATIONS = {
     clear: 'સાફ કરો',
   },
   hi: {
-    appName: 'भक्ति वाणी',
-    appNameSub: 'Bhakti Vani',
+    appName: 'अन्वय',
+    appNameSub: 'ANVAY',
     appTagline: 'शाश्वत मंत्र, स्तोत्र एवं आरती भंडार',
     tabHome: 'गृह',
     tabDeities: 'देव दर्शन',
@@ -158,8 +158,8 @@ const TRANSLATIONS = {
     clear: 'साफ़ करें',
   },
   sa: {
-    appName: 'भक्ति वाणी',
-    appNameSub: 'Bhakti Vani',
+    appName: 'अन्वय',
+    appNameSub: 'ANVAY',
     appTagline: 'शाश्वत मन्त्राः स्तोत्राणि च आरती संग्रहः',
     tabHome: 'गृहम्',
     tabDeities: 'देव दर्शनम्',
@@ -194,8 +194,8 @@ const TRANSLATIONS = {
     clear: 'शोधयतु',
   },
   mr: {
-    appName: 'भक्ती वाणी',
-    appNameSub: 'Bhakti Vani',
+    appName: 'अन्वय',
+    appNameSub: 'ANVAY',
     appTagline: 'शाश्वत मंत्र, स्तोत्रे आणि आरती संग्रह',
     tabHome: 'मुख्य',
     tabDeities: 'देव दर्शन',
@@ -230,8 +230,8 @@ const TRANSLATIONS = {
     clear: 'साफ करा',
   },
   bn: {
-    appName: 'ভক্তি বাণী',
-    appNameSub: 'Bhakti Vani',
+    appName: 'অন্বয়',
+    appNameSub: 'ANVAY',
     appTagline: 'শাশ্বত মন্ত্র, স্তোত্র এবং আরতি ভান্ডার',
     tabHome: 'হোম',
     tabDeities: 'দেব দর্শন',
@@ -266,8 +266,8 @@ const TRANSLATIONS = {
     clear: 'মুছুন',
   },
   ta: {
-    appName: 'பக்தி வாணி',
-    appNameSub: 'Bhakti Vani',
+    appName: 'அன்வய',
+    appNameSub: 'ANVAY',
     appTagline: 'புனித மந்திரங்கள், ஸ்தோத்திரங்கள் மற்றும் ஆரத்தி களஞ்சியம்',
     tabHome: 'முகப்பு',
     tabDeities: 'தெய்வ தரிசனம்',
@@ -302,8 +302,8 @@ const TRANSLATIONS = {
     clear: 'அழிக்கவும்',
   },
   te: {
-    appName: 'భక్తి వాణి',
-    appNameSub: 'Bhakti Vani',
+    appName: 'అన్వయ',
+    appNameSub: 'ANVAY',
     appTagline: 'శాశ్వత మంత్రాలు, స్తోత్రాలు మరియు ఆరతుల భాండాగారం',
     tabHome: 'హోమ్',
     tabDeities: 'దైవ దర్శనం',
@@ -338,8 +338,8 @@ const TRANSLATIONS = {
     clear: 'క్లియర్ చేయండి',
   },
   en: {
-    appName: 'Bhakti Vani',
-    appNameSub: 'Sacred Hymns',
+    appName: 'ANVAY',
+    appNameSub: 'अन्वय',
     appTagline: 'Eternal Mantras, Stotras and Aarti Treasury',
     tabHome: 'Home',
     tabDeities: 'Deities',

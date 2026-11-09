@@ -260,8 +260,8 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
                                   else ...[
                                     Text(
                                       settingsState.versionData != null
-                                          ? 'Bhakti Vani Content v${settingsState.versionData!['version']} • શાસ્ત્રોક્ત અને પ્રામાણિક'
-                                          : 'Bhakti Vani Version 2.4 • શાસ્ત્રોક્ત અને પ્રામાણિક',
+                                          ? 'ANVAY Content v${settingsState.versionData!['version']} • શાસ્ત્રોક્ત અને પ્રામાણિક'
+                                          : 'ANVAY Version 2.4 • શાસ્ત્રોક્ત અને પ્રામાણિક',
                                       style: AppTypography.cardSubtitle.copyWith(fontSize: 10),
                                     ),
                                     const SizedBox(height: 4),

@@ -1,5 +1,5 @@
 /**
- * High-performance Indic Unicode Script Transliterator for Bhakti Vani API.
+ * High-performance Indic Unicode Script Transliterator for ANVAY API.
  * Transliterates Roman/IAST or Brahmi-derived scripts (Gujarati/Devanagari)
  * into target Indian languages (Gujarati, Hindi, Sanskrit, Marathi, Bengali, Telugu, Tamil).
  */

@@ -136,7 +136,7 @@ function mockRes() {
 }
 
 async function runTests() {
-  console.log('--- Starting Bhakti Vani API Test Suite ---');
+  console.log('--- Starting ANVAY API Test Suite ---');
 
   const works = require('./src/routes/works');
   const deities = require('./src/routes/deities');

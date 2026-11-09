@@ -1,4 +1,4 @@
-import 'package:bhaktivaani/core/localization/app_localizations.dart';
+import '../../../../core/localization/app_localizations.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../deities/domain/entities/deity_entity.dart';
 import '../../../deities/domain/usecases/get_deities_usecase.dart';

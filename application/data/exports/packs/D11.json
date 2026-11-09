@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D11",
   "deity": {
     "id": "D11",
@@ -84,7 +84,7 @@
           "text": "ૐ જય સૂર્ય ભગવાન, જય હો દિનકર ભગવાન,\nજગત કે નેત્ર સ્વરૂપા, તુમ હો ત્રિગુણ સ્વરૂપા,\nધરત સબ હી તવ ધ્યાન, ૐ જય સૂર્ય ભગવાન.",
           "textDeva": "ॐ जय सूर्य भगवान, जय हो दिनकर भगवान,\nजगत के नेत्र स्वरूपा, तुम हो त्रिगुण स्वरूपा,\nधरत सब ही तव ध्यान, ॐ जय सूर्य भगवान.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Om Jai Surya Bhagwan, Jai Ho Dinkara Bhagwan,\nJagata ke netra swaroopa, tuma ho triguna swaroopa,\nDharata saba hee tava dhyana, Om Jai Surya Bhagwan.",
           "meaning": null,
           "isRefrain": true
@@ -105,7 +105,7 @@
           "text": "સારથી અરુણ હૈં પ્રભુ તુમ, શ્વેત કમલધારી,\nઅશ્વ હૈં સાત તુમ્હારે, કોટિ કિરણ પસારે,\nતુમ હો દેવ મહાન, ૐ જય સૂર્ય ભગવાન.",
           "textDeva": "सारथी अरुण हैं प्रभु तुम, श्वेत कमलधारी,\nअश्व हैं सात तुम्हारे, कोटि किरण पसारे,\nतुम हो देव महान, ॐ जय सूर्य भगवान.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Sarathi Aruna hain prabhu tuma, shweta kamaladhari,\nAshwa hain sata tumhare, koti kirana pasare,\nTuma ho deva mahana, Om Jai Surya Bhagwan.",
           "meaning": null,
           "isRefrain": false
@@ -126,7 +126,7 @@
           "text": "ઊષાકાલ મેં જબ તુમ, ઉદયાચલ આતે,\nફૈલાતે ઉજિયારા, જાગતા તબ જગ સારા,\nકરેં સબ તબ ગુણગાન, ૐ જય સૂર્ય ભગવાન.",
           "textDeva": "ऊषाकाल में जब तुम, उदयाचल आते,\nफैलाते उजियारा, जागता तब जग सारा,\nकरें सब तब गुणगान, ॐ जय सूर्य भगवान.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Ushakala mein jaba tuma, udayachala aate,\nPhailate ujiyara, jagata taba jaga sara,\nKarain saba taba gunagana, Om Jai Surya Bhagwan.",
           "meaning": null,
           "isRefrain": false
@@ -147,7 +147,7 @@
           "text": "સંધ્યા મેં ભુવનેશ્વર અસ્તાચલ જાતે,\nગોધૂલિ બેલા મેં, હર ઘર હર આંગન મેં,\nહો તવ મહિમા ગાન, ૐ જય સૂર્ય ભગવાન.",
           "textDeva": "संध्या में भुवनेश्वर अस्ताचल जाते,\nगोधूलि बेला में, हर घर हर आंगन में,\nहो तव महिमा गान, ॐ जय सूर्य भगवान.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Sandhya mein bhuvaneshwara astachala jaate,\nGodhooli bela mein, hara ghara hara aangana mein,\nHo tava mahima gana, Om Jai Surya Bhagwan.",
           "meaning": null,
           "isRefrain": false
@@ -221,7 +221,7 @@
           "text": "તતો યુદ્ધપરિશ્રાન્તં સમરે ચિન્તયા સ્થિતમ્ ૤\nરાવણં ચાગ્રતો દૃષ્ટ્વા યુદ્ધાય સમુપસ્થિતમ્ ૥ ૧ ૥",
           "textDeva": "ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम् ।\nरावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम् ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "tato yuddhapariśrāntaṃ samare cintayā sthitam |\nrāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam || १ ||",
           "meaning": null,
           "isRefrain": false
@@ -242,7 +242,7 @@
           "text": "દૈવતૈશ્ચ સમાગમ્ય દ્રષ્ટુમભ્યાગતો રણમ્ ૤\nઉપાગમ્યાબ્રવીદ્રામમગસ્ત્યો ભગવાનૃષિઃ ૥ ૨ ૥",
           "textDeva": "दैवतैश्च समागम्य द्रष्टुमभ्यागतो रणम् ।\nउपागम्याब्रवीद्राममगस्त्यो भगवानृषिः ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "daivataiśca samāgamya draṣṭumabhyāgato raṇam |\nupāgamyābravīdrāmamagastyo bhagavānṛṣiḥ || २ ||",
           "meaning": null,
           "isRefrain": false
@@ -263,7 +263,7 @@
           "text": "રામ રામ મહાબાહો શૃણુ ગુહ્યં સનાતનમ્ ૤\nયેન સર્વાનરીન વત્સ સમરે વિજયિષ્યસિ ૥ ૩ ૥",
           "textDeva": "राम राम महाबाहो शृणु गुह्यं सनातनम् ।\nयेन सर्वानरीन वत्स समरे विजयिष्यसि ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "rāma rāma mahābāho śṛṇu guhyaṃ sanātanam |\nyena sarvānarīna vatsa samare vijayiṣyasi || ३ ||",
           "meaning": null,
           "isRefrain": false
@@ -284,7 +284,7 @@
           "text": "આદિત્યહૃદયં પુણ્યં સર્વશત્રુવિનાશનમ્ ૤\nજયાવહં જપેન્નિત્યમક્ષયં પરમં શિવમ્ ૥ ૪ ૥",
           "textDeva": "आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम् ।\nजयावहं जपेन्नित्यमक्षयं परमं शिवम् ॥ ४ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "ādityahṛdayaṃ puṇyaṃ sarvaśatruvināśanam |\njayāvahaṃ japennityamakṣayaṃ paramaṃ śivam || ४ ||",
           "meaning": null,
           "isRefrain": false
@@ -358,7 +358,7 @@
           "text": "આદિદેવ નમસ્તુભ્યં પ્રસીદ મમ ભાસ્કર ।\nદિવાકર નમસ્તુભ્યં પ્રભાકર નમોઽસ્તુ તે ॥",
           "textDeva": "आदिदेव नमस्तुभ्यं प्रसीद मम भास्कर ।\nदिवाकर नमस्तुभ्यं प्रभाकर नमोऽस्तु ते ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Adideva namastubhyam praseeda mama bhaskara |\nDivakara namastubhyam prabhakara namostu te ||",
           "meaning": null,
           "isRefrain": false
@@ -379,7 +379,7 @@
           "text": "સપ્તાશ્વરથમારૂઢં પ્રચંડં કાશ્યપાત્મજમ્ ।\nશ્વેતપદ્મધરં દેવં તં સૂર્યં પ્રણમામ્યહમ્ ॥",
           "textDeva": "सप्ताश्वरथमारूढं प्रचंडं काश्यपात्मजम् ।\nश्वेतपद्मधरं देवं तं सूर्यं प्रणमाम्यहम् ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Saptashwarathamaroodham prachandam kashyapatmajam |\nShwetapadmadharam devam tam sooryam pranamamyaham ||",
           "meaning": null,
           "isRefrain": false
@@ -400,7 +400,7 @@
           "text": "લોહિતં રથમારૂઢં સર્વલોકશુભપ્રદમ્ ।\nમહાપાપહરં દેવં તં સૂર્યં પ્રણમામ્યહમ્ ॥",
           "textDeva": "लोहितं रथमारूढं सर्वलोकशुभप्रदम् ।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम् ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Lohitam rathamaroodham sarvalokashubhapradam |\nMahapapaharam devam tam sooryam pranamamyaham ||",
           "meaning": null,
           "isRefrain": false
@@ -421,7 +421,7 @@
           "text": "ત્રૈગુણ્યં ચ મહાસત્ત્વં બ્રહ્મવિષ્ણુમહેશ્વરમ્ ।\nમહાપાપહરં દેવં તં સૂર્યં પ્રણમામ્યહમ્ ॥",
           "textDeva": "त्रैगुण्यं च महासत्त्वं ब्रह्मविष्णुमहेश्वरम् ।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम् ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Traigunyam cha mahasattvam Brahmavishnumaheshwaram |\nMahapapaharam devam tam sooryam pranamamyaham ||",
           "meaning": null,
           "isRefrain": false
@@ -442,7 +442,7 @@
           "text": "સૂર્યાષ્ટકં પઠેન્નિત્યં ગૃહપીડાપ્રણાશનમ્ ।\nઅપુત્રો લભતે પુત્રં દરિદ્રો ધનવાન્ ભવેત્ ॥",
           "textDeva": "सूर्याष्टकं पठेन्नित्यं गृहपीडाप्रणाशनम् ।\nअपुत्रो लभते पुत्रं दरिद्रो धनवान् भवेत् ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Sooryashtakam pathennityam grihapeedapranashanam |\nAputro labhate putram daridro dhanavan bhavet ||",
           "meaning": null,
           "isRefrain": false
@@ -515,7 +515,7 @@
           "text": "નમોઽસ્તુ સૂર્યમણ્ડલાય દીપ્તિકરાય તેજસે ૤\nસર્વલોકપ્રકાશાય પરમાત્મસ્વરૂપિણે ૥ ૧ ૥",
           "textDeva": "नमोऽस्तु सूर्यमण्डलाय दीप्तिकराय तेजसे ।\nसर्वलोकप्रकाशाय परमात्मस्वरूपिणे ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "namo'stu sūryamaṇḍalāya dīptikarāya tejase |\nsarvalokaprakāśāya paramātmasvarūpiṇe || १ ||",
           "meaning": null,
           "isRefrain": false
@@ -536,7 +536,7 @@
           "text": "મણ્ડલં તેજસાં પૂર્ણં દિવ્યભાસ્વરકાન્તિમત્ ૤\nસર્વપાપહરં પુણ્યં તસ્મૈ સૂર્યાત્મને નમઃ ૥ ૨ ૥",
           "textDeva": "मण्डलं तेजसां पूर्णं दिव्यभास्वरकान्तिमत् ।\nसर्वपापहरं पुण्यं तस्मै सूर्यात्मने नमः ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "maṇḍalaṃ tejasāṃ pūrṇaṃ divyabhāsvarakāntimat |\nsarvapāpaharaṃ puṇyaṃ tasmai sūryātmane namaḥ || २ ||",
           "meaning": null,
           "isRefrain": false
@@ -557,7 +557,7 @@
           "text": "આરોગ્યદં જ્ઞાનદં ચ ભક્તાનાં વરદાયકમ્ ૤\nત્રૈલોક્યપૂજિતં દેવં વન્દે સૂર્યમહર્નિશમ્ ૥ ૩ ૥",
           "textDeva": "आरोग्यदं ज्ञानदं च भक्तानां वरदायकम् ।\nत्रैलोक्यपूजितं देवं वन्दे सूर्यमहर्निशम् ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "ārogyadaṃ jñānadaṃ ca bhaktānāṃ varadāyakam |\ntrailokyapūjitaṃ devaṃ vande sūryamaharniśam || ३ ||",
           "meaning": null,
           "isRefrain": false
@@ -578,7 +578,7 @@
           "text": "સૂર્યમણ્ડલસ્તોત્રં તુ યઃ પઠેચ્છ્રદ્ધયાન્વિતઃ ૤\nસર્વવ્યાધિવિનિર્મુક્તઃ સૂર્યલોકે મહીયતે ૥ ૪ ૥",
           "textDeva": "सूर्यमण्डलस्तोत्रं तु यः पठेच्छ्रद्धयान्वितः ।\nसर्वव्याधिविनिर्मुक्तः सूर्यलोके महीयते ॥ ४ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "sūryamaṇḍalastotraṃ tu yaḥ paṭhecchraddhayānvitaḥ |\nsarvavyādhivinirmuktaḥ sūryaloke mahīyate || ४ ||",
           "meaning": null,
           "isRefrain": false
@@ -651,7 +651,7 @@
           "text": "આદિદેવ નમસ્તુભ્યં પ્રસીદ મમ ભાસ્કર ૤\nદિવાકર નમસ્તુભ્યં પ્રભાકર નમોઽસ્તુ તે ૥ ૧ ૥",
           "textDeva": "आदिदेव नमस्तुभ्यं प्रसीद मम भास्कर ।\nदिवाकर नमस्तुभ्यं प्रभाकर नमोऽस्तु ते ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "ādideva namastubhyaṃ prasīda mama bhāskara |\ndivākara namastubhyaṃ prabhākara namo'stu te || १ ||",
           "meaning": null,
           "isRefrain": false
@@ -672,7 +672,7 @@
           "text": "સપ્તાશ્વરથમારૂઢં પ્રચણ્ડં કશ્યપાત્મજમ્ ૤\nશ્વેતપદ્મધરં દેવં તં સૂર્યં પ્રણમામ્યહમ્ ૥ ૨ ૥",
           "textDeva": "सप्ताश्वरथमारूढं प्रचण्डं कश्यपात्मजम् ।\nश्वेतपद्मधरं देवं तं सूर्यं प्रणमाम्यहम् ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "saptāśvarathamārūḍhaṃ pracaṇḍaṃ kaśyapātmajam |\nśvetapadmadharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham || २ ||",
           "meaning": null,
           "isRefrain": false
@@ -693,7 +693,7 @@
           "text": "લોહિતં રથમારૂઢં સર્વલોકપિતામહમ્ ૤\nમહાપાપહરં દેવં તં સૂર્યં પ્રણમામ્યહમ્ ૥ ૩ ૥",
           "textDeva": "लोहितं रथमारूढं सर्वलोकपितामहम् ।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम् ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "lohitaṃ rathamārūḍhaṃ sarvalokapitāmaham |\nmahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmyaham || ३ ||",
           "meaning": null,
           "isRefrain": false
@@ -714,7 +714,7 @@
           "text": "સૂર્યાષ્ટકં પઠેન્નિત્યં ગૃહપીડ઼ાપ્રણાશનમ્ ૤\nઅપુત્રો લભતે પુત્રં દરિદ્રો ધનવાન્ભવેત્ ૥ ૪ ૥",
           "textDeva": "सूर्याष्टकं पठेन्नित्यं गृहपीड़ाप्रणाशनम् ।\nअपुत्रो लभते पुत्रं दरिद्रो धनवान्भवेत् ॥ ४ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "sūryāṣṭakaṃ paṭhennityaṃ gṛhapīḍa़ाpraṇāśanam |\naputro labhate putraṃ daridro dhanavānbhavet || ४ ||",
           "meaning": null,
           "isRefrain": false

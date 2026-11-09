@@ -23,7 +23,7 @@ abstract class AppAnalyticsService {
 }
 
 class AppAnalyticsServiceImpl implements AppAnalyticsService {
-  static const String _kPrefFirstInstallLogged = 'bhakti_vani_telemetry_install_logged';
+  static const String _kPrefFirstInstallLogged = 'anvay_telemetry_install_logged';
   final DioClient _dioClient;
 
   AppAnalyticsServiceImpl({required DioClient dioClient}) : _dioClient = dioClient;

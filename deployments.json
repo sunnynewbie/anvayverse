@@ -25,6 +25,21 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.1",
       "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.1/bhakti-vani-v0.1.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.2",
+      "buildNumber": 2,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-07T14:10:45.719Z",
+      "apkFileName": "bhakti-vani-v0.2.apk",
+      "apkSizeBytes": 58569038,
+      "apkSizeMb": 55.9,
+      "sha256": "3754f203892872b92dc09acc74dc2e97ef2872a782e06924b3f9fe83694e2256",
+      "notes": "- ef84edc feat(accessibility): standardize semantics hints across 8 languages and add clear button to ongoing player",
+      "archivePath": "archive/apks/bhakti-vani-v0.2.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.2",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.2/bhakti-vani-v0.2.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }

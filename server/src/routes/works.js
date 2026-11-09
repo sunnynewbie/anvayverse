@@ -54,7 +54,7 @@ function formatWork(work, targetLang) {
         text: dynamicText,
         textDeva: textDeva || (textGu ? transliterate(textGu, 'hi') : transliterate(textEn, 'hi')),
         script: targetLang || st.script || (textDeva ? 'deva' : 'gu'),
-        transliteratedBy: st.transliteratedBy || 'Bhakti Vani Verified Transliteration Engine',
+        transliteratedBy: st.transliteratedBy || 'ANVAY Verified Transliteration Engine',
         iast: textEn,
         text_en: textEn,
         meaning: st.meaning || null,

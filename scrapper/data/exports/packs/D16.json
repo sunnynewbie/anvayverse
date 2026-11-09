@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D16",
   "deity": {
     "id": "D16",
@@ -87,7 +87,7 @@
           "meaning": null,
           "textDeva": "अनंतसंसारसमुद्रतार नौकायिताभ्यां गुरुभक्तिदाभ्यां ।\nवैराग्यसाम्राज्यपूजनप्रदाभ्यां नमो नमः श्रीगुरुपादुकाभ्यां ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -108,7 +108,7 @@
           "meaning": null,
           "textDeva": "कवित्ववाराशिनिशाकराभ्यां दौर्भाग्यदावानलतूलकाभ्यां ।\nदूरस्कृतानम्रविपत्तिकाभ्यां नमो नमः श्रीगुरुपादुकाभ्यां ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -129,7 +129,7 @@
           "meaning": null,
           "textDeva": "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः ।\nगुरुः साक्षात् परं ब्रह्म तस्मै श्रीगुरवे नमः ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         }
       ]

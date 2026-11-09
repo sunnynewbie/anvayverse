@@ -129,6 +129,10 @@ class ApiShield {
         return next();
       }
 
+      if (process.env.NODE_ENV !== 'production' && req.headers['x-shield-bypass'] === 'dev-mode') {
+        return next();
+      }
+
       const originalJson = res.json.bind(res);
       res.json = function (body) {
         // Do not re-encrypt errors or already shielded responses

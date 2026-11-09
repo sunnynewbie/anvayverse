@@ -1,4 +1,4 @@
-/// Production-grade Indic Unicode script transliterator for Bhakti Vani.
+/// Production-grade Indic Unicode script transliterator for ANVAY.
 ///
 /// Translates Brahmi-derived Gujarati Unicode code points (U+0A81..U+0AF9)
 /// into parallel Devanagari (Hindi, Sanskrit, Marathi), Bengali, Telugu, and Tamil.

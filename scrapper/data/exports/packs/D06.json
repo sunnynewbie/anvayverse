@@ -1,4 +1,4 @@
-{
+﻿{
   "deityId": "D06",
   "deity": {
     "id": "D06",
@@ -85,7 +85,7 @@
           "text": "આરતી કીજે હનુમાન લલા કી,\nદુષ્ટ દલન રઘુનાથ કલા કી.",
           "textDeva": "आरती कीजे हनुमान लला की,\nदुष्ट दलन रघुनाथ कला की.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Aarti kije Hanuman Lala ki,\nDushta dalana Raghunatha kala ki.",
           "meaning": null,
           "isRefrain": true
@@ -106,7 +106,7 @@
           "text": "જાકે બલ સે ગિરિવર કાંપે,\nરોગ દોષ જાકે નિકટ ન ઝાંકે.\nઅંજની પુત્ર મહા બલદાઈ,\nસંતન કે પ્રભુ સદા સહાઈ.",
           "textDeva": "जाके बल से गिरिवर कांपे,\nरोग दोष जाके निकट न झांके.\nअंजनी पुत्र महा बलदाई,\nसंतन के प्रभु सदा सहाई.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Jake bala se girivara kampe,\nRoga dosha jake nikata na jhanke.\nAnjani putra maha baladai,\nSantana ke prabhu sada sahai.",
           "meaning": null,
           "isRefrain": false
@@ -127,7 +127,7 @@
           "text": "દે વીરા રઘુનાથ પઠાએ,\nલંકા જારિ સિયા સુધિ લાયે.\nલંકા સો કોટ સમુદ્ર સી ખાઈ,\nજાત પવનસુત બાર ન લાઈ.",
           "textDeva": "दे वीरा रघुनाथ पठाए,\nलंका जारि सिया सुधि लाये.\nलंका सो कोट समुद्र सी खाई,\nजात पवनसुत बार न लाई.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "De veera Raghunatha pathaye,\nLanka jari Siya sudhi laye.\nLanka so kota samudra see khai,\nJata Pavanasuta bara na lai.",
           "meaning": null,
           "isRefrain": false
@@ -148,7 +148,7 @@
           "text": "લંકા જારિ અસુર સંહારે,\nસિયારામ જી કે કાજ સંવારે.\nલક્ષ્મણ મૂર્છિત પડે સકારે,\nલાયે સંજીવન પ્રાણ ઉબારે.",
           "textDeva": "लंका जारि असुर संहारे,\nसियाराम जी के काज संवारे.\nलक्ष्मण मूर्छित पडे सकारे,\nलाये संजीवन प्राण उबारे.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Lanka jari asura samhare,\nSiyaram ji ke kaja samvare.\nLakshmana murchhita pade sakare,\nLaye sanjeevana prana ubare.",
           "meaning": null,
           "isRefrain": false
@@ -169,7 +169,7 @@
           "text": "પૈઠિ પાતાલ તોરિ જમકારે,\nઅહિરાવણ કી ભુજા ઉખારે.\nબાંયેં ભુજા અસુર દલ મારે,\nદાહિને ભુજા સંતજન તારે.",
           "textDeva": "पैठि पाताल तोरि जमकारे,\nअहिरावण की भुजा उखारे.\nबांयें भुजा असुर दल मारे,\nदाहिने भुजा संतजन तारे.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Paithi patala tori jamakare,\nAhiravana ki bhuja ukhare.\nBanyen bhuja asura dala mare,\nDahine bhuja santajana tare.",
           "meaning": null,
           "isRefrain": false
@@ -190,7 +190,7 @@
           "text": "સુર નર મુનિ જન આરતી ઉતારૈં,\nજય જય જય હનુમાન ઉબારૈં.\nકંચન થાર કપૂર લૌ છાઈ,\nઆરતી કરત અંજના માઈ.",
           "textDeva": "सुर नर मुनि जन आरती उतारैं,\nजय जय जय हनुमान उबारैं.\nकंचन थार कपूर लौ छाई,\nआरती करत अंजना माई.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Sura nara muni jana aarti utarain,\nJai jai jai Hanuman ubarain.\nKanchana thara kapoora lau chhai,\nAarti karata Anjana mai.",
           "meaning": null,
           "isRefrain": false
@@ -211,7 +211,7 @@
           "text": "લંકવિધ્વંસ કિએ રઘુરાઈ,\nતુલસીદાસ પ્રભુ કી કીરતિ ગાઈ.\nઆરતી કીજે હનુમાન લલા કી,\nદુષ્ટ દલન રઘુનાથ કલા કી.",
           "textDeva": "लंकविध्वंस किए रघुराई,\nतुलसीदास प्रभु की कीरति गाई.\nआरती कीजे हनुमान लला की,\nदुष्ट दलन रघुनाथ कला की.",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Lankavidhvansa kie Raghurai,\nTulsidas prabhu ki keerati gai.\nAarti kije Hanuman Lala ki,\nDushta dalana Raghunatha kala ki.",
           "meaning": null,
           "isRefrain": false
@@ -285,7 +285,7 @@
           "text": "શ્રી ગુરૂ ચરન સરોજ રજ, નિજ મન મુકુરૂ સુધારિ ।\nબરનઉં રઘુબર બિમલ જસુ, જો દાયકુ ફલ ચારિ ॥",
           "textDeva": "श्री गुरू चरन सरोज रज, निज मन मुकुरू सुधारि ।\nबरनउं रघुबर बिमल जसु, जो दायकु फल चारि ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Shri Guru charana saroja raja, nija mana mukuru sudhari |\nBaranau Raghubara bimala jasu, jo dayaku phala chari ||",
           "meaning": null,
           "isRefrain": false
@@ -306,7 +306,7 @@
           "text": "બુદ્ધિહીન તનુ જાનકે, સુમિરૌં પવન કુમાર ।\nબલ બુદ્ધિ વિદ્યા દેહુ મોહિં, હરહુ કલેશ વિકાર ॥",
           "textDeva": "बुद्धिहीन तनु जानके, सुमिरौं पवन कुमार ।\nबल बुद्धि विद्या देहु मोहिं, हरहु कलेश विकार ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Buddhiheena tanu janake, sumirau Pavana Kumara |\nBala buddhi vidya dehu mohin, harahu kalesha vikara ||",
           "meaning": null,
           "isRefrain": false
@@ -327,7 +327,7 @@
           "text": "જય હનુમાન જ્ઞાન ગુન સાગર । જય કપીસ તિહું લોક ઉજાગર ॥\nરામદૂત અતુલિત બલ ધામા । અંજનિ પુત્ર પવન સુત નામા ॥",
           "textDeva": "जय हनुमान ज्ञान गुन सागर । जय कपीस तिहुं लोक उजागर ॥\nरामदूत अतुलित बल धामा । अंजनि पुत्र पवन सुत नामा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Jaya Hanumana jnana guna sagara | Jaya Kapeesa tihu loka ujagara ||\nRamadoota atulita bala dhama | Anjani putra Pavana suta nama ||",
           "meaning": null,
           "isRefrain": false
@@ -348,7 +348,7 @@
           "text": "મહાવીર વિક્રમ બજરંગી । કુમતિ નિવાર સુમતિ કે સંગી ॥\nકંચન બરન વિરાજ સુવેસા । કાનન કુંડલ કુંચિત કેસા ॥",
           "textDeva": "महावीर विक्रम बजरंगी । कुमति निवार सुमति के संगी ॥\nकंचन बरन विराज सुवेसा । कानन कुंडल कुंचित केसा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Mahaveera vikrama bajarangee | Kumati nivara sumati ke sangee ||\nKanchana barana viraja suvesa | Kanana kundala kunchita kesa ||",
           "meaning": null,
           "isRefrain": false
@@ -369,7 +369,7 @@
           "text": "હાથ બજ્ર ઔર ધ્વજા બિરાજૈ । કાંધે મૂંજ જનેઊ સાજૈ ॥\nશંકર સુવન કેસરી નંદન । તેજ પ્રતાપ મહા જગ બંદન ॥",
           "textDeva": "हाथ बज्र और ध्वजा बिराजै । कांधे मूंज जनेऊ साजै ॥\nशंकर सुवन केसरी नंदन । तेज प्रताप महा जग बंदन ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Hatha bajra aura dhwaja birajai | Kandhe moonja janeu sajai ||\nShankara suvana Kesaree nandana | Teja pratapa maha jaga bandana ||",
           "meaning": null,
           "isRefrain": false
@@ -390,7 +390,7 @@
           "text": "વિદ્યાવાન ગુની અતિ ચાતુર । રામ કાજ કરિબે કો આતુર ॥\nપ્રભુ ચરિત્ર સુનિબે કો રસિયા । રામ લખન સીતા મન બસિયા ॥",
           "textDeva": "विद्यावान गुनी अति चातुर । राम काज करिबे को आतुर ॥\nप्रभु चरित्र सुनिबे को रसिया । राम लखन सीता मन बसिया ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Vidyavana gunee ati chatura | Rama kaja karibe ko aatura ||\nPrabhu charitra sunibe ko rasiya | Rama Lakhana Seeta mana basiya ||",
           "meaning": null,
           "isRefrain": false
@@ -411,7 +411,7 @@
           "text": "સૂક્ષ્મ રૂપ ધરિ સિયહિં દિખાવા । વિકટ રૂપ ધરિ લંક જલાવા ॥\nભીમ રૂપ ધરિ અસુર સંહારે । રામચંદ્ર કે કાજ સંવારે ॥",
           "textDeva": "सूक्ष्म रूप धरि सियहिं दिखावा । विकट रूप धरि लंक जलावा ॥\nभीम रूप धरि असुर संहारे । रामचंद्र के काज संवारे ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Sookshma roopa dhari Siyahin dikhava | Vikata roopa dhari Lanka jarava ||\nBheema roopa dhari asura samhare | Ramachandra ke kaja samvare ||",
           "meaning": null,
           "isRefrain": false
@@ -432,7 +432,7 @@
           "text": "લાય સંજીવન લખન જિયાયે । શ્રી રઘુબીર હરષિ ઉર લાયે ॥\nરઘુપતિ કીન્હીં બહુત બડ઼ાઈ । તુમ મમ પ્રિય ભરતહિ સમ ભાઈ ॥",
           "textDeva": "लाय संजीवन लखन जियाये । श्री रघुबीर हरषि उर लाये ॥\nरघुपति कीन्हीं बहुत बड़ाई । तुम मम प्रिय भरतहि सम भाई ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Laye sanjeevana Lakhana jiyaye | Shri Raghabeera harashi ura laye ||\nRaghupati keenhee bahuta badai | Tuma mama priya Bharatani sama bhai ||",
           "meaning": null,
           "isRefrain": false
@@ -453,7 +453,7 @@
           "text": "સહસ્ર બદન તુમ્હારો જસ ગાવૈં । અસ કહિ શ્રીપતિ કંઠ લગાવૈં ॥\nસનકાદિક બ્રહ્માદિ મુનિસા । નારદ સારદ સહિત અહીસા ॥",
           "textDeva": "सहस्र बदन तुम्हारो जस गावैं । अस कहि श्रीपति कंठ लगावैं ॥\nसनकादिक ब्रह्मादि मुनिसा । नारद सारद सहित अहीसा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Sahasa badana tumharo jasa gavain | Asa kahi Shreepati kantha lagavain ||\nSanakadika Brahmadi munisa | Narada Sarada sahita ahisa ||",
           "meaning": null,
           "isRefrain": false
@@ -474,7 +474,7 @@
           "text": "જમ કુબેર દિક્પાલ જહાં તે । કવિ કોવિદ કહિ સકે કહાં તે ॥\nતુમ ઉપકાર સુગ્રીવહિં કીન્હાં । રામ મિલાય રાજ પદ દીન્હાં ॥",
           "textDeva": "जम कुबेर दिक्पाल जहां ते । कवि कोविद कहि सके कहां ते ॥\nतुम उपकार सुग्रीवहिं कीन्हां । राम मिलाय राज पद दीन्हां ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Jama Kubera dikpala jahan te | Kavi kovida kahi sake kahan te ||\nTuma upakara Sugreevahin keenhan | Rama milaya raja pada deenhan ||",
           "meaning": null,
           "isRefrain": false
@@ -495,7 +495,7 @@
           "text": "તુમ્હરો મંત્ર વિભીષણ માના । લંકેશ્વર ભયે સબ જગ જાના ॥\nજુગ સહસ્ત્ર જોજન પર ભાનુ । લીલ્યો તાહિ મધુર ફલ જાનૂ ॥",
           "textDeva": "तुम्हरो मंत्र विभीषण माना । लंकेश्वर भये सब जग जाना ॥\nजुग सहस्त्र जोजन पर भानु । लील्यो ताहि मधुर फल जानू ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Tumharo mantra Vibheeshana mana | Lankeshwara bhaye saba jaga jana ||\nJuga sahastra jojona para bhanu | Leelyo tahi madhura phala janu ||",
           "meaning": null,
           "isRefrain": false
@@ -516,7 +516,7 @@
           "text": "પ્રભુ મુદ્રિકા મેલિ મુખ માહીં । જલધિ લાંઘિ ગયે અચરજ નાહીં ॥\nદુર્ગમ કાજ જગત કે જેતે । સુગમ અનુગ્રહ તુમ્હરે તેતે ॥",
           "textDeva": "प्रभु मुद्रिका मेलि मुख माहीं । जलधि लांघि गये अचरज नाहीं ॥\nदुर्गम काज जगत के जेते । सुगम अनुग्रह तुम्हरे तेते ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Prabhu mudrika meli mukha maheen | Jaladhi langhi gaye acharaja naheen ||\nDurgama kaja jagata ke jete | Sugama anugraha tumhare tete ||",
           "meaning": null,
           "isRefrain": false
@@ -537,7 +537,7 @@
           "text": "રામ દુઆરે તુમ રખવારે । હોત ન આજ્ઞા બિનુ પૈસારે ॥\nસબ સુખ લહૈ તુમ્હારી સરના । તુમ રચ્છક કાહૂ કો ડરના ॥",
           "textDeva": "राम दुआरे तुम रखवारे । होत न आज्ञा बिनु पैसारे ॥\nसब सुख लहै तुम्हारी सरना । तुम रच्छक काहू को डरना ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Rama duare tuma rakhavare | Hota na ajna binu paisare ||\nSaba sukha lahai tumhari sarana | Tuma rachchhaka kahu ko darana ||",
           "meaning": null,
           "isRefrain": false
@@ -558,7 +558,7 @@
           "text": "આપન તેજ સમ્હારો આપૈ । તીનોં લોક હાંક તેં કાંપૈ ॥\nભૂત પિચાસ નિકટ નહિં આવૈ । મહાબીર જબ નામ સુનાવૈ ॥",
           "textDeva": "आपन तेज सम्हारो आपै । तीनों लोक हांक तें कांपै ॥\nभूत पिचास निकट नहिं आवै । महाबीर जब नाम सुनावै ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Aapana teja samharo aapai | Teeno loka hanka ten kampai ||\nBhoota pisacha nikata nahin aavai | Mahabeera jaba nama sunavai ||",
           "meaning": null,
           "isRefrain": false
@@ -579,7 +579,7 @@
           "text": "નાસૈ રોગ હૈરૈ સબ પીરા । જપત નિરંતર હનુમત બીરા ॥\nસંકટ તેં હનુમાન છુડાવૈ । મન ક્રમ બચન ધ્યાન જો લાવૈ ॥",
           "textDeva": "नासै रोग हैरै सब पीरा । जपत निरंतर हनुमत बीरा ॥\nसंकट तें हनुमान छुडावै । मन क्रम बचन ध्यान जो लावै ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Nasai roga harai saba peera | Japata nirantara Hanumata beera ||\nSankata ten Hanumana chhudavai | Mana krama bachana dhyana jo lavai ||",
           "meaning": null,
           "isRefrain": false
@@ -600,7 +600,7 @@
           "text": "સબ પર રામ તપસ્વી રાજા । તિન કે કાજ સકલ તુમ સાજા ॥\nઔર મનોરથ જો કોઈ લાવૈ । સોઈ અમિત જીવન ફલ પાવૈ ॥",
           "textDeva": "सब पर राम तपस्वी राजा । तिन के काज सकल तुम साजा ॥\nऔर मनोरथ जो कोई लावै । सोई अमित जीवन फल पावै ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Saba para Rama tapasvee raja | Tina ke kaja sakala tuma saja ||\nAura manoratha jo koi lavai | Soi amita jeevana phala pavai ||",
           "meaning": null,
           "isRefrain": false
@@ -621,7 +621,7 @@
           "text": "ચારોં જુગ પરતાપ તુમ્હારા । હૈ પરસિદ્ધ જગત ઉજિયારા ॥\nસાધુ સંત કે તુમ રખવારે । અસુર નિકંદન રામ દુલારે ॥",
           "textDeva": "चारों जुग परताप तुम्हारा । है परसिद्ध जगत उजियारा ॥\nसाधु संत के तुम रखवारे । असुर निकंदन राम दुलारे ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Charo juga paratapa tumhara | Hai parasiddha jagata ujiyara ||\nSadhu santa ke tuma rakhavare | Asura nikandana Rama dulare ||",
           "meaning": null,
           "isRefrain": false
@@ -642,7 +642,7 @@
           "text": "અષ્ટ સિદ્ધિ નૌ નિધિ કે દાતા । અસ બર દીન જાનકી માતા ॥\nરામ રસાયન તુમ્હરે પાસા । સદા રહો રઘુપતિ કે દાસા ॥",
           "textDeva": "अष्ट सिद्धि नौ निधि के दाता । अस बर दीन जानकी माता ॥\nराम रसायन तुम्हरे पासा । सदा रहो रघुपति के दासा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Ashta siddhi nau nidhi ke data | Asa bara deena Janaki Mata ||\nRama rasayana tumhare pasa | Sada raho Raghupati ke dasa ||",
           "meaning": null,
           "isRefrain": false
@@ -663,7 +663,7 @@
           "text": "તુમ્હરે ભજન રામ કો પાવૈ । જનમ જનમ કે દુખ બિસરાવૈ ॥\nઅન્તકાલ રઘુબર પુર જાઈ । જહાં જન્મ હરિ ભક્ત કહાઈ ॥",
           "textDeva": "तुम्हरे भजन राम को पावै । जनम जनम के दुख बिसरावै ॥\nअन्तकाल रघुबर पुर जाई । जहां जन्म हरि भक्त कहाई ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Tumhare bhajana Rama ko pavai | Janama janama ke dukha bisaravai ||\nAntakala Raghubara pura jai | Jahan janma Hari bhakta kahai ||",
           "meaning": null,
           "isRefrain": false
@@ -684,7 +684,7 @@
           "text": "ઔર દેવતા ચિત્ત ન ધરઈ । હનુમત સેઇ સર્વ સુખ કરઈ ॥\nસંકટ કટૈ મિટૈ સબ પીરા । જો સુમિરૈ હનુમત બલબીરા ॥",
           "textDeva": "और देवता चित्त न धरई । हनुमत सेइ सर्व सुख करई ॥\nसंकट कटै मिटै सब पीरा । जो सुमिरै हनुमत बलबीरा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Aura devata chitta na dharai | Hanumata sei sarva sukha karai ||\nSankata katai mitai saba peera | Jo sumirai Hanumata balabeera ||",
           "meaning": null,
           "isRefrain": false
@@ -705,7 +705,7 @@
           "text": "જૈ જૈ જૈ હનુમાન ગોસાઈં । કૃપા કરહુ ગુરુદેવ કી નાઈં ॥\nજો સત બાર પાઠ કર કોઈ । છૂટહિ બંદિ મહા સુખ હોઈ ॥",
           "textDeva": "जै जै जै हनुमान गोसाईं । कृपा करहु गुरुदेव की नाईं ॥\nजो सत बार पाठ कर कोई । छूटहि बंदि महा सुख होई ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Jai jai jai Hanumana Gosain | Kripa karahu Gurudeva ki nain ||\nJo sata bara patha kara koi | Chhootahi bandi maha sukha hoi ||",
           "meaning": null,
           "isRefrain": false
@@ -726,7 +726,7 @@
           "text": "જો યહ પઢૈ હનુમાન ચાલીસા । હોય સિદ્ધિ સાખી ગૌરીસા ॥\nતુલસીદાસ સદા હરિ ચેરા । કીજૈ નાથ હૃદય મઁહ ડેરા ॥",
           "textDeva": "जो यह पढै हनुमान चालीसा । होय सिद्धि साखी गौरीसा ॥\nतुलसीदास सदा हरि चेरा । कीजै नाथ हृदय मँह डेरा ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Jo yaha padhai Hanumana Chalisa | Hoya siddhi sakhee Gaurisa ||\nTulasidasa sada Hari chera | Keejai natha hridaya manha dera ||",
           "meaning": null,
           "isRefrain": false
@@ -747,7 +747,7 @@
           "text": "પવન તનય સંકટ હરન, મંગલ મૂરતિ રૂપ ।\nરામ લખન સીતા સહિત, હૃદય બસહુ સુર ભૂપ ॥",
           "textDeva": "पवन तनय संकट हरन, मंगल मूरति रूप ।\nराम लखन सीता सहित, हृदय बसहु सुर भूप ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Pavana tanaya sankata harana, mangala moorati roopa |\nRama Lakhana Seeta sahita, hridaya basahu sura bhoopa ||",
           "meaning": null,
           "isRefrain": false
@@ -821,7 +821,7 @@
           "text": "લાલ દેહ લાલી લસે, અરુ ધરિ લાલ લંગૂર ।\nવજ્ર દેહ દાનવ દલન, જય જય જય કપિ સૂર ॥",
           "textDeva": "लाल देह लाली लसे, अरु धरि लाल लंगूर ।\nवज्र देह दानव दलन, जय जय जय कपि सूर ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Lala deha lalee lase, aru dhari lala langoora |\nVajra deha danava dalana, jaya jaya jaya kapi soora ||",
           "meaning": null,
           "isRefrain": false
@@ -842,7 +842,7 @@
           "text": "બાલ સમય રવિ ભક્ષી લિયો તબ, તીનહું લોક ભયો અંધિયારો ।\nતાહિ સોં ત્રાસ ભયો જગ કો, યહ સંકટ કાહુ સોં જાત ન ટારો ।\nદેવન આનિ કરી બિનતી તબ, છાંડી દિયો રવિ કષ્ટ નિવારો ।\nકો નહીં જાનત હૈ જગ મેં કપિ, સંકટમોચન નામ તિહારો ॥",
           "textDeva": "बाल समय रवि भक्षी लियो तब, तीनहुं लोक भयो अंधियारो ।\nताहि सों त्रास भयो जग को, यह संकट काहु सों जात न टारो ।\nदेवन आनि करी बिनती तब, छांडी दियो रवि कष्ट निवारो ।\nको नहीं जानत है जग में कपि, संकटमोचन नाम तिहारो ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Bala samaya ravi bhakshee liyo taba, teenahun loka bhayo andhiyaro |\nTahi son trasa bhayo jaga ko, yaha sankata kahu son jata na taro |\nDevana aani karee binatee taba, chhandee diyo ravi kashta nivaro |\nKo naheen janata hai jaga mein kapi, sankatmochana nama tiharo ||",
           "meaning": null,
           "isRefrain": false
@@ -863,7 +863,7 @@
           "text": "બાલિ કી ત્રાસ કપીસ બસૈ ગિરિ, જાત મહાપ્રભુ પંથ નિહારો ।\nચૌંકિ મહામુનિ સાપ દિયો તબ, ચાહિએ કૌન બિચાર બિચારો ।\nકૈ દ્વિજ રૂપ લિવાય મહાપ્રભુ, સો તુમ દાસ કે સોક નિવારો ।\nકો નહીં જાનત હૈ જગ મેં કપિ, સંકટમોચન નામ તિહારો ॥",
           "textDeva": "बालि की त्रास कपीस बसै गिरि, जात महाप्रभु पंथ निहारो ।\nचौंकि महामुनि साप दियो तब, चाहिए कौन बिचार बिचारो ।\nकै द्विज रूप लिवाय महाप्रभु, सो तुम दास के सोक निवारो ।\nको नहीं जानत है जग में कपि, संकटमोचन नाम तिहारो ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Bali kee trasa kapeesa basai giri, jata mahaprabhu pantha niharo |\nChaunki mahamuni sapa diyo taba, chahiye kauna bichara bicharo |\nKai dwija roopa livaya mahaprabhu, so tuma dasa ke soka nivaro |\nKo naheen janata hai jaga mein kapi, sankatmochana nama tiharo ||",
           "meaning": null,
           "isRefrain": false
@@ -884,7 +884,7 @@
           "text": "અંગદ કે સંગ લેન ગયે સિય, ખોજ કપીસ યહ બૈન ઉચારો ।\nજીવત ના બચિહૌ હમ સો જુ, બિના સુધિ લાયે ઇહાં પગુ ધારો ।\nહેરી થકે તટ સિંધુ સબે તબ, લાએ સિયા-સુધિ પ્રાણ ઉબારો ।\nકો નહીં જાનત હૈ જગ મેં કપિ, સંકટમોચન નામ તિહારો ॥",
           "textDeva": "अंगद के संग लेन गये सिय, खोज कपीस यह बैन उचारो ।\nजीवत ना बचिहौ हम सो जु, बिना सुधि लाये इहां पगु धारो ।\nहेरी थके तट सिंधु सबे तब, लाए सिया-सुधि प्राण उबारो ।\nको नहीं जानत है जग में कपि, संकटमोचन नाम तिहारो ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Angada ke sanga lena gaye Siya, khoja kapeesa yaha baina ucharo |\nJeevata na bachihau hama so ju, bina sudhi laye ihan pagu dharo |\nHeree thake tata sindhu sabe taba, laye Siya-sudhi prana ubaro |\nKo naheen janata hai jaga mein kapi, sankatmochana nama tiharo ||",
           "meaning": null,
           "isRefrain": false
@@ -905,7 +905,7 @@
           "text": "રાવણ ત્રાસ દઈ સિય કો તબ, રાક્ષસી સોં કહી સોક નિવારો ।\nતાહિ સમય હનુમાન મહાપ્રભુ, જાએ મહા રજનીચર મારો ।\nચાહત સીય અસોક સોં આગિ સુ, દૈ પ્રભુમુદ્રિકા સોક નિવારો ।\nકો નહીં જાનત હૈ જગ મેં કપિ, સંકટમોચન નામ તિહારો ॥",
           "textDeva": "रावण त्रास दई सिय को तब, राक्षसी सों कही सोक निवारो ।\nताहि समय हनुमान महाप्रभु, जाए महा रजनीचर मारो ।\nचाहत सीय असोक सों आगि सु, दै प्रभुमुद्रिका सोक निवारो ।\nको नहीं जानत है जग में कपि, संकटमोचन नाम तिहारो ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Ravana trasa dai Siya ko taba, rakshasee son kahee soka nivaro |\nTahi samaya Hanumana mahaprabhu, jaye maha rajaneechara maro |\nChahata Seeya asoka son aagi su, dai prabhumudrika soka nivaro |\nKo naheen janata hai jaga mein kapi, sankatmochana nama tiharo ||",
           "meaning": null,
           "isRefrain": false
@@ -926,7 +926,7 @@
           "text": "બાન લગ્યો ઉર લછિમન કે તબ, પ્રાણ તજે સૂત રાવન મારો ।\nલૈ ગૃહ બૈદ્ય સુષેન સમેત, તબૈ ગિરિ દ્રોણ સુ બીર ઉપારો ।\nઆનિ સજીવન હાથ દિએ તબ, લછિમન કે તુમ પ્રાણ ઉબારો ।\nકો નહીં જાનત હૈ જગ મેં કપિ, સંકટમોચન નામ તિહારો ॥",
           "textDeva": "बान लग्यो उर लछिमन के तब, प्राण तजे सूत रावन मारो ।\nलै गृह बैद्य सुषेन समेत, तबै गिरि द्रोण सु बीर उपारो ।\nआनि सजीवन हाथ दिए तब, लछिमन के तुम प्राण उबारो ।\nको नहीं जानत है जग में कपि, संकटमोचन नाम तिहारो ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Bana lagyo ura Lachhimana ke taba, prana taje suta Ravana maro |\nLai griha baidya Sushena sameta, tabai giri Drona su beera uparo |\nAani sajeevana hatha diye taba, Lachhimana ke tuma prana ubaro |\nKo naheen janata hai jaga mein kapi, sankatmochana nama tiharo ||",
           "meaning": null,
           "isRefrain": false
@@ -947,7 +947,7 @@
           "text": "કાજ કિયે બડ દેવન કે તુમ, વીર મહાપ્રભુ દેખિ બિચારો ।\nકૌન સો સંકટ મોર ગરીબ કો, જો તુમસે નહિં જાત હૈ ટારો ।\nવેગિ હરો હનુમાન મહાપ્રભુ, જો કછુ સંકટ હોય હમારો ।\nકો નહીં જાનત હૈ જગ મેં કપિ, સંકટમોચન નામ તિહારો ॥",
           "textDeva": "काज किये बड देवन के तुम, वीर महाप्रभु देखि बिचारो ।\nकौन सो संकट मोर गरीब को, जो तुमसे नहिं जात है टारो ।\nवेगि हरो हनुमान महाप्रभु, जो कछु संकट होय हमारो ।\nको नहीं जानत है जग में कपि, संकटमोचन नाम तिहारो ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Kaja kiye bada devana ke tuma, veera mahaprabhu dekhi bicharo |\nKauna so sankata mora gareeba ko, jo tumase nahin jata hai taro |\nVegee haro Hanumana mahaprabhu, jo kachhu sankata hoya hamaro |\nKo naheen janata hai jaga mein kapi, sankatmochana nama tiharo ||",
           "meaning": null,
           "isRefrain": false
@@ -1021,7 +1021,7 @@
           "text": "અતુલિતબલધામં હેમશૈલાભદેહં દનુજવનકૃશાનું જ્ઞાનિનામગ્રગણ્યમ્ ।\nસકલગુણનિધાનં વાનરાણામધીશં રઘુપતિપ્રિયભક્તં વાતજાતં નમામિ ॥",
           "textDeva": "अतुलितबलधामं हेमशैलाभदेहं दनुजवनकृशानुं ज्ञानिनामग्रगण्यम् ।\nसकलगुणनिधानं वानराणामधीशं रघुपतिप्रियभक्तं वातजातं नमामि ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Atulitabaladhamam hemashailabhadeham danujavanakrishanum jnaninamagraganyam |\nSakalagunanidhanam vanaranamadheesham Raghupatipriyabhaktam vatajatam namami ||",
           "meaning": null,
           "isRefrain": false
@@ -1042,7 +1042,7 @@
           "text": "ગોષ્પદીકૃતવારીશં મશકીકૃતરાક્ષસમ્ ।\nરામાયણમહામ Mala રત્નં વંદેઽનિલાત્મજમ્ ॥",
           "textDeva": "गोष्पदीकृतवारीशं मशकीकृतराक्षसम् ।\nरामायणमहाम Mala रत्नं वंदेऽनिलात्मजम् ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Goshpadeekritavareesham mashakeekritarakshasam |\nRamayanamaharatnam vandenilatmajam ||",
           "meaning": null,
           "isRefrain": false
@@ -1063,7 +1063,7 @@
           "text": "મનોજવં મારુતતુલ્યવેગં જિતેન્દ્રિયં બુદ્ધિમતાં વરિષ્ઠમ્ ।\nવાતાત્મજં વાનરયૂથમુખ્યં શ્રીરામદૂતં શરણં પ્રપદ્યે ॥",
           "textDeva": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "Manojavam marutatulyavegam jitendriyam buddhimatam varishtham |\nVatatmajam vanarayoothamukhyam Shriramadootam sharanam prapadye ||",
           "meaning": null,
           "isRefrain": false
@@ -1138,7 +1138,7 @@
           "meaning": null,
           "textDeva": "बाल समय रवि भक्षि लियो तब, तीनहुँ लोक भयो अंधियारो ।\nताहि सों त्रास भयो जग को, यह संकट काहु सों जात न टारो ॥\nदेवन आनि करी बिनती तब, छाडि दियो रवि कष्ट निवारो ।\nको नहिं जानत है जगमें कपि, संकटमोचन नाम तिहारो ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -1159,7 +1159,7 @@
           "meaning": null,
           "textDeva": "बालि की त्रास कपीस बसै गिरि, जात महाप्रभु पंथ निहारो ।\nचौंकि महामुनि साप दियो तब, चाहिए कौन बिचार बिचारो ॥\nकै द्विजरूप लिवाय महाप्रभु, सो तुम दास के सोक निवारो ।\nको नहिं जानत है जगमें कपि, संकटमोचन नाम तिहारो ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -1180,7 +1180,7 @@
           "meaning": null,
           "textDeva": "अंगद के संग लेन गये सिय, खोज कपीस कह्यो बैन संभारो ।\nजीवत ना बचिहौ हम सों सब, लंक गये सिय खोज उतारो ॥\nजाइ अशोक बटिका महाँ सीता हि, लाय मुद्रीका सोक निवारो ।\nको नहिं जानत है जगमें कपि, संकटमोचन नाम तिहारो ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         },
         {
@@ -1201,7 +1201,7 @@
           "meaning": null,
           "textDeva": "लाल देह लाली लसे, अरु धरि लाल लंगूर ।\nवज्र देह दानव दलन, जय जय जय कपि सूर ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "isRefrain": false
         }
       ]
@@ -1273,7 +1273,7 @@
           "text": "પ્રપન્નાર્તિહર્ત્રે સુભક્તાનુરાગપ્રપૂર્ણાત્મને વાયુપુત્રાય તુભ્યમ્ ૤\nનમોઽમન્દદીપ્તિસ્ફુરત્કાઞ્ચનાભાય રામાઙ્ઘ્રિપદ્માર્પિતાશેષચિત્ત ૥ ૧ ૥",
           "textDeva": "प्रपन्नार्तिहर्त्रे सुभक्तानुरागप्रपूर्णात्मने वायुपुत्राय तुभ्यम् ।\nनमोऽमन्ददीप्तिस्फुरत्काञ्चनाभाय रामाङ्घ्रिपद्मार्पिताशेषचित्त ॥ १ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "prapannārtihartre subhaktānurāgaprapūrṇātmane vāyuputrāya tubhyam |\nnamo'mandadīptisphuratkāñcanābhāya rāmāṅghripadmārpitāśeṣacitta || १ ||",
           "meaning": null,
           "isRefrain": false
@@ -1294,7 +1294,7 @@
           "text": "મહાશૈલમુત્પાટ્ય વેગેન યાન્તં લસદ્વાલધીં સૂર્યસઙ્કાશકાન્તિમ્ ૤\nદશાનસ્ય દર્પં હરન્તં સમન્તાદ્ભજે વાયુપુત્રં પવિત્રં શરણ્યમ્ ૥ ૨ ૥",
           "textDeva": "महाशैलमुत्पाट्य वेगेन यान्तं लसद्वालधीं सूर्यसङ्काशकान्तिम् ।\nदशानस्य दर्पं हरन्तं समन्ताद्भजे वायुपुत्रं पवित्रं शरण्यम् ॥ २ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "mahāśailamutpāṭya vegena yāntaṃ lasadvāladhīṃ sūryasaṅkāśakāntim |\ndaśānasya darpaṃ harantaṃ samantādbhaje vāyuputraṃ pavitraṃ śaraṇyam || २ ||",
           "meaning": null,
           "isRefrain": false
@@ -1315,7 +1315,7 @@
           "text": "સુગ્રીવસાચિવ્યસમ્પન્નવીરં સમુદ્રોલ્લસદ્વિક્રમાનન્દભાજમ્ ૤\nઅશોકે સ્થિતાં જાનકીં તોષયન્તં નમામીશમીડ્યં કપીન્દ્રં પરેશમ્ ૥ ૩ ૥",
           "textDeva": "सुग्रीवसाचिव्यसम्पन्नवीरं समुद्रोल्लसद्विक्रमानन्दभाजम् ।\nअशोके स्थितां जानकीं तोषयन्तं नमामीशमीड्यं कपीन्द्रं परेशम् ॥ ३ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "sugrīvasācivyasampannavīraṃ samudrollasadvikramānandabhājam |\naśoke sthitāṃ jānakīṃ toṣayantaṃ namāmīśamīḍyaṃ kapīndraṃ pareśam || ३ ||",
           "meaning": null,
           "isRefrain": false
@@ -1336,7 +1336,7 @@
           "text": "મહાઘોરસંસારવાર્ધૌ નિમગ્નં સમાલોક્ય માં પાહિ મારુત્યાનન્દ ૤\nકૃપાદૃષ્ટ્યા વિલોક્ય ત્વમદ્ય પ્રસીદ નમસ્તે કપીશ પ્રભો રામદૂત ૥ ૪ ૥",
           "textDeva": "महाघोरसंसारवार्धौ निमग्नं समालोक्य मां पाहि मारुत्यानन्द ।\nकृपादृष्ट्या विलोक्य त्वमद्य प्रसीद नमस्ते कपीश प्रभो रामदूत ॥ ४ ॥",
           "script": "gu",
-          "transliteratedBy": "Bhakti Vani Verified Roman Transliteration",
+          "transliteratedBy": "ANVAY Verified Roman Transliteration",
           "iast": "mahāghorasaṃsāravārdhau nimagnaṃ samālokya māṃ pāhi mārutyānanda |\nkṛpādṛṣṭyā vilokya tvamadya prasīda namaste kapīśa prabho rāmadūta || ४ ||",
           "meaning": null,
           "isRefrain": false

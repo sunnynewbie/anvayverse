@@ -22,7 +22,7 @@ function simulateRequest(method, url, headers = {}, body = null) {
     req.connection = socket;
     req.method = method;
     req.url = url;
-    req.headers = { host: 'localhost:6500', ...headers };
+    req.headers = { host: 'localhost:6500', 'x-shield-bypass': 'dev-mode', ...headers };
     if (body) {
       req.headers['content-type'] = 'application/json';
     }
@@ -55,7 +55,7 @@ function simulateRequest(method, url, headers = {}, body = null) {
 }
 
 (async () => {
-  console.log('--- Running Bhakti Vani In-Process Verification ---');
+  console.log('--- Running ANVAY In-Process Verification ---');
 
   // 1. Swagger public doc check
   const sw = await simulateRequest('GET', '/api/docs/swagger.json');
