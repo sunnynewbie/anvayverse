@@ -1,0 +1,306 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.apariksitakarakam.the-musical-donkey",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.apariksitakarakam.donkey-brays-in-cucumber-field-beaten",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Musical_Donkey",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Musical Donkey",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Musical Donkey",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "d6de79d4-8ff6-42a2-b262-9a713d25b64b",
+            "type": "paragraph",
+            "text": "A washerman in a riverside town owned an overworked donkey named Uddhata. During the day, the beast hauled mountainous bundles of wet clothes, but at night he was released to forage freely along the riverbanks."
+          },
+          {
+            "id": "a01fd1a2-86bb-4481-ab81-685844d29780",
+            "type": "paragraph",
+            "text": "During his nocturnal rambles, the donkey befriended an opportunistic jackal. Together, the pair slipped through the fences of nearby farming plots, gorging on crisp green cucumbers and ripe gourds until their bellies grew sleek and round."
+          },
+          {
+            "id": "28c52dd1-6b63-4370-8bcb-e9abb6d5de4a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-1-cucumber-feasting",
+            "altText": "A sleek donkey and a jackal happily eating ripe cucumbers in a lush farm field bathed in bright autumn moonlight."
+          },
+          {
+            "id": "ab5707c7-3a59-400f-a423-3beb67c9c809",
+            "type": "paragraph",
+            "text": "One balmy night under a radiant autumn full moon, the well-fed donkey turned to the jackal, overcome by musical passion. He declared that the moonlit air was intoxicating and that he felt inspired to sing an exquisite classical melody."
+          },
+          {
+            "id": "6d5019d3-1093-4fb3-87fd-c54e2dabc4f4",
+            "type": "paragraph",
+            "text": "The sensible jackal warned him sharply: 'Friend, you are a thief in another man's field, and your bray is like a harsh blare of a horn. If you sing, the watchmen will awake and beat us to death.' But the conceited donkey accused him of being uncultured. Seeing the fool set on singing, the jackal slipped outside the hedge to safety."
+          },
+          {
+            "id": "ddd78dc5-2999-4874-8347-921039da80ef",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-2-moonlit-braying",
+            "altText": "The foolish donkey throwing back his head and braying loudly at the full moon, while the jackal watches cautiously from outside the hedge."
+          },
+          {
+            "id": "de2c14c0-2b5d-4bee-b777-fc693c1f30a3",
+            "type": "paragraph",
+            "text": "The donkey threw back his head and brayed at the top of his lungs. Aroused by the deafening racket, the field guards rushed in with heavy bludgeons. They beat the trespassing donkey mercilessly until he collapsed, tied an enormous wooden mortar around his neck to handicap him, and left him groaning in the mud."
+          },
+          {
+            "id": "7ca641a9-b3a5-4824-9dfc-5893d9a5b481",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-3-mortar-punishment",
+            "altText": "The bruised donkey dragging a heavy wooden grinding mortar tied around his neck, while the smiling jackal greets him from the hedge."
+          },
+          {
+            "id": "8a93dd50-c2a7-44d1-97a7-d9df04ec29e3",
+            "type": "quote",
+            "text": "He who insists on displaying his supposed talents in an improper place and season invites humiliation and pain.",
+            "attribution": "Vishnu Sharma, Panchatantra (Apariksitakarakam)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "संगीतप्रेमी गधा",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "03944679-501a-414b-8fe8-6e71e647cf04",
+            "type": "paragraph",
+            "text": "किसी नगर में एक धोबी का उद्घत नाम का गधा था। दिनभर वह कपड़ों का भारी बोझ ढोता था और रात में चरने के लिए नदी किनारे खुला छोड़ दिया जाता था।"
+          },
+          {
+            "id": "ea96729d-e087-4e3f-8a77-3c72330b8c65",
+            "type": "paragraph",
+            "text": "रात को घूमते हुए उसकी मित्रता एक सियार से हो गई। दोनों मिलकर पास के खेतों की बाड़ तोड़कर ककड़ी और खीरे खाया करते थे, जिससे दोनों मोटे और तगड़े हो गए।"
+          },
+          {
+            "id": "e65d14d6-90ab-49e8-b171-7837255b3d53",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-1-cucumber-feasting",
+            "altText": "शरद ऋतु की चांदनी रात में ककड़ी के खेत में आनंदपूर्वक खीरे खाते हुए गधा और सियार।"
+          },
+          {
+            "id": "6f4815d2-91fd-4ba6-9cbf-cca7e555eb1f",
+            "type": "paragraph",
+            "text": "एक शरद ऋतु की चांदनी रात में छककर ककड़ी खाने के बाद गधे का मन संगीत से भर उठा। उसने सियार से कहा कि रात अत्यंत सुहावनी है और वह एक मधुर राग गाना चाहता है।"
+          },
+          {
+            "id": "79710615-9cc8-438c-a9a1-4e7262bbe958",
+            "type": "paragraph",
+            "text": "सियार ने उसे समझाया: 'मित्र, हम पराए खेत में चोरी कर रहे हैं और तुम्हारी आवाज अत्यंत कर्कश है। यदि तुमने रेंकना शुरू किया तो रखवाले जाग जाएंगे और हमें मार डालेंगे।' लेकिन घमंडी गधे ने सियार को संगीत का शत्रु कहा। यह देखकर सियार बाड़ के बाहर जाकर सुरक्षित छिप गया।"
+          },
+          {
+            "id": "cbda377a-4cbf-4c6b-b671-522831e46d26",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-2-moonlit-braying",
+            "altText": "पूर्णिमा के चांद की ओर मुंह उठाकर जोर-जोर से रेंकता हुआ मूर्ख गधा और बाड़ के बाहर सतर्क खड़ा सियार।"
+          },
+          {
+            "id": "55bed438-c0ab-41af-a06f-33ed5d77232c",
+            "type": "paragraph",
+            "text": "गधे ने सिर उठाकर जोर-जोर से रेंकना शुरू कर दिया। शोर सुनते ही खेत के रखवाले भारी लाठियां लेकर दौड़े और उन्होंने गधे की जमकर धुनाई की। सजा के रूप में उसके गले में भारी लकड़ी की ओखली बांधकर उसे वहीं कराहता छोड़ दिया।"
+          },
+          {
+            "id": "3be937b2-0db8-400a-9d95-81781cce8ffb",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-3-mortar-punishment",
+            "altText": "गले में भारी लकड़ी की ओखली लटकाए चोटिल और कराहता हुआ गधा, जिसे बाड़ के पास से मुस्कुराता हुआ सियार देख रहा है।"
+          },
+          {
+            "id": "11c0a99f-75c2-46f0-b393-96661f64f446",
+            "type": "quote",
+            "text": "अनुचित स्थान और असमय अपने हुनर का घमंड दिखाने वाला व्यक्ति केवल लाठियां और अपमान पाता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (अपरीक्षितकारकम्)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "સંગીતપ્રેમી ગધેડો",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "bb996570-a62b-4734-9aab-c5d5c9d1bf76",
+            "type": "paragraph",
+            "text": "એક નગરમાં ધોબી પાસે ઉદ્ધત નામનો એક ગધેડો હતો. આખો દિવસ તે કપડાંનો ભારે બોજ ઉપાડતો અને રાત્રે તેને નદીકાંઠે ચરવા માટે છૂટો મૂકી દેવાતો."
+          },
+          {
+            "id": "e6d5da32-6066-46e5-9387-67aebcf4bf79",
+            "type": "paragraph",
+            "text": "રાત્રે રઝળપાટ દરમિયાન તેની મૈત્રી એક ચતુર શિયાળ સાથે થઈ. બંને ખેતરોની વાડ કૂદીને મીઠી કાકડીઓ અને કોળાં ખાવા જતાં, જેથી બંને ખૂબ હૃષ્ટપુષ્ટ થઈ ગયા."
+          },
+          {
+            "id": "b4aa7b34-86a1-4157-9250-0f9e6dd6795b",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-1-cucumber-feasting",
+            "altText": "ચાંદની રાતમાં કાકડીના લીલાછમ ખેતરમાં ધરાઈને કાકડીઓ ખાતાં ગધેડો અને શિયાળ."
+          },
+          {
+            "id": "a6dbad5b-9380-4db4-8ec3-951712a98d10",
+            "type": "paragraph",
+            "text": "એક શરદ પૂર્ણિમાની રમણીય રાત્રે ધરાઈને કાકડી ખાધા પછી ગધેડો સંગીતના નશામાં આવી ગયો. તેણે શિયાળને કહ્યું કે આ શીતળ રાત બહુ સુંદર છે અને તેને ઉત્તમ શાસ્ત્રીય રાગ ગાવાનું મન થયું છે."
+          },
+          {
+            "id": "8ad95380-8293-4f60-a33e-801d88642aeb",
+            "type": "paragraph",
+            "text": "શિયાળે તાકીદ કરી: 'ભાઈ, આપણે પારકા ખેતરમાં ચોરી કરવા આવ્યા છીએ અને તારો અવાજ શંખ જેવો કર્કશ છે. જો તું ભૂંકશે તો ચોકીદારો જાગી જશે અને મારી-મારીને આપણું હાડચર્મ એક કરી નાખશે.' પણ મૂર્ખ ગધેડાએ શિયાળને સંગીતહીન કહી તરછોડ્યો. આથી શિયાળ ખેતરની વાડ બહાર નીકળીને સલામત ઊભો રહ્યો."
+          },
+          {
+            "id": "fd503ceb-11bd-467c-95bf-b644eb737a2c",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-2-moonlit-braying",
+            "altText": "પૂનમના ચંદ્ર સામે ડોક ઊંચી કરીને મોટેથી ભૂંકતો મૂર્ખ ગધેડો અને વાડની બહાર છુપાઈને જોતો શિયાળ."
+          },
+          {
+            "id": "af285863-02e7-415e-bdbe-99a5cfccad8a",
+            "type": "paragraph",
+            "text": "ગધેડાએ ડોક ઊંચી કરીને જોરશોરથી ભૂંકવાનું શરૂ કર્યું. અવાજ સાંભળતાં જ ચોકીદારો મોટા ડંડા લઈને દોડી આવ્યા અને ગધેડાને અધમૂઓ કરી નાખ્યો. ભાગી ન જાય તે માટે તેના ગળામાં વજનદાર લાકડાની ખાંડણી બાંધીને તેને ત્યાં જ કણસતો છોડી દીધો."
+          },
+          {
+            "id": "a1ec663d-4c32-4752-96f2-70b797e88ca8",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:donkey-scene-3-mortar-punishment",
+            "altText": "ગળામાં ભારે લાકડાની ખાંડણી લટકાવીને કરગરતો ઈજાગ્રસ્ત ગધેડો અને વાડ બહારથી તેને સલાહ યાદ કરાવતો હસતો શિયાળ."
+          },
+          {
+            "id": "e7674cc1-772c-41e8-8ef2-9c7066472b30",
+            "type": "quote",
+            "text": "કવેળાએ અને અયોગ્ય સ્થાને પોતાની આવડતનું પ્રદર્શન કરનાર મૂર્ખને માત્ર માર અને અપમાન જ મળે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (અપરીક્ષિતકારકમ્)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:donkey-scene-1-cucumber-feasting",
+      "placement_hint": "after paragraph 2",
+      "moment": "A sleek donkey and a jackal happily gorging on fresh cucumbers in an agricultural field under an autumn full moon.",
+      "characters": [
+        "donkey",
+        "jackal"
+      ],
+      "setting": "Rural Indian vegetable patch at night; creeping cucumber vines, large green gourds, thorn brush fence, luminous autumn moon.",
+      "composition": "Nocturnal scene with soft blue-silver moonlight and deep purple shadows; both animals comfortably eating.",
+      "mood": "Contentment, gluttony, and false security.",
+      "tradition_notes": "Classical Indian village landscape; thorny acacia hedge fencing.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:donkey-scene-2-moonlit-braying",
+      "placement_hint": "after paragraph 4",
+      "moment": "The conceited donkey throwing back his head to bray at the moon with wide open jaws, while the jackal slips through the thorny hedge to escape.",
+      "characters": [
+        "donkey",
+        "jackal"
+      ],
+      "setting": "The center of the cucumber field under full moonlight; thorn fence boundary.",
+      "composition": "Dramatic comedic pose; the donkey standing proudly center-stage in moonbeam, jackal peeking from outside the fence.",
+      "mood": "Comedic folly and approaching catastrophe.",
+      "tradition_notes": "Sanskrit fable scene emphasizing misplaced self-importance.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:donkey-scene-3-mortar-punishment",
+      "placement_hint": "after paragraph 5",
+      "moment": "The beaten donkey limping in agony with a heavy wooden grain mortar tied around his neck, as the jackal meets him outside the field with sarcastic sympathy.",
+      "characters": [
+        "donkey",
+        "jackal"
+      ],
+      "setting": "Edge of the field near broken fence at early dawn / late night.",
+      "composition": "The bruised donkey weighted down by the wooden mortar, head hung low; jackal watching with a knowing smirk.",
+      "mood": "Humiliation, harsh reality, and comedic poetic justice.",
+      "tradition_notes": "Traditional Indian wooden ulukhala (mortar) tied as punishment/restraint for errant livestock.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Donkey and jackal feed on cucumbers in fields by night.",
+        "source_ref": "Apariksitakarakam, Story 8",
+        "covered_in": [
+          "p1",
+          "p2"
+        ]
+      },
+      {
+        "beat": "Donkey feels romantic in autumn moonlight; resolves to sing.",
+        "source_ref": "Apariksitakarakam, Story 8",
+        "covered_in": [
+          "p3"
+        ]
+      },
+      {
+        "beat": "Jackal warns him that his bray is harsh and will wake guards; retreats outside.",
+        "source_ref": "Apariksitakarakam, Story 8",
+        "covered_in": [
+          "p4"
+        ]
+      },
+      {
+        "beat": "Donkey brays; guards wake, beat him, and tie mortar to his neck.",
+        "source_ref": "Apariksitakarakam, Story 8",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "Moral on singing in the wrong place and season.",
+        "source_ref": "Apariksitakarakam, Story 8",
+        "covered_in": [
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Expanded into 3 sequential narrative illustrations for consistent visual pacing.",
+      "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+    ],
+    "open_questions": []
+  }
+}

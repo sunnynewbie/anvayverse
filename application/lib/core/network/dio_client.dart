@@ -19,7 +19,7 @@ class DioClient {
             ApiShieldClient(
               secret: const String.fromEnvironment(
                 'API_SHIELD_SECRET',
-                defaultValue: 'anvay_secure_master_key_2026_xyz',
+                defaultValue: 'bhaktivani_secure_master_key_2026_xyz',
               ),
             ),
         dio = customDio ??

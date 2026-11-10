@@ -1,0 +1,317 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.mitrabheda.the-monkey-and-the-wedge",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.mitrabheda.monkey-pulls-wedge-in-split-log",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Wedge-pulling_Monkey",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Monkey and the Wedge",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Monkey and the Wedge",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "367649a8-015a-44e5-9784-d6f73aec14eb",
+            "type": "paragraph",
+            "text": "On the outskirts of an ancient city, a wealthy merchant had commissioned the building of a grand temple in a serene grove. Stonecutters, masons, and carpenters laboured daily amidst towering timber and fragrant heaps of fresh wood shavings."
+          },
+          {
+            "id": "ec277e5e-a174-4684-87a3-ac6b4d5d51c7",
+            "type": "paragraph",
+            "text": "Each afternoon when the temple bells announced midday, the artisans laid down their chisels and walked into the town for their meal, leaving the sunlit construction site quiet and still."
+          },
+          {
+            "id": "1286b4af-208e-49d5-ae4b-ab63655c587c",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-wedge-scene-1-noon-break",
+            "altText": "An ancient Indian temple construction grove in quiet midday sunlight with a half-sawn log wedged open."
+          },
+          {
+            "id": "0b97f46b-7d32-4de5-a832-5472c705521f",
+            "type": "paragraph",
+            "text": "On one such quiet afternoon, a boisterous troop of wild monkeys descended from the canopy. They bounded over the temple pillars, scurried along roofbeams, and tossed pine chips in wild abandoned play."
+          },
+          {
+            "id": "8eda80fa-2667-4fda-8b03-087f10419382",
+            "type": "paragraph",
+            "text": "A massive trunk of dark anjana timber lay half-sawn on the ground. A master carpenter had driven a sturdy wedge of acacia-wood deep into the slit to keep the wood parted while he ate."
+          },
+          {
+            "id": "45d29134-c6a2-4ec1-8065-fe412fc4c54f",
+            "type": "paragraph",
+            "text": "A restless, inquisitive monkey noticed the split timber. Straddling the log right across the open fissure, he peered into the dark crack, wondering why a wooden peg had been driven into such a strange place. Disregarding all caution, he took the wedge in both hands and heaved with all his strength."
+          },
+          {
+            "id": "27b5f639-6539-444c-9742-880db618e951",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-and-wedge-scene",
+            "altText": "A curious macaque monkey straddling the split log and clutching the acacia wedge."
+          },
+          {
+            "id": "c907b206-b0cf-42f9-9116-ea49895bc1fc",
+            "type": "paragraph",
+            "text": "With a sharp creak, the acacia wedge loosened and popped free. Instantly, the immense tension in the sprung timber slammed shut like iron jaws, crushing the reckless monkey in an unbreakable grip before he could utter a single cry."
+          },
+          {
+            "id": "3beac591-fa75-472d-886d-f421f1510344",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-wedge-scene-3-log-snaps",
+            "altText": "The acacia wedge popping free and the sprung timber snapping shut as the monkey troop scatters in alarm."
+          },
+          {
+            "id": "42925d0f-4aee-4ad9-84f8-c4535056c5ef",
+            "type": "quote",
+            "text": "He who meddles unbidden in the affairs of others brings upon himself certain ruin, as did the monkey who pulled the wedge.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "वानर और कील",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "98108794-f51e-4fc5-b41e-bad6e31531be",
+            "type": "paragraph",
+            "text": "एक समृद्ध नगर के समीप स्थित उपवन में एक सेठ एक भव्य मंदिर का निर्माण करवा रहा था। कारीगर और बढ़ई दिनभर विशाल वृक्षों के लट्ठों को चीरने और गढ़ने में लगे रहते थे।"
+          },
+          {
+            "id": "7f421dc7-c4ed-4246-ae58-e2693c83eb66",
+            "type": "paragraph",
+            "text": "प्रतिदिन दोपहर के समय जब भोजन का समय होता, तो सभी शिल्पी और मजदूर अपने औजार वहीं छोड़कर नगर की ओर चले जाते थे और निर्माण स्थल एकदम शांत हो जाता था।"
+          },
+          {
+            "id": "a988d8b1-318e-4a64-9be1-0819128f781a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-wedge-scene-1-noon-break",
+            "altText": "दोपहर की धूप में मंदिर निर्माण स्थल पर पड़ा आधा चिरा हुआ विशाल लट्ठा जिसमें कील ठुकी है।"
+          },
+          {
+            "id": "673f3c4c-3c35-43ea-98a4-0ef663f7bc86",
+            "type": "paragraph",
+            "text": "एक दिन दोपहर के सन्नाटे में बंदरों का एक झुंड वहां आ धमका। वे अधबने खंभों, छतों और लकड़ियों के ढेरों पर कूद-फांद कर उत्पात मचाने लगे।"
+          },
+          {
+            "id": "4d1fe84d-2a82-4217-bc71-334d70b77b10",
+            "type": "paragraph",
+            "text": "वहीं अंजन की लकड़ी का एक विशाल तना पड़ा था, जिसे बढ़ई ने बीच से आधा चीरा था और दरार को खुला रखने के लिए उसमें बबूल की एक मजबूत कील ठोंक रखी थी।"
+          },
+          {
+            "id": "0ae7b275-c546-43b9-a477-8fa53d5fa666",
+            "type": "paragraph",
+            "text": "तभी एक चंचल और नासमझ बंदर उस चिरे हुए लट्ठे के ऊपर जाकर बैठ गया। वह दरार के ठीक बीच में दोनों पांव फैलाकर बैठ गया और सोचने लगा कि इस लकड़ी में यह कील क्यों ठोंकी गई है।"
+          },
+          {
+            "id": "bcf704e4-7d5d-4f11-9a74-d4157fa5ec0a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-and-wedge-scene",
+            "altText": "चिरे हुए लट्ठे पर बैठकर कील को दोनों हाथों से पकड़कर हिलाता हुआ बंदर।"
+          },
+          {
+            "id": "f516641e-4530-4be6-a4c4-72216d123062",
+            "type": "paragraph",
+            "text": "उसने दोनों हाथों से उस कील को पकड़ लिया और पूरी शक्ति से हिलाने लगा। जैसे ही कील खिंचकर बाहर निकली, दोनों भारी तख्त प्रचंड वेग से आपस में भिड़ गए और बंदर वहीं फंसकर काल का ग्रास बन गया।"
+          },
+          {
+            "id": "eaef69c1-42ce-4ff6-8c43-d2d46e30b809",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-wedge-scene-3-log-snaps",
+            "altText": "कील उखड़ते ही लट्ठे का भारी दबाव भिड़ जाना और अन्य बंदरों का डरकर भागना।"
+          },
+          {
+            "id": "673cfc7e-fbce-4171-872f-4886657c66dc",
+            "type": "quote",
+            "text": "जो व्यक्ति अपने कार्य को छोड़कर दूसरों के व्यर्थ प्रपंच में हस्तक्षेप करता है, वह कील उखाड़ने वाले उस नासमझ वानर की भांति विनाश को प्राप्त होता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "વાંદરો અને ફાચર",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "893c8375-ea25-4c60-a8dc-fe84bf8e7182",
+            "type": "paragraph",
+            "text": "એક નગરની બહાર આવેલા શાંત ઉપવનમાં એક ધનાઢ્ય શ્રેષ્ઠી વિશાળ મંદિરનું નિર્માણ કરાવી રહ્યા હતા. સુથારો અને કારીગરો લાકડાના મોટા થડ ચીરવામાં અને સ્તંભો ઘડવામાં વ્યસ્ત રહેતા હતા."
+          },
+          {
+            "id": "8c593c66-1c88-4f16-b81f-4b077a7b8e19",
+            "type": "paragraph",
+            "text": "દરરોજ બપોરે ભોજનનો સમય થતાં જ તમામ કારીગરો પોતપોતાનાં ઓજારો બાજુ પર મૂકીને નગરમાં ભોજન માટે જતા, જેથી બાંધકામની જગ્યા પર એકદમ શાંતિ છવાઈ જતી."
+          },
+          {
+            "id": "ce6d25ee-04a6-43b9-b883-04533a18a9be",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-wedge-scene-1-noon-break",
+            "altText": "બપોરના તડકામાં મંદિર નિર્માણની જગ્યાએ અડધું ચીરેલું મોટું થડ અને તેમાં ભરાવેલી ફાચર."
+          },
+          {
+            "id": "f5127271-96c3-42e1-85e8-58066fba947b",
+            "type": "paragraph",
+            "text": "એક બપોરે વાંદરાઓનું એક ટોળું ત્યાં આવી ચડ્યું. તેઓ મંદિરના અધૂરા થાંભલાઓ, છાપરાં અને લાકડાંના ઢગલા પર કૂદાકૂદ કરી ધમાલ મચાવવા લાગ્યા."
+          },
+          {
+            "id": "45d5a7d6-318e-4966-bf31-0cf24c45b888",
+            "type": "paragraph",
+            "text": "ત્યાં અંજન વૃક્ષનું એક વિશાળ થડ અડધું ચીરેલું પડ્યું હતું. કારીગરે લાકડાની એ ફાડ ખુલ્લી રહે તે માટે વચ્ચે બાવળની એક મજબૂત ફાચર ઠોકી રાખી હતી."
+          },
+          {
+            "id": "673f4e19-33b6-455b-b9f1-08147d159be2",
+            "type": "paragraph",
+            "text": "એક તોફાની વાંદરો અવિચારીપણે એ ચીરેલા થડની વચોવચ બે પગ ફેલાવીને બેસી ગયો. તેને મનમાં કુતૂહલ થયું કે આ લાકડામાં આ ફાચર કેમ ભરાવી હશે. તેણે બંને હાથ વડે ફાચરને પકડીને જોરથી ખેંચવા માંડી."
+          },
+          {
+            "id": "a988d8b1-318e-4a64-9be1-0819128f781b",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-and-wedge-scene",
+            "altText": "ચીરેલા થડ પર બેસીને ફાચર ખેંચતો તોફાની વાંદરો."
+          },
+          {
+            "id": "a82c6114-ea8b-4fa5-827c-9b768a4d70b7",
+            "type": "paragraph",
+            "text": "ખૂબ જોર કરતાં જ ફાચર સડસડાટ બહાર નીકળી ગઈ. ક્ષણના છઠ્ઠા ભાગમાં લાકડાના બંને ભારે ભાગ ધડાકાભેર એકબીજા સાથે બીડાઈ ગયા અને તે અવિચારી વાંદરો કચડાઈને મૃત્યુ પામ્યો."
+          },
+          {
+            "id": "3beac591-fa75-472d-886d-f421f1510345",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-wedge-scene-3-log-snaps",
+            "altText": "ફાચર છૂટી પડતાં જ લાકડાના ભાગ બીડાઈ જવું અને ભયથી ભાગતું વાંદરાઓનું ટોળું."
+          },
+          {
+            "id": "673f3c4c-3c35-43ea-98a4-0ef663f7bc87",
+            "type": "quote",
+            "text": "જે મનુષ્ય પોતાનું કામ છોડીને બીજાના વણજોઈતા કાર્યમાં માથું મારે છે, તે ફાચર ખેંચનારા અવિચારી વાંદરાની જેમ પોતાનો જ વિનાશ નોંતરે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:monkey-wedge-scene-1-noon-break",
+      "placement_hint": "after paragraph 2",
+      "moment": "An ancient Indian temple construction grove in quiet midday sunlight with carpenters walking toward the town gate, leaving an open half-sawn log with an acacia wedge.",
+      "characters": [],
+      "setting": "Sunlit clearing with temple pillars under construction, wooden scaffolding, and sawdust heaps.",
+      "composition": "Wide landscape shot with distant retreating artisans and the wedged timber prominent in foreground.",
+      "mood": "Peaceful, sunlit calm before disruption.",
+      "tradition_notes": "Classical Indian temple architecture; traditional timber craft tools.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:monkey-and-wedge-scene",
+      "placement_hint": "after paragraph 5",
+      "moment": "A curious wild macaque monkey straddling a massive split timber log, clutching the acacia wedge driven into the cleft at the temple construction grove.",
+      "characters": [
+        "monkey"
+      ],
+      "setting": "Temple grove clearing with half-sawn timber logs, chisels, and wood shavings.",
+      "composition": "Eye-level focus on the monkey and the tension in the split log; warm earth tones; forest foliage in background.",
+      "mood": "Tension, naive curiosity contrasting imminent danger.",
+      "tradition_notes": "Classical Indian Panchatantra style; no human modern clothing; natural woodland setting.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:monkey-wedge-scene-3-log-snaps",
+      "placement_hint": "after paragraph 6",
+      "moment": "The acacia wooden wedge popping free with flying splinters as the massive timber trunk slams shut, while the monkey troop scatters in alarm.",
+      "characters": [
+        "monkey",
+        "troop"
+      ],
+      "setting": "Temple construction grove with stone pillars and trees.",
+      "composition": "Dramatic action freeze with kinetic force of the closing log, wood splinters in air, and silhouetted fleeing monkeys.",
+      "mood": "Sudden shock, dramatic consequence, cautionary tragedy.",
+      "tradition_notes": "Classical Indian fable depiction; dramatic physical retribution.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Merchant builds temple; workers take midday lunch break leaving site quiet.",
+        "source_ref": "Mitrabheda, Story 1",
+        "covered_in": [
+          "p1",
+          "p2"
+        ]
+      },
+      {
+        "beat": "Troop of monkeys arrives and plays across the construction area.",
+        "source_ref": "Mitrabheda, Story 1",
+        "covered_in": [
+          "p3"
+        ]
+      },
+      {
+        "beat": "A monkey straddles an anjana log held open by an acacia wedge.",
+        "source_ref": "Mitrabheda, Story 1",
+        "covered_in": [
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "beat": "The monkey heaves and dislodges the wedge; the sprung wood snaps shut, killing him.",
+        "source_ref": "Mitrabheda, Story 1",
+        "covered_in": [
+          "p6"
+        ]
+      },
+      {
+        "beat": "Moral proverb on the peril of unbidden meddling.",
+        "source_ref": "Mitrabheda, Story 1",
+        "covered_in": [
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Illustrated across 3 sequential narrative beats: opening site, monkey pulling wedge, and closing snap."
+    ],
+    "open_questions": []
+  }
+}

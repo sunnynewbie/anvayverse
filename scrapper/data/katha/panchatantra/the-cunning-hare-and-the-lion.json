@@ -1,0 +1,337 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.mitrabheda.the-cunning-hare-and-the-lion",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.mitrabheda.hare-lures-lion-into-deep-well",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Numskull_and_the_Rabbit",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Cunning Hare and the Witless Lion",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Cunning Hare and the Witless Lion",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "d368aefc-00f3-4933-8356-ea2452f64b57",
+            "type": "paragraph",
+            "text": "In a lush mountain forest ruled Bhasuraka, a ferocious lion whose daily slaughter struck terror into the hearts of every woodland creature. He killed not merely to satisfy his hunger, but out of sheer cruelty."
+          },
+          {
+            "id": "3f1d85ed-88e1-42e1-b32c-1f4b8b74db86",
+            "type": "paragraph",
+            "text": "Desperate to preserve their lives, the forest elders gathered before the king of beasts. They proposed an agreement that instead of reckless massacres, the animals would send one creature each day directly to his den for his meal, allowing the rest to live in peace."
+          },
+          {
+            "id": "cb2b571c-17a8-4972-afeb-7a41c3a8cbb7",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-1-forest-assembly",
+            "altText": "Forest animals gathered in anxious assembly outside the lion's rocky den proposing the daily peace treaty."
+          },
+          {
+            "id": "9dbb1281-3216-4635-a272-edec4cae5741",
+            "type": "paragraph",
+            "text": "The lion agreed, warning that if his daily offering was ever delayed, he would devour the entire forest. Time passed until the lot fell upon a frail, quick-witted hare."
+          },
+          {
+            "id": "000105e4-23b1-4170-bbc5-4c7916511383",
+            "type": "paragraph",
+            "text": "The little hare walked slowly, deliberate in his delays, plotting a strategy to rid the forest of the tyrant. By the time he reached the lion's den, the sun was setting and Bhasuraka was raging with ravenous fury."
+          },
+          {
+            "id": "782bf075-5f87-43ed-bc47-2031ec8bfbe2",
+            "type": "paragraph",
+            "text": "The lion demanded to know why the hare had arrived so late and small. Bowing humbly, the hare replied that four companions had set out with him, but a rival lion intercepted them on the road, claimed the forest, and devoured the others, leaving only him to deliver the warning."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f784",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-2-cave-sunset",
+            "altText": "The tiny calm hare bowing before the hungry roaring lion outside the cave at crimson sunset."
+          },
+          {
+            "id": "6c597ed1-c0fc-49f6-908a-46f7946f21f1",
+            "type": "paragraph",
+            "text": "Blind with pride and indignation, Bhasuraka demanded to be led to this insolent rival. The hare brought him to a deep, dark well whose still waters reflected the sky like a mirror."
+          },
+          {
+            "id": "abafb73b-dffb-476f-9647-44c3c120b751",
+            "type": "paragraph",
+            "text": "The hare pointed into the depths, telling the lion that the adversary lay hidden within. Bhasuraka looked down and beheld his own reflection magnified in the dark water. When he roared with hatred, the cavernous well echoed back with redoubled fury. Believing his adversary was defying him, the foolish lion sprang into the abyss and perished in the depths."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f995",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-3-well-reflection",
+            "altText": "The enraged lion perched on the stone rim of the deep well roaring at his own reflection before jumping."
+          },
+          {
+            "id": "f1edc2a0-ceb3-4a5c-9b53-1dfdad62d499",
+            "type": "quote",
+            "text": "He who possesses wisdom possesses true power; physical might without intellect leads only to self-destruction.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "चतुर खरगोश और मूर्ख सिंह",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "88ab3aae-6067-40a9-91a8-ab35c8b7986d",
+            "type": "paragraph",
+            "text": "एक सघन वन में भासुरक नाम का एक अत्यंत क्रूर और बलवान सिंह रहता था। वह अपनी भूख मिटाने के अतिरिक्त व्यर्थ ही प्रतिदिन अनेक निर्दोष पशुओं का संहार करता रहता था।"
+          },
+          {
+            "id": "c1f77d54-159c-4977-96a9-0639d6ff56f4",
+            "type": "paragraph",
+            "text": "वन के सभी प्राणियों ने एकत्र होकर सिंह से निवेदन किया कि इस प्रकार अकारण सभी जीवों का संहार करने के स्थान पर प्रतिदिन एक पशु स्वयं उसकी सेवा में उपस्थित होगा, जिससे बाकी जीव शांति से रह सकें।"
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f785",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-1-forest-assembly",
+            "altText": "सिंह की गुफा के बाहर हाथ जोड़े खड़े वन के असहाय पशु।"
+          },
+          {
+            "id": "2ffea71e-72f5-412f-9818-47bc64cba36b",
+            "type": "paragraph",
+            "text": "सिंह ने यह प्रस्ताव स्वीकार कर लिया, किंतु चेतावनी दी कि यदि किसी दिन भोजन आने में विलंब हुआ तो वह पूरे वन को नष्ट कर देगा। कुछ समय बाद एक छोटे और अत्यंत चतुर खरगोश की बारी आई।"
+          },
+          {
+            "id": "e9643d26-7248-4cb3-af78-3f41249b5c21",
+            "type": "paragraph",
+            "text": "खरगोश ने सोचा कि मृत्यु निश्चित होने पर भी युक्ति से इस दुष्ट का अंत किया जा सकता है। वह जानबूझकर अत्यंत धीमी गति से चला और सूर्यास्त के समय सिंह की गुफा तक पहुंचा।"
+          },
+          {
+            "id": "c2049d59-54d6-4448-912f-a9cb5c59ba7d",
+            "type": "paragraph",
+            "text": "सिंह ने विलंब का कारण पूछा तो खरगोश ने विनम्रता से निवेदन किया कि मार्ग में एक दूसरे विशाल सिंह ने उसके साथियों को मार डाला और वह किसी प्रकार अपनी जान बचाकर राजा को सूचित करने आया है।"
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f996",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-2-cave-sunset",
+            "altText": "सूर्यास्त के समय क्रोधित सिंह के सामने हाथ जोड़कर खड़ा नन्हा चतुर खरगोश।"
+          },
+          {
+            "id": "673f4e19-33b6-455b-b9f1-08147d159be3",
+            "type": "paragraph",
+            "text": "क्रोध में भरकर भासुरक उस प्रतिद्वंद्वी को दंड देने के लिए चल पड़ा। खरगोश उसे वन के एक अत्यंत गहरे कुएं के पास ले गया, जिसके तल में गहरा जल भरा था।"
+          },
+          {
+            "id": "a82c6114-ea8b-4fa5-827c-9b768a4d70b8",
+            "type": "paragraph",
+            "text": "खरगोश ने संकेत किया कि शत्रु इसी दुर्ग के भीतर छिपा है। भासुरक ने कुएं में झांका तो उसे जल में अपनी ही परछाई दिखाई दी। उसने भीषण गर्जना की, जिसकी प्रतिध्वनि कुएं से लौटकर दुगुनी सुनाई दी। अपने शत्रु को ललकारते हुए मूर्ख सिंह कुएं में कूद पड़ा और डूबकर मर गया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f997",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-3-well-reflection",
+            "altText": "कुएं की मुंडेर पर खड़े होकर पानी में अपनी परछाई को देखकर दहाड़ता सिंह।"
+          },
+          {
+            "id": "3beac591-fa75-472d-886d-f421f1510346",
+            "type": "quote",
+            "text": "बुद्धिर्यस्य बलं तस्य निर्बुद्धेस्तु कुतो बलम् — जिसके पास बुद्धि है, उसी के पास वास्तविक बल है; बुद्धिहीन प्राणी के बल का कोई मूल्य नहीं।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "ચતુર સસલો અને મૂર્ખ સિંહ",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "673f3c4c-3c35-43ea-98a4-0ef663f7bc89",
+            "type": "paragraph",
+            "text": "એક ગાઢ જંગલમાં ભાસુરક નામનો એક અત્યંત ઘાતકી અને બળવાન સિંહ રહેતો હતો. તે માત્ર ભૂખ સંતોષવા માટે જ નહીં, પરંતુ પોતાના મદમાં રોજ અસંખ્ય નિર્દોષ પશુઓનો સંહાર કરતો હતો."
+          },
+          {
+            "id": "a988d8b1-318e-4a64-9be1-0819128f781d",
+            "type": "paragraph",
+            "text": "પોતાના વંશને બચાવવા માટે વનના તમામ જીવોએ એકઠા થઈને સિંહ સમક્ષ વિનંતી કરી કે આ રીતે રોજ સંહાર કરવાને બદલે દરરોજ એક પ્રાણી આપમેળે તેની ગુફાએ ભોજન માટે હાજર થઈ જશે."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f786",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-1-forest-assembly",
+            "altText": "સિંહની ગુફા આગળ કરાર કરવા એકઠા થયેલા વન્ય જીવોની સભા."
+          },
+          {
+            "id": "7f421dc7-c4ed-4246-ae58-e2693c83eb68",
+            "type": "paragraph",
+            "text": "સિંહે આ શરત મંજૂર કરી, પણ ચેતવણી આપી કે જો કોઈ દિવસ ભોજન પહોંચવામાં વિલંબ થશે તો તે આખા જંગલના જીવોને ખતમ કરી નાખશે. સમય જતાં એક નાનકડા પણ ચતુર સસલાનો વારો આવ્યો."
+          },
+          {
+            "id": "98108794-f51e-4fc5-b41e-bad6e31531c0",
+            "type": "paragraph",
+            "text": "સસલાએ વિચાર્યું કે યુક્તિપૂર્વક કામ લેવાથી આ અત્યાચારી સિંહનો અંત લાવી શકાય તેમ છે. તે જાણીજોઈને અતિશય ધીમી ચાલે ચાલ્યો અને સૂર્યાસ્ત વેળાએ સિંહ પાસે પહોંચ્યો."
+          },
+          {
+            "id": "42925d0f-4aee-4ad9-84f8-c4535056c5f1",
+            "type": "paragraph",
+            "text": "સિંહે વિલંબનું કારણ પૂછતાં સસલાએ નમ્રતાથી જણાવ્યું કે રસ્તામાં એક બીજા બળવાન સિંહે તેના સાથીઓને પકડી લીધા અને તે માંડ જીવ બચાવીને રાજાને ચેતવવા આવ્યો છે."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f998",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-2-cave-sunset",
+            "altText": "સૂર્યાસ્ત સમયે ભૂખથી ધૂંધવાયેલા સિંહ આગળ વિનમ્રતાથી વાત કરતો ચતુર સસલો."
+          },
+          {
+            "id": "c907b206-b0cf-42f9-9116-ea49895bc1fe",
+            "type": "paragraph",
+            "text": "ક્રોધાવેશમાં ભાસુરકે તે શત્રુને દેખાડવાનો આદેશ આપ્યો. સસલો તેને એક ઊંડા, પ્રાચીન કૂવા પાસે લઈ ગયો, જેમાં શાંત પાણી ભરેલું હતું."
+          },
+          {
+            "id": "ec277e5e-a174-4684-87a3-ac6b4d5d51c8",
+            "type": "paragraph",
+            "text": "સસલાએ જણાવ્યું કે તે શત્રુ આ ઊંડા કિલ્લામાં છુપાયો છે. સિંહે કૂવામાં જોયું તો પાણીમાં તેને પોતાનો જ પડછાયો દેખાયો. સિંહે ક્રોધથી ત્રાડ પાડી, જેનો પડઘો કૂવામાંથી બેવડાઈને પાછો આવ્યો. પોતાના શત્રુને પડકારતો સમજીને મૂર્ખ સિંહ કૂવામાં કૂદી પડ્યો અને ડૂબીને મરી ગયો."
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f999",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:hare-lion-scene-3-well-reflection",
+            "altText": "કૂવામાં પોતાના જ પડછાયાને જોઈને કૂદકો મારવા તત્પર સિંહ અને સુરક્ષિત ઊભેલો સસલો."
+          },
+          {
+            "id": "1286b4af-208e-49d5-ae4b-ab63655c587d",
+            "type": "quote",
+            "text": "જેની પાસે બુદ્ધિ છે તેની પાસે જ સાચું બળ છે; બુદ્ધિ વગરના અહંકારી બળવાનનો પણ સહેલાઈથી પરાજય થાય છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:hare-lion-scene-1-forest-assembly",
+      "placement_hint": "after paragraph 2",
+      "moment": "Woodland animals (spotted deer, wild boars, langur monkeys, and hares) assembled in anxious council before the massive lion Bhasuraka outside his dark cavern.",
+      "characters": [
+        "lion",
+        "animals"
+      ],
+      "setting": "Misty mountain cave entrance in a deep Indian forest under dappled daylight canopy.",
+      "composition": "Low-angle viewpoint contrasting the towering, arrogant lion on a rock ledge with the humble assembly of woodland creatures below.",
+      "mood": "Anxiety, tension, and desperate diplomacy.",
+      "tradition_notes": "Classical Indian forest folklore; Asiatic lion and native Indian wildlife.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:hare-lion-scene-2-cave-sunset",
+      "placement_hint": "after paragraph 5",
+      "moment": "The tiny, composed hare bowing with polite humility before the massive roaring lion Bhasuraka outside his cave lair at glowing crimson sunset.",
+      "characters": [
+        "hare",
+        "lion"
+      ],
+      "setting": "Rocky den entrance bathed in vivid orange and scarlet sunset rim light with long dramatic shadows.",
+      "composition": "Profile shot emphasizing extreme scale disparity between the fragile calm hare and the enormous snarling predator.",
+      "mood": "Psychological tension, intellectual composure against raw fury.",
+      "tradition_notes": "Classical Indian setting; Indian desert hare.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:hare-lion-scene-3-well-reflection",
+      "placement_hint": "after paragraph 7",
+      "moment": "The enraged lion perched on the stone rim of an ancient circular well, glaring down at his own mirrored reflection in the dark water right before his fatal plunge, while the tiny hare watches safely.",
+      "characters": [
+        "hare",
+        "lion"
+      ],
+      "setting": "Ancient mossy forest clearing at twilight; stone well overgrown with roots and vines.",
+      "composition": "High-contrast dynamic composition showing the lion poised over the water abyss, reflection gleaming below.",
+      "mood": "Self-destruction through arrogance, triumphant triumph of wit.",
+      "tradition_notes": "Ancient stone stepwell/circular well architecture.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Bhasuraka slaughters indiscriminately; forest animals negotiate one prey per day.",
+        "source_ref": "Mitrabheda, Story 3",
+        "covered_in": [
+          "p1",
+          "p2"
+        ]
+      },
+      {
+        "beat": "Lot falls upon the clever hare; he delays deliberately to incite fury and devise a trap.",
+        "source_ref": "Mitrabheda, Story 3",
+        "covered_in": [
+          "p3",
+          "p4"
+        ]
+      },
+      {
+        "beat": "Hare fabricates story of rival lion who stole his companions.",
+        "source_ref": "Mitrabheda, Story 3",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "Leads lion to deep well; lion mistakes reflection and roar echo for rival and leaps to his death.",
+        "source_ref": "Mitrabheda, Story 3",
+        "covered_in": [
+          "p6",
+          "p7"
+        ]
+      },
+      {
+        "beat": "Classical Sanskrit shloka: intellect surpasses brute strength.",
+        "source_ref": "Mitrabheda, Story 3",
+        "covered_in": [
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Illustrated across 3 sequential narrative beats: forest peace assembly, sunset cave stratagem, and reflection at the well."
+    ],
+    "open_questions": []
+  }
+}

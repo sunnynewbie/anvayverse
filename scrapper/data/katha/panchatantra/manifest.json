@@ -1,0 +1,149 @@
+{
+  "total_stories": 13,
+  "collection": "Panchatantra (Arthur W. Ryder, 1925)",
+  "stories": [
+    {
+      "filename": "the-monkey-and-the-wedge.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-monkey-and-the-wedge",
+      "canonical_segment_key": "panchatantra.mitrabheda.monkey-pulls-wedge-in-split-log",
+      "title_en": "The Monkey and the Wedge",
+      "title_hi": "वानर और कील",
+      "title_gu": "વાંદરો અને ફાચર",
+      "blocks_count": 10,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Monkey and the Wedge",
+      "status": "draft"
+    },
+    {
+      "filename": "the-jackal-and-the-war-drum.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-jackal-and-the-war-drum",
+      "canonical_segment_key": "panchatantra.mitrabheda.jackal-investigates-booming-war-drum",
+      "title_en": "The Jackal and the War Drum",
+      "title_hi": "गीदड़ और रणभेरी नगाड़ा",
+      "title_gu": "શિયાળ અને રણઢોલ",
+      "blocks_count": 11,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Jackal and the War Drum",
+      "status": "draft"
+    },
+    {
+      "filename": "the-cunning-hare-and-the-lion.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-cunning-hare-and-the-lion",
+      "canonical_segment_key": "panchatantra.mitrabheda.hare-lures-lion-into-deep-well",
+      "title_en": "The Cunning Hare and the Witless Lion",
+      "title_hi": "चतुर खरगोश और मूर्ख सिंह",
+      "title_gu": "ચતુર સસલો અને મૂર્ખ સિંહ",
+      "blocks_count": 11,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Cunning Hare and the Witless Lion",
+      "status": "draft"
+    },
+    {
+      "filename": "the-blue-jackal.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-blue-jackal",
+      "canonical_segment_key": "panchatantra.mitrabheda.jackal-dyed-blue-unmasked-by-howl",
+      "title_en": "The Blue Jackal",
+      "title_hi": "नीला सियार",
+      "title_gu": "વાદળી શિયાળ",
+      "blocks_count": 10,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Blue Jackal",
+      "status": "draft"
+    },
+    {
+      "filename": "the-loyal-mongoose.json",
+      "canonical_story_key": "panchatantra.apariksitakarakam.the-loyal-mongoose",
+      "canonical_segment_key": "panchatantra.apariksitakarakam.brahmani-hasty-killing-of-loyal-mongoose",
+      "title_en": "The Loyal Mongoose",
+      "title_hi": "स्वामिभक्त नेवला",
+      "title_gu": "વફાદાર નોળિયો",
+      "blocks_count": 11,
+      "source": "Book 5: Ill-considered Action (Apariksitakarakam), The Loyal Mongoose",
+      "status": "draft"
+    },
+    {
+      "filename": "the-lion-makers.json",
+      "canonical_story_key": "panchatantra.apariksitakarakam.the-lion-makers",
+      "canonical_segment_key": "panchatantra.apariksitakarakam.three-scholars-resurrect-hungry-lion",
+      "title_en": "The Lion-Makers",
+      "title_hi": "सिंह को जीवित करने वाले तीन पंडित",
+      "title_gu": "સિંહને સજીવન કરનારા ત્રણ પંડિતો",
+      "blocks_count": 10,
+      "source": "Book 5: Ill-considered Action (Apariksitakarakam), The Lion-Makers",
+      "status": "draft"
+    },
+    {
+      "filename": "the-monkey-and-the-crocodile.json",
+      "canonical_story_key": "panchatantra.labdhapranasam.the-monkey-and-the-crocodile",
+      "canonical_segment_key": "panchatantra.labdhapranasam.monkey-outwits-crocodile-on-river-back",
+      "title_en": "The Monkey and the Crocodile",
+      "title_hi": "बंदर और मगरमच्छ",
+      "title_gu": "વાંદરો અને મગર",
+      "blocks_count": 11,
+      "source": "Book 4: Loss of Gains (Labdhapranasam), The Monkey and the Crocodile",
+      "status": "draft"
+    },
+    {
+      "filename": "the-talkative-turtle.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-talkative-turtle",
+      "canonical_segment_key": "panchatantra.mitrabheda.turtle-falls-from-stick-over-crowd",
+      "title_en": "The Talkative Turtle",
+      "title_hi": "बातूनी कछुआ",
+      "title_gu": "વાતોડિયણ કાચબો",
+      "blocks_count": 10,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Talkative Turtle",
+      "status": "draft"
+    },
+    {
+      "filename": "the-brahmans-dream.json",
+      "canonical_story_key": "panchatantra.apariksitakarakam.the-brahmans-dream",
+      "canonical_segment_key": "panchatantra.apariksitakarakam.brahman-kicks-pot-of-barley-in-daydream",
+      "title_en": "The Brahman's Dream",
+      "title_hi": "ब्राह्मण का सपना",
+      "title_gu": "બ્રાહ્મણનું સ્વપ્ન",
+      "blocks_count": 10,
+      "source": "Book 5: Ill-considered Action (Apariksitakarakam), The Brahman's Dream",
+      "status": "draft"
+    },
+    {
+      "filename": "the-three-fishes.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-three-fishes",
+      "canonical_segment_key": "panchatantra.mitrabheda.three-fishes-fisherman-net-escape",
+      "title_en": "The Tale of Three Fishes",
+      "title_hi": "तीन मछलियों की कथा",
+      "title_gu": "ત્રણ માછલીઓની વાર્તા",
+      "blocks_count": 11,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Tale of Three Fishes",
+      "status": "draft"
+    },
+    {
+      "filename": "the-crane-and-the-crab.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-crane-and-the-crab",
+      "canonical_segment_key": "panchatantra.mitrabheda.crane-eats-fish-choked-by-crab-claws",
+      "title_en": "The Crafty Crane and the Crab",
+      "title_hi": "बगुला और केकड़ा",
+      "title_gu": "બગલો અને કરચલો",
+      "blocks_count": 11,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Crafty Crane and the Crab",
+      "status": "draft"
+    },
+    {
+      "filename": "the-musical-donkey.json",
+      "canonical_story_key": "panchatantra.apariksitakarakam.the-musical-donkey",
+      "canonical_segment_key": "panchatantra.apariksitakarakam.donkey-brays-in-cucumber-field-beaten",
+      "title_en": "The Musical Donkey",
+      "title_hi": "संगीतप्रेमी गधा",
+      "title_gu": "સંગીતપ્રેમી ગધેડો",
+      "blocks_count": 9,
+      "source": "Book 5: Ill-considered Action (Apariksitakarakam), The Musical Donkey",
+      "status": "draft"
+    },
+    {
+      "filename": "the-cobra-and-the-crows.json",
+      "canonical_story_key": "panchatantra.mitrabheda.the-cobra-and-the-crows",
+      "canonical_segment_key": "panchatantra.mitrabheda.crow-drops-royal-necklace-into-cobra-burrow",
+      "title_en": "The Cobra and the Crows",
+      "title_hi": "कौआ और काला सांप",
+      "title_gu": "કાગડો અને કાળોતરો નાગ",
+      "blocks_count": 9,
+      "source": "Book 1: Loss of Friends (Mitrabheda), The Cobra and the Crows",
+      "status": "draft"
+    }
+  ]
+}

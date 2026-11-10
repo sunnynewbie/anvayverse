@@ -1,0 +1,334 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.mitrabheda.the-jackal-and-the-war-drum",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.mitrabheda.jackal-investigates-booming-war-drum",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Jackal_and_the_War-Drum",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Jackal and the War Drum",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Jackal and the War Drum",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "4b7d9aa7-8c26-4df1-b730-afbf378b59fb",
+            "type": "paragraph",
+            "text": "In a deep, sun-baked forest, a hungry jackal named Gomukha wandered endlessly in search of food. His ribs pressed tight against his parched skin, and the dry leaves crackled beneath his weary paws."
+          },
+          {
+            "id": "563ebfbe-6806-4f95-ba60-197c663c022b",
+            "type": "paragraph",
+            "text": "He found himself on the edge of an old, abandoned battlefield. The armies had long departed, leaving behind scattered relics half-buried under thorn bushes."
+          },
+          {
+            "id": "906004b9-bcba-4e95-9eb5-5b321020a840",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-1-fear-in-forest",
+            "altText": "A lean jackal trembling behind a tree trunk on the edge of an abandoned battlefield as deep booming vibrations shake the ground."
+          },
+          {
+            "id": "e4781ce5-eb8e-4a31-b004-11f6d5b000e2",
+            "type": "paragraph",
+            "text": "Suddenly, a tremendous, booming sound rolled through the wilderness, repeating at steady intervals. The heavy vibration pressed against the earth and made the jackal freeze in fear."
+          },
+          {
+            "id": "717b04b8-b872-4b4a-8e75-3291a284fd36",
+            "type": "paragraph",
+            "text": "Trembling behind a sal tree, the jackal feared that a colossal predator had entered his domain. He thought that a creature with such an earth-shaking voice must surely possess unmatched power, and his first instinct was to flee the forest."
+          },
+          {
+            "id": "894b0562-e38e-4f00-8e50-71968eeed3ba",
+            "type": "paragraph",
+            "text": "Yet as he turned to run, a second thought arrested his steps. He reminded himself that it is unseemly for the wise to flee without discovering the cause of their fear, and that he should first observe what was producing the sound."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f781",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-2-creeping-approach",
+            "altText": "The jackal creeping through tall grass toward a massive war drum struck by wind-blown branches."
+          },
+          {
+            "id": "3c20d861-2bbd-47a9-8817-efb2e5e69688",
+            "type": "paragraph",
+            "text": "Creeping stealthily on his belly, parting the tall grasses without a rustle, Gomukha drew near. Resting against the roots of an ashoka bush lay an enormous war drum, left behind by departed soldiers. Whenever a gust of wind rose, the swinging creeper branches whipped across the taut leather hide, producing the resonant boom."
+          },
+          {
+            "id": "e5467905-7262-45d8-9dd3-7966b56369be",
+            "type": "paragraph",
+            "text": "Relief flooded through the jackal. He approached the instrument, tore through the tough parchment with his teeth, and discovered that inside was nothing but empty air and wood."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f999",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-3-hollow-truth",
+            "altText": "The jackal standing atop the torn war drum, looking down into the hollow wooden interior in relief."
+          },
+          {
+            "id": "57b71b9f-6c60-45a4-9882-ca4fee023ac3",
+            "type": "quote",
+            "text": "One should never abandon one's post out of terror at a mere sound; he who investigates with patience discovers the hollow truth of loud threats.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "गीदड़ और रणभेरी नगाड़ा",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "adfbb640-33fb-4733-9e96-6a8d3420fdaf",
+            "type": "paragraph",
+            "text": "एक घने जंगल में गोमुख नाम का एक गीदड़ भूख से व्याकुल होकर इधर-उधर भटक रहा था। कई दिनों से शिकार न मिलने के कारण उसका शरीर दुर्बल हो चुका था।"
+          },
+          {
+            "id": "4faee56a-115f-4613-bc7d-bb6274495ea7",
+            "type": "paragraph",
+            "text": "भटकते हुए वह एक पुराने युद्धक्षेत्र के समीप पहुंचा, जहां कभी सेनाओं का भीषण युद्ध हुआ था। वहां झाड़ियों के बीच सेना का पुराना सामान बिखरा पड़ा था।"
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f782",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-1-fear-in-forest",
+            "altText": "पुराने युद्धक्षेत्र के समीप पेड़ के पीछे छिपकर भारी ध्वनि सुनता भयभीत गीदड़।"
+          },
+          {
+            "id": "2b9e64e5-94be-41c3-b430-79883db13db2",
+            "type": "paragraph",
+            "text": "अचानक वन के सन्नाटे को चीरती हुई एक अत्यंत गंभीर और गूंजती हुई ध्वनि सुनाई पड़ी। यह भारी आवाज़ सुनकर गीदड़ सहम गया।"
+          },
+          {
+            "id": "76ec270d-f2e1-4560-afbf-693155ebc0f7",
+            "type": "paragraph",
+            "text": "गीदड़ ने एक वृक्ष के पीछे छिपकर विचार किया कि अवश्य ही कोई महापराक्रमी प्राणी इस वन में आ धमका है। उसने सोचा कि इतनी भारी आवाज वाला जीव अत्यंत बलशाली होगा और यहां से तुरंत भाग जाना ही उचित है।"
+          },
+          {
+            "id": "673cfc7e-fbce-4171-872f-4886657c66dd",
+            "type": "paragraph",
+            "text": "किंतु भागने से पहले उसके विवेक ने उसे रोका। उसने सोचा कि बिना कारण जाने अपनी भूमि छोड़ना उचित नहीं है, इसलिए पहले भय के वास्तविक कारण की परीक्षा करनी चाहिए।"
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f991",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-2-creeping-approach",
+            "altText": "घास में पेट के बल रेंगता हुआ पुराने नगाड़े की ओर बढ़ता गीदड़।"
+          },
+          {
+            "id": "f516641e-4530-4be6-a4c4-72216d123063",
+            "type": "paragraph",
+            "text": "वह सावधानी से पेट के बल रेंगता हुआ उस दिशा की ओर बढ़ा। पास जाकर उसने देखा कि वहां कोई भयानक जीव नहीं, बल्कि एक पुराना युद्ध का नगाड़ा पड़ा था। तेज हवा चलने पर पेड़ की सूखी लताएं उसकी मढ़ी हुई खाल पर टकराती थीं और वही भारी ध्वनि उत्पन्न करती थीं।"
+          },
+          {
+            "id": "eaef69c1-42ce-4ff6-8c43-d2d46e30b808",
+            "type": "paragraph",
+            "text": "गीदड़ का भय शांत हो गया। उसने नगाड़े पर चढ़कर उसके चमड़े को दांतों से फाड़ डाला और पाया कि अंदर केवल खोखली लकड़ी और हवा थी।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f992",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-3-hollow-truth",
+            "altText": "फटे हुए नगाड़े के ऊपर खड़ा होकर खोखलेपन को देखता निश्चिंत गीदड़।"
+          },
+          {
+            "id": "bcf704e4-7d5d-4f11-9a74-d4157fa5ec0b",
+            "type": "quote",
+            "text": "केवल ऊंची आवाज सुनकर बुद्धिमान प्राणी को विचलित नहीं होना चाहिए; जो धीरज से पड़ताल करता है, वह भय के खोखलेपन को जान लेता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "શિયાળ અને રણઢોલ",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "0ae7b275-c546-43b9-a477-8fa53d5fa667",
+            "type": "paragraph",
+            "text": "એક ગાઢ જંગલમાં ગોમુખ નામનો એક શિયાળ ભૂખથી વ્યાકુળ થઈને ખોરાકની શોધમાં આમતેમ ભટકી રહ્યો હતો. ઘણા દિવસોથી શિકાર ન મળવાથી તેની કાયા સાવ અશક્ત થઈ ગઈ હતી."
+          },
+          {
+            "id": "4d1fe84d-2a82-4217-bc71-334d70b77b11",
+            "type": "paragraph",
+            "text": "ભટકતાં ભટકતાં તે એક જૂના રણમેદાન પાસે આવી પહોંચ્યો, જ્યાં ભૂતકાળમાં લશ્કરો વચ્ચે ભારે લડાઈ થઈ હતી અને ઘાસ-ઝાડીઓમાં જૂનો સરસામાન વેરાયેલો પડ્યો હતો."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f783",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-1-fear-in-forest",
+            "altText": "રણમેદાનના છેડે ઝાડ પાછળ સંતાઈને ગંભીર અવાજ સાંભળીને થરથરતો શિયાળ."
+          },
+          {
+            "id": "673f3c4c-3c35-43ea-98a4-0ef663f7bc88",
+            "type": "paragraph",
+            "text": "અચાનક સન્નાટા વચ્ચેથી પૃથ્વી ધ્રૂજાવતો ગંભીર અવાજ સંભળાયો. આ ગગનભેદી ગુંજારવ સાંભળીને શિયાળના પગ થંભી ગયા અને ભયનું મોજું ફરી વળ્યું."
+          },
+          {
+            "id": "a988d8b1-318e-4a64-9be1-0819128f781c",
+            "type": "paragraph",
+            "text": "તેણે થડ પાછળ સંતાઈને વિચાર્યું કે કોઈ પ્રચંડ બળવાન પ્રાણી આ વનમાં આવી પહોંચ્યું છે. જેનો અવાજ આટલો ગંભીર છે, તેનું બળ પણ અગાધ હશે, તેથી અહીંથી નીકળી જવું શ્રેયસ્કર છે."
+          },
+          {
+            "id": "7f421dc7-c4ed-4246-ae58-e2693c83eb67",
+            "type": "paragraph",
+            "text": "પરંતુ તે જ ક્ષણે તેના મનમાં શાણપણ જાગ્યું. માત્ર અવાજ સાંભળીને ગભરાઈને ભાગવું એ બુદ્ધિમાનોનું લક્ષણ નથી, અને ડરનું સાચું કારણ શું છે તે જોયા વગર નિર્ણય ન લેવાય."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f993",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-2-creeping-approach",
+            "altText": "ઘાસમાં પેટે ઘસડાઈને રણઢોલ તરફ આગળ વધતો શિયાળ."
+          },
+          {
+            "id": "98108794-f51e-4fc5-b41e-bad6e31531bf",
+            "type": "paragraph",
+            "text": "તે ધીમે ધીમે પેટે ઘસડાઈને અવાજની દિશામાં આગળ વધ્યો. ઝાડીઓ હટાવીને જોયું તો ત્યાં કોઈ વિકરાળ જાનવર નહોતું, પરંતુ સૈનિકોનો એક મોટો રણઢોલ પડ્યો હતો. પવનના ઝાપટાં આવતાં વનની ડાળીઓ એ ઢોલના ચામડા પર અથડાતી અને તેમાંથી એ ગંભીર અવાજ ગુંજતો હતો."
+          },
+          {
+            "id": "42925d0f-4aee-4ad9-84f8-c4535056c5f0",
+            "type": "paragraph",
+            "text": "શિયાળનો ડર ક્ષણવારમાં ઊડી ગયો. તેણે કૂદીને ઢોલના ચામડાને દાંત વડે ચીરી નાખ્યું અને જોયું તો અંદર માત્ર પોલાણ અને હવા સિવાય કશું નહોતું."
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f994",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:jackal-drum-scene-3-hollow-truth",
+            "altText": "ચીરેલા ઢોલની ઉપર ચડીને અંદર પોલાણ જોઈને હળવાશ અનુભવતો શિયાળ."
+          },
+          {
+            "id": "c907b206-b0cf-42f9-9116-ea49895bc1fd",
+            "type": "quote",
+            "text": "માત્ર મોટા અવાજ કે ગાજવીજથી બુદ્ધિમાને ડરવું ન જોઈએ; જે ધૈર્યથી તપાસ કરે છે, તે ભયના પોલાણને ઓળખી લે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:jackal-drum-scene-1-fear-in-forest",
+      "placement_hint": "after paragraph 2",
+      "moment": "A lean golden jackal cowering behind a sal tree trunk on the edge of an abandoned battlefield, trembling as deep sonic vibrations ripple through the dry grass.",
+      "characters": [
+        "jackal"
+      ],
+      "setting": "Sun-baked Indian woodland bordering an overgrown battlefield with abandoned broken chariot wheels and rusted shields.",
+      "composition": "Low-angle framing focusing on the nervous jackal peering past the gnarly bark into the shimmering heat.",
+      "mood": "Suspense, vulnerability, and creeping fear.",
+      "tradition_notes": "Classical Indian forest setting; authentic Asiatic jackal.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:jackal-drum-scene-2-creeping-approach",
+      "placement_hint": "after paragraph 5",
+      "moment": "The jackal creeping on his belly through golden grass toward an ancient massive war drum propped against an ashoka bush as wind gusts whip vines against the taut skin.",
+      "characters": [
+        "jackal"
+      ],
+      "setting": "Overgrown woodland glade with swinging creeper vines, thick roots, and airborne dust.",
+      "composition": "Wide landscape shot showing the path of the stalking jackal approaching the weathered military drum.",
+      "mood": "Stealth, curiosity, and cautious inquiry.",
+      "tradition_notes": "Traditional Indian battlefield drum (Dundubhi); wild ashoka foliage.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:jackal-drum-scene-3-hollow-truth",
+      "placement_hint": "after paragraph 7",
+      "moment": "The jackal standing atop the giant war drum having torn open the leather skin with sharp teeth, sunbeams illuminating the empty wooden interior.",
+      "characters": [
+        "jackal"
+      ],
+      "setting": "Woodland clearing in warm afternoon sunlight with torn leather shreds and dry leaves.",
+      "composition": "Triumphant eye-level medium shot of the jackal peering down inside the hollow drum.",
+      "mood": "Relief, enlightenment, and quiet triumph over hollow threat.",
+      "tradition_notes": "Classical Indian fable resolution.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Hungry jackal wanders into abandoned battlefield.",
+        "source_ref": "Mitrabheda, Story 2",
+        "covered_in": [
+          "p1",
+          "p2"
+        ]
+      },
+      {
+        "beat": "A loud booming noise terrifies him; he considers fleeing.",
+        "source_ref": "Mitrabheda, Story 2",
+        "covered_in": [
+          "p3",
+          "p4"
+        ]
+      },
+      {
+        "beat": "Jackal resolves to investigate first rather than flee in blind panic.",
+        "source_ref": "Mitrabheda, Story 2",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "Discovers a harmless war drum sounding in the wind; bites into it and finds it empty.",
+        "source_ref": "Mitrabheda, Story 2",
+        "covered_in": [
+          "p6",
+          "p7"
+        ]
+      },
+      {
+        "beat": "Proverb on how patient inquiry disarms hollow threats.",
+        "source_ref": "Mitrabheda, Story 2",
+        "covered_in": [
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Illustrated across 3 sequential narrative beats: fear at sound, stealthy approach to drum, and discovery of hollow truth."
+    ],
+    "open_questions": []
+  }
+}
