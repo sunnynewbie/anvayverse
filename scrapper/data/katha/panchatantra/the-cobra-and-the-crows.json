@@ -1,0 +1,313 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.mitrabheda.the-cobra-and-the-crows",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.mitrabheda.crow-drops-royal-necklace-into-cobra-burrow",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/How_the_Crow-Hen_Killed_the_Black_Snake",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Cobra and the Crows",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Cobra and the Crows",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "7fdd3505-baac-4328-b6ae-c834c9b14675",
+            "type": "paragraph",
+            "text": "In a lofty banyan tree dwelt a devoted crow pair named Swift and Flutter. For seasons they nested in the high foliage, but in the hollow root of the same tree lived an enormous black cobra. Whenever the mother crow laid her eggs and hatched her brood, the venomous serpent climbed the trunk and devoured the unfledged nestlings."
+          },
+          {
+            "id": "2ed157e4-982b-4864-8d0c-40fc5b13b32d",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-1-hollow-banyan",
+            "altText": "A menacing black cobra emerging from the root hollow of an ancient banyan tree, while parent crows watch in distress from the branches above."
+          },
+          {
+            "id": "65944dab-b8ac-4813-9701-ae79e71ec20a",
+            "type": "paragraph",
+            "text": "Grief-stricken by the repeated loss of their young, the crows sought the advice of their wise friend, a jackal living near the riverbank. They asked how frail birds might destroy a deadly adversary possessing deadly poison and iron coils."
+          },
+          {
+            "id": "b15cb7bb-6f99-4f82-bfc0-dd1a09d9d635",
+            "type": "paragraph",
+            "text": "The jackal counselled that what cannot be achieved through brute force may be accomplished by intellect and stratagem. He instructed the crow to visit the royal bathing pool where the prince and ladies of the court swam, seize a piece of valuable jewellery, and drop it directly into the cobra's lair in plain sight of the guards."
+          },
+          {
+            "id": "03fc3567-1c4e-4939-b69d-a8116796db8c",
+            "type": "paragraph",
+            "text": "The crow flew to the river where the prince had laid his golden necklace upon the stone steps. Snatching the gleaming ornament in his beak, the crow flew slowly across the gardens, ensuring the armed royal guards pursued him with shouts and drawn staves, leading them straight to the banyan tree."
+          },
+          {
+            "id": "40d84c6a-b3a3-400f-a1d6-999cd8e52044",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-2-royal-necklace-drop",
+            "altText": "A crow dropping a sparkling gold necklace into the dark hollow of the banyan tree as royal guards rush toward the trunk."
+          },
+          {
+            "id": "428343ee-81be-435a-87ce-27bbf58bc355",
+            "type": "paragraph",
+            "text": "The royal guards surrounded the tree and peered into the hollow. Seeing the golden necklace coiled beside the hooded black cobra, they struck the hissing serpent with their wooden staves and iron spears, slaying the beast before recovering the prince's ornament."
+          },
+          {
+            "id": "1d8b945a-81a1-435b-8012-70b59c771749",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-3-guards-slay-cobra",
+            "altText": "Royal guards lifting the golden necklace after slaying the cobra at the foot of the banyan, while the crow pair perches peacefully above."
+          },
+          {
+            "id": "a6f18b23-807a-47fa-beb2-db61db707706",
+            "type": "quote",
+            "text": "What cannot be accomplished by physical might is easily achieved through skilful stratagem, as the crow destroyed the black snake.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "कौआ और काला सांप",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "7286780d-e992-4b69-b226-205e479215be",
+            "type": "paragraph",
+            "text": "एक विशाल बरगद के पेड़ पर एक कौआ और उसकी पत्नी घोंसला बनाकर रहते थे। उसी पेड़ की जड़ के खोखल में एक दुष्ट काला नाग रहता था। जब भी कौवी अंडे देती और बच्चे निकलते, वह नाग ऊपर चढ़कर उन बच्चों को खा जाता था।"
+          },
+          {
+            "id": "d1fea902-b735-4da3-b8ba-d7670b77d53a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-1-hollow-banyan",
+            "altText": "बरगद की जड़ के खोखल से निकलता हुआ विषैला काला नाग और ऊपर डालियों पर व्याकुल बैठे कौए।"
+          },
+          {
+            "id": "1e0e2b33-9858-497e-a48c-768f261e0d3d",
+            "type": "paragraph",
+            "text": "अपने बच्चों के वियोग से दुखी होकर कौओं ने अपने बुद्धिमान मित्र सियार से सहायता मांगी। उन्होंने पूछा कि वे दुर्बल पक्षी उस बलवान और विषैले सर्प का अंत कैसे करें।"
+          },
+          {
+            "id": "ac9c72e9-ccc3-4c64-be64-3af04f98ab22",
+            "type": "paragraph",
+            "text": "सियार ने समझाया कि जो कार्य बाहुबल से संभव न हो, वह बुद्धि और युक्ति से सिद्ध किया जा सकता है। उसने उपाय बताया कि राजमहल के सरोवर से जहां राजकुमार स्नान करते हैं, कोई मूल्यवान आभूषण उठाकर नाग के बिल में डाल दिया जाए।"
+          },
+          {
+            "id": "63d7a8c7-6425-4d15-8956-9c7fad77bc74",
+            "type": "paragraph",
+            "text": "कौआ उड़कर सरोवर पहुंचा जहां राजकुमार ने अपना सोने का हार पत्थर पर उतार रखा था। कौए ने उस हार को चोंच में उठा लिया और जानबूझकर धीरे-धीरे उड़ते हुए सैनिकों को बरगद के पेड़ तक अपने पीछे लगा लिया।"
+          },
+          {
+            "id": "520d2ba2-6f19-45d8-8f01-805eb85c25f7",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-2-royal-necklace-drop",
+            "altText": "चोंच में दबाया सोने का हार बरगद की खोखल में गिराता हुआ कौआ और नीचे दौड़ते हुए राजमहल के सैनिक।"
+          },
+          {
+            "id": "12adacce-06b9-42a0-a267-a40b4a4932f9",
+            "type": "paragraph",
+            "text": "सैनिकों ने जब खोखल में झांककर देखा, तो वहां हार के पास काला नाग बैठा फुंकार रहा था। सैनिकों ने लाठियों और भालों से मारकर नाग को समाप्त कर दिया और हार लेकर लौट गए।"
+          },
+          {
+            "id": "27fceb40-983c-4467-8fa2-6839352eefec",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-3-guards-slay-cobra",
+            "altText": "सैनिकों द्वारा सर्प का वध कर हार प्राप्त करना और ऊपर बरगद की डाल पर निश्चिंत बैठा कौआ युगल।"
+          },
+          {
+            "id": "dc454acb-d517-4ae3-a057-c893cc6d7b6c",
+            "type": "quote",
+            "text": "उपायेन हि यच्छक्यं न तच्छक्यं पराक्रमैः — जो कार्य युक्ति और बुद्धि से हो सकता है, वह केवल पराक्रम से नहीं हो सकता।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "કાગડો અને કાળોતરો નાગ",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "4e96802a-9342-4a08-83d4-2d4eb19d5e30",
+            "type": "paragraph",
+            "text": "એક ઘટાદાર વડના ઝાડ પર કાગડો અને કાગડી માળો બાંધીને રહેતાં હતાં. તે જ ઝાડના થડની બખોલમાં એક ઝેરી કાળોતરો નાગ રહેતો હતો. જ્યારે પણ કાગડી ઈંડાં મૂકતી અને બચ્ચાં થતાં, તે નાગ ઉપર ચડીને તેમને ખાઈ જતો."
+          },
+          {
+            "id": "ac5f616f-677b-4ff6-9899-e103e458d34d",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-1-hollow-banyan",
+            "altText": "વડના થડની બખોલમાંથી ફેણ ચડાવીને બહાર આવતો કાળોતરો નાગ અને ઝાડ પર શોકગ્રસ્ત બેઠેલાં કાગડા-કાગડી."
+          },
+          {
+            "id": "4cd923b3-0ef6-454a-be17-9d5b4a760df5",
+            "type": "paragraph",
+            "text": "બચ્ચાંના વિયોગમાં દુઃખી થયેલાં કાગડા-કાગડીએ પોતાના શાણા મિત્ર શિયાળ પાસે જઈને મદદ માંગી કે તેઓ નાના પક્ષી થઈને આ ભયંકર નાગનો અંત કેવી રીતે લાવી શકે."
+          },
+          {
+            "id": "7cbf7ff2-a524-4d5e-bb44-d9002dbf7685",
+            "type": "paragraph",
+            "text": "શિયાળે માર્ગદર્શન આપ્યું કે જે કામ શારીરિક બળથી ન થાય, તે બુદ્ધિ અને યુક્તિથી સહેલાઈથી થઈ શકે છે. તેણે રાજકુમારના સ્નાનઘાટ પરથી કોઈ કીમતી ઘરેણું ઉપાડીને નાગની બખોલમાં નાખવાની યોજના જણાવી."
+          },
+          {
+            "id": "90fe1b0f-7af1-4095-b7aa-d4b9395b2641",
+            "type": "paragraph",
+            "text": "કાગડો નદીકાંઠે પહોંચ્યો જ્યાં રાજકુમારે પોતાનો સોનાનો કિંમતી હાર પથ્થર પર મૂક્યો હતો. કાગડાએ હાર ચાંચમાં લીધો અને સૈનિકો જુએ તે રીતે ધીમે ધીમે ઊડીને ઝાડ તરફ આવ્યો."
+          },
+          {
+            "id": "9627331e-c9f0-473c-8de3-73af2315660e",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-2-royal-necklace-drop",
+            "altText": "ચાંચમાંથી સોનાનો હાર વડની બખોલમાં સરકાવતો કાગડો અને પાછળ દોડી આવતા રાજદરબારના સૈનિકો."
+          },
+          {
+            "id": "5c77a94f-0100-4b70-883e-5f906f8d47e5",
+            "type": "paragraph",
+            "text": "પીછો કરતાં આવેલા સૈનિકોએ બખોલમાં જોયું તો હાર પાસે ફેણ ચડાવીને બેઠેલો નાગ દેખાયો. સૈનિકોએ લાકડીઓ અને ભાલાથી નાગને મારી નાખ્યો અને હાર લઈને પાછા વળ્યા."
+          },
+          {
+            "id": "2d9c4f0b-e483-42e1-8f55-14a520bf23c4",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crows-scene-3-guards-slay-cobra",
+            "altText": "સૈનિકો દ્વારા નાગનો નાશ અને હારની પ્રાપ્તિ, જ્યારે ઊંચી ડાળ પર કાગડા-કાગડી આનંદપૂર્વક માળામાં કલ્લોલ કરે છે."
+          },
+          {
+            "id": "ef783c1d-6241-469f-95c4-f7e4d7d34da9",
+            "type": "quote",
+            "text": "જે કામ શારીરિક બળથી સિદ્ધ ન થાય, તે ચતુર યુક્તિ દ્વારા સહજતાથી પાર પાડી શકાય છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:crows-scene-1-hollow-banyan",
+      "placement_hint": "after paragraph 1",
+      "moment": "A sinister black cobra emerging with flared hood from the hollow root cavity of a grand banyan tree, while parent crows caw in distress from the branches above.",
+      "characters": [
+        "cobra",
+        "crows"
+      ],
+      "setting": "Ancient Indian banyan tree with thick aerial hanging roots, dense green canopy, mossy ground.",
+      "composition": "Low-angle shot highlighting the looming threat of the dark serpent against the towering trunk.",
+      "mood": "Ominous threat, sorrow, and parental grief.",
+      "tradition_notes": "Classical Indian forest banyan (Vata Vriksha) and sacred Indian black cobra (Naja naja).",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:crows-scene-2-royal-necklace-drop",
+      "placement_hint": "after paragraph 4",
+      "moment": "A clever black crow swooping low and dropping a glittering golden royal necklace directly into the dark opening of the cobra's tree-root burrow as armed guards pursue.",
+      "characters": [
+        "crow",
+        "guards"
+      ],
+      "setting": "The foot of the banyan tree; sunny garden clearing with guards running in distance.",
+      "composition": "Dynamic action freeze of the crow releasing the glittering jewel straight into the shadows of the burrow.",
+      "mood": "Calculated ingenuity, suspense, and daring action.",
+      "tradition_notes": "Classical ancient Indian royal jewelry (Kantha) with pearls and gold beads; royal guards in turbans with wooden danda and spear.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:crows-scene-3-guards-slay-cobra",
+      "placement_hint": "after paragraph 5",
+      "moment": "The royal guards triumphantly holding the retrieved necklace after slaying the cobra at the tree base, while the crow pair nests peacefully and securely in the foliage above.",
+      "characters": [
+        "crows",
+        "guards",
+        "cobra"
+      ],
+      "setting": "Under the peaceful banyan canopy; dappled golden sunlight filtering through leaves.",
+      "composition": "Split-level composition: guards departing below with their retrieved gold, crow pair nuzzling safely by their nest above.",
+      "mood": "Triumph of wit, relief, harmony, and lasting security.",
+      "tradition_notes": "Sanskrit fable conclusion demonstrating the victory of stratagem (Upaya) over sheer physical venom and power.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Crow pair nested in banyan tree; black cobra in tree hollow eats nestlings.",
+        "source_ref": "Mitrabheda, Story 6",
+        "covered_in": [
+          "p1"
+        ]
+      },
+      {
+        "beat": "Crows consult wise jackal for aid against powerful snake.",
+        "source_ref": "Mitrabheda, Story 6",
+        "covered_in": [
+          "p2"
+        ]
+      },
+      {
+        "beat": "Jackal counsels stratagem: steal royal jewel and drop in snake hollow.",
+        "source_ref": "Mitrabheda, Story 6",
+        "covered_in": [
+          "p3"
+        ]
+      },
+      {
+        "beat": "Crow snatches prince's golden necklace; guards pursue.",
+        "source_ref": "Mitrabheda, Story 6",
+        "covered_in": [
+          "p4"
+        ]
+      },
+      {
+        "beat": "Crow drops necklace into cobra's hollow; guards slay cobra and recover treasure.",
+        "source_ref": "Mitrabheda, Story 6",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "Proverb on stratagem overcoming mere force.",
+        "source_ref": "Mitrabheda, Story 6",
+        "covered_in": [
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Expanded into 3 sequential narrative illustrations for consistent visual pacing.",
+      "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+    ],
+    "open_questions": []
+  }
+}

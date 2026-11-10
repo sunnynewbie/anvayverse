@@ -17,6 +17,7 @@ const relationsRouter = require('./routes/relations');
 const mediaAssetsRouter = require('./routes/media_assets');
 const languagesRouter = require('./routes/languages');
 const eventsRouter = require('./routes/events');
+const kathaRouter = require('./routes/katha');
 const { swaggerSpec } = require('./swagger');
 const swaggerUi = require('swagger-ui-express');
 const { ApiShield } = require('../../packages/api_shield_node');
@@ -105,6 +106,7 @@ app.get('/api', (req, res) => {
       health: '/api/health',
       docs: '/api/docs',
       languages: '/api/languages',
+      katha: '/api/katha',
       works: '/api/works',
       deities: '/api/deities',
       occasions: '/api/occasions',
@@ -236,6 +238,9 @@ app.post('/api/contentVersions', versionsRouter.createVersion);
 // --- Media Assets (Figma Extracted Assets & Category Mappings) ---
 app.get('/api/media_assets', mediaAssetsRouter.listMediaAssets);
 app.get('/api/media_assets/:id', mediaAssetsRouter.getMediaAsset);
+
+// --- KATHA Epic Storytelling & Panchatantra ---
+app.use('/api/katha', kathaRouter);
 
 // 404 for undefined API routes
 app.use('/api', (req, res) => {

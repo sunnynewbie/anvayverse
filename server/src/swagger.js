@@ -11,6 +11,9 @@ const options = {
     servers: [
       { url: 'http://localhost:6500', description: 'Local development server' },
     ],
+    tags: [
+      { name: 'KATHA', description: 'KATHA Epic Indian storytelling, universes, stories, segments, and content blocks' },
+    ],
     components: {
       securitySchemes: {
         basicAuth: {
@@ -341,6 +344,138 @@ const options = {
           properties: {
             formIds: { type: 'array', items: { type: 'string' } },
             forms: { type: 'array', items: { $ref: '#/components/schemas/TaxonomyItem' } },
+          },
+        },
+        KathaUniverse: {
+          type: 'object',
+          required: ['id', 'slug', 'titleEn', 'titleGu', 'titleHi', 'coverAssetUrl', 'displayOrder'],
+          properties: {
+            _id: { type: 'string', example: 'u-ancient-wisdom' },
+            id: { type: 'string', example: 'u-ancient-wisdom' },
+            slug: { type: 'string', example: 'ancient-wisdom' },
+            titleEn: { type: 'string', example: 'Ancient Wisdom & Folklore' },
+            titleGu: { type: 'string', example: 'પંચતંત્ર અને લોકકથાઓ' },
+            titleHi: { type: 'string', example: 'पंचतंत्र एवं लोककथाएं' },
+            shortDescriptionEn: { type: 'string' },
+            shortDescriptionGu: { type: 'string' },
+            shortDescriptionHi: { type: 'string' },
+            longDescriptionEn: { type: ['string', 'null'] },
+            longDescriptionGu: { type: ['string', 'null'] },
+            longDescriptionHi: { type: ['string', 'null'] },
+            coverAssetUrl: { type: 'string' },
+            displayOrder: { type: 'integer', example: 1 },
+            status: { type: 'string', enum: ['published', 'draft', 'archived'], default: 'published' },
+            storiesCount: { type: 'integer', example: 13 },
+          },
+        },
+        KathaStory: {
+          type: 'object',
+          required: ['id', 'universeId', 'slug', 'titleEn', 'titleGu', 'titleHi', 'coverAssetUrl', 'displayOrder'],
+          properties: {
+            _id: { type: 'string', example: 'story-panchatantra-the-monkey-and-the-crocodile' },
+            id: { type: 'string', example: 'story-panchatantra-the-monkey-and-the-crocodile' },
+            universeId: { type: 'string', example: 'u-ancient-wisdom' },
+            slug: { type: 'string', example: 'the-monkey-and-the-crocodile' },
+            canonicalStoryKey: { type: ['string', 'null'], example: 'katha.panchatantra.the_monkey_and_the_crocodile' },
+            titleEn: { type: 'string' },
+            titleGu: { type: 'string' },
+            titleHi: { type: 'string' },
+            title: { type: 'string', description: 'Resolved title when lang query param is supplied' },
+            introductionEn: { type: 'string' },
+            introductionGu: { type: 'string' },
+            introductionHi: { type: 'string' },
+            introduction: { type: 'string', description: 'Resolved introduction when lang query param is supplied' },
+            retellingNoteEn: { type: 'string' },
+            retellingNoteGu: { type: 'string' },
+            retellingNoteHi: { type: 'string' },
+            retellingNote: { type: 'string', description: 'Resolved retelling note when lang query param is supplied' },
+            coverAssetUrl: { type: 'string' },
+            displayOrder: { type: 'integer', example: 1 },
+            totalSegments: { type: 'integer', default: 1 },
+            status: { type: 'string', default: 'published' },
+            contentVersion: { type: 'integer', default: 1 },
+            sources: { type: 'array', items: { type: 'object' } },
+            fidelityNotes: { type: 'object' },
+          },
+        },
+        KathaSegmentMetadata: {
+          type: 'object',
+          required: ['id', 'storyId', 'canonicalSegmentKey', 'displayOrder'],
+          properties: {
+            _id: { type: 'string', example: 'segment-panchatantra-the_monkey_and_the_crocodile' },
+            id: { type: 'string', example: 'segment-panchatantra-the_monkey_and_the_crocodile' },
+            storyId: { type: 'string', example: 'story-panchatantra-the-monkey-and-the-crocodile' },
+            canonicalSegmentKey: { type: 'string', example: 'katha.panchatantra.the_monkey_and_the_crocodile' },
+            displayOrder: { type: 'integer', example: 1 },
+            titleEn: { type: ['string', 'null'] },
+            titleGu: { type: ['string', 'null'] },
+            titleHi: { type: ['string', 'null'] },
+            title: { type: ['string', 'null'], description: 'Resolved title when lang query param is provided' },
+            status: { type: 'string', default: 'published' },
+            sources: { type: 'array', items: { type: 'object' } },
+            illustrationBriefs: { type: 'array', items: { type: 'object' } },
+          },
+        },
+        KathaSegmentDetail: {
+          type: 'object',
+          required: ['id', 'storyId', 'canonicalSegmentKey', 'displayOrder'],
+          properties: {
+            _id: { type: 'string' },
+            id: { type: 'string' },
+            storyId: { type: 'string' },
+            canonicalSegmentKey: { type: 'string' },
+            displayOrder: { type: 'integer' },
+            titleEn: { type: ['string', 'null'] },
+            titleGu: { type: ['string', 'null'] },
+            titleHi: { type: ['string', 'null'] },
+            title: { type: ['string', 'null'] },
+            status: { type: 'string' },
+            lang: { type: 'string', description: 'Present when specific lang query param was requested' },
+            blocks: {
+              type: 'array',
+              description: 'Single-language resolved content blocks (present when lang is provided)',
+              items: { type: 'object' },
+            },
+            localizedBlocks: {
+              type: 'object',
+              description: 'Full multilingual map { en: [...], hi: [...], gu: [...] } (present when lang is omitted)',
+              properties: {
+                en: { type: 'array', items: { type: 'object' } },
+                hi: { type: 'array', items: { type: 'object' } },
+                gu: { type: 'array', items: { type: 'object' } },
+              },
+            },
+            sources: { type: 'array', items: { type: 'object' } },
+            illustrationBriefs: { type: 'array', items: { type: 'object' } },
+          },
+        },
+        KathaFeedResponse: {
+          type: 'object',
+          properties: {
+            featuredStories: { type: 'array', items: { $ref: '#/components/schemas/KathaStory' } },
+            universes: { type: 'array', items: { $ref: '#/components/schemas/KathaUniverse' } },
+          },
+        },
+        KathaSearchResponse: {
+          type: 'object',
+          properties: {
+            query: { type: 'string' },
+            total: { type: 'integer' },
+            stories: { type: 'array', items: { $ref: '#/components/schemas/KathaStory' } },
+            quotes: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  storyId: { type: 'string' },
+                  segmentId: { type: 'string' },
+                  lang: { type: 'string' },
+                  type: { type: 'string' },
+                  text: { type: 'string' },
+                  speaker: { type: ['string', 'null'] },
+                },
+              },
+            },
           },
         },
       },
@@ -980,6 +1115,151 @@ const options = {
           responses: {
             '200': { content: { 'application/json': { schema: { $ref: '#/components/schemas/MediaAsset' } } } },
             '404': { description: 'Media asset not found', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/universes': {
+        get: {
+          summary: 'List all universes',
+          description: 'Lists all storytelling universes from katha_universes sorted by displayOrder.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'status', in: 'query', schema: { type: 'string', enum: ['published', 'draft', 'all'] }, description: 'Filter by publication status' },
+          ],
+          responses: {
+            '200': {
+              description: 'List of universes sorted by displayOrder',
+              content: { 'application/json': { schema: { type: 'array', items: { $ref: '#/components/schemas/KathaUniverse' } } } },
+            },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/universes/{id}': {
+        get: {
+          summary: 'Get single universe by ID or slug',
+          description: 'Returns single universe by id (e.g. u-ancient-wisdom) or slug (e.g. ancient-wisdom).',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'id', in: 'path', required: true, schema: { type: 'string' }, description: 'Universe ID or slug' },
+          ],
+          responses: {
+            '200': {
+              description: 'Universe details',
+              content: { 'application/json': { schema: { $ref: '#/components/schemas/KathaUniverse' } } },
+            },
+            '404': { description: 'Universe not found', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/feed': {
+        get: {
+          summary: 'Get mobile home and explore feed',
+          description: 'Returns featured stories and recent universes for the mobile home/explore screen.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Preferred language code' },
+          ],
+          responses: {
+            '200': {
+              description: 'Mobile home feed data',
+              content: { 'application/json': { schema: { $ref: '#/components/schemas/KathaFeedResponse' } } },
+            },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/search': {
+        get: {
+          summary: 'Search stories and moral quotes',
+          description: 'Full-text search across story titles, introductions, and moral quotes with query param q.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'q', in: 'query', required: true, schema: { type: 'string' }, description: 'Search keyword' },
+            { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Preferred language code' },
+          ],
+          responses: {
+            '200': {
+              description: 'Matched stories and quotes',
+              content: { 'application/json': { schema: { $ref: '#/components/schemas/KathaSearchResponse' } } },
+            },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/stories': {
+        get: {
+          summary: 'List stories with filtering',
+          description: 'Returns stories from katha_stories filtered by universeId, lang (en, hi, gu), and status.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'universeId', in: 'query', schema: { type: 'string' }, description: 'Filter by universe ID (e.g. u-ancient-wisdom)' },
+            { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Resolve title/intro for specified language' },
+            { name: 'status', in: 'query', schema: { type: 'string', enum: ['published', 'draft', 'all'] }, description: 'Filter by status' },
+          ],
+          responses: {
+            '200': {
+              description: 'List of matching stories',
+              content: { 'application/json': { schema: { type: 'array', items: { $ref: '#/components/schemas/KathaStory' } } } },
+            },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/stories/{idOrSlug}': {
+        get: {
+          summary: 'Get detailed story by ID or slug',
+          description: 'Detailed story information by story _id, id, or URL-friendly slug.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'idOrSlug', in: 'path', required: true, schema: { type: 'string' }, description: 'Story ID or slug' },
+            { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Resolve title/intro for specified language' },
+          ],
+          responses: {
+            '200': {
+              description: 'Detailed story document',
+              content: { 'application/json': { schema: { $ref: '#/components/schemas/KathaStory' } } },
+            },
+            '404': { description: 'Story not found', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/stories/{storyId}/segments': {
+        get: {
+          summary: 'List segment metadata for a story',
+          description: 'Returns lightweight segment metadata (excluding heavy localized content blocks) for a story.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'storyId', in: 'path', required: true, schema: { type: 'string' }, description: 'Story ID or slug' },
+            { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Preferred language code for segment titles' },
+          ],
+          responses: {
+            '200': {
+              description: 'List of segment metadata',
+              content: { 'application/json': { schema: { type: 'array', items: { $ref: '#/components/schemas/KathaSegmentMetadata' } } } },
+            },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+          },
+        },
+      },
+      '/api/katha/segments/{segmentId}': {
+        get: {
+          summary: 'Get segment content blocks by ID or canonical key',
+          description: 'If lang is provided, resolves and returns single-language blocks: [...]. If omitted, returns multilingual localizedBlocks: { en, hi, gu }.',
+          tags: ['KATHA'],
+          parameters: [
+            { name: 'segmentId', in: 'path', required: true, schema: { type: 'string' }, description: 'Segment ID or canonical segment key' },
+            { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Single language code to resolve content blocks' },
+          ],
+          responses: {
+            '200': {
+              description: 'Segment document with content blocks',
+              content: { 'application/json': { schema: { $ref: '#/components/schemas/KathaSegmentDetail' } } },
+            },
+            '404': { description: 'Segment not found', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
+            '500': { description: 'Server error', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } },
           },
         },
       },

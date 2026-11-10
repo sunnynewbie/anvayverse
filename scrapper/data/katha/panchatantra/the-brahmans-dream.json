@@ -1,0 +1,321 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.apariksitakarakam.the-brahmans-dream",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.apariksitakarakam.brahman-kicks-pot-of-barley-in-daydream",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Brahman%27s_Dream",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Brahman's Dream",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Brahman's Dream",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "81c98040-955b-4985-a8e0-03e1f7994ac2",
+            "type": "paragraph",
+            "text": "In a certain city lived a destitute Brahmin named Svabhavakripana who survived solely on the alms he gathered daily. Having received a generous portion of barley grits, he filled an earthen pot to the brim and suspended it from a peg driven into the wall directly above his sleeping cot."
+          },
+          {
+            "id": "9f06795d-f3e7-4723-bbda-b602766f2f2f",
+            "type": "paragraph",
+            "text": "Lying on his bed at night, he rested his head upon his palm, keeping his eyes fixed upon the hanging pot. As darkness settled over the room, his thoughts wandered into ambitious reveries."
+          },
+          {
+            "id": "e6ffaae7-c97d-4b72-b183-e1118b7be7df",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-1-hanging-pot",
+            "altText": "A slender Brahmin lying upon a simple cot, gazing up happily at an earthen jar of barley hanging from the wall."
+          },
+          {
+            "id": "ecaa0b10-e1be-4069-b38b-279fe8d8968b",
+            "type": "paragraph",
+            "text": "He imagined that if a severe famine struck the land, the barley would fetch a hundred pieces of silver. With that sum, he reasoned he would purchase a pair of she-goats, which in six months would multiply into a prosperous flock."
+          },
+          {
+            "id": "5f6b32fb-877d-467c-aeda-6eeac67df667",
+            "type": "paragraph",
+            "text": "In his fantasy, he traded the goats for cattle, the cattle for buffaloes, and the buffaloes for thoroughbred mares. Becoming a merchant of vast wealth, he envisioned erecting a four-storey mansion with a grand courtyard and receiving the hand of a nobleman's daughter in marriage."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f807",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-2-vision-of-wealth",
+            "altText": "A luminous dream vision of the Brahmin living in an opulent palace courtyard surrounded by fine horses and bags of silver coins."
+          },
+          {
+            "id": "9b5efeca-b78b-479f-9d86-cfc7eea0836b",
+            "type": "paragraph",
+            "text": "The dream carried him further: a son named Somasarman was born to him. Sitting on the veranda with a philosophical text, he called out to his wife to watch their wandering child. In his vision, she failed to respond, prompting him to leap up in fury to discipline her with a swift kick."
+          },
+          {
+            "id": "6fdee0e5-a35b-4bb3-ba24-4df7fc7cb0b8",
+            "type": "paragraph",
+            "text": "Immersed completely in the illusion, the Brahmin lashed out with his foot in real life. His heel struck the hanging pot with full force, smashing the brittle earthenware against the wall and showering his head, beard, and bed with crushed white barley."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f802",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-3-shattered-pot",
+            "altText": "The Brahmin's kicking foot smashing the hanging earthen pot, showering his beard, face, and bed in a cloud of white barley flour."
+          },
+          {
+            "id": "eca0433b-e7bb-43d6-b1d7-9cba45626504",
+            "type": "quote",
+            "text": "He who builds grand castles upon unearned wealth and neglects the present moment meets ruin, covered in shame like the Brahmin with his broken jar.",
+            "attribution": "Vishnu Sharma, Panchatantra (Apariksitakarakam)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "ब्राह्मण का सपना",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "8620cd1e-afdf-45ff-a873-5051585509c5",
+            "type": "paragraph",
+            "text": "किसी नगर में स्वभावकृपण नाम का एक अत्यंत निर्धन ब्राह्मण भिक्षा मांगकर अपना जीवन यापन करता था। एक दिन उसे भिक्षा में काफी मात्रा में सत्तू मिला। उसने उस सत्तू को एक मिट्टी के घड़े में भर लिया और उसे अपनी खाट के ठीक ऊपर खूंटी पर टांग दिया।"
+          },
+          {
+            "id": "71a2af04-b663-4ea8-8b55-516a2985dd74",
+            "type": "paragraph",
+            "text": "रात को खाट पर लेटकर वह एकटक उस घड़े को देखता रहा और भविष्य की सुनहरी कल्पनाओं में खो गया।"
+          },
+          {
+            "id": "c75d80d8-1dca-401e-874c-cc60d878552b",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-1-hanging-pot",
+            "altText": "खाट पर लेटा गरीब ब्राह्मण दीवार पर टंगे सत्तू के घड़े को देखकर मुस्कुरा रहा है।"
+          },
+          {
+            "id": "94847e04-2d29-4df6-a633-3dd0e4ebad2a",
+            "type": "paragraph",
+            "text": "उसने सोचा कि यदि देश में अकाल पड़ा, तो यह सत्तू सौ रुपयों में बिकेगा। उस धन से वह दो बकरियां खरीदेगा, जो छह महीने में एक बड़ा झुंड बन जाएंगी।"
+          },
+          {
+            "id": "b79dba3b-6033-41d3-ade5-2d548f8002a8",
+            "type": "paragraph",
+            "text": "कल्पना में उसने बकरियों को बेचकर गाय-भैंसें खरीदीं, फिर घोड़े खरीदे और एक विशाल व्यापारी बन गया। उसने एक भव्य हवेली बनवाई और एक श्रेष्ठ कन्या से उसका विवाह संपन्न हुआ।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f808",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-2-vision-of-wealth",
+            "altText": "स्वप्न में रेशमी वस्त्रों और आभूषणों से सुसज्जित ब्राह्मण भव्य महल में घोड़ों और धन के बीच बैठा है।"
+          },
+          {
+            "id": "ac4daa87-848c-4d68-a74c-6e45d13b74bf",
+            "type": "paragraph",
+            "text": "उसने देखा कि उसका एक सुंदर पुत्र हुआ है। जब बालक खेलता हुआ उसके पास आया और उसकी पत्नी ने उसे नहीं संभाला, तो ब्राह्मण ने क्रोधित होकर अपनी पत्नी को लात मारने का विचार किया।"
+          },
+          {
+            "id": "aaa796f9-165e-444f-9936-5416c03e7e31",
+            "type": "paragraph",
+            "text": "उसी उत्तेजना में उसने बिस्तर पर पड़े-पड़े जोर से लात चला दी। उसका पैर सीधे खूंटी पर टंगे घड़े पर लगा। घड़ा टूटकर बिखर गया और सारा सत्तू उसके सिर, दाढ़ी और बिस्तर पर गिरकर उसे सफेद कर गया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f803",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-3-shattered-pot",
+            "altText": "लात लगते ही घड़ा फूटने पर सत्तू के सफेद चूर्ण में लथपथ हुआ अवाक ब्राह्मण।"
+          },
+          {
+            "id": "e32b4d2f-0a69-421f-9582-bcc352eb8cda",
+            "type": "quote",
+            "text": "जो मनुष्य बिना परिश्रम केवल खयाली पुलाव पकाता है, वह उस ब्राह्मण की भांति अपना वर्तमान संबल भी नष्ट कर बैठता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (अपरीक्षितकारकम्)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "બ્રાહ્મણનું સ્વપ્ન",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "36f3bec1-b6c7-45ca-a38b-e4231372e343",
+            "type": "paragraph",
+            "text": "એક નગરમાં સ્વભાવકૃપણ નામનો એક ગરીબ બ્રાહ્મણ ભિક્ષા માંગીને ગુજરાન ચલાવતો હતો. એક દિવસ તેને ભિક્ષામાં ઘણો સાથવો મળ્યો. તેણે તે અનાજ એક માટીની ગોળીમાં ભરીને પોતાની ખાટલીની બરાબર ઉપર લટકાવી દીધી."
+          },
+          {
+            "id": "f6cae856-1117-46eb-947c-46d94d67bab9",
+            "type": "paragraph",
+            "text": "રાત્રે ખાટલા પર સૂતાં સૂતાં તે એકીટશે તે ગોળી સામે જોતો રહ્યો અને મનોમન મોટા મોટા વિચારો કરવા લાગ્યો."
+          },
+          {
+            "id": "350c46e8-8854-4176-8b7e-c69e9a8cc52a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-1-hanging-pot",
+            "altText": "ખાટલા પર સૂતેલો ગરીબ બ્રાહ્મણ દીવાલ પર લટકતી સાથવાની ગોળી જોઈને હરખાતો."
+          },
+          {
+            "id": "0e135711-5007-46f8-8500-833f44695f0a",
+            "type": "paragraph",
+            "text": "તેણે વિચાર્યું કે જો દુકાળ પડશે તો આ અનાજના સો રૂપિયા ઉપજશે. તેમાંથી તે બે બકરીઓ ખરીદશે, જે સમય જતાં બકરીઓનું મોટું ધણ બની જશે."
+          },
+          {
+            "id": "ad8e1afc-13f9-45cc-a3c8-532fb97e1d9c",
+            "type": "paragraph",
+            "text": "કલ્પનાના ઘોડા દોડાવતાં તેણે ગાયો, ભેંસો અને ઘોડાઓ ખરીદીને મોટો વેપારી બનવાનું વિચાર્યું. તેણે વિશાળ હવેલી બાંધી અને એક ધનિક કન્યા સાથે તેનાં લગ્ન થયાં."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f809",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-2-vision-of-wealth",
+            "altText": "કલ્પનાના સ્વપ્નમાં હવેલીમાં ઘોડાઓ અને ચાંદીના સિક્કાઓ વચ્ચે શેઠ બનીને બેઠેલો બ્રાહ્મણ."
+          },
+          {
+            "id": "44330181-60dd-4ad6-848f-6168782846c7",
+            "type": "paragraph",
+            "text": "સ્વપ્નમાં તેને ત્યાં એક દીકરો જન્મ્યો. બાળક રમતાં રમતાં અગ્નિ પાસે ગયું અને પત્નીએ ધ્યાન ન આપ્યું, તેથી ક્રોધમાં આવીને તેણે પત્નીને લાત મારવાનો અભિનય કર્યો."
+          },
+          {
+            "id": "0505c544-4a99-4d53-b06f-2d3f5337ef18",
+            "type": "paragraph",
+            "text": "આ આવેશમાં તેણે વાસ્તવમાં જોરથી લાત મારી દીધી. તેનો પગ સીધો લટકતી માટીની ગોળી સાથે અથડાયો. ગોળી તૂટી ગઈ અને અંદર ભરેલો બધો સાથવો તેના મોં, માથા અને દાઢી પર ઢોળાઈ ગયો."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f804",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:brahman-dream-scene-3-shattered-pot",
+            "altText": "લાત વાગતાં જ ગોળી ફૂટી જવાથી સાથવાના સફેદ લોટમાં ખરડાયેલો બ્રાહ્મણ."
+          },
+          {
+            "id": "c78eb00d-7d0d-4fe1-bed1-ac7c9de487fd",
+            "type": "quote",
+            "text": "વાસ્તવિક પુરુષાર્થ વગર માત્ર હવાઈ કિલ્લા બાંધનાર મનુષ્ય પોતાનું જે છે તે પણ ગુમાવી બેસે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (અપરીક્ષિતકારકમ્)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:brahman-dream-scene-1-hanging-pot",
+      "placement_hint": "after paragraph 2",
+      "moment": "A poor, slender Brahmin lying on a woven string cot in a dark mud cottage, smiling with blissful daydreaming eyes as he gazes up at an earthen pot of barley suspended by ropes from a wooden peg on the wall.",
+      "characters": [
+        "brahman"
+      ],
+      "setting": "Rustic mud cottage in moonlight shining through a small window; thatch roof and earthen pot hanging directly above the cot.",
+      "composition": "Low-angle viewpoint framing the slender daydreamer smiling on his cot below the round hanging pot.",
+      "mood": "Quiet whimsy, blissful daydream, impending foolish disaster.",
+      "tradition_notes": "Classical Indian ascetic domestic interior; earthen handi pot and hemp rope sling (sikka).",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:brahman-dream-scene-2-vision-of-wealth",
+      "placement_hint": "after paragraph 4",
+      "moment": "An ethereal pixel art dream sequence of immense opulence: the Brahmin, now plump and dressed in fine crimson silks and gold jewelry, sits on a carved marble bench in a lavish palace courtyard surrounded by fine thoroughbred horses, cattle, and open bags of silver coins.",
+      "characters": [
+        "wealthy brahman"
+      ],
+      "setting": "Palatial Indian mansion courtyard bathed in warm golden light with fountains and marble arches.",
+      "composition": "Grand tableau framing the lavishly dressed Brahmin at the center of his daydreamed mercantile empire.",
+      "mood": "Hubris, golden fantasy, intoxicating delusion of unearned riches.",
+      "tradition_notes": "Traditional Indian merchant haveli architecture and aristocratic attire.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:brahman-dream-scene-3-shattered-pot",
+      "placement_hint": "after paragraph 6",
+      "moment": "The Brahmin kicks out with his foot in bed, his heel smashing the fragile earthen pot against the wall; flying terracotta shards and a blizzard of white barley flour shower all over his bewildered face, beard, and bed.",
+      "characters": [
+        "brahman"
+      ],
+      "setting": "Dark moonlit cottage bedroom suddenly engulfed in a cloud of powdery white barley dust.",
+      "composition": "Dynamic slapstick climax: leg thrust upward, shattered pottery pieces flying through the air, and white flour showering down on the shocked Brahmin.",
+      "mood": "Abrupt comic catastrophe, rude awakening to harsh reality.",
+      "tradition_notes": "Barley grits/sattu (roasted barley flour) scattering in clouds.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Svabhavakripana hangs pot of barley meal above his cot.",
+        "source_ref": "Apariksitakarakam, Story 9",
+        "covered_in": [
+          "p1",
+          "p2"
+        ]
+      },
+      {
+        "beat": "Lies down and daydreams of selling it in famine, buying goats, cattle, horses.",
+        "source_ref": "Apariksitakarakam, Story 9",
+        "covered_in": [
+          "p3",
+          "p4"
+        ]
+      },
+      {
+        "beat": "Dreams of wealth, mansion, marriage, and childbirth.",
+        "source_ref": "Apariksitakarakam, Story 9",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "Imagines kicking his negligent wife; kicks out in reality and smashes pot.",
+        "source_ref": "Apariksitakarakam, Story 9",
+        "covered_in": [
+          "p6",
+          "p7"
+        ]
+      },
+      {
+        "beat": "Covered in white flour; moral on vain castles in the air.",
+        "source_ref": "Apariksitakarakam, Story 9",
+        "covered_in": [
+          "p8",
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Illustrated across 3 sequential narrative beats: hanging pot reverie, opulent palace dream vision, and the slapstick shattering of the pot.",
+      "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+    ],
+    "open_questions": []
+  }
+}

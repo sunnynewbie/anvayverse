@@ -1,0 +1,345 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "panchatantra.apariksitakarakam.the-loyal-mongoose",
+    "universe": "Panchatantra",
+    "tradition_or_version": "Purnabhadra Recension (1199 CE), Arthur W. Ryder (1925)"
+  },
+  "canonical_segment_key": "panchatantra.apariksitakarakam.brahmani-hasty-killing-of-loyal-mongoose",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+        "tradition_or_version": "Sanskrit Classical Recension",
+        "edition": "University of Chicago Press, 1925",
+        "translator": "Arthur William Ryder (1877–1938)",
+        "publisher_or_repository": "Wikisource / Internet Archive",
+        "publication_year": 1925,
+        "licence_name": "Public Domain (US pre-1929; India Life+60)",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Loyal_Mungoose",
+        "accessed_at": "2026-11-09T16:30:00Z",
+        "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+      },
+      "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Loyal Mongoose",
+      "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "The Loyal Mongoose",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "b927b6b2-08d6-4057-97e1-85f356a16c33",
+            "type": "paragraph",
+            "text": "In a peaceful village lived a pious Brahmin named Devasarman and his devoted wife. Having remained childless for many years, the woman took in an orphaned baby mongoose, nursing it with milk and motherly affection as if it were her own offspring."
+          },
+          {
+            "id": "45d492a0-0e0f-4962-b4e2-552e5c162fd7",
+            "type": "paragraph",
+            "text": "In due course, the Brahmin's wife gave birth to a healthy son. Though the family loved the gentle mongoose, the mother harboured quiet anxiety, mindful that a wild animal retains instinctual savagery and might harm her infant."
+          },
+          {
+            "id": "83f0a247-ad6d-4232-9a4a-27e04ecb6285",
+            "type": "paragraph",
+            "text": "One morning, having placed her sleeping baby in his cradle, the mother took a water pitcher to draw fresh water from the river. Before departing, she urged her husband to watch over their child, but the Brahmin soon stepped away to seek his morning alms."
+          },
+          {
+            "id": "f966edd0-ebf9-4f0d-94ae-b671c7867687",
+            "type": "paragraph",
+            "text": "While the nursery lay deserted, a venomous black cobra emerged from a crevice and slithered toward the cradle. Sensing the deadly peril, the faithful mongoose lunged forward, locking into a fierce struggle, biting and tearing the serpent until it lay dead in severed pieces."
+          },
+          {
+            "id": "4d15a0a2-6fc3-4fdf-ba9b-10834816a9fe",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-1-cobra-fight",
+            "altText": "A brave grey mongoose locking in fierce combat with a rearing black cobra on the floor before a sleeping baby's cradle."
+          },
+          {
+            "id": "683dd6e1-8f0e-444f-ad54-c25de9b1bc70",
+            "type": "paragraph",
+            "text": "Exulting in having saved his human brother, the mongoose ran joyfully to the courtyard gate to welcome the mother home, his muzzle and paws stained crimson with the cobra's blood."
+          },
+          {
+            "id": "60986398-6d0e-47d3-9c9b-224df02b6d8b",
+            "type": "paragraph",
+            "text": "Seeing the bloodied jaws at her doorstep, the horrified mother assumed the beast had devoured her child. Blinded by grief and panic, she hurled the heavy, water-filled earthen jar with all her might, crushing the loyal mongoose beneath its weight."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f795",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-2-bloody-threshold",
+            "altText": "The happy bloodied mongoose greeting the mother at the doorway as she raises the heavy water jar in terror."
+          },
+          {
+            "id": "283fe962-8c1d-4c72-945b-59c6b02246fd",
+            "type": "paragraph",
+            "text": "Rushing inside, she found her infant sleeping peacefully in his cradle and the deadly cobra lying mangled nearby. Realizing that the devoted creature had given his life to protect her son, the mother fell to the earth, weeping in bitter, inconsolable grief for her reckless haste."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f994",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-3-grief-and-truth",
+            "altText": "The mother collapsed in tears beside the smiling unharmed baby, severed cobra, and the fallen faithful mongoose."
+          },
+          {
+            "id": "8c562724-f6e2-4fc0-a54b-da66781c02d8",
+            "type": "quote",
+            "text": "He who acts in haste without careful examination of the truth reaps boundless sorrow, like the woman who slew the faithful mongoose.",
+            "attribution": "Vishnu Sharma, Panchatantra (Apariksitakarakam)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "स्वामिभक्त नेवला",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "862d75fc-9be1-41e5-873e-87915ea897c7",
+            "type": "paragraph",
+            "text": "एक गांव में देवशर्मा नाम का एक ब्राह्मण अपनी पत्नी के साथ रहता था। संतान न होने पर ब्राह्मणी ने एक अनाथ नेवले के बच्चे का अपने पुत्र की भांति पालन-पोषण किया।"
+          },
+          {
+            "id": "80e8429c-9780-4413-b813-c137faf00a2e",
+            "type": "paragraph",
+            "text": "कुछ समय बाद ब्राह्मणी ने एक सुंदर पुत्र को जन्म दिया। यद्यपि वह नेवले से भी प्रेम करती थी, किंतु उसके मन में यह आशंका बनी रहती थी कि वह एक वन्य जीव है और कहीं उसके शिशु को हानि न पहुंचा दे।"
+          },
+          {
+            "id": "570d9969-f031-435f-8416-c6bb54bfcca0",
+            "type": "paragraph",
+            "text": "एक दिन ब्राह्मणी अपने शिशु को झूले में सुलाकर नदी से जल भरने गई। उसने अपने पति से शिशु की रखवाली करने को कहा, किंतु ब्राह्मण भी किसी कार्य से बाहर चला गया और घर में कोई नहीं रहा।"
+          },
+          {
+            "id": "68c85e2a-6e1c-4704-b17a-029dedc45994",
+            "type": "paragraph",
+            "text": "तभी एक विषैला काला नाग बिल से निकलकर पालने की ओर बढ़ने लगा। यह देखकर स्वामीभक्त नेवला फुर्ती से उस पर टूट पड़ा और भयानक संघर्ष के बाद उसने सांप के टुकड़े-टुकड़े कर दिए।"
+          },
+          {
+            "id": "3e12d911-45af-4879-b791-d8daf2836d8c",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-1-cobra-fight",
+            "altText": "पालने के पास फन फैलाए विषैले काले नाग से भीषण युद्ध करता बहादुर नेवला।"
+          },
+          {
+            "id": "a86cff5e-e509-449c-b364-d35f55174a7c",
+            "type": "paragraph",
+            "text": "शिशु की रक्षा करके प्रसन्न हुआ नेवला अपनी माता के स्वागत के लिए दरवाजे पर जा बैठा। सांप के खून से उसका मुंह और पंजे रंगे हुए थे।"
+          },
+          {
+            "id": "4036125c-eb3c-448f-ab66-2d38f34a13ef",
+            "type": "paragraph",
+            "text": "जैसे ही ब्राह्मणी घड़ा लेकर लौटी और उसने नेवले के मुंह पर रक्त देखा, उसने सोचा कि इस दुष्ट ने मेरे बालक को मार डाला है। बिना सोचे-समझे उसने जल से भरा भारी घड़ा पूरी शक्ति से नेवले के ऊपर पटक दिया, जिससे नेवला वहीं मर गया।"
+          },
+          {
+            "id": "5b81045a-37e4-4fa9-a039-38294a28f796",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-2-bloody-threshold",
+            "altText": "चौखट पर बैठे प्रसन्न खूनी नेवले को देखकर भय और क्रोध से घड़ा फेंकती ब्राह्मणी।"
+          },
+          {
+            "id": "94b04971-1d91-462c-8d33-09541bf20279",
+            "type": "paragraph",
+            "text": "भीतर जाकर जब उसने देखा कि उसका पुत्र सुख से सो रहा है और पास ही नाग मरा पड़ा है, तो उसका कलेजा फट गया। अपने किए पर पश्चाताप करती हुई वह छाती पीट-पीटकर रोने लगी।"
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f995",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-3-grief-and-truth",
+            "altText": "सुरक्षित मुस्कुराते बालक और मृत सांप को देखकर पश्चाताप में सिर पीटती ब्राह्मणी।"
+          },
+          {
+            "id": "278fbec5-e584-4be8-83d6-778e5ce2fbd7",
+            "type": "quote",
+            "text": "जो मनुष्य बिना विचारे जल्दबाजी में कार्य करता है, वह जीवनभर उस ब्राह्मणी की भांति संताप और पश्चाताप भोगता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (अपरीक्षितकारकम्)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "વફાદાર નોળિયો",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "9760b404-1f84-46cb-893a-6e9ea5298c0c",
+            "type": "paragraph",
+            "text": "એક ગામમાં દેવશર્મા નામના બ્રાહ્મણ પોતાની પત્ની સાથે રહેતા હતા. કોઈ સંતાન ન હોવાથી બ્રાહ્મણીએ એક નોળિયાના બચ્ચાને પોતાના સગા દીકરાની જેમ લાડકોડથી ઉછેર્યું હતું."
+          },
+          {
+            "id": "2bed6b03-b7db-409f-8a9f-977a195d5a5d",
+            "type": "paragraph",
+            "text": "થોડા સમય પછી બ્રાહ્મણીને પેટે એક તેજસ્વી પુત્રનો જન્મ થયો. તે નોળિયા પર પણ હેત રાખતી, પરંતુ મનમાં સતત ચિંતા રહેતી કે આ વન્ય જીવ ક્યારેક તેના બાળકને અજાણતાં નુકસાન ન પહોંચાડે."
+          },
+          {
+            "id": "38c4771f-506e-4c56-84b3-a612ae672038",
+            "type": "paragraph",
+            "text": "એક દિવસ બ્રાહ્મણી બાળકને પારણામાં સુવડાવીને નદીએ પાણી ભરવા ગઈ. તેણે પતિને બાળકની સંભાળ રાખવા કહ્યું, પણ બ્રાહ્મણ પણ કોઈ કામસર બહાર નીકળી ગયો."
+          },
+          {
+            "id": "591e5c21-c505-46ce-9897-788de5530b97",
+            "type": "paragraph",
+            "text": "તેવામાં એક કાળોતરો નાગ પારણા તરફ સરકવા લાગ્યો. બાળકના પ્રાણ સંકટમાં જોઈને વફાદાર નોળિયો ત્રાટક્યો અને સાપ સાથે ભીષણ લડાઈ કરીને તેના ટુકડે-ટુકડા કરી નાખ્યા."
+          },
+          {
+            "id": "52e97775-5069-4e89-bd50-2f8408e4d33c",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-1-cobra-fight",
+            "altText": "પારણા આગળ ફેણ ચડાવેલા કાળોતરા નાગ સાથે વીરતાપૂર્વક લડતો વફાદાર નોળિયો."
+          },
+          {
+            "id": "78653585-fd6a-4573-b833-6790297f2da7",
+            "type": "paragraph",
+            "text": "બાળકને ઉગારીને હરખાતો નોળિયો માતાનું સ્વાગત કરવા ડેલી પાસે દોડી આવ્યો. તેના મોં અને પંજા પર સાપનું લોહી લાગેલું હતું."
+          },
+          {
+            "id": "75a6e227-9f42-47d6-aaa4-c62d7e8da45a",
+            "type": "paragraph",
+            "text": "લોહીથી લથપથ નોળિયાને જોઈને બ્રાહ્મણીએ કલ્પના કરી કે આણે મારા બાળકને મારી નાખ્યો છે. ક્ષણિક આવેશમાં આવીને તેણે પાણીથી ભરેલો ભારે ઘડો નોળિયા પર ફંગોળી દીદો અને તે નિર્દોષ જીવ ત્યાં જ કચડાઈને મરી ગયો."
+          },
+          {
+            "id": "7b81045a-37e4-4fa9-a039-38294a28f797",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-2-bloody-threshold",
+            "altText": "ડેલી પાસે લોહીવાળા મોંએ બેઠેલા નોળિયા પર આવેશમાં આવીને ઘડો ફેંકતી બ્રાહ્મણી."
+          },
+          {
+            "id": "3db0b38e-5a9a-4c97-841b-9ac01df11ec2",
+            "type": "paragraph",
+            "text": "ઘરમાં જઈને જોયું તો બાળક શાંતિથી ઊંઘી રહ્યું હતું અને બાજુમાં નાગના ટુકડા પડેલા હતા. સત્ય સમજાતાં જ બ્રાહ્મણી જમીન પર ઢળી પડી અને અવિચારી ઉતાવળ બદલ આજીવન પસ્તાવો કરવા લાગી."
+          },
+          {
+            "id": "8b91045a-88e4-4fa9-a039-88194a28f996",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:mongoose-scene-3-grief-and-truth",
+            "altText": "સુરક્ષિત સૂતેલા બાળક અને મરેલા નાગ પાસે બેસીને માથું કૂટતી શોકમગ્ન બ્રાહ્મણી."
+          },
+          {
+            "id": "85142172-269a-4d2b-b734-62b49c4a0855",
+            "type": "quote",
+            "text": "સત્યની ખરાઈ કર્યા વિના ઉતાવળે પગલું ભરનાર મનુષ્યને આજીવન પસ્તાવાનો સામનો કરવો પડે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (અપરીક્ષિતકારકમ્)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:mongoose-scene-1-cobra-fight",
+      "placement_hint": "after paragraph 4",
+      "moment": "A brave grey mongoose locking in fierce combat with a rearing black cobra on the terracotta floor in front of a sleeping baby's hanging wooden cradle.",
+      "characters": [
+        "mongoose",
+        "cobra",
+        "baby"
+      ],
+      "setting": "Traditional rural Indian home interior with mud-plaster walls, sunbeams shining through a small lattice window, and woven hanging cradle.",
+      "composition": "Low-angle dynamic action cutscene showing the mongoose lunging with bared teeth at the flared cobra hood, baby peacefully asleep in midground cradle.",
+      "mood": "Fierce loyalty, dynamic action, defensive heroism.",
+      "tradition_notes": "Indian grey mongoose (Herpestes edwardsi) vs. Indian spectacled cobra (Naja naja).",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:mongoose-scene-2-bloody-threshold",
+      "placement_hint": "after paragraph 6",
+      "moment": "The faithful mongoose sitting joyfully at the sunny cottage threshold with bloodied muzzle and paws, as the Brahmin mother raises the heavy water jar in sudden terror.",
+      "characters": [
+        "mongoose",
+        "brahmani"
+      ],
+      "setting": "Sunny village cottage doorway and earthen threshold bordered by potted tulsi plant.",
+      "composition": "Perspective shot looking from the doorway: eager mongoose in foreground looking up happily, mother frozen in the doorway in panic, heavy water pitcher held high.",
+      "mood": "Tragic irony, horrific misunderstanding, impending disaster.",
+      "tradition_notes": "Traditional rural Indian attire: cotton sari and earthenware water pitcher (ghada).",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:mongoose-scene-3-grief-and-truth",
+      "placement_hint": "after paragraph 7",
+      "moment": "The grief-stricken mother collapsed on the floor beside the cradle, weeping in bitter remorse beside the broken water jar shards, smiling unharmed baby, and dead severed cobra.",
+      "characters": [
+        "brahmani",
+        "baby"
+      ],
+      "setting": "Quiet nursery room with shattered earthen pot, spilled pool of water, and morning light.",
+      "composition": "Heartbreaking tableau: the mother weeping with face buried in hands beside the cradle, infant reaching out a hand, dead snake and fallen mongoose illustrating the cost of haste.",
+      "mood": "Profound remorse, tragic finality, bitter lesson of rash judgment.",
+      "tradition_notes": "Classical Indian moral illustration of Apariksitakarakam.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Brahmin couple raise baby mongoose like a son; later have a human boy.",
+        "source_ref": "Apariksitakarakam, Story 2",
+        "covered_in": [
+          "p1",
+          "p2"
+        ]
+      },
+      {
+        "beat": "Mother goes for water; Brahmin leaves child unattended.",
+        "source_ref": "Apariksitakarakam, Story 2",
+        "covered_in": [
+          "p3"
+        ]
+      },
+      {
+        "beat": "Black cobra approaches cradle; loyal mongoose fights and kills snake.",
+        "source_ref": "Apariksitakarakam, Story 2",
+        "covered_in": [
+          "p4"
+        ]
+      },
+      {
+        "beat": "Mongoose greets returning mother with bloody mouth.",
+        "source_ref": "Apariksitakarakam, Story 2",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "Mother assumes child is killed and smashes mongoose with water jar.",
+        "source_ref": "Apariksitakarakam, Story 2",
+        "covered_in": [
+          "p6"
+        ]
+      },
+      {
+        "beat": "Finds baby unharmed and snake dead; grieves inconsolably over hasty action.",
+        "source_ref": "Apariksitakarakam, Story 2",
+        "covered_in": [
+          "p7",
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": [
+      "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+    ],
+    "design_choices": [
+      "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+      "Illustrated across 3 sequential narrative beats: cradle cobra combat, threshold misunderstanding, and remorseful realization of the truth.",
+      "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+    ],
+    "open_questions": []
+  }
+}

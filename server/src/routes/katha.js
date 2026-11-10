@@ -1,0 +1,480 @@
+const express = require('express');
+const { getDb } = require('../db');
+
+const router = express.Router();
+
+// Apply Edge CDN caching headers on all GET endpoints in this router
+// Allows Edge CDN / Vercel Edge nodes to cache responses with fast revalidation
+const CACHE_HEADER = 'public, max-age=60, s-maxage=3600, stale-while-revalidate=86400';
+
+router.use((req, res, next) => {
+  if (req.method === 'GET') {
+    res.setHeader('Cache-Control', CACHE_HEADER);
+  }
+  next();
+});
+
+/**
+ * Normalizes a universe document for client responses.
+ */
+function formatUniverse(u) {
+  if (!u) return null;
+  return {
+    _id: u._id,
+    id: u._id || u.id,
+    slug: u.slug,
+    titleEn: u.titleEn || '',
+    titleGu: u.titleGu || '',
+    titleHi: u.titleHi || '',
+    shortDescriptionEn: u.shortDescriptionEn || '',
+    shortDescriptionGu: u.shortDescriptionGu || '',
+    shortDescriptionHi: u.shortDescriptionHi || '',
+    longDescriptionEn: u.longDescriptionEn || null,
+    longDescriptionGu: u.longDescriptionGu || null,
+    longDescriptionHi: u.longDescriptionHi || null,
+    coverAssetUrl: u.coverAssetUrl || '',
+    displayOrder: typeof u.displayOrder === 'number' ? u.displayOrder : 0,
+    status: u.status || 'published',
+    storiesCount: typeof u.storiesCount === 'number' ? u.storiesCount : 0,
+  };
+}
+
+/**
+ * Normalizes a story document, optionally resolving title/intro/retellingNote by language.
+ */
+function formatStory(s, lang) {
+  if (!s) return null;
+  const base = {
+    _id: s._id,
+    id: s._id || s.id,
+    universeId: s.universeId,
+    slug: s.slug,
+    canonicalStoryKey: s.canonicalStoryKey || null,
+    titleEn: s.titleEn || '',
+    titleGu: s.titleGu || '',
+    titleHi: s.titleHi || '',
+    introductionEn: s.introductionEn || '',
+    introductionGu: s.introductionGu || '',
+    introductionHi: s.introductionHi || '',
+    retellingNoteEn: s.retellingNoteEn || '',
+    retellingNoteGu: s.retellingNoteGu || '',
+    retellingNoteHi: s.retellingNoteHi || '',
+    coverAssetUrl: s.coverAssetUrl || '',
+    displayOrder: typeof s.displayOrder === 'number' ? s.displayOrder : 0,
+    totalSegments: typeof s.totalSegments === 'number' ? s.totalSegments : 1,
+    status: s.status || 'published',
+    contentVersion: typeof s.contentVersion === 'number' ? s.contentVersion : 1,
+    sources: s.sources || [],
+    fidelityNotes: s.fidelityNotes || {},
+  };
+
+  if (lang) {
+    const l = lang.toLowerCase();
+    if (l === 'gu') {
+      base.title = s.titleGu || s.titleEn;
+      base.introduction = s.introductionGu || s.introductionEn;
+      base.retellingNote = s.retellingNoteGu || s.retellingNoteEn;
+    } else if (l === 'hi') {
+      base.title = s.titleHi || s.titleEn;
+      base.introduction = s.introductionHi || s.introductionEn;
+      base.retellingNote = s.retellingNoteHi || s.retellingNoteEn;
+    } else {
+      base.title = s.titleEn;
+      base.introduction = s.introductionEn;
+      base.retellingNote = s.retellingNoteEn;
+    }
+    base.lang = l;
+  }
+
+  return base;
+}
+
+/**
+ * Formats segment metadata (excluding heavy localized content blocks) for list views.
+ */
+function formatSegmentMeta(seg, lang) {
+  if (!seg) return null;
+  const meta = {
+    _id: seg._id,
+    id: seg._id || seg.id,
+    storyId: seg.storyId,
+    canonicalSegmentKey: seg.canonicalSegmentKey,
+    displayOrder: typeof seg.displayOrder === 'number' ? seg.displayOrder : 1,
+    titleEn: seg.titleEn || null,
+    titleGu: seg.titleGu || null,
+    titleHi: seg.titleHi || null,
+    status: seg.status || 'published',
+    sources: seg.sources || [],
+    illustrationBriefs: seg.illustrationBriefs || [],
+  };
+
+  if (lang) {
+    const l = lang.toLowerCase();
+    meta.title = l === 'gu' ? (seg.titleGu || seg.titleEn) : (l === 'hi' ? (seg.titleHi || seg.titleEn) : seg.titleEn);
+    meta.lang = l;
+  }
+
+  return meta;
+}
+
+// ============================================================================
+// 1. GET /api/katha/universes
+// Lists all universes from 'katha_universes' sorted by displayOrder.
+// ============================================================================
+router.get('/universes', async (req, res) => {
+  try {
+    const db = getDb();
+    const filter = {};
+    if (req.query.status && req.query.status !== 'all') {
+      filter.status = req.query.status;
+    } else if (!req.query.status) {
+      filter.status = { $ne: 'archived' };
+    }
+
+    const universes = await db.collection('katha_universes')
+      .find(filter)
+      .sort({ displayOrder: 1 })
+      .toArray();
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json(universes.map(formatUniverse));
+  } catch (err) {
+    console.error('Error fetching Katha universes:', err);
+    return res.status(500).json({ error: 'Failed to fetch universes', details: err.message });
+  }
+});
+
+// ============================================================================
+// 2. GET /api/katha/universes/:id
+// Returns single universe by id or slug.
+// ============================================================================
+router.get('/universes/:id', async (req, res) => {
+  try {
+    const db = getDb();
+    const idOrSlug = req.params.id;
+
+    const universe = await db.collection('katha_universes').findOne({
+      $or: [{ _id: idOrSlug }, { id: idOrSlug }, { slug: idOrSlug }]
+    });
+
+    if (!universe) {
+      return res.status(404).json({ error: `Universe '${idOrSlug}' not found` });
+    }
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json(formatUniverse(universe));
+  } catch (err) {
+    console.error(`Error fetching Katha universe '${req.params.id}':`, err);
+    return res.status(500).json({ error: 'Failed to fetch universe', details: err.message });
+  }
+});
+
+// ============================================================================
+// 3. GET /api/katha/feed
+// Returns featured stories and recent universes for mobile home/explore screen.
+// (Placed before /stories/:idOrSlug to avoid route parameter collision)
+// ============================================================================
+router.get('/feed', async (req, res) => {
+  try {
+    const db = getDb();
+    const lang = req.query.lang || null;
+
+    const [universes, featuredStories] = await Promise.all([
+      db.collection('katha_universes')
+        .find({ status: { $ne: 'archived' } })
+        .sort({ displayOrder: 1 })
+        .toArray(),
+      db.collection('katha_stories')
+        .find({ status: 'published' })
+        .sort({ displayOrder: 1 })
+        .limit(10)
+        .toArray(),
+    ]);
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json({
+      featuredStories: featuredStories.map(s => formatStory(s, lang)),
+      universes: universes.map(formatUniverse),
+    });
+  } catch (err) {
+    console.error('Error fetching Katha feed:', err);
+    return res.status(500).json({ error: 'Failed to fetch feed', details: err.message });
+  }
+});
+
+// ============================================================================
+// 4. GET /api/katha/search
+// Full-text search across story titles and moral quotes with query param 'q'.
+// ============================================================================
+router.get('/search', async (req, res) => {
+  try {
+    const db = getDb();
+    const q = (req.query.q || '').trim();
+    const lang = req.query.lang || null;
+
+    if (!q) {
+      return res.json({
+        query: '',
+        total: 0,
+        stories: [],
+        quotes: [],
+      });
+    }
+
+    // Escape regex special characters to prevent regex injection
+    const escaped = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(escaped, 'i');
+
+    // 1. Search stories by titles and introductions across all 3 languages
+    const storyFilter = {
+      $or: [
+        { titleEn: regex },
+        { titleGu: regex },
+        { titleHi: regex },
+        { introductionEn: regex },
+        { introductionGu: regex },
+        { introductionHi: regex },
+        { slug: regex }
+      ]
+    };
+
+    const storiesByTitle = await db.collection('katha_stories')
+      .find(storyFilter)
+      .limit(20)
+      .toArray();
+
+    // 2. Search segments for moral quotes / verses matching 'q'
+    const segmentFilter = {
+      $or: [
+        { 'localizedBlocks.en.text': regex },
+        { 'localizedBlocks.gu.text': regex },
+        { 'localizedBlocks.hi.text': regex },
+        { titleEn: regex },
+        { titleGu: regex },
+        { titleHi: regex },
+      ]
+    };
+
+    const matchedSegments = await db.collection('katha_segments')
+      .find(segmentFilter)
+      .limit(30)
+      .toArray();
+
+    // Extract moral quotes and collect missing storyIds
+    const quotes = [];
+    const missingStoryIds = new Set();
+    const existingStoryIdSet = new Set(storiesByTitle.map(s => s._id));
+
+    for (const seg of matchedSegments) {
+      const locBlocks = seg.localizedBlocks || {};
+      for (const lKey of ['gu', 'hi', 'en']) {
+        const blocks = Array.isArray(locBlocks[lKey]) ? locBlocks[lKey] : [];
+        for (const b of blocks) {
+          if ((b.type === 'moral' || b.type === 'verse') && b.text && regex.test(b.text)) {
+            quotes.push({
+              storyId: seg.storyId,
+              segmentId: seg._id,
+              lang: lKey,
+              type: b.type,
+              text: b.text,
+              speaker: b.speaker || null,
+            });
+          }
+        }
+      }
+
+      if (seg.storyId && !existingStoryIdSet.has(seg.storyId)) {
+        missingStoryIds.add(seg.storyId);
+      }
+    }
+
+    // Fetch any additional stories whose segments matched
+    let allStories = [...storiesByTitle];
+    if (missingStoryIds.size > 0) {
+      const additionalStories = await db.collection('katha_stories')
+        .find({ _id: { $in: Array.from(missingStoryIds) } })
+        .toArray();
+      allStories = allStories.concat(additionalStories);
+    }
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json({
+      query: q,
+      total: allStories.length,
+      stories: allStories.map(s => formatStory(s, lang)),
+      quotes,
+    });
+  } catch (err) {
+    console.error('Error executing Katha search:', err);
+    return res.status(500).json({ error: 'Search failed', details: err.message });
+  }
+});
+
+// ============================================================================
+// 5. GET /api/katha/stories
+// Query params: universeId, lang ('en', 'hi', 'gu'), status.
+// ============================================================================
+router.get('/stories', async (req, res) => {
+  try {
+    const db = getDb();
+    const filter = {};
+
+    if (req.query.universeId) {
+      filter.universeId = req.query.universeId;
+    }
+
+    if (req.query.status && req.query.status !== 'all') {
+      filter.status = req.query.status;
+    } else if (!req.query.status) {
+      filter.status = 'published';
+    }
+
+    const lang = req.query.lang || null;
+
+    const stories = await db.collection('katha_stories')
+      .find(filter)
+      .sort({ displayOrder: 1, _id: 1 })
+      .toArray();
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json(stories.map(s => formatStory(s, lang)));
+  } catch (err) {
+    console.error('Error fetching Katha stories:', err);
+    return res.status(500).json({ error: 'Failed to fetch stories', details: err.message });
+  }
+});
+
+// ============================================================================
+// 6. GET /api/katha/stories/:idOrSlug
+// Detailed story info.
+// ============================================================================
+router.get('/stories/:idOrSlug', async (req, res) => {
+  try {
+    const db = getDb();
+    const idOrSlug = req.params.idOrSlug;
+    const lang = req.query.lang || null;
+
+    const story = await db.collection('katha_stories').findOne({
+      $or: [{ _id: idOrSlug }, { id: idOrSlug }, { slug: idOrSlug }]
+    });
+
+    if (!story) {
+      return res.status(404).json({ error: `Story '${idOrSlug}' not found` });
+    }
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json(formatStory(story, lang));
+  } catch (err) {
+    console.error(`Error fetching Katha story '${req.params.idOrSlug}':`, err);
+    return res.status(500).json({ error: 'Failed to fetch story', details: err.message });
+  }
+});
+
+// ============================================================================
+// 7. GET /api/katha/stories/:storyId/segments
+// List of segment metadata for a story.
+// ============================================================================
+router.get('/stories/:storyId/segments', async (req, res) => {
+  try {
+    const db = getDb();
+    const storyIdOrSlug = req.params.storyId;
+    const lang = req.query.lang || null;
+
+    // Resolve target story ID in case slug was passed
+    let targetStoryId = storyIdOrSlug;
+    const story = await db.collection('katha_stories').findOne({
+      $or: [{ _id: storyIdOrSlug }, { id: storyIdOrSlug }, { slug: storyIdOrSlug }]
+    });
+    if (story) {
+      targetStoryId = story._id;
+    }
+
+    // Project only metadata fields (omit large localizedBlocks array for fast listing)
+    const segments = await db.collection('katha_segments').find(
+      { storyId: targetStoryId },
+      {
+        projection: {
+          _id: 1,
+          id: 1,
+          storyId: 1,
+          canonicalSegmentKey: 1,
+          displayOrder: 1,
+          titleEn: 1,
+          titleHi: 1,
+          titleGu: 1,
+          status: 1,
+          sources: 1,
+          illustrationBriefs: 1,
+        }
+      }
+    ).sort({ displayOrder: 1 }).toArray();
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json(segments.map(s => formatSegmentMeta(s, lang)));
+  } catch (err) {
+    console.error(`Error fetching segments for story '${req.params.storyId}':`, err);
+    return res.status(500).json({ error: 'Failed to fetch story segments', details: err.message });
+  }
+});
+
+// ============================================================================
+// 8. GET /api/katha/segments/:segmentId
+// Query param: lang (optional).
+// If lang is provided, resolves and returns single-language 'blocks: [...]'.
+// If omitted, returns 'localizedBlocks: { en, hi, gu }'.
+// ============================================================================
+router.get('/segments/:segmentId', async (req, res) => {
+  try {
+    const db = getDb();
+    const segmentId = req.params.segmentId;
+    const lang = req.query.lang ? req.query.lang.toLowerCase() : null;
+
+    const seg = await db.collection('katha_segments').findOne({
+      $or: [{ _id: segmentId }, { id: segmentId }, { canonicalSegmentKey: segmentId }]
+    });
+
+    if (!seg) {
+      return res.status(404).json({ error: `Segment '${segmentId}' not found` });
+    }
+
+    const localized = seg.localizedBlocks || {};
+
+    const responseDoc = {
+      _id: seg._id,
+      id: seg._id || seg.id,
+      storyId: seg.storyId,
+      canonicalSegmentKey: seg.canonicalSegmentKey,
+      displayOrder: typeof seg.displayOrder === 'number' ? seg.displayOrder : 1,
+      titleEn: seg.titleEn || null,
+      titleGu: seg.titleGu || null,
+      titleHi: seg.titleHi || null,
+      status: seg.status || 'published',
+      sources: seg.sources || [],
+      illustrationBriefs: seg.illustrationBriefs || [],
+    };
+
+    if (lang) {
+      // Resolve single-language blocks with fallback (requested -> gu -> en -> first available)
+      let resolvedBlocks = localized[lang];
+      if (!resolvedBlocks || !resolvedBlocks.length) {
+        resolvedBlocks = localized['gu'] || localized['en'] || (Object.values(localized)[0] || []);
+      }
+      responseDoc.lang = lang;
+      responseDoc.title = lang === 'gu'
+        ? (seg.titleGu || seg.titleEn)
+        : (lang === 'hi' ? (seg.titleHi || seg.titleEn) : seg.titleEn);
+      responseDoc.blocks = resolvedBlocks;
+    } else {
+      // Return full multilingual localized blocks map
+      responseDoc.localizedBlocks = localized;
+    }
+
+    res.setHeader('Cache-Control', CACHE_HEADER);
+    return res.json(responseDoc);
+  } catch (err) {
+    console.error(`Error fetching Katha segment '${req.params.segmentId}':`, err);
+    return res.status(500).json({ error: 'Failed to fetch segment', details: err.message });
+  }
+});
+
+module.exports = router;
