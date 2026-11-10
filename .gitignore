@@ -1,12 +1,18 @@
-# Environment & Secrets
+# Environment & Secrets (Never commit credentials)
 .env
 .env.*
 *.env
 *.env.*
+!.env.example
+!server/.env.example
+!scrapper/.env.example
 scrapper/atlas-credentials.env
 *.keystore
 *.jks
 key.properties
+*.pem
+*.key
+*.cert
 
 # Dependencies
 node_modules/
@@ -30,7 +36,8 @@ logs/
 *.log
 
 # Scratch & Agent Internal Logs
-.agents/
+.agents/*
+!.agents/rules/
 application/.agents/
 scratch/
 application/scratch/

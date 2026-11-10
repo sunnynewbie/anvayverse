@@ -12,7 +12,7 @@ const { MongoClient } = require('mongodb');
 // Language suffixes we support – add more if needed
 const LANG_SUFFIXES = ["_en","_gu","_hi","_sa","_mr","_bn","_ta","_te"];
 
-const uri = process.env.MONGO_URI; // e.g. "mongodb://user:pwd@host:27017/yourdb"
+const uri = process.env.MONGO_URI; // e.g. "mongodb://<USER>:<PASSWORD>@host:27017/yourdb"
 const dbName = process.env.DB_NAME; // e.g. "yourdb"
 
 if (!uri || !dbName) {
