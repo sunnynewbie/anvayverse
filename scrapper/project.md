@@ -28,7 +28,7 @@ This is a sacred-text project. Accuracy and rights matter more than speed or vol
 4. **Never write meanings (bhavarth) yourself** for publication. `stanzas[].meaning` stays `null` until a human scholar supplies it.
 5. **Never edit `raw_sources` records.** They are evidence. Append only.
 6. **Never bypass** robots.txt, logins, paywalls, rate limits, or CAPTCHAs.
-7. **Never commit secrets.** Use environment variables and `.env` (git-ignored).
+7. **Never commit secrets (Strict Obfuscation Rule).** Never commit database connection strings, passwords, API keys (e.g. Sarvam AI, OpenAI), or tokens in any code, comment, scratch script, or markdown. Always load from environment variables / git-ignored `.env`. In `.env.example` or docs, use explicit placeholders like `<DB_PASSWORD>`. See `.agents/rules/secrets-and-credentials.md`.
 8. Do not legally interpret anything. Record facts and flag doubts. Legal decisions belong to the human.
 
 STOP and ask the human when: licence is unclear, author death year is missing or disputed, two deities match with similar confidence, a page mixes verse with commentary, or a source's terms forbid automated access.

@@ -15,10 +15,10 @@ Usage:
     python katha_narrate.py the-lion-makers --dry-run
 
     # Generate Gujarati & Hindi narration using API key
-    python katha_narrate.py the-lion-makers.json --api-key sk_ji0oz9b9_Tr6Zj7MkWaSCJJhLZPpKC2hY --langs gu,hi
+    python katha_narrate.py the-lion-makers.json --api-key <YOUR_SARVAM_API_KEY> --langs gu,hi
 
     # Generate all Panchatantra stories
-    python katha_narrate.py --all --api-key sk_ji0oz9b9_Tr6Zj7MkWaSCJJhLZPpKC2hY --langs gu
+    python katha_narrate.py --all --api-key <YOUR_SARVAM_API_KEY> --langs gu
 """
 import argparse, base64, glob, hashlib, json, os, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
