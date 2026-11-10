@@ -1,14 +1,19 @@
-# Graph Report - application  (2026-11-07)
+# Graph Report - application  (2026-11-09)
 
 ## Corpus Check
-- 295 files · ~394,377 words
+- 230 files · ~96,320 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 130 file(s) not represented in the graph (top: .stamp 19, (none) 18, .d 16)
+- Unclassified: 60 file(s) not represented in the graph (top: .xml 8, .xcconfig 8, .arb 8)
 
 ## Summary
-- 9829 nodes · 10732 edges · 182 communities (115 shown, 67 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 33 edges (avg confidence: 0.9)
+- 2795 nodes · 4131 edges · 153 communities (109 shown, 44 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 21 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `38504bcf`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - dart / allStored
@@ -24,16 +29,16 @@
 - dart / allWorks
 - dart / allWorks
 - dart / allWorks
-- app_checkbox.dart
+- figma_bottom_nav_tray.dart
 - FlPluginRegistry / flutter_linux
 - yaml / dependencies
 - TestTier1FeatureCoverage
 - AutomaticKeepAliveClientMixin / Equat...
 - dart / appNameEng
-- package:flutter/material.dart
+- app_checkbox.dart
 - search_bloc.dart
 - _ / ApiEndpoints
-- home_page.dart
+- LibraryBloc
 - dart / AppButtonSize
 - package:flutter/material.dart
 - dart / Dio get
@@ -42,160 +47,131 @@
 - dart / AppColors
 - dart / all
 - dart / dart
-- Review queue
-- 1. Observation
+- katha_reader_bloc.dart
+- KathaBookmarkBloc
 - dart / dart
-- 1. Observation
+- home_page.dart
 - injection.dart
 - FlutterViewController / optional
 - home_state.dart
-- BRIEFING — 2026-11-07T08:55:00Z
-- મારી હુંડી સ્વીકારો મહારાજ રે
+- katha_report_page.dart
+- katha_universe_detail_page.dart
 - bool get / dart
 - class / CupertinoLocalizations
 - TestTier2BoundaryAndCornerCases
 - dart / dart
-- bulk_ingest_classical_stotras.py
-- 1. Observation
-- dart_plugin_registrant.dart
-- Progress Log
-- ગોવિંદો પ્રાણ અમારો
+- package:flutter/material.dart
+- ../../core/constants/app_colors.dart
+- sacred_pooja_reader_page.dart
+- KathaHomeBloc
+- accessible_icon_button.dart
 - flutter_windows / _In_
 - blocs_localization_test.dart
-- 5. Verification Method
-- મેં તો હૃદયમાં ઓળખ્યા રામ
-- આજ મારાં નયણાં સફળ થયાં
-- હાં રે ચાલો ડાકોર
-- 1. Observation
-- List
-- Stanza review (Step 6)
-- library_state.dart
+- DeityBloc
+- katha_reader_dock.dart
+- story.dart
+- katha_bookmarks_page.dart
+- universe.dart
+- work_entity.dart
+- katha_unit_test.dart
+- Equatable
 - win32_window.cpp
-- teamwork_worker_m4_1/DISPATCH.md
-- json
+- segment.dart
+- main.dart
 - library_repository_impl.dart
-- BRIEFING — 2026-11-07T09:27:00Z
+- source.dart
 - PipelineDataLoader
 - json / background_color
 - NavigationBloc
 - README.md
-- c28b09d13db8f774926daf7f32449791/dart_build_result.json
-- 1. Observation
+- katha_repository_impl.dart
+- KathaRepository
 - deity_state.dart
 - deity_repository_impl.dart
-- Original User Request
-- Dispatch Log
+- work_stanza_entity.dart
+- reading_position.dart
 - library_local_datasource.dart
 - indic_transliterator.dart
-- dart / registerPlugins
-- Comprehensive Survey & Feasibility Report: Classical Devotional Text Crawling with Crawl4AI
+- AppLocalizations
+- bookmark.dart
 - .MessageHandler
 - resolve_project_dir
 - test_classical_devotional_pipeline.py
 - app_container.dart
-- json / build_end
+- home_bloc.dart
 - app_analytics_service.dart
-- BRIEFING — 2026-11-07T08:44:00Z
-- BRIEFING — 2026-11-07T08:35:00Z
+- katha_local_datasource.dart
+- report.dart
 - yaml / include
-- BRIEFING — 2026-11-07T08:08:00Z
+- katha_repository.dart
 - kt / MainActivity
-- BRIEFING — 2026-11-07T08:26:00Z
+- privacy_policy_page.dart
 - dio_client.dart
-- BRIEFING — 2026-11-07T08:24:00Z
-- Requirements
-- BRIEFING — 2026-11-07T08:02:00Z
-- Comprehensive Milestone 1 Handoff Report: Dual-Track E2E Test Suite
-- BRIEFING — 2026-11-07T07:48:00Z
-- BRIEFING — 2026-11-07T08:05:00Z
-- BRIEFING — 2026-11-07T08:02:00Z
-- 2. Test Architecture & Coverage Breakdown
-- Phases
+- app_switch.dart
+- katha_reader_page.dart
+- figma_scaffold.dart
+- label_entity.dart
+- search_state.dart
+- List
+- katha_mock_data.dart
+- failures.dart
+- persistent_mini_player.dart
+- settings_state.dart
 - widget_test.dart
 - library_remote_datasource.dart
-- E2E Test Infra: Classical Devotional Texts Pipeline
-- Project: Classical Devotional Texts Crawling & Ingestion Pipeline (Accelerated High-Volume)
-- Project: Classical Devotional Texts Crawling & Ingestion Pipeline (Accelerated High-Volume)
-- Progress Tracking
-- Progress Tracking — teamwork_test_writer_m1_1
-- teamwork_worker_bulk_1/DISPATCH.md
-- Progress - teamwork_worker_m2_1
-- teamwork_explorer_survey_2/DISPATCH.md
-- Progress — teamwork_explorer_survey_2
-- Progress - teamwork_explorer_survey_3
-- Progress Log
-- Progress: Accelerated Bulk Ingestion of Classical Devotional Stotras
-- teamwork_explorer_survey_3/DISPATCH.md
-- teamwork_spec_miner_survey_1/DISPATCH.md
-- teamwork_test_writer_m1_1/DISPATCH.md
-- teamwork_worker_m2_1/DISPATCH.md
-- teamwork_worker_m2_2/DISPATCH.md
-- teamwork_worker_m2_2/progress.md
+- katha_report_page.dart
+- deity_remote_datasource.dart
+- katha_bookmark_usecase.dart
+- get_katha_home_usecase.dart
+- library_repository.dart
+- library_state.dart
+- submit_katha_report_usecase.dart
+- Point
+- language_settings_page.dart
+- katha_bookmark_state.dart
+- filter_pill_bar.dart
+- katha_continue_reading_card.dart
+- katha_bookmark_bloc.dart
+- AppTextField
 - package:flutter_test/flutter_test.dart
-- 1. Observation
-- 1. Observation
 - ../../../../core/utils/result.dart
 - Win32Window
-- BRIEFING — 2026-11-07T09:08:00Z
-- adversarial_challenger_2_api.js
-- BRIEFING — 2026-11-07T09:07:30Z
-- BRIEFING — 2026-11-07T14:44:30Z
-- Milestone 5 Challenger 2 Handoff Report: Adversarial Verification, API Stress Testing, and Public Domain Copyright Boundaries
-- BRIEFING — 2026-11-07T09:16:00Z
-- BRIEFING — 2026-11-07T09:14:00Z
-- Forensic Audit Report: Milestone 5 (Final Integrity Verification)
 - AdversarialStressTest
-- Post-Victory Forensic Audit Handoff Report
-- flutter_window.cpp
-- Progress — Forensic Auditor M5
-- locale_state.dart
-- Point
-- Final Handoff Report: Classical Devotional Texts Ingestion Pipeline
-- Challenger 2 Progress
-- Gate Status: Final Milestone (M5)
-- Dispatch: Reviewer 1 (M5)
-- Progress Report - Reviewer 2 (Milestone 5)
-- auditor_m5_1/DISPATCH.md
-- challenger_m5_1/DISPATCH.md
-- challenger_m5_1/progress.md
-- challenger_m5_2/DISPATCH.md
-- reviewer_m5_1/progress.md
-- reviewer_m5_2/DISPATCH.md
-- victory_auditor/DISPATCH.md
-- victory_auditor/progress.md
+- windows/flutter/generated_plugin_registrant.h
+- LocaleBloc
 
 ## God Nodes (most connected - your core abstractions)
-1. `Review queue` - 6954 edges
-2. `TestTier1FeatureCoverage` - 44 edges
-3. `ReaderBloc` - 37 edges
-4. `_` - 31 edges
+1. `_` - 49 edges
+2. `LocaleBloc` - 44 edges
+3. `TestTier1FeatureCoverage` - 43 edges
+4. `ReaderBloc` - 38 edges
 5. `LibraryBloc` - 31 edges
 6. `_` - 29 edges
 7. `AdversarialStressTest` - 27 edges
-8. `TestTier2BoundaryAndCornerCases` - 26 edges
+8. `TestTier2BoundaryAndCornerCases` - 25 edges
 9. `DeityBloc` - 21 edges
 10. `Win32Window` - 21 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Audit Progress` --references--> `PipelineDataLoader`  [INFERRED]
-  .agents/teamwork/auditor_m5_1/BRIEFING.md → tests/e2e/test_classical_devotional_pipeline.py
-- `2. Logic Chain` --references--> `PipelineDataLoader`  [INFERRED]
-  .agents/teamwork/auditor_m5_1/handoff.md → tests/e2e/test_classical_devotional_pipeline.py
-- `Key Decisions Made` --references--> `PipelineDataLoader`  [INFERRED]
-  .agents/teamwork/teamwork_test_writer_m1_1/BRIEFING.md → tests/e2e/test_classical_devotional_pipeline.py
-- `2. Logic Chain` --references--> `PipelineDataLoader`  [INFERRED]
-  .agents/teamwork/teamwork_test_writer_m1_1/handoff.md → tests/e2e/test_classical_devotional_pipeline.py
-- `A. Cheating & Facade Detection` --references--> `TestTier1FeatureCoverage`  [INFERRED]
-  .agents/teamwork/auditor_m5_1/handoff.md → tests/e2e/test_classical_devotional_pipeline.py
+- `FakeApiService` --implements--> `ApiService`  [EXTRACTED]
+  test/helpers/test_helper.dart → lib/core/network/api_service.dart
+- `TestDeityLocalDataSource` --implements--> `DeityLocalDataSource`  [EXTRACTED]
+  test/features/data/api_and_repositories_test.dart → lib/features/deities/data/datasources/deity_local_datasource.dart
+- `FakeDeityRepository` --implements--> `DeityRepository`  [EXTRACTED]
+  test/helpers/test_helper.dart → lib/features/deities/domain/repositories/deity_repository.dart
+- `main` --calls--> `LoadDeitiesEvent`  [EXTRACTED]
+  test/features/blocs/blocs_localization_test.dart → lib/features/deities/presentation/bloc/deity_event.dart
+- `main` --calls--> `FilterDeityFamilyEvent`  [EXTRACTED]
+  test/features/blocs/blocs_localization_test.dart → lib/features/deities/presentation/bloc/deity_event.dart
 
 ## Import Cycles
 - None detected.
 
-## Communities (182 total, 67 thin omitted)
+## Communities (153 total, 44 thin omitted)
 
 ### Community 0 - "dart / allStored"
 Cohesion: 0.01
-Nodes (163): allStored, allWorks, apiActive, appName, appNameSub, appTagline, autoScroll, autoScrollBtn (+155 more)
+Nodes (183): allStored, allWorks, apiActive, appName, appNameSub, appTagline, autoScroll, autoScrollBtn (+175 more)
 
 ### Community 1 - "dart / dart"
 Cohesion: 0.03
@@ -223,7 +199,7 @@ Nodes (39): allWorks, appName, appNameSub, appTagline, autoScroll, autoSync, bac
 
 ### Community 7 - "FocusNode? / FormFieldValidator"
 Cohesion: 0.05
-Nodes (35): AppTextField, _AppTextFieldState, autofocus, build, controller, createState, didUpdateWidget, dispose (+27 more)
+Nodes (33): autofocus, build, controller, createState, didUpdateWidget, dispose, _effectiveController, enabled (+25 more)
 
 ### Community 8 - "dart / allWorks"
 Cohesion: 0.05
@@ -245,9 +221,9 @@ Nodes (39): allWorks, appName, appNameSub, appTagline, autoScroll, autoSync, bac
 Cohesion: 0.05
 Nodes (39): allWorks, appName, appNameSub, appTagline, autoScroll, autoSync, back, cacheError (+31 more)
 
-### Community 13 - "app_checkbox.dart"
-Cohesion: 0.07
-Nodes (26): CacheFailure, DeityNotFoundFailure, Failure, localizedMessage, message, NotFoundFailure, props, ServerFailure (+18 more)
+### Community 13 - "figma_bottom_nav_tray.dart"
+Cohesion: 0.13
+Nodes (9): build, CustomErrorWidget, details, _restartApp, activeTab, build, _buildTabItem, FigmaBottomNavTray (+1 more)
 
 ### Community 14 - "FlPluginRegistry / flutter_linux"
 Cohesion: 0.09
@@ -255,51 +231,51 @@ Nodes (14): fl_register_plugins(), main(), first_frame_cb(), my_application_acti
 
 ### Community 15 - "yaml / dependencies"
 Cohesion: 0.06
-Nodes (33): dependencies, crypto, cupertino_icons, dio, encrypt, equatable, flutter, flutter_bloc (+25 more)
+Nodes (32): dependencies, crypto, cupertino_icons, dio, encrypt, equatable, flutter, flutter_bloc (+24 more)
 
 ### Community 17 - "AutomaticKeepAliveClientMixin / Equat..."
-Cohesion: 0.08
-Nodes (36): _buildHeroCard, _buildMasterStotrasSection, analyticsService, libraryRepository, ReaderBloc, AdjustFontSizeEvent, delta, index (+28 more)
+Cohesion: 0.14
+Nodes (27): _buildHeroCard, _buildMasterStotrasSection, analyticsService, libraryRepository, ReaderBloc, AdjustFontSizeEvent, ClearActiveWorkEvent, delta (+19 more)
 
 ### Community 18 - "dart / appNameEng"
 Cohesion: 0.07
 Nodes (28): appNameEng, appNameGu, AppStrings, appTagline, eveningSandhya, morningPrabhat, offlineReady, recite (+20 more)
 
-### Community 19 - "package:flutter/material.dart"
-Cohesion: 0.03
-Nodes (68): build, _buildContactCard, _buildDataManagementCard, _buildDataSafetyCard, _buildDetailRow, _buildHeroPledgeCard, _buildLegalActionRow, _buildLegalAttributionCard (+60 more)
+### Community 19 - "app_checkbox.dart"
+Cohesion: 0.17
+Nodes (11): AppCheckbox, build, enabled, onChanged, semanticHint, semanticLabel, standalone, subtitle (+3 more)
 
 ### Community 20 - "search_bloc.dart"
-Cohesion: 0.09
-Nodes (25): getSearchSuggestionsUseCase, getWorksUseCase, _onClearSearch, _onInitSearch, _onLoadSuggestions, _onSearchQueryChanged, SearchBloc, searchWorksUseCase (+17 more)
+Cohesion: 0.14
+Nodes (17): getSearchSuggestionsUseCase, getWorksUseCase, _onClearSearch, _onInitSearch, _onLoadSuggestions, _onSearchQueryChanged, SearchBloc, searchWorksUseCase (+9 more)
 
 ### Community 21 - "_ / ApiEndpoints"
 Cohesion: 0.07
 Nodes (27): _, ApiEndpoints, contentVersions, deities, deityById, deityRawSources, events, formById (+19 more)
 
-### Community 22 - "home_page.dart"
-Cohesion: 0.05
-Nodes (62): LocaleBloc, DeityBloc, getDeitiesUseCase, DeityEvent, FilterDeityFamilyEvent, LoadDeitiesEvent, build, _buildFamilyPills (+54 more)
+### Community 22 - "LibraryBloc"
+Cohesion: 0.13
+Nodes (20): getWorksUseCase, LibraryBloc, searchWorksUseCase, categoryId, deityId, FilterCategoryEvent, initialCategory, initialDeityId (+12 more)
 
 ### Community 23 - "dart / AppButtonSize"
-Cohesion: 0.06
-Nodes (31): backgroundColor, borderColor, build, icon, onTap, semanticHint, semanticLabel, size (+23 more)
+Cohesion: 0.08
+Nodes (23): AppButtonSize, AppButtonVariant, build, destructive, _getBackgroundColor, _getBorderSide, _getFontSize, _getForegroundColor (+15 more)
 
 ### Community 24 - "package:flutter/material.dart"
-Cohesion: 0.13
-Nodes (20): ChangeLocaleEvent, apiService, _onLoadContentVersion, SettingsBloc, LoadContentVersionEvent, props, SettingsEvent, ToggleSettingsAutoScrollEvent (+12 more)
+Cohesion: 0.24
+Nodes (14): ChangeLocaleEvent, apiService, _onLoadContentVersion, SettingsBloc, LoadContentVersionEvent, props, SettingsEvent, ToggleSettingsAutoScrollEvent (+6 more)
 
 ### Community 25 - "dart / Dio get"
-Cohesion: 0.09
-Nodes (20): _dio, dioClient, getContentVersions, getDeities, getDeityById, getDeityRawSources, getFormById, getFormRawSources (+12 more)
+Cohesion: 0.08
+Nodes (23): ApiService, ApiServiceImpl, _dio, dioClient, getContentVersions, getDeities, getDeityById, getDeityRawSources (+15 more)
 
 ### Community 26 - "dart / dart"
-Cohesion: 0.07
-Nodes (14): _, appRouter, AppRoutes, deities, home, library, niyam, privacy (+6 more)
+Cohesion: 0.04
+Nodes (23): _, appRouter, AppRoutes, deities, home, katha, kathaBookmarks, kathaExplore (+15 more)
 
 ### Community 27 - "DeityModel / dart"
-Cohesion: 0.09
-Nodes (22): DeityModel, avatarUrl, bn, count, DeityEntity, en, family, gu (+14 more)
+Cohesion: 0.10
+Nodes (20): avatarUrl, bn, count, en, family, gu, gujlish, hi (+12 more)
 
 ### Community 28 - "dart / AppColors"
 Cohesion: 0.09
@@ -310,288 +286,312 @@ Cohesion: 0.09
 Nodes (20): all, AppLocale, bengali, code, english, englishName, findByCode, findByLocale (+12 more)
 
 ### Community 30 - "dart / dart"
-Cohesion: 0.10
-Nodes (18): LibraryRepositoryImpl, getAllWorks, getSearchSuggestions, getWorkBySlug, getWorksByDeity, getWorksByForm, LibraryRepository, searchWorks (+10 more)
-
-### Community 31 - "Review queue"
-Cohesion: 0.00
-Nodes (6954): 12#8 (`12-8`), Review queue, અ (`a`), અૂ--ૂ (`au-u`), અ! અયેધધ્યાકે કોન છે ઠાકુર તાપર ચમર ઢરાઇ (`a-ayedhadhyake-kona-che-thakura-tapara-chamara-dharai`), અ'કતાલસે' કરકે આચે, નાભિ કમલસે' પ્રીત કરે (`a-katalase-karake-ache-nabhi-kamalase-prita-kare`), અ કનનનસ--ફઝઝ નવાજસાન્યતબણઝનઝ (`a-kanananasa-phajhajha-navajasanyatabanajhanajha`), અ'ખુ વરશે અલ્પ, તેપણુ નહીં સુખ સાગ્યું (`a-khu-varashe-alpa-tepanu-nahim-sukha-sagyum`) (+6946 more)
-
-### Community 32 - "1. Observation"
 Cohesion: 0.14
-Nodes (13): 1.1 Scope and Environment, 1.2 Registries RFC 4180 Syntax & Schema Integrity, 1.3 Single Category Scope (`stotra`) & Localization, 1.4 34 Deities Taxonomy Coverage, 1.5 Stanza Integrity, Diacritics & Strict Null Meaning, 1.6 Offline JSON Export Packs, 1.7 Test Suite Execution Results, 1. Observation (+5 more)
+Nodes (12): LibraryRepositoryImpl, LibraryRepository, call, GetSearchSuggestionsUseCase, repository, call, GetWorksUseCase, repository (+4 more)
+
+### Community 31 - "katha_reader_bloc.dart"
+Cohesion: 0.07
+Nodes (39): bookmarkUseCase, getKathaFeedUseCase, getKathaStoryUseCase, KathaReaderBloc, _onBookmarkCurrentSegment, _onChangeLanguage, _onStartReader, _onStepFontSize (+31 more)
+
+### Community 32 - "KathaBookmarkBloc"
+Cohesion: 0.25
+Nodes (12): KathaBookmark, KathaBookmarkBloc, AddKathaBookmarkEvent, bookmark, bookmarkId, KathaBookmarkEvent, LoadKathaBookmarksEvent, props (+4 more)
 
 ### Community 33 - "dart / dart"
 Cohesion: 0.11
 Nodes (15): AppTypography, badgeText, cardSubtitle, cardTitle, fontFallbacks, headerSubtitle, headerTitle, heroSubtitle (+7 more)
 
-### Community 34 - "1. Observation"
-Cohesion: 0.17
-Nodes (11): 1.1 Ingestion Scope and Scale Expansion, 1.2 Registries Update (`works.csv` & `rightsRegister.csv`), 1.3 Offline Export Packs, 1.4 Raw Crawl Snapshot, 1.5 Validation Suites & Test Results, 1. Observation, 2. Logic Chain, 3. Caveats (+3 more)
-
-### Community 35 - "injection.dart"
-Cohesion: 0.05
-Nodes (12): AppAnalyticsService, AppAnalyticsServiceImpl, initServiceLocator, sl, body, _buildTopAuspiciousBar, _currentTabFromPath, _getAuspiciousDayBarText (+4 more)
+### Community 34 - "home_page.dart"
+Cohesion: 0.06
+Nodes (27): _buildFamilyPills, createState, DeityExplorerPage, wantKeepAlive, _buildCategoriesGrid, _buildSacredQuotePill, createState, wantKeepAlive (+19 more)
 
 ### Community 36 - "FlutterViewController / optional"
-Cohesion: 0.17
-Nodes (3): FlutterWindow, flutter_controller_, project_
+Cohesion: 0.12
+Nodes (4): FlutterWindow, flutter_controller_, FlutterWindow::FlutterWindow(), project_
 
 ### Community 37 - "home_state.dart"
-Cohesion: 0.08
-Nodes (22): _findFeaturedWorkForDay, _getAuspiciousPrefix, _getDayName, getDeitiesUseCase, _getTimeGreeting, getWorksUseCase, categoryCounts, currentAuspiciousDate (+14 more)
+Cohesion: 0.15
+Nodes (16): categoryCounts, currentAuspiciousDate, deities, featuredDayBadge, featuredWork, HomeError, HomeInitial, HomeLoaded (+8 more)
 
-### Community 38 - "BRIEFING — 2026-11-07T08:55:00Z"
-Cohesion: 0.17
-Nodes (11): Artifact Index, BRIEFING — 2026-11-07T09:06:00Z, Change Tracker, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission (+3 more)
+### Community 38 - "katha_report_page.dart"
+Cohesion: 0.15
+Nodes (15): KathaReportBloc, _onSubmitReport, submitReportUseCase, SubmitReportEvent, KathaReportError, KathaReportInitial, KathaReportState, KathaReportSubmitting (+7 more)
 
-### Community 39 - "મારી હુંડી સ્વીકારો મહારાજ રે"
-Cohesion: 0.12
-Nodes (16): Stanza 10, Stanza 11, Stanza 12, Stanza 13, Stanza 14, Stanza 15, Stanza 1, Stanza 2 (+8 more)
+### Community 39 - "katha_universe_detail_page.dart"
+Cohesion: 0.15
+Nodes (16): GetKathaUniverseUseCase, getKathaUniverseUseCase, KathaUniverseBloc, _onLoadUniverse, KathaUniverseEvent, LoadKathaUniverseEvent, details, KathaUniverseError (+8 more)
 
 ### Community 40 - "bool get / dart"
 Cohesion: 0.16
 Nodes (9): data, dataOrNull, Error, failure, failureOrNull, isFailure, isSuccess, Result (+1 more)
 
 ### Community 41 - "class / CupertinoLocalizations"
-Cohesion: 0.07
-Nodes (20): AppLocalizations, AppLocalizationsDelegate, of, FallbackCupertinoLocalizationsDelegate, FallbackMaterialLocalizationsDelegate, isSupported, load, shouldReload (+12 more)
+Cohesion: 0.13
+Nodes (8): AppLocalizationsDelegate, FallbackCupertinoLocalizationsDelegate, FallbackMaterialLocalizationsDelegate, isSupported, load, shouldReload, _unsupportedLocales, _AppLocalizationsDelegate
 
 ### Community 43 - "dart / dart"
 Cohesion: 0.12
 Nodes (7): deities, getDeities, getSearchSuggestions, getWorks, main, shouldThrow, works
 
-### Community 44 - "bulk_ingest_classical_stotras.py"
-Cohesion: 0.15
-Nodes (9): deva_to_gujarati(), deva_to_iast(), main(), make_stanza_label(), step1_load_existing_works(), step2_process_catalog_stotras(), step3_merge_and_write_registries(), step4_rebuild_offline_packs() (+1 more)
-
-### Community 45 - "1. Observation"
-Cohesion: 0.15
-Nodes (12): 1.1 Scope Expansion & High-Volume Catalog Growth, 1.2 Legal & Public Domain Compliance (Indian Copyright Act Section 22), 1.3 Multilingual Stanzas and IAST Transliteration, 1.4 Dual-Repository Synchronization & Offline Export Bundles, 1.5 MongoDB Atlas Live Dual-Collection Synchronization, 1.6 Verification, Testing & Forensic Audit Verdicts, 1. Observation, 2. Logic Chain (+4 more)
-
-### Community 48 - "ગોવિંદો પ્રાણ અમારો"
-Cohesion: 0.18
-Nodes (11): Stanza 10, Stanza 1, Stanza 2, Stanza 3, Stanza 4, Stanza 5, Stanza 6, Stanza 7 (+3 more)
-
-### Community 51 - "5. Verification Method"
+### Community 44 - "package:flutter/material.dart"
 Cohesion: 0.08
-Nodes (25): 1.1 Registry Files (`works.csv` and `rightsRegister.csv`), 1.2 Offline JSON Export Packs, 1.3 MongoDB Atlas Synchronization Infrastructure, 1.4 Test Suite & Audit Verification, 1. Observation, 1. Verify Active Master Registries Row Count & Schemas, 2. Logic Chain, 2. Verify Scrapper Unit Test Suite (+17 more)
+Nodes (23): LocaleBloc, createState, build, createState, dispose, initState, KathaSearchPage, _KathaSearchPageState (+15 more)
 
-### Community 52 - "મેં તો હૃદયમાં ઓળખ્યા રામ"
-Cohesion: 0.20
-Nodes (10): Stanza 1, Stanza 2, Stanza 3, Stanza 4, Stanza 5, Stanza 6, Stanza 7, Stanza 8 (+2 more)
+### Community 45 - "../../core/constants/app_colors.dart"
+Cohesion: 0.07
+Nodes (22): KathaContentBlock, KathaStory, block, build, fontSize, activeLanguage, build, KathaStoryCard (+14 more)
 
-### Community 53 - "આજ મારાં નયણાં સફળ થયાં"
-Cohesion: 0.22
-Nodes (9): Stanza 1, Stanza 2, Stanza 3, Stanza 4, Stanza 5, Stanza 6, Stanza 7, Stanza 8 (+1 more)
+### Community 46 - "sacred_pooja_reader_page.dart"
+Cohesion: 0.06
+Nodes (21): _autoScrollTimer, _buildEndingBenediction, _buildHandsFreeDock, _buildReaderHeader, _buildScriptModeBar, _buildStanzaCard, createState, dispose (+13 more)
 
-### Community 54 - "હાં રે ચાલો ડાકોર"
-Cohesion: 0.25
-Nodes (8): Stanza 1, Stanza 2, Stanza 3, Stanza 4, Stanza 5, Stanza 6, Stanza 7, હાં રે ચાલો ડાકોર
+### Community 47 - "KathaHomeBloc"
+Cohesion: 0.11
+Nodes (20): GetKathaHomeUseCase, getKathaHomeUseCase, KathaHomeBloc, _onLoadHome, KathaHomeEvent, LoadKathaHomeEvent, props, data (+12 more)
 
-### Community 55 - "1. Observation"
+### Community 48 - "accessible_icon_button.dart"
+Cohesion: 0.18
+Nodes (9): AccessibleIconButton, backgroundColor, borderColor, build, icon, onTap, semanticHint, semanticLabel (+1 more)
+
+### Community 49 - "flutter_windows / _In_"
 Cohesion: 0.17
-Nodes (11): 1.1 Automated Dual-Track E2E Test Suite Execution, 1.2 Independent Registry Audit (`works.csv` & `rightsRegister.csv`), 1.3 Localization Audit Verification, 1.4 Deity Record Coverage Verification, 1.5 Adversarial Stress Testing & Integrity Violation Audit, 1. Observation, 2. Logic Chain, 3. Caveats (+3 more)
+Nodes (4): wWinMain(), CreateAndAttachConsole(), GetCommandLineArguments(), Utf8FromUtf16()
 
-### Community 56 - "List"
-Cohesion: 0.02
-Nodes (82): LoadSavedLocaleEvent, locale, LocaleEvent, props, family, languageCode, props, languageCode (+74 more)
+### Community 51 - "DeityBloc"
+Cohesion: 0.20
+Nodes (17): DeityBloc, getDeitiesUseCase, DeityEvent, FilterDeityFamilyEvent, LoadDeitiesEvent, build, _DeityExplorerPageState, initState (+9 more)
 
-### Community 57 - "Stanza review (Step 6)"
-Cohesion: 0.40
-Nodes (4): Stanza 1, Stanza 2, Stanza review (Step 6), શ્રી રામચંદ્ર કૃપાલુ ભજ મન
+### Community 52 - "katha_reader_dock.dart"
+Cohesion: 0.07
+Nodes (25): KathaSourcesPage, actions, KathaAppBar, onBack, preferredSize, subtitle, title, KathaContentBlockWidget (+17 more)
 
-### Community 58 - "library_state.dart"
+### Community 53 - "story.dart"
 Cohesion: 0.09
-Nodes (18): fromJson, toJson, fromJson, toJson, WorkStanzaModel, WorkStanzaEntity, allWorks, displayedWorks (+10 more)
+Nodes (22): contentVersion, coverAssetUrl, displayOrder, getIntroduction, getRetellingNote, getTitle, id, introductionEn (+14 more)
+
+### Community 54 - "katha_bookmarks_page.dart"
+Cohesion: 0.11
+Nodes (12): HomePage, _buildEmptyState, createState, dispose, KathaBookmarksPage, _tabController, KathaHomePage, KathaReaderPage (+4 more)
+
+### Community 55 - "universe.dart"
+Cohesion: 0.10
+Nodes (19): coverAssetUrl, displayOrder, getLongDescription, getShortDescription, getTitle, id, longDescriptionEn, longDescriptionGu (+11 more)
+
+### Community 56 - "work_entity.dart"
+Cohesion: 0.08
+Nodes (20): fromJson, LabelModel, toJson, LabelEntity, authorName, deity, deityId, durationMin (+12 more)
+
+### Community 57 - "katha_unit_test.dart"
+Cohesion: 0.12
+Nodes (3): localDataSource, main, repository
+
+### Community 58 - "Equatable"
+Cohesion: 0.11
+Nodes (14): fromJson, toJson, WorkModel, WorkEntity, activeWork, copyWith, currentShlokaIndex, errorMessage (+6 more)
 
 ### Community 59 - "win32_window.cpp"
 Cohesion: 0.14
-Nodes (8): Scale(), Size, height, width, Win32Window::Win32Window(), WindowClassRegistrar, class_registered_, instance_
+Nodes (7): EnableNonClientDpiScaling, Scale(), Win32Window::Win32Window(), WindowClassRegistrar, class_registered_, WindowClassRegistrar::GetWindowClass(), instance_
 
-### Community 61 - "json"
+### Community 60 - "segment.dart"
 Cohesion: 0.11
-Nodes (4): sync_works(), main(), scan_copyright_notices(), sync_works()
+Nodes (15): canonicalSegmentKey, displayOrder, getBlocksForLanguage, getTitle, id, KathaSegment, localizedBlocks, props (+7 more)
 
 ### Community 62 - "library_repository_impl.dart"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (10): _cachedAllWorks, _cachedWorkBySlug, getAllWorks, getSearchSuggestions, getWorkBySlug, getWorksByDeity, getWorksByForm, localDataSource (+2 more)
 
-### Community 63 - "BRIEFING — 2026-11-07T09:27:00Z"
-Cohesion: 0.17
-Nodes (11): Artifact Index, Attack Surface, Audit Progress, Audit Scope, BRIEFING — 2026-11-07T09:27:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made (+3 more)
-
-### Community 64 - "PipelineDataLoader"
-Cohesion: 0.21
-Nodes (3): A. Cheating & Facade Detection, PipelineDataLoader, resolve_project_file()
+### Community 63 - "source.dart"
+Cohesion: 0.12
+Nodes (15): edition, id, licenceName, licenceUrl, notes, passageReference, props, publicationYear (+7 more)
 
 ### Community 65 - "json / background_color"
 Cohesion: 0.18
 Nodes (10): background_color, description, display, icons, name, orientation, prefer_related_applications, short_name (+2 more)
 
 ### Community 66 - "NavigationBloc"
-Cohesion: 0.12
-Nodes (18): build, _buildMainHeader, FigmaScaffold, _buildCategoryTile, _buildDeitiesSection, NavigationBloc, AppTab, ChangeTabEvent (+10 more)
+Cohesion: 0.11
+Nodes (19): build, _buildMainHeader, FigmaScaffold, _buildCategoryTile, _buildDeitiesSection, _handleBack, NavigationBloc, AppTab (+11 more)
 
-### Community 69 - "c28b09d13db8f774926daf7f32449791/dart_build_result.json"
-Cohesion: 0.33
-Nodes (5): build_end, build_start, code_assets, data_assets, dependencies
-
-### Community 70 - "1. Observation"
+### Community 69 - "katha_repository_impl.dart"
 Cohesion: 0.12
-Nodes (16): 1.1 Repository Structure and Graphify Status, 1.2 34 Project Deities Definition, 1.3 Category Taxonomy (Forms), 1.4 Data Models & File Schemas, 1.5 Validation Scripts and Test Suites, 1. Observation, 2. Logic Chain, 3. Caveats (+8 more)
+Nodes (13): addBookmark, getBookmarks, getReadingPositions, getStories, getStory, getStoryFeed, getUniverse, getUniverses (+5 more)
+
+### Community 70 - "KathaRepository"
+Cohesion: 0.13
+Nodes (14): KathaRepositoryImpl, KathaUniverse, KathaRepository, call, GetKathaStoryUseCase, repository, call, KathaUniverseDetails (+6 more)
 
 ### Community 71 - "deity_state.dart"
-Cohesion: 0.23
+Cohesion: 0.21
 Nodes (11): allDeities, DeityError, DeityInitial, DeityLoaded, DeityLoading, DeityState, displayedDeities, familyCounts (+3 more)
 
 ### Community 72 - "deity_repository_impl.dart"
 Cohesion: 0.13
 Nodes (8): fromJson, toJson, _cachedDeities, getAllDeities, getDeitiesByFamily, getDeityById, localDataSource, remoteDataSource
 
-### Community 73 - "Original User Request"
-Cohesion: 0.13
-Nodes (14): Acceptance Criteria, Content and Copyright Guardrails, Follow-up — 2026-11-07T08:31:56Z, Ingestion, Persistence, and Integrity, Initial Request — 2026-11-07T07:48:03Z, Operational Directives, Original User Request, R1. Category and Deity Scope (+6 more)
+### Community 73 - "work_stanza_entity.dart"
+Cohesion: 0.12
+Nodes (12): fromJson, toJson, WorkStanzaModel, iast, isRefrain, label, meaning, order (+4 more)
 
-### Community 74 - "Dispatch Log"
-Cohesion: 0.14
-Nodes (13): 2026-11-07T07:48:03Z, 2026-11-07T08:31:56Z, Acceptance Criteria, Content and Copyright Guardrails, Dispatch Log, Ingestion, Persistence, and Integrity, Operational Directives, R1. Category and Deity Scope (+5 more)
+### Community 74 - "reading_position.dart"
+Cohesion: 0.13
+Nodes (13): blockId, languageCode, progress, props, scrollOffset, segmentId, segmentIndex, storyId (+5 more)
 
 ### Community 75 - "library_local_datasource.dart"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (12): _cachedDeities, DeityLocalDataSource, DeityLocalDataSourceImpl, getDeities, _cachedWorks, getSearchSuggestions, getWorks, _kPackIds (+4 more)
 
 ### Community 76 - "indic_transliterator.dart"
 Cohesion: 0.17
 Nodes (10): _bengaliBase, _convert, _convertToTamil, _devanagariBase, _gujaratiBase, IndicTransliterator, _isValidTamilCode, _tamilBase (+2 more)
 
-### Community 78 - "Comprehensive Survey & Feasibility Report: Classical Devotional Text Crawling with Crawl4AI"
-Cohesion: 0.14
-Nodes (13): 1.1 Crawl4AI Environment (`C:\Users\sunny\crawl4ai-local\.venv`), 1.2 Existing Scrapers & Repositories (`scrapper` and `application`), 1.3 Authoritative Public Domain Sources, 1.4 Legal Copyright & Public Domain Guardrails, 1. Observation, 2. Logic Chain, 3. Caveats, 4.1 Recommended Devotional Category (+5 more)
+### Community 77 - "AppLocalizations"
+Cohesion: 0.15
+Nodes (12): AppLocalizations, of, AppLocalizations, AppLocalizationsBn, AppLocalizationsEn, AppLocalizationsGu, AppLocalizationsHi, AppLocalizationsMr (+4 more)
 
-### Community 79 - ".MessageHandler"
-Cohesion: 0.20
-Nodes (3): EnableFullDpiSupportIfAvailable(), EnableNonClientDpiScaling, WindowClassRegistrar::GetWindowClass()
+### Community 78 - "bookmark.dart"
+Cohesion: 0.15
+Nodes (11): createdAt, id, KathaBookmarkType, props, segmentId, segmentTitle, snippet, storyId (+3 more)
 
 ### Community 81 - "test_classical_devotional_pipeline.py"
-Cohesion: 0.08
+Cohesion: 0.07
 Nodes (5): main(), run_all_tests(), create_suite(), TestTier3CrossFeatureCombinations, TestTier4RealWorldWorkloads
 
 ### Community 82 - "app_container.dart"
 Cohesion: 0.07
 Nodes (23): alignment, alt, AppContainerVariant, borderColor, borderRadius, borderWidth, build, card (+15 more)
 
-### Community 83 - "json / build_end"
-Cohesion: 0.33
-Nodes (5): build_end, build_start, code_assets, data_assets, dependencies
+### Community 83 - "home_bloc.dart"
+Cohesion: 0.17
+Nodes (6): _findFeaturedWorkForDay, _getAuspiciousPrefix, _getDayName, getDeitiesUseCase, _getTimeGreeting, getWorksUseCase
 
 ### Community 84 - "app_analytics_service.dart"
-Cohesion: 0.12
-Nodes (11): _detectPlatform, _dioClient, initSessionAndCheckFirstInstall, _kPrefFirstInstallLogged, trackEvent, trackLanguageChange, trackSearch, trackWorkView (+3 more)
+Cohesion: 0.11
+Nodes (13): AppAnalyticsService, AppAnalyticsServiceImpl, _detectPlatform, dioClient, initSessionAndCheckFirstInstall, _kPrefFirstInstallLogged, trackEvent, trackLanguageChange (+5 more)
 
-### Community 85 - "BRIEFING — 2026-11-07T08:44:00Z"
+### Community 85 - "katha_local_datasource.dart"
 Cohesion: 0.17
-Nodes (11): Active Timers, Artifact Index, BRIEFING — 2026-11-07T09:18:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Mission, 🔒 My Identity (+3 more)
+Nodes (11): addBookmark, getBookmarks, getReadingPositions, KathaLocalDataSource, KathaLocalDataSourceImpl, _keyBookmarks, _keyPositions, _keyReports (+3 more)
 
-### Community 86 - "BRIEFING — 2026-11-07T08:35:00Z"
+### Community 86 - "report.dart"
 Cohesion: 0.17
-Nodes (11): Artifact Index, BRIEFING — 2026-11-07T08:53:00Z, Change Tracker, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission (+3 more)
+Nodes (12): category, createdAt, description, getDisplayName, id, KathaReportCategory, KathaReportCategoryExtension, languageCode (+4 more)
 
 ### Community 87 - "yaml / include"
 Cohesion: 0.50
 Nodes (3): include, linter, rules
 
-### Community 88 - "BRIEFING — 2026-11-07T08:08:00Z"
-Cohesion: 0.17
-Nodes (11): Artifact Index, BRIEFING — 2026-11-07T08:08:00Z, Change Tracker, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission (+3 more)
+### Community 88 - "katha_repository.dart"
+Cohesion: 0.11
+Nodes (15): addBookmark, getBookmarks, getReadingPositions, getStories, getStory, getStoryFeed, getUniverse, getUniverses (+7 more)
 
-### Community 95 - "BRIEFING — 2026-11-07T08:26:00Z"
-Cohesion: 0.17
-Nodes (11): Artifact Index, BRIEFING — 2026-11-07T08:26:00Z, Change Tracker, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission (+3 more)
+### Community 95 - "privacy_policy_page.dart"
+Cohesion: 0.15
+Nodes (12): build, _buildContactCard, _buildDataManagementCard, _buildDataSafetyCard, _buildDetailRow, _buildHeroPledgeCard, _buildLegalActionRow, _buildLegalAttributionCard (+4 more)
 
 ### Community 96 - "dio_client.dart"
 Cohesion: 0.17
 Nodes (5): _configureSecurityAdapter, dio, _initInterceptors, setLanguage, shieldClient
 
-### Community 97 - "BRIEFING — 2026-11-07T08:24:00Z"
-Cohesion: 0.18
-Nodes (10): Artifact Index, BRIEFING — 2026-11-07T08:24:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission, 🔒 My Identity (+2 more)
+### Community 97 - "app_switch.dart"
+Cohesion: 0.15
+Nodes (12): AppSwitch, build, enabled, leading, onChanged, semanticHint, semanticLabel, standalone (+4 more)
 
-### Community 99 - "Requirements"
+### Community 98 - "katha_reader_page.dart"
+Cohesion: 0.17
+Nodes (5): _buildStoryEndScreen, createState, dispose, _scrollController, storyId
+
+### Community 99 - "figma_scaffold.dart"
+Cohesion: 0.17
+Nodes (6): body, _buildTopAuspiciousBar, _currentTabFromPath, _getAuspiciousDayBarText, _getTimeGreeting, _routeForTab
+
+### Community 100 - "label_entity.dart"
+Cohesion: 0.17
+Nodes (11): bn, en, forLocale, gu, gujlish, hi, mr, props (+3 more)
+
+### Community 101 - "search_state.dart"
+Cohesion: 0.17
+Nodes (10): allWorks, copyWith, errorMessage, isLoadingSuggestions, props, query, searchResults, SearchStatus (+2 more)
+
+### Community 102 - "List"
+Cohesion: 0.10
+Nodes (17): family, languageCode, props, languageCode, props, altText, assetId, assetUrl (+9 more)
+
+### Community 103 - "katha_mock_data.dart"
+Cohesion: 0.22
+Nodes (5): KathaMockData, segmentsByStoryId, stories, universes, valmikiRamayanaSources
+
+### Community 104 - "failures.dart"
+Cohesion: 0.31
+Nodes (9): CacheFailure, DeityNotFoundFailure, Failure, localizedMessage, message, NotFoundFailure, props, ServerFailure (+1 more)
+
+### Community 105 - "persistent_mini_player.dart"
 Cohesion: 0.20
-Nodes (9): Acceptance Criteria, Content and Copyright Guardrails, Ingestion, Persistence, and Integrity, R1. Category and Deity Scope, R2. Copyright & Public Domain Compliance, R3. Web Crawling and Extraction, R4. Pipeline Integration, Pack Export, and Database Sync, Requirements (+1 more)
+Nodes (9): build, isPlaying, onClear, onTap, onTogglePlay, PersistentMiniPlayer, snippet, titleEng (+1 more)
 
-### Community 100 - "BRIEFING — 2026-11-07T08:02:00Z"
-Cohesion: 0.20
-Nodes (9): Artifact Index, BRIEFING — 2026-11-07T08:02:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission, 🔒 My Identity (+1 more)
-
-### Community 101 - "Comprehensive Milestone 1 Handoff Report: Dual-Track E2E Test Suite"
-Cohesion: 0.20
-Nodes (9): 1.1 Test Suite Implementation, 1.2 Test Execution Results, 1.3 Detailed Coverage Inventory, 1. Observation, 2. Logic Chain, 3. Caveats, 4. Conclusion, 5. Verification Method (+1 more)
-
-### Community 102 - "BRIEFING — 2026-11-07T07:48:00Z"
+### Community 106 - "settings_state.dart"
 Cohesion: 0.22
-Nodes (8): Artifact Index, BRIEFING — 2026-11-07T07:48:00Z, 🔒 Key Constraints, Mission, 🔒 My Identity, Project Status, User Context, Victory Audit Status
-
-### Community 103 - "BRIEFING — 2026-11-07T08:05:00Z"
-Cohesion: 0.22
-Nodes (8): Artifact Index, BRIEFING — 2026-11-07T08:05:00Z, Current Parent, Investigation State, 🔒 Key Constraints, Key Decisions Made, Mission, 🔒 My Identity
-
-### Community 104 - "BRIEFING — 2026-11-07T08:02:00Z"
-Cohesion: 0.22
-Nodes (8): Artifact Index, BRIEFING — 2026-11-07T08:02:00Z, Current Parent, Investigation State, 🔒 Key Constraints, Key Decisions Made, Mission, 🔒 My Identity
-
-### Community 105 - "2. Test Architecture & Coverage Breakdown"
-Cohesion: 0.22
-Nodes (8): 1. Test Suite Summary, 2. Test Architecture & Coverage Breakdown, 3. Verification Instructions, TEST READY: Dual-Track E2E Test Suite for Classical Devotional Texts Pipeline, Tier 1 — Feature Coverage (38 Tests, ≥5 per Feature), Tier 2 — Boundary & Corner Cases (20 Tests, ≥5 per Feature), Tier 3 — Cross-Feature Combinations (7 Tests), Tier 4 — Real-World Application Workloads (5 Tests)
-
-### Community 106 - "Phases"
-Cohesion: 0.25
-Nodes (7): Master Execution Plan: Classical Devotional Texts Ingestion via Crawl4AI, Objective, Phase 0: Survey & Discovery (Parallel Explorers), Phase 1: Architecture, Feature Inventory & Milestone Decomposition, Phase 2: Milestone Execution & Verification Loops, Phase 3: Final Synthesis & Human Reporting, Phases
+Nodes (8): autoScroll, autoSync, copyWith, isLoadingVersion, keepAwake, props, SettingsState, versionData
 
 ### Community 108 - "library_remote_datasource.dart"
-Cohesion: 0.13
-Nodes (14): ApiService, ApiServiceImpl, apiService, DeityRemoteDataSource, DeityRemoteDataSourceImpl, getDeities, getDeityById, apiService (+6 more)
-
-### Community 109 - "E2E Test Infra: Classical Devotional Texts Pipeline"
 Cohesion: 0.29
-Nodes (6): Coverage Thresholds, E2E Test Infra: Classical Devotional Texts Pipeline, Feature Inventory, Real-World Application Scenarios (Tier 4), Test Architecture, Test Philosophy
+Nodes (6): apiService, getSearchSuggestions, getWorkBySlug, getWorks, LibraryRemoteDataSource, LibraryRemoteDataSourceImpl
 
-### Community 110 - "Project: Classical Devotional Texts Crawling & Ingestion Pipeline (Accelerated High-Volume)"
+### Community 109 - "katha_report_page.dart"
+Cohesion: 0.10
+Nodes (14): _buildKathaBannerCard, _handleBack, _handleBack, _handleBack, createState, _descController, dispose, _handleBack (+6 more)
+
+### Community 110 - "deity_remote_datasource.dart"
+Cohesion: 0.29
+Nodes (5): apiService, DeityRemoteDataSource, DeityRemoteDataSourceImpl, getDeities, getDeityById
+
+### Community 111 - "katha_bookmark_usecase.dart"
+Cohesion: 0.29
+Nodes (5): addBookmark, getBookmarks, KathaBookmarkUseCase, removeBookmark, repository
+
+### Community 112 - "get_katha_home_usecase.dart"
+Cohesion: 0.15
+Nodes (9): call, continueReading, KathaHomeData, repository, universes, getReadingPositions, KathaReadingPositionUseCase, repository (+1 more)
+
+### Community 113 - "library_repository.dart"
+Cohesion: 0.29
+Nodes (6): getAllWorks, getSearchSuggestions, getWorkBySlug, getWorksByDeity, getWorksByForm, searchWorks
+
+### Community 114 - "library_state.dart"
+Cohesion: 0.21
+Nodes (12): allWorks, displayedWorks, LibraryError, LibraryInitial, LibraryLoaded, LibraryLoading, LibraryState, message (+4 more)
+
+### Community 116 - "submit_katha_report_usecase.dart"
 Cohesion: 0.40
-Nodes (4): Architecture, Feature Inventory (Accelerated High-Volume), Milestones, Project: Classical Devotional Texts Crawling & Ingestion Pipeline (Accelerated High-Volume)
+Nodes (3): call, repository, SubmitKathaReportUseCase
 
-### Community 111 - "Project: Classical Devotional Texts Crawling & Ingestion Pipeline (Accelerated High-Volume)"
-Cohesion: 0.40
-Nodes (4): Architecture, Feature Inventory (Accelerated High-Volume), Milestones, Project: Classical Devotional Texts Crawling & Ingestion Pipeline (Accelerated High-Volume)
+### Community 117 - "Point"
+Cohesion: 0.21
+Nodes (6): Point, x, y, Size, height, width
 
-### Community 112 - "Progress Tracking"
-Cohesion: 0.40
-Nodes (4): Current Status, Iteration Status, Progress Tracking, Retrospective Notes
+### Community 118 - "language_settings_page.dart"
+Cohesion: 0.20
+Nodes (6): _buildLanguageTile, _buildScriptOption, createState, initState, settingsBloc, wantKeepAlive
 
-### Community 113 - "Progress Tracking — teamwork_test_writer_m1_1"
-Cohesion: 0.50
-Nodes (3): Current Status, Iteration Status, Progress Tracking — teamwork_test_writer_m1_1
+### Community 119 - "katha_bookmark_state.dart"
+Cohesion: 0.29
+Nodes (9): KathaBookmarkError, KathaBookmarkInitial, KathaBookmarkLoaded, KathaBookmarkLoading, KathaBookmarkState, message, props, segmentBookmarks (+1 more)
 
-### Community 114 - "teamwork_worker_bulk_1/DISPATCH.md"
-Cohesion: 0.50
-Nodes (3): 2026-11-07T08:33:08Z, 2026-11-07T08:43:44Z, 2026-11-07T08:49:35Z
+### Community 120 - "filter_pill_bar.dart"
+Cohesion: 0.20
+Nodes (8): build, FilterPillBar, FilterPillItem, id, items, label, onSelected, selectedId
 
-### Community 115 - "Progress - teamwork_worker_m2_1"
-Cohesion: 0.50
-Nodes (3): Plan, Progress - teamwork_worker_m2_1, Status
+### Community 121 - "katha_continue_reading_card.dart"
+Cohesion: 0.25
+Nodes (5): KathaReadingPosition, build, KathaContinueReadingCard, onResume, position
+
+### Community 123 - "katha_bookmark_bloc.dart"
+Cohesion: 0.25
+Nodes (4): bookmarkUseCase, _onAddBookmark, _onLoadBookmarks, _onRemoveBookmark
 
 ### Community 127 - "package:flutter_test/flutter_test.dart"
-Cohesion: 0.18
-Nodes (3): main, main, main
-
-### Community 128 - "1. Observation"
-Cohesion: 0.13
-Nodes (14): 1.1 Integrity Check & Anti-Cheating Verification, 1.2 Raw Crawl Snapshot Inspection (`application/data/raw/classical_stotras_crawled.json`), 1.3 Transliteration Accuracy & Script Cleanliness, 1.4 MongoDB Atlas Synchronization (`scratch/sync_atlas_works_direct.py`), 1.5 Verification Suites Execution, 1. Observation, 2. Logic Chain, 3. Adversarial Challenges & Findings (+6 more)
-
-### Community 129 - "1. Observation"
-Cohesion: 0.14
-Nodes (13): 1.1 Master Registries & Offline Packs Mirroring to `scrapper/`, 1.2 MongoDB Atlas Direct Synchronization, 1.3 Live V2 API Endpoint Verification, 1.4 Localization Audit Across 99 Works, 1.5 Taxonomy Deities Record Coverage Check, 1.6 Dual-Track E2E Test Suite Execution, 1.7 Graphify Knowledge Graph Update, 1. Observation (+5 more)
+Cohesion: 0.12
+Nodes (4): main, main, main, main
 
 ### Community 130 - "../../../../core/utils/result.dart"
 Cohesion: 0.16
@@ -601,77 +601,29 @@ Nodes (9): DeityRepositoryImpl, DeityRepository, getAllDeities, getDeitiesByFami
 Cohesion: 0.21
 Nodes (4): Win32Window, child_content_, quit_on_close_, window_handle_
 
-### Community 132 - "BRIEFING — 2026-11-07T09:08:00Z"
-Cohesion: 0.17
-Nodes (11): Artifact Index, Attack Surface, Audit Progress, Audit Scope, BRIEFING — 2026-11-07T09:16:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made (+3 more)
-
-### Community 133 - "adversarial_challenger_2_api.js"
-Cohesion: 0.18
-Nodes (9): BHAJAN_ROOT, { connect, getDb, getCollectionName, close }, { listDeities }, { listForms }, { listOccasions }, { listWorks, getWork }, mockRes(), path (+1 more)
-
-### Community 134 - "BRIEFING — 2026-11-07T09:07:30Z"
-Cohesion: 0.18
-Nodes (10): Artifact Index, Attack Surface, BRIEFING — 2026-11-07T09:16:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission (+2 more)
-
-### Community 135 - "BRIEFING — 2026-11-07T14:44:30Z"
-Cohesion: 0.18
-Nodes (10): Artifact Index, Attack Surface, BRIEFING — 2026-11-07T14:44:30Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Loaded Skills, Mission (+2 more)
-
-### Community 136 - "Milestone 5 Challenger 2 Handoff Report: Adversarial Verification, API Stress Testing, and Public Domain Copyright Boundaries"
-Cohesion: 0.18
-Nodes (10): 1.1 Baseline Live API Verification (`scripts/verify_v2_api.js`), 1.2 Adversarial API & Database Stress Test Harness (`application/scratch/adversarial_challenger_2_api.js`), 1.3 Adversarial Public Domain & Copyright Scanner (`application/scratch/adversarial_challenger_2_copyright.py`), 1.4 Dual-Track E2E Test Suite Run (`tests/e2e/run_tests.py`), 1. Observation, 2. Logic Chain, 3. Caveats, 4. Conclusion (+2 more)
-
-### Community 137 - "BRIEFING — 2026-11-07T09:16:00Z"
-Cohesion: 0.18
-Nodes (10): Artifact Index, Attack Surface, BRIEFING — 2026-11-07T09:16:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Mission, 🔒 My Identity (+2 more)
-
-### Community 138 - "BRIEFING — 2026-11-07T09:14:00Z"
-Cohesion: 0.18
-Nodes (10): Artifact Index, Attack Surface, BRIEFING — 2026-11-07T09:14:00Z, Current Parent, 🔒 Key Constraints, Key Decisions Made, Mission, 🔒 My Identity (+2 more)
-
-### Community 139 - "Forensic Audit Report: Milestone 5 (Final Integrity Verification)"
-Cohesion: 0.20
-Nodes (9): 1. Observation, 2. Logic Chain, 3. Caveats, 4. Conclusion, 5. Verification Method, B. Public Domain & Copyright Integrity, C. Traceability & Dual-Tree Parity, D. Behavioral Test Execution (+1 more)
-
-### Community 141 - "Post-Victory Forensic Audit Handoff Report"
-Cohesion: 0.20
-Nodes (9): 1.1 Timeline & Provenance Audit (Phase A), 1.2 Cheating, Facade & Hardcoding Detection (Phase B), 1.3 Independent Test Execution (Phase C), 1. Observation, 2. Logic Chain, 3. Caveats, 4. Conclusion, 5. Verification Method (+1 more)
-
-### Community 143 - "Progress — Forensic Auditor M5"
-Cohesion: 0.50
-Nodes (3): Progress — Forensic Auditor M5, Status, Steps
-
-### Community 144 - "locale_state.dart"
-Cohesion: 0.25
-Nodes (5): AppLocaleItem, currentItem, locale, LocaleState, props
-
-### Community 145 - "Point"
-Cohesion: 0.50
-Nodes (3): Point, x, y
-
-### Community 146 - "Final Handoff Report: Classical Devotional Texts Ingestion Pipeline"
-Cohesion: 0.29
-Nodes (6): 1. Observation, 2. Logic Chain, 3. Caveats, 4. Conclusion, 5. Verification Method, Final Handoff Report: Classical Devotional Texts Ingestion Pipeline
+### Community 144 - "LocaleBloc"
+Cohesion: 0.09
+Nodes (18): AppLocaleItem, LoadSavedLocaleEvent, locale, LocaleEvent, props, currentItem, locale, LocaleState (+10 more)
 
 ## Knowledge Gaps
-- **1195 isolated node(s):** `registrar`, `registerPlugins`, `_kPrefFirstInstallLogged`, `_dioClient`, `initSessionAndCheckFirstInstall` (+1190 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 9046 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **67 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1514 isolated node(s):** `_kPrefFirstInstallLogged`, `dioClient`, `initSessionAndCheckFirstInstall`, `trackEvent`, `trackWorkView` (+1509 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1959 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **44 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `_` connect `_ / ApiEndpoints` to `app_analytics_service.dart`?**
-  _High betweenness centrality (0.002) - this node is a cross-community bridge._
-- **Are the 2 inferred relationships involving `TestTier1FeatureCoverage` (e.g. with `A. Cheating & Facade Detection` and `run_all_tests()`) actually correct?**
-  _`TestTier1FeatureCoverage` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `registrar`, `registerPlugins`, `_kPrefFirstInstallLogged` to the rest of the system?**
-  _1195 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `_` connect `dart / dart` to `package:flutter/material.dart`, `../../core/constants/app_colors.dart`, `app_analytics_service.dart`?**
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+- **What connects `_kPrefFirstInstallLogged`, `dioClient`, `initSessionAndCheckFirstInstall` to the rest of the system?**
+  _1514 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `dart / allStored` be split into smaller, more focused modules?**
-  _Cohesion score 0.012195121951219513 - nodes in this community are weakly interconnected._
-- **Why does `_` connect `dart / dart` to `package:flutter/material.dart`, `app_analytics_service.dart`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+  _Cohesion score 0.010869565217391304 - nodes in this community are weakly interconnected._
+- **Why does `Win32Window` connect `Win32Window` to `FlutterViewController / optional`, `.MessageHandler`, `Point`, `flutter_window.h`, `win32_window.cpp`?**
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **Should `dart / dart` be split into smaller, more focused modules?**
   _Cohesion score 0.034482758620689655 - nodes in this community are weakly interconnected._
+- **Why does `KathaReaderBloc` connect `katha_reader_bloc.dart` to `DeityBloc`, `katha_reader_page.dart`, `injection.dart`, `main.dart`?**
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Should `dart / dart` be split into smaller, more focused modules?**
   _Cohesion score 0.041666666666666664 - nodes in this community are weakly interconnected._

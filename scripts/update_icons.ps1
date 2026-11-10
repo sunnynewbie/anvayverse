@@ -1,6 +1,9 @@
 Add-Type -AssemblyName System.Drawing
 
-$sourcePath = 'application/assets/images/branding/figma_app_icon_1024.png'
+$sourcePath = 'scripts/assets/figma_app_icon_1024.png'
+if (-not (Test-Path $sourcePath)) {
+    $sourcePath = 'application/assets/images/branding/figma_app_icon_1024.png'
+}
 if (-not (Test-Path $sourcePath)) {
     Write-Error "Source image not found: $sourcePath"
     exit 1
@@ -31,9 +34,8 @@ function Resize-Image($img, $width, $height, $destPath) {
 }
 
 # 1. Branding Assets
-Copy-Item $sourcePath -Destination 'application/assets/images/branding/app_icon.png' -Force
-Copy-Item $sourcePath -Destination 'application/assets/images/branding/sacred_diya_logo.png' -Force
-Copy-Item $sourcePath -Destination 'public/assets/images/branding/sacred_diya_logo.png' -Force
+Resize-Image $srcImg 384 384 'application/assets/images/branding/app_icon.png'
+Resize-Image $srcImg 512 512 'public/assets/images/branding/sacred_diya_logo.png'
 
 # 2. Android Mipmaps
 Resize-Image $srcImg 48 48 'application/android/app/src/main/res/mipmap-mdpi/ic_launcher.png'

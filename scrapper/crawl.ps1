@@ -6,11 +6,23 @@ param (
     [string]$Selector
 )
 
-$PythonExe = "C:\Users\sunny\crawl4ai-local\.venv\Scripts\python.exe"
+$PythonCandidates = @(
+    "C:\Users\sunny\crawl4ai-local\.venv\Scripts\python.exe",
+    "C:\Users\sunny\.venv\Scripts\python.exe",
+    "C:\Users\sunny\bhajan_scapper\scrapper\venv\Scripts\python.exe"
+)
+
+$PythonExe = $null
+foreach ($cand in $PythonCandidates) {
+    if (Test-Path $cand) {
+        $PythonExe = $cand
+        break
+    }
+}
 $ScriptPath = Join-Path $PSScriptRoot "scripts\crawl_url.py"
 
-if (-not (Test-Path $PythonExe)) {
-    Write-Error "Crawl4AI Python interpreter not found at $PythonExe"
+if (-not $PythonExe) {
+    Write-Error "Crawl4AI Python interpreter not found in any candidate venv paths."
     exit 1
 }
 
