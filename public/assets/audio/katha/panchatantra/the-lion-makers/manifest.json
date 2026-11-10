@@ -1,0 +1,99 @@
+{
+  "slug": "the-lion-makers",
+  "canonical_story_key": "panchatantra.apariksitakarakam.the-lion-makers",
+  "canonical_segment_key": "panchatantra.apariksitakarakam.three-scholars-resurrect-hungry-lion",
+  "preset": "v4",
+  "model": "bulbul:v4-flash",
+  "pace": 0.9,
+  "sample_rate": 24000,
+  "codec": "mp3",
+  "generated_at": "2026-11-10T08:38:07.015493+00:00",
+  "languages": {
+    "gu": {
+      "speaker": "pooja_gu_conversational",
+      "total_blocks": 8,
+      "full_narration_file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/full_narration.mp3",
+      "blocks": [
+        {
+          "unit_id": "title",
+          "block_id": "title",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/00_title.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\00_title.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 31,
+          "text_sha1": "46b4f2d6f3a04ea7e135ca2b2df0625292c01e56"
+        },
+        {
+          "unit_id": "96c84300",
+          "block_id": "96c84300-50c0-4748-839b-c2022b85c376",
+          "type": "paragraph",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/01_96c84300.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\01_96c84300.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 236,
+          "text_sha1": "e10c20627cbef7fea2d706b519939cb89e4067fc"
+        },
+        {
+          "unit_id": "05de6445",
+          "block_id": "05de6445-35e7-4944-a7d3-a3bfca13c8fe",
+          "type": "paragraph",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/02_05de6445.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\02_05de6445.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 125,
+          "text_sha1": "94d7e7b7542e4ceb1cca193f0f0b57c8a76371a7"
+        },
+        {
+          "unit_id": "f9f8af09",
+          "block_id": "f9f8af09-826d-4b17-961a-50b996d5cf9d",
+          "type": "paragraph",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/03_f9f8af09.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\03_f9f8af09.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 131,
+          "text_sha1": "1af7eb390271d913e2f7c25760a99ddc1fff6fba"
+        },
+        {
+          "unit_id": "b9a494a5",
+          "block_id": "b9a494a5-b690-4e41-a89f-621e0cb2d316",
+          "type": "paragraph",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/04_b9a494a5.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\04_b9a494a5.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 129,
+          "text_sha1": "b4f7b48e4e411dc506f6da79fc6b4a53d5deb577"
+        },
+        {
+          "unit_id": "c91ae4b3",
+          "block_id": "c91ae4b3-50c0-423f-88ca-f2bf90f7aa84",
+          "type": "paragraph",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/05_c91ae4b3.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\05_c91ae4b3.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 106,
+          "text_sha1": "b92eff2f3f6544aac55a6412797287d64385cf3f"
+        },
+        {
+          "unit_id": "021214d5",
+          "block_id": "021214d5-9825-40e7-afa5-2b36b5630306",
+          "type": "paragraph",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/06_021214d5.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\06_021214d5.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 152,
+          "text_sha1": "8a7616e9dcc800a25b54e8d0e158a51297be2729"
+        },
+        {
+          "unit_id": "7517f019",
+          "block_id": "7517f019-ed9a-4f52-8a8c-3fdbb0f76f4e",
+          "type": "quote",
+          "file": "/assets/audio/katha/panchatantra/the-lion-makers/gu/07_7517f019.mp3",
+          "local_file": "public\\assets\\audio\\katha\\panchatantra\\the-lion-makers\\gu\\07_7517f019.mp3",
+          "speaker": "pooja_gu_conversational",
+          "chars": 98,
+          "text_sha1": "31c2cd66999110d0ce53a4caa0d71fefb6bd0567"
+        }
+      ]
+    }
+  }
+}
