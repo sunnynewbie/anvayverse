@@ -18,6 +18,11 @@ import 'features/navigation/presentation/bloc/navigation_bloc.dart';
 import 'features/reader/presentation/bloc/reader_bloc.dart';
 import 'features/search/presentation/bloc/search_bloc.dart';
 import 'features/settings/presentation/bloc/settings_bloc.dart';
+import 'features/katha/presentation/bloc/home/katha_home_bloc.dart';
+import 'features/katha/presentation/bloc/universe/katha_universe_bloc.dart';
+import 'features/katha/presentation/bloc/reader/katha_reader_bloc.dart';
+import 'features/katha/presentation/bloc/bookmark/katha_bookmark_bloc.dart';
+import 'features/katha/presentation/bloc/report/katha_report_bloc.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -60,6 +65,21 @@ class AnvayApp extends StatelessWidget {
         ),
         BlocProvider<SettingsBloc>(
           create: (_) => sl<SettingsBloc>(),
+        ),
+        BlocProvider<KathaHomeBloc>(
+          create: (_) => sl<KathaHomeBloc>(),
+        ),
+        BlocProvider<KathaUniverseBloc>(
+          create: (_) => sl<KathaUniverseBloc>(),
+        ),
+        BlocProvider<KathaReaderBloc>(
+          create: (_) => sl<KathaReaderBloc>(),
+        ),
+        BlocProvider<KathaBookmarkBloc>(
+          create: (_) => sl<KathaBookmarkBloc>(),
+        ),
+        BlocProvider<KathaReportBloc>(
+          create: (_) => sl<KathaReportBloc>(),
         ),
       ],
       child: BlocListener<LocaleBloc, LocaleState>(

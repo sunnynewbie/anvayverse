@@ -105,6 +105,10 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
                 children: [
                   // 1. HERO CARD: આજનો વિશેષ પાઠ (Figma: Dynamic Daily Featured)
                   _buildHeroCard(context, state),
+                  const SizedBox(height: 16),
+
+                  // 1.5 KATHA EMBEDDED STORYTELLING ENTRY CARD
+                  _buildKathaBannerCard(context),
                   const SizedBox(height: 18),
 
                   // 2. SECTION: દેવ દર્શન (Deity Darshan Reel)
@@ -215,6 +219,114 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
             ],
           ),
         ],
+      ),
+    );
+  }
+
+  Widget _buildKathaBannerCard(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: 'કથા, પવિત્ર ભારતીય કથા સાહિત્ય, Katha embedded stories',
+      hint: 'કથા વિભાગ ખોલવા માટે ટેપ કરો, Tap to explore sacred stories from Ramayana and Mahabharata',
+      child: InkWell(
+        onTap: () => context.push(AppRoutes.katha),
+        borderRadius: BorderRadius.circular(18),
+        child: Container(
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              colors: [AppColors.cardSurface, AppColors.saffronLight],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(color: AppColors.borderAlt),
+            boxShadow: const [
+              BoxShadow(
+                color: Color(0x06000000),
+                blurRadius: 8,
+                offset: Offset(0, 2),
+              ),
+            ],
+          ),
+          padding: const EdgeInsets.all(14),
+          child: Row(
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: Container(
+                  width: 58,
+                  height: 58,
+                  color: AppColors.saffron.withValues(alpha: 0.1),
+                  child: const Center(
+                    child: Text(
+                      '📜',
+                      style: TextStyle(fontSize: 28),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: AppColors.saffron,
+                            borderRadius: BorderRadius.circular(6),
+                          ),
+                          child: const Text(
+                            'KATHA',
+                            style: TextStyle(
+                              fontSize: 9,
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 6),
+                        const Text(
+                          'પવિત્ર ગાથાઓ',
+                          style: TextStyle(
+                            fontSize: 10,
+                            fontWeight: FontWeight.w600,
+                            color: AppColors.saffron,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 4),
+                    const Text(
+                      'કથા મંચ — રામાયણ અને મહાભારત',
+                      style: TextStyle(
+                        fontSize: 13,
+                        fontWeight: FontWeight.bold,
+                        color: AppColors.textPrimary,
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    const SizedBox(height: 2),
+                    const Text(
+                      'પ્રમાણિત સ્રોતો સાથે સતત ઊર્ધ્વ વાચન ફીડ',
+                      style: TextStyle(fontSize: 10, color: AppColors.textMuted),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(
+                Icons.arrow_forward_ios,
+                size: 14,
+                color: AppColors.saffron,
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }

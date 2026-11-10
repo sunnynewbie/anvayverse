@@ -160,8 +160,8 @@ class _DeityExplorerPageState extends State<DeityExplorerPage>
                             color: AppColors.cardSurface,
                             borderRadius: BorderRadius.circular(16),
                             border: Border.all(
-                              color: deity.isNew ? AppColors.saffron : AppColors.border,
-                              width: deity.isNew ? 1.5 : 1,
+                              color: AppColors.border,
+                              width: 1,
                             ),
                             boxShadow: const [
                               BoxShadow(
@@ -228,34 +228,9 @@ class _DeityExplorerPageState extends State<DeityExplorerPage>
                                       child: Column(
                                         crossAxisAlignment: CrossAxisAlignment.start,
                                         children: [
-                                          Row(
-                                            children: [
-                                              Text(
-                                                deityName,
-                                                style: AppTypography.cardTitle,
-                                              ),
-                                              if (deity.isNew) ...[
-                                                const SizedBox(width: 6),
-                                                Container(
-                                                  padding: const EdgeInsets.symmetric(
-                                                    horizontal: 5,
-                                                    vertical: 1,
-                                                  ),
-                                                  decoration: BoxDecoration(
-                                                    color: AppColors.saffron,
-                                                    borderRadius: BorderRadius.circular(4),
-                                                  ),
-                                                  child: Text(
-                                                    l10n.newDeity,
-                                                    style: const TextStyle(
-                                                      fontSize: 8,
-                                                      fontWeight: FontWeight.bold,
-                                                      color: Colors.white,
-                                                    ),
-                                                  ),
-                                                ),
-                                              ],
-                                            ],
+                                          Text(
+                                            deityName,
+                                            style: AppTypography.cardTitle,
                                           ),
                                           const SizedBox(height: 2),
                                           Text(
