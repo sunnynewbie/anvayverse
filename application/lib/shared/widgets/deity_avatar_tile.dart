@@ -44,10 +44,8 @@ class DeityAvatarTile extends StatelessWidget {
                       color: Colors.white,
                       borderRadius: BorderRadius.circular(18),
                       border: Border.all(
-                        color: deity.isNew
-                            ? AppColors.saffron
-                            : AppColors.border,
-                        width: deity.isNew ? 1.5 : 1,
+                        color: AppColors.border,
+                        width: 1,
                       ),
                       boxShadow: const [
                         BoxShadow(
@@ -75,29 +73,6 @@ class DeityAvatarTile extends StatelessWidget {
                             ),
                     ),
                   ),
-                  if (deity.isNew)
-                    Positioned(
-                      top: -4,
-                      right: -4,
-                      child: Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 4,
-                          vertical: 1,
-                        ),
-                        decoration: BoxDecoration(
-                          color: AppColors.saffron,
-                          borderRadius: BorderRadius.circular(6),
-                        ),
-                        child: const Text(
-                          'NEW',
-                          style: TextStyle(
-                            fontSize: 7,
-                            fontWeight: FontWeight.bold,
-                            color: Colors.white,
-                          ),
-                        ),
-                      ),
-                    ),
                 ],
               ),
               const SizedBox(height: 4),

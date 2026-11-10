@@ -1,0 +1,156 @@
+import '../../../../core/network/api_endpoints.dart';
+import '../../../../core/network/dio_client.dart';
+import '../../domain/entities/segment.dart';
+import '../../domain/entities/story.dart';
+import '../../domain/entities/universe.dart';
+
+abstract class KathaRemoteDataSource {
+  Future<List<KathaUniverse>> getUniverses();
+  Future<KathaUniverse> getUniverse(String id);
+  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status});
+  Future<KathaStory> getStory(String idOrSlug, {String? lang});
+  Future<List<KathaSegment>> getSegments(String storyId);
+  Future<KathaSegment> getSegment(String segmentId, {String? lang});
+  Future<List<KathaStory>> getFeed({String? lang});
+  Future<List<KathaStory>> searchStories(String query, {String? lang});
+}
+
+class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
+  final DioClient dioClient;
+
+  KathaRemoteDataSourceImpl({required this.dioClient});
+
+  @override
+  Future<List<KathaUniverse>> getUniverses() async {
+    final response = await dioClient.dio.get(ApiEndpoints.kathaUniverses);
+    final data = response.data;
+    if (data is Map && data['universes'] is List) {
+      return (data['universes'] as List)
+          .map((u) => KathaUniverse.fromJson(u as Map<String, dynamic>))
+          .toList();
+    } else if (data is List) {
+      return data.map((u) => KathaUniverse.fromJson(u as Map<String, dynamic>)).toList();
+    }
+    return [];
+  }
+
+  @override
+  Future<KathaUniverse> getUniverse(String id) async {
+    final response = await dioClient.dio.get(ApiEndpoints.kathaUniverseById(id));
+    final data = response.data;
+    if (data is Map && data['universe'] is Map) {
+      return KathaUniverse.fromJson(data['universe'] as Map<String, dynamic>);
+    } else if (data is Map<String, dynamic>) {
+      return KathaUniverse.fromJson(data);
+    }
+    throw Exception('Failed to parse universe response for $id');
+  }
+
+  @override
+  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status}) async {
+    final queryParams = <String, dynamic>{};
+    if (universeId != null) queryParams['universeId'] = universeId;
+    if (lang != null) queryParams['lang'] = lang;
+    if (status != null) queryParams['status'] = status;
+
+    final response = await dioClient.dio.get(
+      ApiEndpoints.kathaStories,
+      queryParameters: queryParams,
+    );
+    final data = response.data;
+    if (data is Map && data['stories'] is List) {
+      return (data['stories'] as List)
+          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
+          .toList();
+    } else if (data is List) {
+      return data.map((s) => KathaStory.fromJson(s as Map<String, dynamic>)).toList();
+    }
+    return [];
+  }
+
+  @override
+  Future<KathaStory> getStory(String idOrSlug, {String? lang}) async {
+    final queryParams = <String, dynamic>{};
+    if (lang != null) queryParams['lang'] = lang;
+
+    final response = await dioClient.dio.get(
+      ApiEndpoints.kathaStoryById(idOrSlug),
+      queryParameters: queryParams,
+    );
+    final data = response.data;
+    if (data is Map && data['story'] is Map) {
+      return KathaStory.fromJson(data['story'] as Map<String, dynamic>);
+    } else if (data is Map<String, dynamic>) {
+      return KathaStory.fromJson(data);
+    }
+    throw Exception('Failed to parse story response for $idOrSlug');
+  }
+
+  @override
+  Future<List<KathaSegment>> getSegments(String storyId) async {
+    final response = await dioClient.dio.get(ApiEndpoints.kathaStorySegments(storyId));
+    final data = response.data;
+    if (data is Map && data['segments'] is List) {
+      return (data['segments'] as List)
+          .map((s) => KathaSegment.fromJson(s as Map<String, dynamic>))
+          .toList();
+    } else if (data is List) {
+      return data.map((s) => KathaSegment.fromJson(s as Map<String, dynamic>)).toList();
+    }
+    return [];
+  }
+
+  @override
+  Future<KathaSegment> getSegment(String segmentId, {String? lang}) async {
+    final queryParams = <String, dynamic>{};
+    if (lang != null) queryParams['lang'] = lang;
+
+    final response = await dioClient.dio.get(
+      ApiEndpoints.kathaSegmentById(segmentId),
+      queryParameters: queryParams,
+    );
+    final data = response.data;
+    if (data is Map && data['segment'] is Map) {
+      return KathaSegment.fromJson(data['segment'] as Map<String, dynamic>);
+    } else if (data is Map<String, dynamic>) {
+      return KathaSegment.fromJson(data);
+    }
+    throw Exception('Failed to parse segment response for $segmentId');
+  }
+
+  @override
+  Future<List<KathaStory>> getFeed({String? lang}) async {
+    final queryParams = <String, dynamic>{};
+    if (lang != null) queryParams['lang'] = lang;
+
+    final response = await dioClient.dio.get(
+      ApiEndpoints.kathaFeed,
+      queryParameters: queryParams,
+    );
+    final data = response.data;
+    if (data is Map && data['featuredStories'] is List) {
+      return (data['featuredStories'] as List)
+          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
+          .toList();
+    }
+    return [];
+  }
+
+  @override
+  Future<List<KathaStory>> searchStories(String query, {String? lang}) async {
+    final queryParams = <String, dynamic>{'q': query};
+    if (lang != null) queryParams['lang'] = lang;
+
+    final response = await dioClient.dio.get(
+      ApiEndpoints.kathaSearch,
+      queryParameters: queryParams,
+    );
+    final data = response.data;
+    if (data is Map && data['results'] is List) {
+      return (data['results'] as List)
+          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
+          .toList();
+    }
+    return [];
+  }
+}

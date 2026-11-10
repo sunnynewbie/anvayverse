@@ -24,9 +24,9 @@ abstract class AppAnalyticsService {
 
 class AppAnalyticsServiceImpl implements AppAnalyticsService {
   static const String _kPrefFirstInstallLogged = 'anvay_telemetry_install_logged';
-  final DioClient _dioClient;
+  final DioClient dioClient;
 
-  AppAnalyticsServiceImpl({required DioClient dioClient}) : _dioClient = dioClient;
+  AppAnalyticsServiceImpl({required this.dioClient});
 
   String _detectPlatform() {
     if (kIsWeb) return 'web';
@@ -86,7 +86,7 @@ class AppAnalyticsServiceImpl implements AppAnalyticsService {
       };
 
       // Dispatched with a short timeout to never hinder devotional UX
-      _dioClient.dio
+      dioClient.dio
           .post(
             ApiEndpoints.events,
             data: payload,
@@ -107,7 +107,7 @@ class AppAnalyticsServiceImpl implements AppAnalyticsService {
       category: category ?? 'devotion',
       metadata: {
         'slug': slug,
-        if (title != null) 'title': title,
+        'title': ?title,
       },
     );
   }

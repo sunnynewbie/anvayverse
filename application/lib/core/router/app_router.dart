@@ -10,6 +10,15 @@ import '../../features/search/presentation/pages/search_page.dart';
 import '../../features/settings/presentation/pages/language_settings_page.dart';
 import '../../features/settings/presentation/pages/privacy_policy_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
+import '../../features/katha/presentation/pages/katha_home_page.dart';
+import '../../features/katha/presentation/pages/katha_explore_page.dart';
+import '../../features/katha/presentation/pages/katha_universe_detail_page.dart';
+import '../../features/katha/presentation/pages/katha_story_cover_page.dart';
+import '../../features/katha/presentation/pages/katha_reader_page.dart';
+import '../../features/katha/presentation/pages/katha_sources_page.dart';
+import '../../features/katha/presentation/pages/katha_bookmarks_page.dart';
+import '../../features/katha/presentation/pages/katha_report_page.dart';
+import '../../features/katha/presentation/pages/katha_search_page.dart';
 
 class AppRoutes {
   const AppRoutes._();
@@ -23,6 +32,17 @@ class AppRoutes {
   static const String settings = '/settings';
   static const String reader = '/reader';
   static const String privacy = '/privacy';
+
+  // KATHA Embedded Storytelling Routes
+  static const String katha = '/katha';
+  static const String kathaExplore = '/katha/explore';
+  static const String kathaUniverse = '/katha/universe/:universeId';
+  static const String kathaStory = '/katha/story/:storyId';
+  static const String kathaRead = '/katha/story/:storyId/read';
+  static const String kathaSources = '/katha/story/:storyId/sources';
+  static const String kathaBookmarks = '/katha/bookmarks';
+  static const String kathaReport = '/katha/report';
+  static const String kathaSearch = '/katha/search';
 }
 
 final GlobalKey<NavigatorState> rootNavigatorKey =
@@ -116,6 +136,78 @@ final GoRouter appRouter = GoRouter(
       path: AppRoutes.privacy,
       name: 'privacy',
       builder: (context, state) => const PrivacyPolicyPage(),
+    ),
+
+    // KATHA Embedded Storytelling Routes
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.katha,
+      name: 'katha',
+      builder: (context, state) => const KathaHomePage(),
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaExplore,
+      name: 'katha_explore',
+      builder: (context, state) => const KathaExplorePage(),
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaUniverse,
+      name: 'katha_universe',
+      builder: (context, state) {
+        final universeId = state.pathParameters['universeId'] ?? 'u-ramayana';
+        return KathaUniverseDetailPage(universeId: universeId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaStory,
+      name: 'katha_story',
+      builder: (context, state) {
+        final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
+        return KathaStoryCoverPage(storyId: storyId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaRead,
+      name: 'katha_read',
+      builder: (context, state) {
+        final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
+        return KathaReaderPage(storyId: storyId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaSources,
+      name: 'katha_sources',
+      builder: (context, state) {
+        final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
+        return KathaSourcesPage(storyId: storyId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaBookmarks,
+      name: 'katha_bookmarks',
+      builder: (context, state) => const KathaBookmarksPage(),
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaReport,
+      name: 'katha_report',
+      builder: (context, state) {
+        final storyId = state.uri.queryParameters['storyId'];
+        final segmentId = state.uri.queryParameters['segmentId'];
+        return KathaReportPage(storyId: storyId, segmentId: segmentId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaSearch,
+      name: 'katha_search',
+      builder: (context, state) => const KathaSearchPage(),
     ),
   ],
 );
