@@ -107,8 +107,8 @@ class KathaReaderDock extends StatelessWidget {
                 color: isSegmentBookmarked ? AppColors.saffron : AppColors.textSecondary,
               ),
               semanticLabel: isSegmentBookmarked
-                  ? 'પ્રસંગ બુકમાર્કમાંથી હટાવો, Remove segment bookmark'
-                  : 'પ્રસંગ બુકમાર્ક કરો, Bookmark segment',
+                  ? 'બુકમાર્કમાંથી હટાવો, Remove bookmark'
+                  : 'બુકમાર્ક કરો, Add bookmark',
               onTap: onToggleBookmark,
             ),
 

@@ -1,10 +1,10 @@
 {
-  "version": "0.4",
-  "buildNumber": 4,
+  "version": "0.5",
+  "buildNumber": 5,
   "isFirstDeployment": false,
-  "lastDeployedAt": "2026-11-09T10:07:55.369Z",
-  "apkFileName": "anvay-v0.4.apk",
-  "apkSizeMb": 56.8,
-  "sha256": "fb8444d5ecb2a9a6a20555dae80a8a8e268d863ae21103d4a9129839dd753aee",
-  "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.4"
+  "lastDeployedAt": "2026-11-10T09:45:52.820Z",
+  "apkFileName": "anvay-v0.5.apk",
+  "apkSizeMb": 55.9,
+  "sha256": "2331301f689d26525aa5eb63bb9f18fb3b672f347282dac64a079fa2debc230c",
+  "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.5"
 }

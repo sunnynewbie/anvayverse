@@ -173,8 +173,34 @@ def sync_katha():
         canonical_seg_key = raw_segment["canonical_segment_key"]
         segment_id = f"segment-panchatantra-{canonical_seg_key.split('.')[-1]}"
 
-        # Resolve story cover
-        story_cover = f"/assets/images/katha/variants/{slug.replace('-', '_')}_anchor_sprite_full.webp"
+        # Map story slug to verified anchor sprite variant
+        SLUG_ANCHOR_MAP = {
+            "the-monkey-and-the-wedge": "monkey_anchor_sprite",
+            "the-jackal-and-the-war-drum": "jackal_anchor_sprite",
+            "the-cunning-hare-and-the-lion": "hare_anchor_sprite",
+            "the-blue-jackal": "blue_jackal_anchor_sprite",
+            "the-loyal-mongoose": "mongoose_anchor_sprite",
+            "the-lion-makers": "subuddhi_anchor_sprite",
+            "the-monkey-and-the-crocodile": "monkey_anchor_sprite",
+        }
+        anchor_key = SLUG_ANCHOR_MAP.get(slug, "monkey_anchor_sprite")
+        anchor_info = image_map.get(anchor_key) or image_map.get(f"ASSET_TODO:{anchor_key.replace('_', '-')}")
+        if anchor_info:
+            story_cover = anchor_info.get("full_webp")
+            story_images = {
+                "fullWebp": anchor_info.get("full_webp"),
+                "thumbWebp": anchor_info.get("thumb_webp"),
+                "fullJpg": anchor_info.get("full_jpg"),
+                "lqip": anchor_info.get("lqip"),
+            }
+        else:
+            story_cover = f"/assets/images/katha/variants/{anchor_key}_full.webp"
+            story_images = {
+                "fullWebp": story_cover,
+                "thumbWebp": f"/assets/images/katha/variants/{anchor_key}_thumb.webp",
+                "fullJpg": f"/assets/images/katha/variants/{anchor_key}_full.jpg",
+                "lqip": None,
+            }
 
         # Check for generated narration audio
         audio_manifest = load_audio_manifest(slug)
@@ -200,8 +226,9 @@ def sync_katha():
             "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
             "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
             "coverAssetUrl": story_cover,
+            "images": story_images,
             "displayOrder": idx,
-            "totalSegments": 1,
+            "totalSegments": 3,
             "status": "published",
             "contentVersion": 1,
             "hasAudioNarration": has_audio,
@@ -265,22 +292,45 @@ def sync_katha():
                     "totalBlocks": l_val.get("total_blocks"),
                 }
 
-        # Build Segment Document
-        segment_doc = {
-            "_id": segment_id,
-            "storyId": story_id,
-            "canonicalSegmentKey": canonical_seg_key,
-            "displayOrder": 1,
-            "titleEn": raw_segment["localizations"]["en"]["title"],
-            "titleHi": raw_segment["localizations"]["hi"]["title"],
-            "titleGu": raw_segment["localizations"]["gu"]["title"],
-            "localizedBlocks": localized_blocks,
-            "narration": segment_narration,
-            "illustrationBriefs": raw_segment.get("illustration_briefs", []),
-            "sources": raw_segment.get("sources", []),
-            "status": "published",
-        }
-        segment_ops.append(ReplaceOne({"_id": segment_id}, segment_doc, upsert=True))
+        # Split into 3 discrete narrative scene segments for vertical Reels reader
+        en_blocks = localized_blocks.get("en", [])
+        illus_indices = [i for i, b in enumerate(en_blocks) if b.get("type") == "illustration"]
+
+        if len(illus_indices) >= 3:
+            splits = [
+                (0, illus_indices[0] + 1),
+                (illus_indices[0] + 1, illus_indices[1] + 1),
+                (illus_indices[1] + 1, len(en_blocks)),
+            ]
+        else:
+            chunk = max(1, len(en_blocks) // 3)
+            splits = [(0, chunk), (chunk, chunk * 2), (chunk * 2, len(en_blocks))]
+
+        base_title_en = raw_segment["localizations"]["en"]["title"]
+        base_title_hi = raw_segment["localizations"]["hi"]["title"]
+        base_title_gu = raw_segment["localizations"]["gu"]["title"]
+
+        for s_num, (start_idx, end_idx) in enumerate(splits, start=1):
+            scene_segment_id = f"segment-panchatantra-{slug}-{s_num}"
+            scene_localized_blocks = {
+                l: localized_blocks[l][start_idx:end_idx] for l in ["en", "hi", "gu"]
+            }
+
+            scene_doc = {
+                "_id": scene_segment_id,
+                "storyId": story_id,
+                "canonicalSegmentKey": f"{canonical_seg_key}.scene_{s_num}",
+                "displayOrder": s_num,
+                "titleEn": f"{base_title_en} — Scene {s_num}",
+                "titleHi": f"{base_title_hi} — प्रसंग {s_num}",
+                "titleGu": f"{base_title_gu} — પ્રસંગ {s_num}",
+                "localizedBlocks": scene_localized_blocks,
+                "narration": segment_narration,
+                "illustrationBriefs": raw_segment.get("illustration_briefs", []),
+                "sources": raw_segment.get("sources", []),
+                "status": "published",
+            }
+            segment_ops.append(ReplaceOne({"_id": scene_segment_id}, scene_doc, upsert=True))
 
     # 5. Execute Bulk Writes
     if story_ops:
@@ -291,16 +341,56 @@ def sync_katha():
         res_segments = segments_col.bulk_write(segment_ops)
         print(f"[OK] Ingested {len(segment_ops)} segments into 'katha_segments' (upserted: {res_segments.upserted_count}, modified: {res_segments.modified_count}).")
 
+    # 5a. Ensure optimized compound indexes for Reels vertical reader
+    try:
+        segments_col.create_index([("storyId", 1), ("displayOrder", 1)])
+        stories_col.create_index([("universeId", 1), ("displayOrder", 1)])
+    except Exception as ie:
+        print(f"[NOTE] Index creation note: {ie}")
+
+    # 5b. Upsert into media_assets collection for global media asset catalog
+    media_col = db["media_assets"]
+    media_ops = []
+    if IMAGE_MANIFEST_FILE.exists():
+        with open(IMAGE_MANIFEST_FILE, "r", encoding="utf-8") as imf:
+            manifest_data = json.load(imf)
+            for name, entry in manifest_data.get("by_image_name", {}).items():
+                media_doc = {
+                    "_id": f"img_katha_{name}",
+                    "title": {"en": name.replace("_", " ").title()},
+                    "category": "katha",
+                    "screenContext": "katha_reader",
+                    "fileName": entry.get("original_filename"),
+                    "assetPath": entry.get("full_webp"),
+                    "dimensions": entry.get("dimensions", {}),
+                    "aspectRatio": entry.get("aspect_ratio", "16:9"),
+                    "format": "webp",
+                    "images": {
+                        "fullWebp": entry.get("full_webp"),
+                        "thumbWebp": entry.get("thumb_webp"),
+                        "fullJpg": entry.get("full_jpg"),
+                        "lqip": entry.get("lqip"),
+                    },
+                    "tags": ["katha", "panchatantra", "pixel_art"]
+                }
+                media_ops.append(ReplaceOne({"_id": media_doc["_id"]}, media_doc, upsert=True))
+
+    if media_ops:
+        res_media = media_col.bulk_write(media_ops)
+        print(f"[OK] Ingested {len(media_ops)} media assets into 'media_assets' (upserted: {res_media.upserted_count}, modified: {res_media.modified_count}).")
+
     # 6. Verify Totals
     total_universes = universes_col.count_documents({})
     total_stories = stories_col.count_documents({})
     total_segments = segments_col.count_documents({})
+    total_media_katha = media_col.count_documents({"category": "katha"})
 
     print("\n" + "=" * 60)
     print("MONGODB ATLAS KATHA SYNCHRONIZATION COMPLETE")
     print(f"  katha_universes : {total_universes} document(s)")
     print(f"  katha_stories   : {total_stories} document(s)")
     print(f"  katha_segments  : {total_segments} document(s)")
+    print(f"  media_assets (katha) : {total_media_katha} document(s)")
     print("=" * 60)
 
     client.close()

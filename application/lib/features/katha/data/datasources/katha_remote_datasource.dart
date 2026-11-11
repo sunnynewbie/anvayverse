@@ -9,7 +9,7 @@ abstract class KathaRemoteDataSource {
   Future<KathaUniverse> getUniverse(String id);
   Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status});
   Future<KathaStory> getStory(String idOrSlug, {String? lang});
-  Future<List<KathaSegment>> getSegments(String storyId);
+  Future<List<KathaSegment>> getSegments(String storyId, {String? lang});
   Future<KathaSegment> getSegment(String segmentId, {String? lang});
   Future<List<KathaStory>> getFeed({String? lang});
   Future<List<KathaStory>> searchStories(String query, {String? lang});
@@ -87,17 +87,56 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
   }
 
   @override
-  Future<List<KathaSegment>> getSegments(String storyId) async {
-    final response = await dioClient.dio.get(ApiEndpoints.kathaStorySegments(storyId));
-    final data = response.data;
+  Future<List<KathaSegment>> getSegments(String storyId, {String? lang}) async {
+    final queryParams = <String, dynamic>{'storyId': storyId};
+    if (lang != null) queryParams['lang'] = lang;
+
+    dynamic data;
+    try {
+      final response = await dioClient.dio.get(
+        ApiEndpoints.kathaSegments,
+        queryParameters: queryParams,
+      );
+      data = response.data;
+    } catch (_) {
+      // Graceful fallback to route-parameterized story segments endpoint
+      final fallbackParams = lang != null ? <String, dynamic>{'lang': lang} : null;
+      final response = await dioClient.dio.get(
+        ApiEndpoints.kathaStorySegments(storyId),
+        queryParameters: fallbackParams,
+      );
+      data = response.data;
+    }
+
+    List<KathaSegment> segments = [];
     if (data is Map && data['segments'] is List) {
-      return (data['segments'] as List)
+      segments = (data['segments'] as List)
           .map((s) => KathaSegment.fromJson(s as Map<String, dynamic>))
           .toList();
     } else if (data is List) {
-      return data.map((s) => KathaSegment.fromJson(s as Map<String, dynamic>)).toList();
+      segments = data.map((s) => KathaSegment.fromJson(s as Map<String, dynamic>)).toList();
     }
-    return [];
+
+    // If segments metadata arrived without content blocks (e.g. from listing route),
+    // fetch full localized blocks in parallel via individual segment endpoint.
+    final needsHydration = segments.isNotEmpty &&
+        segments.any((s) => s.localizedBlocks.isEmpty);
+
+    if (needsHydration) {
+      final hydrated = await Future.wait(
+        segments.map((s) async {
+          if (s.localizedBlocks.isNotEmpty) return s;
+          try {
+            return await getSegment(s.id, lang: lang);
+          } catch (_) {
+            return s;
+          }
+        }),
+      );
+      return hydrated;
+    }
+
+    return segments;
   }
 
   @override
@@ -132,6 +171,12 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
       return (data['featuredStories'] as List)
           .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
           .toList();
+    } else if (data is Map && data['stories'] is List) {
+      return (data['stories'] as List)
+          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
+          .toList();
+    } else if (data is List) {
+      return data.map((s) => KathaStory.fromJson(s as Map<String, dynamic>)).toList();
     }
     return [];
   }
@@ -146,10 +191,16 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
       queryParameters: queryParams,
     );
     final data = response.data;
-    if (data is Map && data['results'] is List) {
+    if (data is Map && data['stories'] is List) {
+      return (data['stories'] as List)
+          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
+          .toList();
+    } else if (data is Map && data['results'] is List) {
       return (data['results'] as List)
           .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
           .toList();
+    } else if (data is List) {
+      return data.map((s) => KathaStory.fromJson(s as Map<String, dynamic>)).toList();
     }
     return [];
   }

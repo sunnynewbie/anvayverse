@@ -76,7 +76,7 @@ class KathaContinueReadingCard extends StatelessWidget {
           ),
           const SizedBox(height: 2),
           Text(
-            'પ્રસંગ ${position.segmentIndex + 1} of ${position.totalSegments}',
+            position.universeTitle.isNotEmpty ? position.universeTitle : 'વાંચન ચાલુ રાખો',
             style: AppTypography.cardSubtitle.copyWith(fontSize: 11),
           ),
           const SizedBox(height: 10),

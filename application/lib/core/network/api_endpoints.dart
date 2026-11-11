@@ -35,6 +35,7 @@ class ApiEndpoints {
   // KATHA Embedded Storytelling Endpoints
   static const String kathaUniverses = '/api/katha/universes';
   static const String kathaStories = '/api/katha/stories';
+  static const String kathaSegments = '/api/katha/segments';
   static const String kathaFeed = '/api/katha/feed';
   static const String kathaSearch = '/api/katha/search';
 

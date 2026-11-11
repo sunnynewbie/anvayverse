@@ -3,9 +3,12 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/di/injection.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
-import '../../data/datasources/katha_mock_data.dart';
+import '../../../../core/utils/result.dart';
+import '../../domain/entities/story.dart';
+import '../../domain/usecases/get_katha_story_usecase.dart';
 import '../widgets/katha_app_bar.dart';
 
 class KathaSourcesPage extends StatelessWidget {
@@ -27,11 +30,33 @@ class KathaSourcesPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
-    final story = KathaMockData.stories.firstWhere(
-      (s) => s.id == storyId,
-      orElse: () => KathaMockData.stories.first,
-    );
-    final sources = story.sources;
+
+    return FutureBuilder<Result<KathaStory>>(
+      future: sl<GetKathaStoryUseCase>()(storyId),
+      builder: (context, snapshot) {
+        if (snapshot.connectionState == ConnectionState.waiting) {
+          return const Scaffold(
+            backgroundColor: AppColors.pearlSurface,
+            body: Center(child: CircularProgressIndicator(color: AppColors.saffron)),
+          );
+        }
+
+        final storyResult = snapshot.data;
+        if (storyResult == null || storyResult.isFailure) {
+          return Scaffold(
+            backgroundColor: AppColors.pearlSurface,
+            appBar: KathaAppBar(
+              title: activeLanguage == 'gu' ? 'સંદર્ભ અને સ્રોત' : 'Sources & Retelling',
+              onBack: () => _handleBack(context),
+            ),
+            body: const Center(
+              child: Text('Story sources unavailable'),
+            ),
+          );
+        }
+
+        final story = storyResult.dataOrNull!;
+        final sources = story.sources;
 
     return PopScope(
       canPop: false,
@@ -151,7 +176,9 @@ class KathaSourcesPage extends StatelessWidget {
         ),
       ),
     );
-  }
+  },
+);
+}
 
   Widget _buildMetaRow(String label, String value) {
     return Padding(

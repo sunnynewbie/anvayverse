@@ -451,4 +451,12 @@ abstract final class KathaMockData {
       ),
     ],
   };
+
+  static List<KathaSegment> getSegmentsForStory(String storyId) {
+    if (segmentsByStoryId.containsKey(storyId)) {
+      return segmentsByStoryId[storyId]!;
+    }
+    // Return default story segments as graceful fallback for other mock stories
+    return segmentsByStoryId['story-ram-balakanda'] ?? [];
+  }
 }

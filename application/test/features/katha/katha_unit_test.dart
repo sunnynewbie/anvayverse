@@ -1,10 +1,21 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/universe.dart';
+import 'package:bhaktivaani/features/katha/presentation/widgets/katha_progressive_image.dart';
+import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_card.dart';
+import 'package:bhaktivaani/features/katha/presentation/widgets/katha_reel_segment_card.dart';
+import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_completion_card.dart';
+import 'package:bhaktivaani/core/router/app_router.dart';
+import 'package:go_router/go_router.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/bookmark.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/report.dart';
 import 'package:bhaktivaani/features/katha/data/datasources/katha_local_datasource.dart';
+import 'package:bhaktivaani/features/katha/data/datasources/katha_mock_data.dart';
+import 'package:bhaktivaani/features/katha/data/datasources/katha_remote_datasource.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_impl.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_home_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_universe_usecase.dart';
@@ -14,16 +25,89 @@ import 'package:bhaktivaani/features/katha/domain/usecases/katha_reading_positio
 import 'package:bhaktivaani/features/katha/domain/usecases/submit_katha_report_usecase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// Test-only fake remote data source using bundled KathaMockData to simulate remote API.
+class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
+  bool shouldThrow = false;
+
+  @override
+  Future<List<KathaUniverse>> getUniverses() async {
+    if (shouldThrow) throw Exception('Network connection error');
+    return List<KathaUniverse>.from(KathaMockData.universes)
+      ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
+  }
+
+  @override
+  Future<KathaUniverse> getUniverse(String id) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    return KathaMockData.universes.firstWhere((u) => u.id == id || u.slug == id);
+  }
+
+  @override
+  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status}) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    return KathaMockData.stories
+        .where((s) => universeId == null || s.universeId == universeId)
+        .toList()
+      ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
+  }
+
+  @override
+  Future<KathaStory> getStory(String idOrSlug, {String? lang}) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    return KathaMockData.stories.firstWhere((s) => s.id == idOrSlug || s.slug == idOrSlug);
+  }
+
+  @override
+  Future<List<KathaSegment>> getSegments(String storyId, {String? lang}) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    return KathaMockData.segmentsByStoryId[storyId] ?? [];
+  }
+
+  @override
+  Future<KathaSegment> getSegment(String segmentId, {String? lang}) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    for (final segs in KathaMockData.segmentsByStoryId.values) {
+      for (final s in segs) {
+        if (s.id == segmentId) return s;
+      }
+    }
+    throw Exception('Segment not found: $segmentId');
+  }
+
+  @override
+  Future<List<KathaStory>> getFeed({String? lang}) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    return KathaMockData.stories.take(5).toList();
+  }
+
+  @override
+  Future<List<KathaStory>> searchStories(String query, {String? lang}) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    final q = query.toLowerCase().trim();
+    return KathaMockData.stories.where((s) {
+      return s.titleEn.toLowerCase().contains(q) ||
+          s.titleGu.toLowerCase().contains(q) ||
+          s.titleHi.toLowerCase().contains(q) ||
+          s.introductionEn.toLowerCase().contains(q);
+    }).toList();
+  }
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   late KathaLocalDataSource localDataSource;
+  late FakeKathaRemoteDataSource fakeRemoteDataSource;
   late KathaRepositoryImpl repository;
 
   setUp(() {
     SharedPreferences.setMockInitialValues({});
     localDataSource = KathaLocalDataSourceImpl();
-    repository = KathaRepositoryImpl(localDataSource: localDataSource);
+    fakeRemoteDataSource = FakeKathaRemoteDataSource();
+    repository = KathaRepositoryImpl(
+      localDataSource: localDataSource,
+      remoteDataSource: fakeRemoteDataSource,
+    );
   });
 
   group('KATHA Domain & Data Layer Tests', () {
@@ -198,6 +282,353 @@ void main() {
       expect(cachedStories, isNotNull);
       expect(cachedStories!.length, equals(storiesRes.dataOrNull!.length));
       expect(cachedStories.first.slug, equals(storiesRes.dataOrNull!.first.slug));
+    });
+
+    testWidgets('KathaProgressiveImage renders without Container decoration assertions', (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: KathaProgressiveImage(
+              assetUrl: 'assets/images/katha/sample.webp',
+              images: {
+                'fullWebp': '/assets/images/katha/sample_full.webp',
+                'thumbWebp': '/assets/images/katha/sample_thumb.webp',
+                'fullJpg': '/assets/images/katha/sample_full.jpg',
+                'lqip': 'data:image/webp;base64,UklGRnoAAABXRUJQVlA4TG4AAAAvAAAAEEYQERkQ0f8o55zP+I+IIiL6PwDMv391ZvZ//l097e8mIhoxm9vj7a66vL/y7+7t7y4z612v/3/7//u/r//e9V5r15m71hpm1lrr1q67zF3j1jVdZ2bvOnd/Z3X7/58AAABAAQA=',
+              },
+              altText: 'Sample progressive image test',
+              aspectRatio: 16 / 9,
+            ),
+          ),
+        ),
+      );
+
+      expect(tester.takeException(), isNull);
+      expect(find.byType(KathaProgressiveImage), findsOneWidget);
+    });
+
+    test('KathaRepositoryImpl returns ServerFailure when remote fails and cache is empty (never silently shows mock data)', () async {
+      fakeRemoteDataSource.shouldThrow = true;
+
+      // 1. Universes
+      final universesRes = await repository.getUniverses();
+      expect(universesRes.isFailure, isTrue);
+      expect(universesRes.failureOrNull?.message, contains('Failed to load universes'));
+
+      // 2. Stories
+      final storiesRes = await repository.getStories('u-panchatantra');
+      expect(storiesRes.isFailure, isTrue);
+      expect(storiesRes.failureOrNull?.message, contains('Failed to load stories'));
+
+      // 3. Story
+      final storyRes = await repository.getStory('non-existent-story');
+      expect(storyRes.isFailure, isTrue);
+      expect(storyRes.failureOrNull?.message, contains('Failed to load story'));
+
+      // 4. Story feed / segments
+      final feedRes = await repository.getStoryFeed('story-test-feed');
+      expect(feedRes.isFailure, isTrue);
+      expect(feedRes.failureOrNull?.message, contains('Failed to load story feed'));
+
+      // 5. Search
+      final searchRes = await repository.searchStories('test query');
+      expect(searchRes.isFailure, isTrue);
+      expect(searchRes.failureOrNull?.message, contains('Failed to search stories'));
+    });
+
+    test('Entities gracefully deserialize both snake_case and camelCase API models and responsive images', () {
+      // 1. KathaUniverse snake_case
+      final universeJson = {
+        'id': 'u-test-snake',
+        'slug': 'test-snake',
+        'title_en': 'Test Snake Title EN',
+        'title_gu': 'ટેસ્ટ ટાઇટલ',
+        'short_description_en': 'Short desc',
+        'cover_asset_url': '/assets/images/katha/variants/test_anchor_sprite_full.webp',
+        'display_order': 5,
+        'stories_count': 12,
+      };
+      final universe = KathaUniverse.fromJson(universeJson);
+      expect(universe.id, equals('u-test-snake'));
+      expect(universe.titleEn, equals('Test Snake Title EN'));
+      expect(universe.titleGu, equals('ટેસ્ટ ટાઇટલ'));
+      expect(universe.coverAssetUrl, equals('/assets/images/katha/variants/test_anchor_sprite_full.webp'));
+      expect(universe.displayOrder, equals(5));
+      expect(universe.storiesCount, equals(12));
+
+      // 2. KathaStory snake_case
+      final storyJson = {
+        '_id': 'story-snake-101',
+        'universe_id': 'u-ancient-wisdom',
+        'slug': 'snake-story',
+        'title_en': 'The Snake Story',
+        'title_gu': 'સાપની વાર્તા',
+        'cover_asset_url': '/assets/images/katha/variants/snake_full.webp',
+        'display_order': 2,
+        'total_segments': 1,
+      };
+      final story = KathaStory.fromJson(storyJson);
+      expect(story.id, equals('story-snake-101'));
+      expect(story.universeId, equals('u-ancient-wisdom'));
+      expect(story.titleEn, equals('The Snake Story'));
+      expect(story.coverAssetUrl, equals('/assets/images/katha/variants/snake_full.webp'));
+      expect(story.displayOrder, equals(2));
+
+      // 3. KathaContentBlock snake_case & responsive image variants
+      final blockJson = {
+        'id': 'b-snake-img',
+        'type': 'illustration',
+        'asset_id': 'ASSET_TODO:snake-scene-1',
+        'asset_url': '/assets/images/katha/variants/snake_scene_full.webp',
+        'alt_text': 'Snake scene alt text',
+        'images': {
+          'full_webp': '/assets/images/katha/variants/snake_scene_full.webp',
+          'thumb_webp': '/assets/images/katha/variants/snake_scene_thumb.webp',
+          'full_jpg': '/assets/images/katha/variants/snake_scene_full.jpg',
+          'lqip': 'data:image/webp;base64,UklGRnoAAABXRUJQVlA4...',
+        },
+      };
+      final block = KathaContentBlock.fromJson(blockJson);
+      expect(block.id, equals('b-snake-img'));
+      expect(block.type, equals(ContentBlockType.illustration));
+      expect(block.assetId, equals('ASSET_TODO:snake-scene-1'));
+      expect(block.fullWebp, equals('/assets/images/katha/variants/snake_scene_full.webp'));
+      expect(block.thumbWebp, equals('/assets/images/katha/variants/snake_scene_thumb.webp'));
+      expect(block.fullJpg, equals('/assets/images/katha/variants/snake_scene_full.jpg'));
+      expect(block.lqip, startsWith('data:image/webp;base64,'));
+
+      // 4. KathaSegment snake_case with localized_blocks
+      final segmentJson = {
+        '_id': 'seg-snake-1',
+        'story_id': 'story-snake-101',
+        'canonical_segment_key': 'katha.panchatantra.snake.seg1',
+        'display_order': 1,
+        'localized_blocks': {
+          'gu': [blockJson],
+          'en': [blockJson],
+        },
+      };
+      final segment = KathaSegment.fromJson(segmentJson);
+      expect(segment.id, equals('seg-snake-1'));
+      expect(segment.storyId, equals('story-snake-101'));
+      expect(segment.canonicalSegmentKey, equals('katha.panchatantra.snake.seg1'));
+      expect(segment.localizedBlocks['gu']?.first.fullWebp, equals('/assets/images/katha/variants/snake_scene_full.webp'));
+    });
+
+    testWidgets('KathaProgressiveImage correctly renders local assets and graceful fallbacks', (tester) async {
+      // 1. With empty / null assetUrl: shows graceful fallback without crash or overflow
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: SizedBox(
+              width: 76,
+              height: 76,
+              child: KathaProgressiveImage(
+                assetUrl: null,
+                images: null,
+                aspectRatio: 1.0,
+              ),
+            ),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isNull);
+      expect(find.byIcon(Icons.auto_stories), findsOneWidget);
+
+      // 2. With leading-slash asset path: resolves without crash
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: SizedBox(
+              width: 76,
+              height: 76,
+              child: KathaProgressiveImage(
+                assetUrl: '/assets/images/deities/d04_ram.png',
+                aspectRatio: 1.0,
+              ),
+            ),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isNull);
+
+      // 3. With images map containing leading slash fullWebp
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: SizedBox(
+              width: 76,
+              height: 76,
+              child: KathaProgressiveImage(
+                images: {
+                  'fullWebp': '/assets/images/deities/d04_ram.png',
+                },
+                aspectRatio: 1.0,
+              ),
+            ),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('KathaStoryCard renders properly and passes images', (tester) async {
+      const story = KathaStory(
+        id: 'test-story-1',
+        universeId: 'u-ramayana',
+        slug: 'test-story',
+        titleEn: 'Test Rama Story',
+        titleGu: 'ટેસ્ટ રામ કથા',
+        titleHi: 'टेस्ट राम कथा',
+        introductionEn: 'Test intro',
+        introductionGu: 'ટેસ્ટ પરિચય',
+        introductionHi: 'टेस्ट परिचय',
+        retellingNoteEn: '',
+        retellingNoteGu: '',
+        retellingNoteHi: '',
+        coverAssetUrl: 'assets/images/deities/d04_ram.png',
+        images: {
+          'fullWebp': 'assets/images/deities/d04_ram.png',
+          'lqip': 'data:image/webp;base64,UklGRnoAAABXRUJQVlA4...',
+        },
+        displayOrder: 1,
+      );
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: KathaStoryCard(
+              story: story,
+              activeLanguage: 'gu',
+              onTap: () {},
+            ),
+          ),
+        ),
+      );
+
+      expect(tester.takeException(), isNull);
+      expect(find.text('ટેસ્ટ રામ કથા'), findsOneWidget);
+      expect(find.byType(KathaProgressiveImage), findsOneWidget);
+    });
+
+    test('AppRouter defines all katha reader route aliases', () {
+      final routes = appRouter.configuration.routes;
+      final routePaths = <String>[];
+      for (final r in routes) {
+        if (r is GoRoute) {
+          routePaths.add(r.path);
+        }
+      }
+
+      expect(routePaths, contains(AppRoutes.kathaRead));
+      expect(routePaths, contains(AppRoutes.kathaReadDirect));
+      expect(routePaths, contains(AppRoutes.kathaReader));
+    });
+
+    testWidgets('KathaReelSegmentCard renders properly with backdrop and floating rail', (tester) async {
+      const story = KathaStory(
+        id: 'test-story-1',
+        universeId: 'u-panchatantra',
+        slug: 'test-story',
+        titleEn: 'Test Lion Story',
+        titleGu: 'ટેસ્ટ સિંહ કથા',
+        titleHi: 'टेस्ट सिंह कथा',
+        introductionEn: 'Test intro',
+        introductionGu: 'ટેસ્ટ પરિચય',
+        introductionHi: 'टेस्ट परिचय',
+        retellingNoteEn: '',
+        retellingNoteGu: '',
+        retellingNoteHi: '',
+        coverAssetUrl: 'assets/images/deities/d04_ram.png',
+        displayOrder: 1,
+      );
+
+      const segment = KathaSegment(
+        id: 'seg-1',
+        storyId: 'test-story-1',
+        canonicalSegmentKey: 'katha.panchatantra.seg1',
+        displayOrder: 1,
+        titleGu: 'પ્રથમ પ્રકરણ',
+        titleEn: 'First Chapter',
+        localizedBlocks: {
+          'gu': [
+            KathaContentBlock(
+              id: 'b1',
+              type: ContentBlockType.paragraph,
+              text: 'આ એક સુંદર કથાનો પ્રારંભ છે.',
+            ),
+          ],
+        },
+      );
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: KathaReelSegmentCard(
+              story: story,
+              segment: segment,
+              segmentIndex: 0,
+              totalSegments: 3,
+              activeLanguage: 'gu',
+              fontSize: 16.0,
+              isBookmarked: false,
+              onToggleBookmark: () {},
+              onShareStory: () {},
+              onStepFontSize: (_) {},
+              onChangeLanguage: (_) {},
+              onOpenSources: () {},
+              onOpenReport: () {},
+              onClose: () {},
+            ),
+          ),
+        ),
+      );
+
+      expect(tester.takeException(), isNull);
+      expect(find.text('ટેસ્ટ સિંહ કથા'), findsOneWidget);
+      expect(find.text('આ એક સુંદર કથાનો પ્રારંભ છે.'), findsOneWidget);
+    });
+
+    testWidgets('KathaStoryCompletionCard renders celebration badges and action buttons', (tester) async {
+      const story = KathaStory(
+        id: 'test-story-1',
+        universeId: 'u-panchatantra',
+        slug: 'test-story',
+        titleEn: 'Test Lion Story',
+        titleGu: 'ટેસ્ટ સિંહ કથા',
+        titleHi: 'टेस्ट सिंह कथा',
+        introductionEn: 'Test intro',
+        introductionGu: 'ટેસ્ટ પરિચય',
+        introductionHi: 'टेस्ट परिचय',
+        retellingNoteEn: '',
+        retellingNoteGu: '',
+        retellingNoteHi: '',
+        coverAssetUrl: 'assets/images/deities/d04_ram.png',
+        displayOrder: 1,
+      );
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: KathaStoryCompletionCard(
+              story: story,
+              activeLanguage: 'gu',
+              totalSegments: 5,
+              onReadAgain: () {},
+              onReturnToUniverse: () {},
+              onShareStory: () {},
+              onClose: () {},
+            ),
+          ),
+        ),
+      );
+
+      expect(tester.takeException(), isNull);
+      expect(find.text('ગાથા પરિપૂર્ણ!'), findsOneWidget);
+      expect(find.text('ટેસ્ટ સિંહ કથા'), findsOneWidget);
+      expect(find.text('ઇન્સ્ટા / વોટ્સએપ પર શેર કરો'), findsOneWidget);
+      expect(find.text('ફરી વાંચો'), findsOneWidget);
+      expect(find.text('સમગ્ર સંગ્રહ'), findsOneWidget);
     });
   });
 }

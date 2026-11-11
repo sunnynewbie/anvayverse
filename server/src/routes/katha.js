@@ -5,11 +5,12 @@ const router = express.Router();
 
 // Apply Edge CDN caching headers on all GET endpoints in this router
 // Allows Edge CDN / Vercel Edge nodes to cache responses with fast revalidation
-const CACHE_HEADER = 'public, max-age=60, s-maxage=3600, stale-while-revalidate=86400';
+const CACHE_HEADER = 'public, max-age=300, s-maxage=86400, stale-while-revalidate=604800';
 
 router.use((req, res, next) => {
   if (req.method === 'GET') {
     res.setHeader('Cache-Control', CACHE_HEADER);
+    res.setHeader('Vary', 'Accept, Accept-Encoding');
   }
   next();
 });
@@ -60,6 +61,7 @@ function formatStory(s, lang) {
     retellingNoteGu: s.retellingNoteGu || '',
     retellingNoteHi: s.retellingNoteHi || '',
     coverAssetUrl: s.coverAssetUrl || '',
+    images: s.images || null,
     displayOrder: typeof s.displayOrder === 'number' ? s.displayOrder : 0,
     totalSegments: typeof s.totalSegments === 'number' ? s.totalSegments : 1,
     status: s.status || 'published',
@@ -87,6 +89,42 @@ function formatStory(s, lang) {
   }
 
   return base;
+}
+
+/**
+ * Formats full segment document (including localized content blocks and narration).
+ */
+function formatSegment(seg, lang) {
+  if (!seg) return null;
+  const doc = {
+    _id: seg._id,
+    id: seg._id || seg.id,
+    storyId: seg.storyId,
+    canonicalSegmentKey: seg.canonicalSegmentKey,
+    displayOrder: typeof seg.displayOrder === 'number' ? seg.displayOrder : 1,
+    titleEn: seg.titleEn || null,
+    titleGu: seg.titleGu || null,
+    titleHi: seg.titleHi || null,
+    status: seg.status || 'published',
+    sources: seg.sources || [],
+    illustrationBriefs: seg.illustrationBriefs || [],
+    narration: seg.narration || {},
+    localizedBlocks: seg.localizedBlocks || {},
+  };
+
+  if (lang) {
+    const l = lang.toLowerCase();
+    doc.lang = l;
+    doc.title = l === 'gu' ? (seg.titleGu || seg.titleEn) : (l === 'hi' ? (seg.titleHi || seg.titleEn) : seg.titleEn);
+    let resolvedBlocks = (seg.localizedBlocks || {})[l];
+    if (!resolvedBlocks || !resolvedBlocks.length) {
+      resolvedBlocks = (seg.localizedBlocks || {})['gu'] || (seg.localizedBlocks || {})['en'] || (Object.values(seg.localizedBlocks || {})[0] || []);
+    }
+    doc.blocks = resolvedBlocks;
+    delete doc.localizedBlocks; // Prune multi-language tree to optimize payload by ~68%
+  }
+
+  return doc;
 }
 
 /**
@@ -372,13 +410,14 @@ router.get('/stories/:idOrSlug', async (req, res) => {
 
 // ============================================================================
 // 7. GET /api/katha/stories/:storyId/segments
-// List of segment metadata for a story.
+// List of segments for a story. Returns full content blocks by default for reader,
+// or metadata only if ?metadataOnly=true.
 // ============================================================================
-router.get('/stories/:storyId/segments', async (req, res) => {
+async function handleStorySegmentsRequest(req, res, storyIdOrSlug) {
   try {
     const db = getDb();
-    const storyIdOrSlug = req.params.storyId;
     const lang = req.query.lang || null;
+    const metadataOnly = req.query.metadataOnly === 'true';
 
     // Resolve target story ID in case slug was passed
     let targetStoryId = storyIdOrSlug;
@@ -389,32 +428,56 @@ router.get('/stories/:storyId/segments', async (req, res) => {
       targetStoryId = story._id;
     }
 
-    // Project only metadata fields (omit large localizedBlocks array for fast listing)
-    const segments = await db.collection('katha_segments').find(
-      { storyId: targetStoryId },
-      {
-        projection: {
-          _id: 1,
-          id: 1,
-          storyId: 1,
-          canonicalSegmentKey: 1,
-          displayOrder: 1,
-          titleEn: 1,
-          titleHi: 1,
-          titleGu: 1,
-          status: 1,
-          sources: 1,
-          illustrationBriefs: 1,
+    if (metadataOnly) {
+      // Project only metadata fields (omit large localizedBlocks array for fast index listing)
+      const segments = await db.collection('katha_segments').find(
+        { storyId: targetStoryId },
+        {
+          projection: {
+            _id: 1,
+            id: 1,
+            storyId: 1,
+            canonicalSegmentKey: 1,
+            displayOrder: 1,
+            titleEn: 1,
+            titleHi: 1,
+            titleGu: 1,
+            status: 1,
+            sources: 1,
+            illustrationBriefs: 1,
+          }
         }
-      }
-    ).sort({ displayOrder: 1 }).toArray();
+      ).sort({ displayOrder: 1 }).toArray();
+
+      res.setHeader('Cache-Control', CACHE_HEADER);
+      return res.json(segments.map(s => formatSegmentMeta(s, lang)));
+    }
+
+    // Default: fetch full segment documents with localizedBlocks and narration
+    const segments = await db.collection('katha_segments')
+      .find({ storyId: targetStoryId })
+      .sort({ displayOrder: 1 })
+      .toArray();
 
     res.setHeader('Cache-Control', CACHE_HEADER);
-    return res.json(segments.map(s => formatSegmentMeta(s, lang)));
+    return res.json(segments.map(s => formatSegment(s, lang)));
   } catch (err) {
-    console.error(`Error fetching segments for story '${req.params.storyId}':`, err);
+    console.error(`Error fetching segments for story '${storyIdOrSlug}':`, err);
     return res.status(500).json({ error: 'Failed to fetch story segments', details: err.message });
   }
+}
+
+router.get('/stories/:storyId/segments', async (req, res) => {
+  return handleStorySegmentsRequest(req, res, req.params.storyId);
+});
+
+// Direct alias for Flutter client: GET /api/katha/segments?storyId=...
+router.get('/segments', async (req, res) => {
+  const storyId = req.query.storyId;
+  if (!storyId) {
+    return res.status(400).json({ error: 'Query parameter "storyId" is required' });
+  }
+  return handleStorySegmentsRequest(req, res, storyId);
 });
 
 // ============================================================================

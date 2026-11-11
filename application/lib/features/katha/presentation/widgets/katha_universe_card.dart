@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../domain/entities/universe.dart';
+import 'katha_progressive_image.dart';
 
 class KathaUniverseCard extends StatelessWidget {
   final KathaUniverse universe;
@@ -53,12 +54,12 @@ class KathaUniverseCard extends StatelessWidget {
                   child: Stack(
                     fit: StackFit.expand,
                     children: [
-                      Image.asset(
-                        universe.coverAssetUrl,
+                      KathaProgressiveImage(
+                        assetUrl: universe.coverAssetUrl,
+                        images: universe.images,
+                        altText: universe.getTitle(activeLanguage),
+                        aspectRatio: 16 / 9,
                         fit: BoxFit.cover,
-                        errorBuilder: (context, error, stackTrace) => const Center(
-                          child: Icon(Icons.menu_book, size: 40, color: AppColors.saffron),
-                        ),
                       ),
                       Container(
                         decoration: BoxDecoration(
