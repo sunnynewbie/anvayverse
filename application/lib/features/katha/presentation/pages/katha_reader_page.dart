@@ -1,3 +1,4 @@
+import 'package:bhaktivaani/core/network/api_endpoints.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -149,11 +150,11 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                       for (final b in nextBlocks) {
                         if (b.type == ContentBlockType.illustration) {
                           final url = b.fullWebp ?? b.assetUrl;
-                          if (url != null && url.startsWith('http')) {
-                            precacheImage(NetworkImage(url), context);
-                          } else if (url != null && !url.startsWith('http')) {
-                            final clean = url.startsWith('/') ? url.substring(1) : url;
-                            precacheImage(AssetImage(clean), context);
+                          if (url != null && url.isNotEmpty) {
+                            final fullUrl = (url.startsWith('http://') || url.startsWith('https://'))
+                                ? url
+                                : '${ApiEndpoints.defaultBaseUrl}/${url.startsWith('/') ? url.substring(1) : url}';
+                            precacheImage(NetworkImage(fullUrl), context);
                           }
                           break;
                         }

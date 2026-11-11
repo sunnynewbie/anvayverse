@@ -1,9 +1,22 @@
 import 'dart:convert';
 import 'dart:ui';
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/network/api_endpoints.dart';
 
+/// Production-hardened progressive image component using CachedNetworkImage.
+///
+/// Features:
+/// 1. Remote CDN Network Streaming: Images are streamed from the live Vercel CDN.
+/// 2. Disk & RAM Caching: Images are persisted on device storage to prevent repeated redownloads.
+/// 3. Cache Invalidation for Same URL / Updated Content:
+///    Supports dynamic [version] or [cacheKey]. When an image on the server is updated
+///    while retaining the identical URL, updating the version increments both the request
+///    URL cache-buster query (?v=X) and the device cache key, forcing an instant refresh
+///    from the CDN and invalidating stale disk cache.
+/// 4. 0ms LQIP Blurred Silhouette: While high-res art streams in, renders instant Base64 LQIP.
+/// 5. Responsive Overflow-Free Fallback: Gracefully displays card placeholder if offline.
 class KathaProgressiveImage extends StatelessWidget {
   final String? assetUrl;
   final Map<String, dynamic>? images;
@@ -11,6 +24,8 @@ class KathaProgressiveImage extends StatelessWidget {
   final double? aspectRatio;
   final BoxFit fit;
   final BorderRadiusGeometry? borderRadius;
+  final dynamic version;
+  final String? cacheKey;
 
   const KathaProgressiveImage({
     super.key,
@@ -20,45 +35,74 @@ class KathaProgressiveImage extends StatelessWidget {
     this.aspectRatio = 16 / 9,
     this.fit = BoxFit.cover,
     this.borderRadius,
+    this.version,
+    this.cacheKey,
   });
 
-  String? get _resolvedSource {
-    // 1. Prefer fullWebp, then fullJpg, then assetUrl (supports both camelCase and snake_case)
-    final candidate = (images?['fullWebp'] ?? images?['full_webp']) as String? ??
-        (images?['fullJpg'] ?? images?['full_jpg'] ?? images?['fullJpeg'] ?? images?['full_jpeg']) as String? ??
-        assetUrl;
-    if (candidate == null) return null;
-    var trimmed = candidate.trim();
-    if (trimmed.isEmpty) return null;
-
-    // Normalize any legacy un-slugged variant keys to verified anchor sprites
-    trimmed = trimmed
+  /// Normalizes any legacy or un-slugged variant keys to verified anchor sprites
+  static String normalizeCandidatePath(String path) {
+    return path
         .replaceAll('the_monkey_and_the_wedge', 'monkey')
         .replaceAll('the_jackal_and_the_war_drum', 'jackal')
         .replaceAll('the_cunning_hare_and_the_lion', 'hare')
         .replaceAll('the_blue_jackal', 'blue_jackal')
         .replaceAll('the_loyal_mongoose', 'mongoose')
         .replaceAll('the_lion_makers', 'subuddhi');
-
-    return trimmed;
   }
 
-  bool _isLocalAsset(String path) {
-    if (path.startsWith('http://') || path.startsWith('https://')) return false;
-    final normalized = path.startsWith('/') ? path.substring(1) : path;
-    if (normalized.startsWith('assets/') || normalized.startsWith('data/')) return true;
-    return false;
+  /// Resolves the candidate image path from responsive maps or assetUrl
+  String? get _resolvedSource {
+    final candidate = (images?['fullWebp'] ?? images?['full_webp']) as String? ??
+        (images?['fullJpg'] ?? images?['full_jpg'] ?? images?['fullJpeg'] ?? images?['full_jpeg']) as String? ??
+        assetUrl;
+    if (candidate == null) return null;
+    final trimmed = candidate.trim();
+    if (trimmed.isEmpty) return null;
+    return normalizeCandidatePath(trimmed);
   }
 
-  String _cleanAssetPath(String path) {
-    var p = path.startsWith('/') ? path.substring(1) : path;
-    if (!p.startsWith('assets/')) {
-      p = 'assets/$p';
+  /// Automatically discovers version from entity metadata or images map
+  dynamic get _effectiveVersion {
+    return version ??
+        images?['contentVersion'] ??
+        images?['version'] ??
+        images?['v'] ??
+        images?['updatedAt'];
+  }
+
+  /// Resolves full CDN URL
+  String _buildFullUrl(String source) {
+    if (source.startsWith('http://') || source.startsWith('https://')) {
+      return source;
     }
-    return p;
+    final cleanPath = source.startsWith('/') ? source.substring(1) : source;
+    return '${ApiEndpoints.defaultBaseUrl}/$cleanPath';
+  }
+
+  /// URL with cache buster query parameter for CDN edge-cache invalidation
+  String _buildRequestUrl(String baseUrl, dynamic v) {
+    if (v == null) return baseUrl;
+    final separator = baseUrl.contains('?') ? '&' : '?';
+    return '$baseUrl${separator}v=$v';
+  }
+
+  /// Device disk cache key ensuring identical URLs with updated content get refreshed
+  String _buildEffectiveCacheKey(String baseUrl, dynamic v) {
+    if (cacheKey != null) return cacheKey!;
+    if (v == null) return baseUrl;
+    return '$baseUrl@v=$v';
   }
 
   String? get _lqip => (images?['lqip'] ?? images?['placeholder']) as String?;
+
+  /// Programmatic eviction of an image from device cache (useful on pull-to-refresh)
+  static Future<void> evict(String source, {dynamic version, String? cacheKey}) async {
+    final cleanPath = source.startsWith('/') ? source.substring(1) : source;
+    final baseUrl = source.startsWith('http') ? source : '${ApiEndpoints.defaultBaseUrl}/$cleanPath';
+    final effectiveKey = cacheKey ?? (version != null ? '$baseUrl@v=$version' : baseUrl);
+    await CachedNetworkImage.evictFromCache(effectiveKey);
+    await CachedNetworkImage.evictFromCache(baseUrl);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -78,9 +122,9 @@ class KathaProgressiveImage extends StatelessWidget {
           if (lqipStr != null && lqipStr.isNotEmpty)
             _buildLqipPlaceholder(lqipStr),
 
-          // Layer 2: Asset or CDN Network Image with Smooth Cross-Fade
+          // Layer 2: Cached Network Image with Smooth Cross-Fade
           if (source != null && source.isNotEmpty)
-            _buildImage(source)
+            _buildCachedImage(source)
           else
             _buildErrorFallback(),
         ],
@@ -116,56 +160,22 @@ class KathaProgressiveImage extends StatelessWidget {
     }
   }
 
-  Widget _buildImage(String source) {
-    if (_isLocalAsset(source)) {
-      final assetPath = _cleanAssetPath(source);
-      return Image.asset(
-        assetPath,
-        fit: fit,
-        frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
-          if (wasSynchronouslyLoaded || frame != null) {
-            return AnimatedOpacity(
-              opacity: frame == null ? 0.0 : 1.0,
-              duration: const Duration(milliseconds: 250),
-              curve: Curves.easeOut,
-              child: child,
-            );
-          }
-          return const SizedBox.shrink();
-        },
-        errorBuilder: (context, error, stackTrace) {
-          // If local asset failed, fallback to remote network
-          final netUrl = source.startsWith('http')
-              ? source
-              : '${ApiEndpoints.defaultBaseUrl}/${source.startsWith('/') ? source.substring(1) : source}';
-          return Image.network(
-            netUrl,
-            fit: fit,
-            errorBuilder: (ctx, err, st) => _buildErrorFallback(),
-          );
-        },
-      );
-    }
+  Widget _buildCachedImage(String source) {
+    final baseUrl = _buildFullUrl(source);
+    final v = _effectiveVersion;
+    final requestUrl = _buildRequestUrl(baseUrl, v);
+    final effectiveKey = _buildEffectiveCacheKey(baseUrl, v);
 
-    final url = (source.startsWith('http://') || source.startsWith('https://'))
-        ? source
-        : '${ApiEndpoints.defaultBaseUrl}/${source.startsWith('/') ? source.substring(1) : source}';
-
-    return Image.network(
-      url,
+    return CachedNetworkImage(
+      imageUrl: requestUrl,
+      cacheKey: effectiveKey,
       fit: fit,
-      frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
-        if (wasSynchronouslyLoaded || frame != null) {
-          return AnimatedOpacity(
-            opacity: frame == null ? 0.0 : 1.0,
-            duration: const Duration(milliseconds: 300),
-            curve: Curves.easeOut,
-            child: child,
-          );
-        }
-        return const SizedBox.shrink();
-      },
-      errorBuilder: (context, error, stackTrace) => _buildErrorFallback(),
+      fadeInDuration: const Duration(milliseconds: 250),
+      fadeOutDuration: const Duration(milliseconds: 150),
+      placeholder: (context, url) => (images?['lqip'] != null)
+          ? _buildLqipPlaceholder(images!['lqip'] as String)
+          : Container(color: AppColors.cardAlt),
+      errorWidget: (context, url, error) => _buildErrorFallback(),
     );
   }
 
