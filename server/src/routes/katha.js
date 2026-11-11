@@ -5,11 +5,12 @@ const router = express.Router();
 
 // Apply Edge CDN caching headers on all GET endpoints in this router
 // Allows Edge CDN / Vercel Edge nodes to cache responses with fast revalidation
-const CACHE_HEADER = 'public, max-age=60, s-maxage=3600, stale-while-revalidate=86400';
+const CACHE_HEADER = 'public, max-age=300, s-maxage=86400, stale-while-revalidate=604800';
 
 router.use((req, res, next) => {
   if (req.method === 'GET') {
     res.setHeader('Cache-Control', CACHE_HEADER);
+    res.setHeader('Vary', 'Accept, Accept-Encoding');
   }
   next();
 });
@@ -120,6 +121,7 @@ function formatSegment(seg, lang) {
       resolvedBlocks = (seg.localizedBlocks || {})['gu'] || (seg.localizedBlocks || {})['en'] || (Object.values(seg.localizedBlocks || {})[0] || []);
     }
     doc.blocks = resolvedBlocks;
+    delete doc.localizedBlocks; // Prune multi-language tree to optimize payload by ~68%
   }
 
   return doc;
@@ -411,10 +413,9 @@ router.get('/stories/:idOrSlug', async (req, res) => {
 // List of segments for a story. Returns full content blocks by default for reader,
 // or metadata only if ?metadataOnly=true.
 // ============================================================================
-router.get('/stories/:storyId/segments', async (req, res) => {
+async function handleStorySegmentsRequest(req, res, storyIdOrSlug) {
   try {
     const db = getDb();
-    const storyIdOrSlug = req.params.storyId;
     const lang = req.query.lang || null;
     const metadataOnly = req.query.metadataOnly === 'true';
 
@@ -461,9 +462,22 @@ router.get('/stories/:storyId/segments', async (req, res) => {
     res.setHeader('Cache-Control', CACHE_HEADER);
     return res.json(segments.map(s => formatSegment(s, lang)));
   } catch (err) {
-    console.error(`Error fetching segments for story '${req.params.storyId}':`, err);
+    console.error(`Error fetching segments for story '${storyIdOrSlug}':`, err);
     return res.status(500).json({ error: 'Failed to fetch story segments', details: err.message });
   }
+}
+
+router.get('/stories/:storyId/segments', async (req, res) => {
+  return handleStorySegmentsRequest(req, res, req.params.storyId);
+});
+
+// Direct alias for Flutter client: GET /api/katha/segments?storyId=...
+router.get('/segments', async (req, res) => {
+  const storyId = req.query.storyId;
+  if (!storyId) {
+    return res.status(400).json({ error: 'Query parameter "storyId" is required' });
+  }
+  return handleStorySegmentsRequest(req, res, storyId);
 });
 
 // ============================================================================

@@ -228,7 +228,7 @@ def sync_katha():
             "coverAssetUrl": story_cover,
             "images": story_images,
             "displayOrder": idx,
-            "totalSegments": 1,
+            "totalSegments": 3,
             "status": "published",
             "contentVersion": 1,
             "hasAudioNarration": has_audio,
@@ -292,22 +292,45 @@ def sync_katha():
                     "totalBlocks": l_val.get("total_blocks"),
                 }
 
-        # Build Segment Document
-        segment_doc = {
-            "_id": segment_id,
-            "storyId": story_id,
-            "canonicalSegmentKey": canonical_seg_key,
-            "displayOrder": 1,
-            "titleEn": raw_segment["localizations"]["en"]["title"],
-            "titleHi": raw_segment["localizations"]["hi"]["title"],
-            "titleGu": raw_segment["localizations"]["gu"]["title"],
-            "localizedBlocks": localized_blocks,
-            "narration": segment_narration,
-            "illustrationBriefs": raw_segment.get("illustration_briefs", []),
-            "sources": raw_segment.get("sources", []),
-            "status": "published",
-        }
-        segment_ops.append(ReplaceOne({"_id": segment_id}, segment_doc, upsert=True))
+        # Split into 3 discrete narrative scene segments for vertical Reels reader
+        en_blocks = localized_blocks.get("en", [])
+        illus_indices = [i for i, b in enumerate(en_blocks) if b.get("type") == "illustration"]
+
+        if len(illus_indices) >= 3:
+            splits = [
+                (0, illus_indices[0] + 1),
+                (illus_indices[0] + 1, illus_indices[1] + 1),
+                (illus_indices[1] + 1, len(en_blocks)),
+            ]
+        else:
+            chunk = max(1, len(en_blocks) // 3)
+            splits = [(0, chunk), (chunk, chunk * 2), (chunk * 2, len(en_blocks))]
+
+        base_title_en = raw_segment["localizations"]["en"]["title"]
+        base_title_hi = raw_segment["localizations"]["hi"]["title"]
+        base_title_gu = raw_segment["localizations"]["gu"]["title"]
+
+        for s_num, (start_idx, end_idx) in enumerate(splits, start=1):
+            scene_segment_id = f"segment-panchatantra-{slug}-{s_num}"
+            scene_localized_blocks = {
+                l: localized_blocks[l][start_idx:end_idx] for l in ["en", "hi", "gu"]
+            }
+
+            scene_doc = {
+                "_id": scene_segment_id,
+                "storyId": story_id,
+                "canonicalSegmentKey": f"{canonical_seg_key}.scene_{s_num}",
+                "displayOrder": s_num,
+                "titleEn": f"{base_title_en} — Scene {s_num}",
+                "titleHi": f"{base_title_hi} — प्रसंग {s_num}",
+                "titleGu": f"{base_title_gu} — પ્રસંગ {s_num}",
+                "localizedBlocks": scene_localized_blocks,
+                "narration": segment_narration,
+                "illustrationBriefs": raw_segment.get("illustration_briefs", []),
+                "sources": raw_segment.get("sources", []),
+                "status": "published",
+            }
+            segment_ops.append(ReplaceOne({"_id": scene_segment_id}, scene_doc, upsert=True))
 
     # 5. Execute Bulk Writes
     if story_ops:
@@ -317,6 +340,13 @@ def sync_katha():
     if segment_ops:
         res_segments = segments_col.bulk_write(segment_ops)
         print(f"[OK] Ingested {len(segment_ops)} segments into 'katha_segments' (upserted: {res_segments.upserted_count}, modified: {res_segments.modified_count}).")
+
+    # 5a. Ensure optimized compound indexes for Reels vertical reader
+    try:
+        segments_col.create_index([("storyId", 1), ("displayOrder", 1)])
+        stories_col.create_index([("universeId", 1), ("displayOrder", 1)])
+    except Exception as ie:
+        print(f"[NOTE] Index creation note: {ie}")
 
     # 5b. Upsert into media_assets collection for global media asset catalog
     media_col = db["media_assets"]
