@@ -8,7 +8,7 @@ class KathaProgressiveImage extends StatelessWidget {
   final String? assetUrl;
   final Map<String, dynamic>? images;
   final String? altText;
-  final double aspectRatio;
+  final double? aspectRatio;
   final BoxFit fit;
   final BorderRadiusGeometry? borderRadius;
 
@@ -22,7 +22,7 @@ class KathaProgressiveImage extends StatelessWidget {
     this.borderRadius,
   });
 
-  String? get _resolvedUrl {
+  String? get _resolvedSource {
     // 1. Prefer fullWebp, then fullJpg, then assetUrl (supports both camelCase and snake_case)
     final candidate = (images?['fullWebp'] ?? images?['full_webp']) as String? ??
         (images?['fullJpg'] ?? images?['full_jpg'] ?? images?['fullJpeg'] ?? images?['full_jpeg']) as String? ??
@@ -40,47 +40,60 @@ class KathaProgressiveImage extends StatelessWidget {
         .replaceAll('the_loyal_mongoose', 'mongoose')
         .replaceAll('the_lion_makers', 'subuddhi');
 
-    // 2. Absolute network URL
-    if (trimmed.startsWith('http://') || trimmed.startsWith('https://')) {
-      return trimmed;
-    }
+    return trimmed;
+  }
 
-    // 3. Server-relative path from defaultBaseUrl
-    final path = trimmed.startsWith('/') ? trimmed : '/$trimmed';
-    return '${ApiEndpoints.defaultBaseUrl}$path';
+  bool _isLocalAsset(String path) {
+    if (path.startsWith('http://') || path.startsWith('https://')) return false;
+    final normalized = path.startsWith('/') ? path.substring(1) : path;
+    if (normalized.startsWith('assets/') || normalized.startsWith('data/')) return true;
+    return false;
+  }
+
+  String _cleanAssetPath(String path) {
+    var p = path.startsWith('/') ? path.substring(1) : path;
+    if (!p.startsWith('assets/')) {
+      p = 'assets/$p';
+    }
+    return p;
   }
 
   String? get _lqip => (images?['lqip'] ?? images?['placeholder']) as String?;
 
   @override
   Widget build(BuildContext context) {
-    final targetUrl = _resolvedUrl;
+    final source = _resolvedSource;
     final lqipStr = _lqip;
 
-    return AspectRatio(
-      aspectRatio: aspectRatio,
-      child: Container(
-        clipBehavior: borderRadius != null ? Clip.antiAlias : Clip.none,
-        decoration: BoxDecoration(
-          color: AppColors.cardSurface,
-          borderRadius: borderRadius,
-        ),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            // Layer 1: Instant LQIP Base64 Blurred Silhouette (0ms load)
-            if (lqipStr != null && lqipStr.isNotEmpty)
-              _buildLqipPlaceholder(lqipStr),
+    Widget imageBox = Container(
+      clipBehavior: borderRadius != null ? Clip.antiAlias : Clip.none,
+      decoration: BoxDecoration(
+        color: AppColors.cardSurface,
+        borderRadius: borderRadius,
+      ),
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          // Layer 1: Instant LQIP Base64 Blurred Silhouette (0ms load)
+          if (lqipStr != null && lqipStr.isNotEmpty)
+            _buildLqipPlaceholder(lqipStr),
 
-            // Layer 2: Full CDN Network Image with Smooth Cross-Fade
-            if (targetUrl != null && targetUrl.isNotEmpty)
-              _buildFullImage(targetUrl)
-            else
-              _buildErrorFallback(),
-          ],
-        ),
+          // Layer 2: Asset or CDN Network Image with Smooth Cross-Fade
+          if (source != null && source.isNotEmpty)
+            _buildImage(source)
+          else
+            _buildErrorFallback(),
+        ],
       ),
     );
+
+    if (aspectRatio != null) {
+      return AspectRatio(
+        aspectRatio: aspectRatio!,
+        child: imageBox,
+      );
+    }
+    return imageBox;
   }
 
   Widget _buildLqipPlaceholder(String lqipDataUri) {
@@ -103,7 +116,41 @@ class KathaProgressiveImage extends StatelessWidget {
     }
   }
 
-  Widget _buildFullImage(String url) {
+  Widget _buildImage(String source) {
+    if (_isLocalAsset(source)) {
+      final assetPath = _cleanAssetPath(source);
+      return Image.asset(
+        assetPath,
+        fit: fit,
+        frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
+          if (wasSynchronouslyLoaded || frame != null) {
+            return AnimatedOpacity(
+              opacity: frame == null ? 0.0 : 1.0,
+              duration: const Duration(milliseconds: 250),
+              curve: Curves.easeOut,
+              child: child,
+            );
+          }
+          return const SizedBox.shrink();
+        },
+        errorBuilder: (context, error, stackTrace) {
+          // If local asset failed, fallback to remote network
+          final netUrl = source.startsWith('http')
+              ? source
+              : '${ApiEndpoints.defaultBaseUrl}/${source.startsWith('/') ? source.substring(1) : source}';
+          return Image.network(
+            netUrl,
+            fit: fit,
+            errorBuilder: (ctx, err, st) => _buildErrorFallback(),
+          );
+        },
+      );
+    }
+
+    final url = (source.startsWith('http://') || source.startsWith('https://'))
+        ? source
+        : '${ApiEndpoints.defaultBaseUrl}/${source.startsWith('/') ? source.substring(1) : source}';
+
     return Image.network(
       url,
       fit: fit,

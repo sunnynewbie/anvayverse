@@ -5,12 +5,12 @@ import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
-import '../../../../shared/widgets/accessible_icon_button.dart';
 import '../bloc/reader/katha_reader_bloc.dart';
 import '../bloc/reader/katha_reader_event.dart';
 import '../bloc/reader/katha_reader_state.dart';
-import '../widgets/katha_content_block_widget.dart';
-import '../widgets/katha_reader_dock.dart';
+import '../../domain/entities/content_block.dart';
+import '../widgets/katha_reel_segment_card.dart';
+import '../widgets/katha_story_completion_card.dart';
 
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
@@ -25,7 +25,7 @@ class KathaReaderPage extends StatefulWidget {
 }
 
 class _KathaReaderPageState extends State<KathaReaderPage> {
-  final ScrollController _scrollController = ScrollController();
+  final PageController _pageController = PageController();
 
   @override
   void initState() {
@@ -49,7 +49,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   @override
   void dispose() {
-    _scrollController.dispose();
+    _pageController.dispose();
     super.dispose();
   }
 
@@ -75,37 +75,52 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
               state is KathaReaderInitial ||
               (state is KathaReaderLoaded && state.story.id != widget.storyId)) {
             return const Scaffold(
-              backgroundColor: AppColors.pearlSurface,
+              backgroundColor: Color(0xFF0F0C09),
               body: Center(child: CircularProgressIndicator(color: AppColors.saffron)),
             );
           }
 
           if (state is KathaReaderError) {
             return Scaffold(
-              backgroundColor: AppColors.pearlSurface,
+              backgroundColor: const Color(0xFF0F0C09),
               appBar: AppBar(
-                backgroundColor: AppColors.pearlSurface,
+                backgroundColor: const Color(0xFF0F0C09),
+                elevation: 0,
                 leading: IconButton(
                   icon: const Icon(Icons.arrow_back_ios_new, size: 18, color: AppColors.saffron),
                   onPressed: () => _handleBack(context),
                 ),
               ),
               body: Center(
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(state.message, style: AppTypography.cardTitle),
-                    const SizedBox(height: 12),
-                    ElevatedButton(
-                      onPressed: () {
-                        final lang = context.read<LocaleBloc>().state.locale.languageCode;
-                        context.read<KathaReaderBloc>().add(
-                              StartStoryReaderEvent(storyId: widget.storyId, languageCode: lang),
-                            );
-                      },
-                      child: const Text('ફરી પ્રયાસ કરો'),
-                    ),
-                  ],
+                child: Padding(
+                  padding: const EdgeInsets.all(24.0),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(Icons.error_outline_rounded, size: 48, color: AppColors.saffron),
+                      const SizedBox(height: 12),
+                      Text(
+                        state.message,
+                        style: AppTypography.cardTitle.copyWith(color: Colors.white),
+                        textAlign: TextAlign.center,
+                      ),
+                      const SizedBox(height: 16),
+                      ElevatedButton(
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: AppColors.saffron,
+                          foregroundColor: Colors.white,
+                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                        ),
+                        onPressed: () {
+                          final lang = context.read<LocaleBloc>().state.locale.languageCode;
+                          context.read<KathaReaderBloc>().add(
+                                StartStoryReaderEvent(storyId: widget.storyId, languageCode: lang),
+                              );
+                        },
+                        child: const Text('ફરી પ્રયાસ કરો (Retry)'),
+                      ),
+                    ],
+                  ),
                 ),
               ),
             );
@@ -114,215 +129,137 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
           if (state is KathaReaderLoaded) {
             final story = state.story;
             final segments = state.segments;
-            final currentSeg = segments.isNotEmpty
-                ? segments[state.currentSegmentIndex.clamp(0, segments.length - 1)]
-                : null;
-            final isBookmarked = currentSeg != null &&
-                state.bookmarkedSegmentIds.contains(currentSeg.id);
 
             return Scaffold(
-              backgroundColor: AppColors.pearlSurface,
-              body: SafeArea(
-                bottom: false,
-                child: Stack(
-                  children: [
-                    // 1. CONTINUOUS VERTICAL SCROLLING FEED
-                    CustomScrollView(
-                      controller: _scrollController,
-                      physics: const BouncingScrollPhysics(),
-                      slivers: [
-                        // Minimalist Reader Header
-                        SliverToBoxAdapter(
-                          child: Padding(
-                            padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
-                            child: Row(
-                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                              children: [
-                                AccessibleIconButton(
-                                  icon: const Icon(Icons.arrow_back_ios_new, size: 18, color: AppColors.saffron),
-                                  semanticLabel: 'પાછા જાઓ, Back',
-                                  onTap: () => _handleBack(context),
-                                ),
-                                Expanded(
-                                  child: Text(
-                                    story.getTitle(state.activeLanguage),
-                                    style: AppTypography.headerTitle.copyWith(fontSize: 14),
-                                    textAlign: TextAlign.center,
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
-                                  ),
-                                ),
-                                AccessibleIconButton(
-                                  icon: const Icon(Icons.source_outlined, size: 20, color: AppColors.saffron),
-                                  semanticLabel: 'સ્રોત માહિતી, Sources',
-                                  onTap: () => context.push('/katha/story/${story.id}/sources'),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
+              backgroundColor: const Color(0xFF0A0705),
+              body: PageView.builder(
+                controller: _pageController,
+                scrollDirection: Axis.vertical,
+                physics: const BouncingScrollPhysics(),
+                itemCount: segments.length + 1,
+                onPageChanged: (index) {
+                  if (index < segments.length) {
+                    context.read<KathaReaderBloc>().add(
+                          UpdateVisibleSegmentEvent(index),
+                        );
 
-                        // Segment Content Blocks
-                        SliverPadding(
-                          padding: const EdgeInsets.fromLTRB(20, 8, 20, 100),
-                          sliver: SliverList(
-                            delegate: SliverChildBuilderDelegate(
-                              (context, index) {
-                                if (index < segments.length) {
-                                  final segment = segments[index];
-                                  final blocks = segment.getBlocksForLanguage(state.activeLanguage);
-
-                                  return Container(
-                                    margin: const EdgeInsets.only(bottom: 24),
-                                    child: Column(
-                                      crossAxisAlignment: CrossAxisAlignment.start,
-                                      children: [
-                                        if (segment.getTitle(state.activeLanguage) != null) ...[
-                                          Text(
-                                            segment.getTitle(state.activeLanguage)!,
-                                            style: AppTypography.heroTitle.copyWith(
-                                              fontSize: state.fontSize + 1,
-                                              color: AppColors.templeMaroon,
-                                            ),
-                                          ),
-                                          const SizedBox(height: 8),
-                                        ],
-                                        ...blocks.map((b) => KathaContentBlockWidget(
-                                              block: b,
-                                              fontSize: state.fontSize,
-                                            )),
-                                        const Divider(height: 32, color: AppColors.border),
-                                      ],
-                                    ),
-                                  );
-                                }
-
-                                // READER END SCREEN (Section 5.5: Offers Read Again and Return to Universe only)
-                                return _buildStoryEndScreen(context, story, state.activeLanguage);
-                              },
-                              childCount: segments.length + 1,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-
-                    // 2. FLOATING READER DOCK (Hands-Free / Font Size / Bookmark / Share / Report)
-                    Positioned(
-                      left: 0,
-                      right: 0,
-                      bottom: 12,
-                      child: KathaReaderDock(
-                        currentFontSize: state.fontSize,
-                        isSegmentBookmarked: isBookmarked,
-                        activeLanguage: state.activeLanguage,
-                        onDecreaseFont: () {
-                          context.read<KathaReaderBloc>().add(const StepReaderFontSizeEvent(-1.0));
-                        },
-                        onIncreaseFont: () {
-                          context.read<KathaReaderBloc>().add(const StepReaderFontSizeEvent(1.0));
-                        },
-                        onToggleBookmark: () {
-                          if (currentSeg != null) {
-                            context.read<KathaReaderBloc>().add(
-                                  BookmarkCurrentSegmentEvent(currentSeg.id),
-                                );
+                    // Precache next segment artwork for 120fps snap
+                    if (index + 1 < segments.length && mounted) {
+                      final nextBlocks = segments[index + 1].getBlocksForLanguage(state.activeLanguage);
+                      for (final b in nextBlocks) {
+                        if (b.type == ContentBlockType.illustration) {
+                          final url = b.fullWebp ?? b.assetUrl;
+                          if (url != null && url.startsWith('http')) {
+                            precacheImage(NetworkImage(url), context);
+                          } else if (url != null && !url.startsWith('http')) {
+                            final clean = url.startsWith('/') ? url.substring(1) : url;
+                            precacheImage(AssetImage(clean), context);
                           }
-                        },
-                        onShareStory: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            SnackBar(
-                              content: Text(
-                                '“${story.getTitle(state.activeLanguage)}” કથા શેર કરી રહ્યાં છીએ...',
-                              ),
-                              backgroundColor: AppColors.saffronDark,
+                          break;
+                        }
+                      }
+                    }
+                  }
+                },
+                itemBuilder: (context, index) {
+                  // 1. REEL SEGMENT VIEWPORT CARDS
+                  if (index < segments.length) {
+                    final segment = segments[index];
+                    final isBookmarked = state.bookmarkedSegmentIds.contains(segment.id);
+
+                    return KathaReelSegmentCard(
+                      story: story,
+                      segment: segment,
+                      segmentIndex: index,
+                      totalSegments: segments.length,
+                      activeLanguage: state.activeLanguage,
+                      fontSize: state.fontSize,
+                      isBookmarked: isBookmarked,
+                      onToggleBookmark: () {
+                        context.read<KathaReaderBloc>().add(
+                              BookmarkCurrentSegmentEvent(segment.id),
+                            );
+                      },
+                      onShareStory: () {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text(
+                              '“${story.getTitle(state.activeLanguage)}” કથા શેર કરી રહ્યાં છીએ...',
                             ),
-                          );
-                        },
-                        onReport: () {
-                          context.push(
-                            '/katha/report?storyId=${story.id}&segmentId=${currentSeg?.id ?? ""}',
-                          );
-                        },
-                        onChangeLanguage: (newLang) {
-                          context.read<KathaReaderBloc>().add(ChangeReaderLanguageEvent(newLang));
-                        },
-                      ),
-                    ),
-                  ],
-                ),
+                            backgroundColor: AppColors.saffronDark,
+                            behavior: SnackBarBehavior.floating,
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                          ),
+                        );
+                      },
+                      onStepFontSize: (delta) {
+                        context.read<KathaReaderBloc>().add(
+                              StepReaderFontSizeEvent(delta),
+                            );
+                      },
+                      onChangeLanguage: (newLang) {
+                        context.read<KathaReaderBloc>().add(
+                              ChangeReaderLanguageEvent(newLang),
+                            );
+                      },
+                      onOpenSources: () {
+                        context.push('/katha/story/${story.id}/sources');
+                      },
+                      onOpenReport: () {
+                        context.push(
+                          '/katha/report?storyId=${story.id}&segmentId=${segment.id}',
+                        );
+                      },
+                      onClose: () => _handleBack(context),
+                      onNextSegment: () {
+                        _pageController.nextPage(
+                          duration: const Duration(milliseconds: 380),
+                          curve: Curves.easeOutCubic,
+                        );
+                      },
+                    );
+                  }
+
+                  // 2. CELEBRATORY YOUTH STORY COMPLETION HUB
+                  return KathaStoryCompletionCard(
+                    story: story,
+                    activeLanguage: state.activeLanguage,
+                    totalSegments: segments.length,
+                    onReadAgain: () {
+                      _pageController.animateToPage(
+                        0,
+                        duration: const Duration(milliseconds: 500),
+                        curve: Curves.easeInOutCubic,
+                      );
+                    },
+                    onReturnToUniverse: () {
+                      if (context.canPop()) {
+                        context.pop();
+                      } else {
+                        context.go('/katha/universe/${story.universeId}');
+                      }
+                    },
+                    onShareStory: () {
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(
+                          content: Text(
+                            '✨ “${story.getTitle(state.activeLanguage)}” નું સુંદર સ્ટોરી કાર્ડ શેર માટે તૈયાર છે!',
+                          ),
+                          backgroundColor: AppColors.saffronDark,
+                          behavior: SnackBarBehavior.floating,
+                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                        ),
+                      );
+                    },
+                    onClose: () => _handleBack(context),
+                  );
+                },
               ),
             );
           }
 
           return const SizedBox.shrink();
         },
-      ),
-    );
-  }
-
-  Widget _buildStoryEndScreen(BuildContext context, dynamic story, String lang) {
-    return Container(
-      padding: const EdgeInsets.symmetric(vertical: 32, horizontal: 16),
-      margin: const EdgeInsets.only(top: 16, bottom: 40),
-      decoration: BoxDecoration(
-        color: AppColors.cardSurface,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.border),
-      ),
-      child: Column(
-        children: [
-          const Text('॥ ઇતિ શ્રી કથા સંપૂર્ણા ॥', style: AppTypography.heroTitle),
-          const SizedBox(height: 6),
-          Text(
-            lang == 'gu'
-                ? 'આ કથા અહીં પૂર્ણ થાય છે.'
-                : 'This major story reaches its conclusion.',
-            style: AppTypography.cardSubtitle,
-          ),
-          const SizedBox(height: 24),
-          Row(
-            children: [
-              Expanded(
-                child: OutlinedButton(
-                  style: OutlinedButton.styleFrom(
-                    foregroundColor: AppColors.saffron,
-                    side: const BorderSide(color: AppColors.saffron),
-                    padding: const EdgeInsets.symmetric(vertical: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                  ),
-                  onPressed: () {
-                    _scrollController.animateTo(
-                      0,
-                      duration: const Duration(milliseconds: 400),
-                      curve: Curves.easeOut,
-                    );
-                  },
-                  child: Text(lang == 'gu' ? 'ફરીથી વાંચો (Read Again)' : 'Read Again'),
-                ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: AppColors.saffron,
-                    foregroundColor: Colors.white,
-                    padding: const EdgeInsets.symmetric(vertical: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                  ),
-                  onPressed: () {
-                    if (context.canPop()) {
-                      context.pop();
-                    } else {
-                      context.go('/katha/universe/${story.universeId}');
-                    }
-                  },
-                  child: Text(lang == 'gu' ? 'સંગ્રહ પર પાછા જાઓ' : 'Return to Universe'),
-                ),
-              ),
-            ],
-          ),
-        ],
       ),
     );
   }
