@@ -70,6 +70,21 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.4",
       "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.4/anvay-v0.4.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.5",
+      "buildNumber": 5,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-10T09:45:52.820Z",
+      "apkFileName": "anvay-v0.5.apk",
+      "apkSizeBytes": 58662966,
+      "apkSizeMb": 55.9,
+      "sha256": "2331301f689d26525aa5eb63bb9f18fb3b672f347282dac64a079fa2debc230c",
+      "notes": "- f55d757 chore(branding): update app icons, asset scripts, and graphify report\n- 07e670c feat(mobile): implement KATHA vertical reader, BLoC state, and navigation\n- a3290eb fix(security): resolve invalid request signature with dual-secret support",
+      "archivePath": "archive/apks/anvay-v0.5.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.5",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.5/anvay-v0.5.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }
