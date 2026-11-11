@@ -71,7 +71,7 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
                 labelStyle: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
                 tabs: [
                   Tab(text: activeLanguage == 'gu' ? 'કથાઓ (Stories)' : 'Stories'),
-                  Tab(text: activeLanguage == 'gu' ? 'પ્રસંગો (Segments)' : 'Segments'),
+                  Tab(text: activeLanguage == 'gu' ? 'અંશ (Excerpts)' : 'Excerpts'),
                 ],
               ),
             ),
@@ -125,8 +125,8 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
                         state.segmentBookmarks.isEmpty
                             ? _buildEmptyState(
                                 activeLanguage == 'gu'
-                                    ? 'હજી સુધી કોઈ પ્રસંગ બુકમાર્ક કરેલ નથી.'
-                                    : 'No segments bookmarked yet.',
+                                    ? 'હજી સુધી કોઈ અંશ બુકમાર્ક કરેલ નથી.'
+                                    : 'No excerpts bookmarked yet.',
                               )
                             : ListView.builder(
                                 padding: const EdgeInsets.all(16),

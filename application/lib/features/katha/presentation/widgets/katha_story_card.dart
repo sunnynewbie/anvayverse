@@ -71,25 +71,9 @@ class KathaStoryCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Row(
-                        children: [
-                          Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                            decoration: BoxDecoration(
-                              color: AppColors.saffronLight,
-                              borderRadius: BorderRadius.circular(6),
-                            ),
-                            child: Text(
-                              '${story.totalSegments} પ્રસંગો',
-                              style: const TextStyle(
-                                fontSize: 9,
-                                fontWeight: FontWeight.bold,
-                                color: AppColors.saffron,
-                              ),
-                            ),
-                          ),
-                          if (!isAvailable) ...[
-                            const SizedBox(width: 6),
+                      if (!isAvailable)
+                        Row(
+                          children: [
                             Container(
                               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                               decoration: BoxDecoration(
@@ -106,8 +90,7 @@ class KathaStoryCard extends StatelessWidget {
                               ),
                             ),
                           ],
-                        ],
-                      ),
+                        ),
                       const SizedBox(height: 6),
                       Text(
                         title,
