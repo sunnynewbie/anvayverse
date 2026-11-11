@@ -73,6 +73,7 @@ class KathaReelSegmentCard extends StatelessWidget {
             child: KathaProgressiveImage(
               assetUrl: bgAssetUrl,
               images: bgImages,
+              version: story.contentVersion,
               altText: segmentTitle,
               aspectRatio: null,
               fit: BoxFit.cover,
@@ -181,6 +182,7 @@ class KathaReelSegmentCard extends StatelessWidget {
                         child: KathaProgressiveImage(
                           assetUrl: bgAssetUrl,
                           images: bgImages,
+                          version: story.contentVersion,
                           altText: segmentTitle,
                           aspectRatio: 16 / 9,
                           fit: BoxFit.cover,

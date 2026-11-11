@@ -2,7 +2,7 @@ name: bhaktivaani
 description: "ANVAY अन्वय — Sacred Devotional Gujarati Hymns, Stotras, Aartis and Chalisas."
 publish_to: 'none'
 
-version: 0.5.0+5
+version: 0.6.0+6
 
 environment:
   sdk: ^3.12.2
@@ -25,6 +25,7 @@ dependencies:
   encrypt: ^5.0.3
   secure_api_shield:
     path: ../packages/secure_api_shield
+  cached_network_image: ^3.4.1
 
 dev_dependencies:
   flutter_test:
@@ -43,4 +44,3 @@ flutter:
     - assets/images/heroes/
     - assets/images/reader/
     - assets/images/works/
-    - assets/images/katha/variants/

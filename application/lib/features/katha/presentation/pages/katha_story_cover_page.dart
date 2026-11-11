@@ -117,6 +117,7 @@ class KathaStoryCoverPage extends StatelessWidget {
                     child: KathaProgressiveImage(
                       assetUrl: story.coverAssetUrl,
                       images: story.images,
+                      version: story.contentVersion,
                       altText: title,
                       aspectRatio: 16 / 9,
                       fit: BoxFit.cover,

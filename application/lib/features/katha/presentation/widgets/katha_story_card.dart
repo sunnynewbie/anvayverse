@@ -60,6 +60,7 @@ class KathaStoryCard extends StatelessWidget {
                     child: KathaProgressiveImage(
                       assetUrl: story.coverAssetUrl,
                       images: story.images,
+                      version: story.contentVersion,
                       altText: title,
                       aspectRatio: 1.0,
                       fit: BoxFit.cover,

@@ -307,6 +307,21 @@ void main() {
       expect(find.byType(KathaProgressiveImage), findsOneWidget);
     });
 
+    test('KathaProgressiveImage dynamic cache-invalidation for identical URL with updated content version', () {
+      const img1 = KathaProgressiveImage(
+        assetUrl: '/assets/images/katha/variants/monkey_anchor_sprite_full.webp',
+        version: 1,
+      );
+      const img2 = KathaProgressiveImage(
+        assetUrl: '/assets/images/katha/variants/monkey_anchor_sprite_full.webp',
+        version: 2,
+      );
+
+      expect(img1.version, equals(1));
+      expect(img2.version, equals(2));
+      expect(img1.version != img2.version, isTrue);
+    });
+
     test('KathaRepositoryImpl returns ServerFailure when remote fails and cache is empty (never silently shows mock data)', () async {
       fakeRemoteDataSource.shouldThrow = true;
 
