@@ -33,11 +33,11 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
   static const String _keyPositions = 'katha_reading_positions_v1';
   static const String _keyBookmarks = 'katha_bookmarks_v1';
   static const String _keyReports = 'katha_reports_v1';
-  static const String _keyUniverses = 'katha_cached_universes_v1';
-  static const String _keyPrefixStories = 'katha_cached_stories_';
-  static const String _keyPrefixStory = 'katha_cached_story_';
-  static const String _keyPrefixSegment = 'katha_cached_segment_';
-  static const String _keyPrefixSegments = 'katha_cached_segments_';
+  static const String _keyUniverses = 'katha_cached_universes_v2';
+  static const String _keyPrefixStories = 'katha_cached_stories_v2_';
+  static const String _keyPrefixStory = 'katha_cached_story_v2_';
+  static const String _keyPrefixSegment = 'katha_cached_segment_v2_';
+  static const String _keyPrefixSegments = 'katha_cached_segments_v2_';
 
   @override
   Future<List<KathaReadingPosition>> getReadingPositions() async {

@@ -3,10 +3,11 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/di/injection.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
-import '../../data/datasources/katha_mock_data.dart';
 import '../../domain/entities/story.dart';
+import '../../domain/usecases/search_katha_usecase.dart';
 import '../widgets/katha_app_bar.dart';
 import '../widgets/katha_story_card.dart';
 
@@ -20,11 +21,12 @@ class KathaSearchPage extends StatefulWidget {
 class _KathaSearchPageState extends State<KathaSearchPage> {
   final TextEditingController _searchController = TextEditingController();
   List<KathaStory> _results = [];
+  bool _isLoading = false;
 
   @override
   void initState() {
     super.initState();
-    _results = KathaMockData.stories;
+    _results = [];
   }
 
   @override
@@ -41,21 +43,34 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
     }
   }
 
-  void _onSearch(String query, String lang) {
-    final q = query.trim().toLowerCase();
+  Future<void> _onSearch(String query, String lang) async {
+    final q = query.trim();
     if (q.isEmpty) {
-      setState(() => _results = KathaMockData.stories);
+      setState(() {
+        _results = [];
+        _isLoading = false;
+      });
       return;
     }
-    setState(() {
-      _results = KathaMockData.stories.where((s) {
-        final title = s.getTitle(lang).toLowerCase();
-        final intro = s.getIntroduction(lang).toLowerCase();
-        final titleEn = s.titleEn.toLowerCase();
-        final titleGu = s.titleGu.toLowerCase();
-        return title.contains(q) || intro.contains(q) || titleEn.contains(q) || titleGu.contains(q);
-      }).toList();
-    });
+
+    setState(() => _isLoading = true);
+
+    try {
+      final res = await sl<SearchKathaUseCase>()(q, languageCode: lang);
+      if (mounted) {
+        setState(() {
+          _results = res.dataOrNull ?? [];
+          _isLoading = false;
+        });
+      }
+    } catch (_) {
+      if (mounted) {
+        setState(() {
+          _results = [];
+          _isLoading = false;
+        });
+      }
+    }
   }
 
   @override
@@ -72,7 +87,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
         backgroundColor: AppColors.pearlSurface,
         appBar: KathaAppBar(
           title: activeLanguage == 'gu' ? 'કથા શોધો' : 'Search Katha',
-          subtitle: 'રામાયણ, મહાભારત અને પુરાણો',
+          subtitle: 'રામાયણ, મહાભારત, પુરાણો અને પંચતંત્ર',
           onBack: () => _handleBack(context),
         ),
         body: Column(
@@ -81,36 +96,56 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
               padding: const EdgeInsets.all(16),
               child: TextField(
                 controller: _searchController,
-                onChanged: (val) => _onSearch(val, activeLanguage),
+                autofocus: true,
                 decoration: InputDecoration(
-                  hintText: activeLanguage == 'gu' ? 'કથા, પાત્ર અથવા ઘટના શોધો...' : 'Search story or event...',
+                  hintText: activeLanguage == 'gu'
+                      ? 'પાત્ર, પ્રસંગ અથવા નીતિ બોધ શોધો...'
+                      : 'Search by character, fable or moral...',
                   prefixIcon: const Icon(Icons.search, color: AppColors.saffron),
+                  suffixIcon: _searchController.text.isNotEmpty
+                      ? IconButton(
+                          icon: const Icon(Icons.clear, color: AppColors.textSecondary),
+                          onPressed: () {
+                            _searchController.clear();
+                            _onSearch('', activeLanguage);
+                          },
+                        )
+                      : null,
                   filled: true,
                   fillColor: AppColors.cardSurface,
                   border: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(16),
-                    borderSide: const BorderSide(color: AppColors.border),
-                  ),
-                  enabledBorder: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(16),
+                    borderRadius: BorderRadius.circular(14),
                     borderSide: const BorderSide(color: AppColors.border),
                   ),
                   focusedBorder: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(16),
-                    borderSide: const BorderSide(color: AppColors.saffron),
+                    borderRadius: BorderRadius.circular(14),
+                    borderSide: const BorderSide(color: AppColors.saffron, width: 2),
                   ),
                 ),
+                onChanged: (val) => _onSearch(val, activeLanguage),
               ),
             ),
+            if (_isLoading)
+              const LinearProgressIndicator(color: AppColors.saffron, backgroundColor: AppColors.saffronLight),
             Expanded(
               child: _results.isEmpty
                   ? Center(
-                      child: Text(
-                        activeLanguage == 'gu' ? 'કોઈ કથા મળી નથી.' : 'No matching stories found.',
-                        style: AppTypography.cardSubtitle,
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          const Icon(Icons.search_off, size: 56, color: AppColors.textSecondary),
+                          const SizedBox(height: 12),
+                          Text(
+                            activeLanguage == 'gu'
+                                ? 'કોઈ કથા મળી નથી'
+                                : 'No matching stories found',
+                            style: AppTypography.cardTitle.copyWith(color: AppColors.textSecondary),
+                          ),
+                        ],
                       ),
                     )
                   : ListView.builder(
+                      physics: const BouncingScrollPhysics(),
                       padding: const EdgeInsets.symmetric(horizontal: 16),
                       itemCount: _results.length,
                       itemBuilder: (context, index) {

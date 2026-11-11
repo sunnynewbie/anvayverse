@@ -48,40 +48,45 @@ class KathaSegment extends Equatable {
   factory KathaSegment.fromJson(Map<String, dynamic> json) {
     final Map<String, List<KathaContentBlock>> blocksMap = {};
 
-    // 1. Check if localizedBlocks is provided (multilingual)
-    if (json['localizedBlocks'] is Map) {
-      final rawMap = json['localizedBlocks'] as Map<String, dynamic>;
-      for (final entry in rawMap.entries) {
+    // 1. Check if localizedBlocks / localized_blocks is provided (multilingual)
+    final rawLocMap = (json['localizedBlocks'] ?? json['localized_blocks']);
+    if (rawLocMap is Map) {
+      for (final entry in rawLocMap.entries) {
         if (entry.value is List) {
           final list = (entry.value as List)
               .map((b) => KathaContentBlock.fromJson(b as Map<String, dynamic>))
               .toList();
-          blocksMap[entry.key] = list;
+          blocksMap[entry.key.toString()] = list;
         }
       }
     }
     // 2. Check if single 'blocks' list is provided
-    else if (json['blocks'] is List) {
-      final lang = json['language_code'] as String? ?? 'en';
+    if (json['blocks'] is List) {
+      final lang = (json['lang'] ?? json['language_code'] ?? json['languageCode']) as String? ?? 'en';
       final list = (json['blocks'] as List)
           .map((b) => KathaContentBlock.fromJson(b as Map<String, dynamic>))
           .toList();
-      blocksMap[lang] = list;
+      // If language not already present or needs override, set it
+      if (!blocksMap.containsKey(lang) || blocksMap[lang]!.isEmpty) {
+        blocksMap[lang] = list;
+      }
     }
 
-    final rawSources = json['sources'] as List<dynamic>? ?? [];
+    final rawSources = (json['sources'] ?? json['source_list']) as List<dynamic>? ?? [];
     final sources = rawSources
         .map((s) => KathaSource.fromJson(s as Map<String, dynamic>))
         .toList();
 
+    final fallbackTitle = (json['titleEn'] ?? json['title_en'] ?? json['title']) as String?;
+
     return KathaSegment(
       id: (json['id'] ?? json['_id']) as String? ?? '',
-      storyId: json['storyId'] as String? ?? '',
-      canonicalSegmentKey: json['canonicalSegmentKey'] as String? ?? '',
-      displayOrder: (json['displayOrder'] as num?)?.toInt() ?? 1,
-      titleEn: json['titleEn'] as String?,
-      titleGu: json['titleGu'] as String?,
-      titleHi: json['titleHi'] as String?,
+      storyId: (json['storyId'] ?? json['story_id']) as String? ?? '',
+      canonicalSegmentKey: (json['canonicalSegmentKey'] ?? json['canonical_segment_key']) as String? ?? '',
+      displayOrder: ((json['displayOrder'] ?? json['display_order']) as num?)?.toInt() ?? 1,
+      titleEn: (json['titleEn'] ?? json['title_en']) as String? ?? fallbackTitle,
+      titleGu: (json['titleGu'] ?? json['title_gu']) as String? ?? fallbackTitle,
+      titleHi: (json['titleHi'] ?? json['title_hi']) as String? ?? fallbackTitle,
       localizedBlocks: blocksMap,
       sources: sources,
       status: (json['status'] == 'draft') ? KathaContentStatus.draft : KathaContentStatus.published,

@@ -39,6 +39,8 @@ class AppRoutes {
   static const String kathaUniverse = '/katha/universe/:universeId';
   static const String kathaStory = '/katha/story/:storyId';
   static const String kathaRead = '/katha/story/:storyId/read';
+  static const String kathaReadDirect = '/katha/read/:storyId';
+  static const String kathaReader = '/katha/reader/:storyId';
   static const String kathaSources = '/katha/story/:storyId/sources';
   static const String kathaBookmarks = '/katha/bookmarks';
   static const String kathaReport = '/katha/report';
@@ -173,6 +175,24 @@ final GoRouter appRouter = GoRouter(
       parentNavigatorKey: rootNavigatorKey,
       path: AppRoutes.kathaRead,
       name: 'katha_read',
+      builder: (context, state) {
+        final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
+        return KathaReaderPage(storyId: storyId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaReadDirect,
+      name: 'katha_read_direct',
+      builder: (context, state) {
+        final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
+        return KathaReaderPage(storyId: storyId);
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaReader,
+      name: 'katha_reader',
       builder: (context, state) {
         final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
         return KathaReaderPage(storyId: storyId);

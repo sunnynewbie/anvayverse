@@ -10,6 +10,7 @@ class KathaProgressiveImage extends StatelessWidget {
   final String? altText;
   final double aspectRatio;
   final BoxFit fit;
+  final BorderRadiusGeometry? borderRadius;
 
   const KathaProgressiveImage({
     super.key,
@@ -18,23 +19,38 @@ class KathaProgressiveImage extends StatelessWidget {
     this.altText,
     this.aspectRatio = 16 / 9,
     this.fit = BoxFit.cover,
+    this.borderRadius,
   });
 
   String? get _resolvedUrl {
-    // 1. Prefer fullWebp, then fullJpg, then assetUrl
-    final path = images?['fullWebp'] as String? ??
-        images?['fullJpg'] as String? ??
+    // 1. Prefer fullWebp, then fullJpg, then assetUrl (supports both camelCase and snake_case)
+    final candidate = (images?['fullWebp'] ?? images?['full_webp']) as String? ??
+        (images?['fullJpg'] ?? images?['full_jpg'] ?? images?['fullJpeg'] ?? images?['full_jpeg']) as String? ??
         assetUrl;
-    if (path == null || path.isEmpty) return null;
+    if (candidate == null) return null;
+    var trimmed = candidate.trim();
+    if (trimmed.isEmpty) return null;
 
-    // 2. If relative path starting with '/', prepend base API/CDN URL
-    if (path.startsWith('/')) {
-      return '${ApiEndpoints.defaultBaseUrl}$path';
+    // Normalize any legacy un-slugged variant keys to verified anchor sprites
+    trimmed = trimmed
+        .replaceAll('the_monkey_and_the_wedge', 'monkey')
+        .replaceAll('the_jackal_and_the_war_drum', 'jackal')
+        .replaceAll('the_cunning_hare_and_the_lion', 'hare')
+        .replaceAll('the_blue_jackal', 'blue_jackal')
+        .replaceAll('the_loyal_mongoose', 'mongoose')
+        .replaceAll('the_lion_makers', 'subuddhi');
+
+    // 2. Absolute network URL
+    if (trimmed.startsWith('http://') || trimmed.startsWith('https://')) {
+      return trimmed;
     }
-    return path;
+
+    // 3. Server-relative path from defaultBaseUrl
+    final path = trimmed.startsWith('/') ? trimmed : '/$trimmed';
+    return '${ApiEndpoints.defaultBaseUrl}$path';
   }
 
-  String? get _lqip => images?['lqip'] as String?;
+  String? get _lqip => (images?['lqip'] ?? images?['placeholder']) as String?;
 
   @override
   Widget build(BuildContext context) {
@@ -44,10 +60,10 @@ class KathaProgressiveImage extends StatelessWidget {
     return AspectRatio(
       aspectRatio: aspectRatio,
       child: Container(
-        color: AppColors.cardSurface,
-        clipBehavior: Clip.antiAlias,
+        clipBehavior: borderRadius != null ? Clip.antiAlias : Clip.none,
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
+          color: AppColors.cardSurface,
+          borderRadius: borderRadius,
         ),
         child: Stack(
           fit: StackFit.expand,
@@ -57,14 +73,8 @@ class KathaProgressiveImage extends StatelessWidget {
               _buildLqipPlaceholder(lqipStr),
 
             // Layer 2: Full CDN Network Image with Smooth Cross-Fade
-            if (targetUrl != null)
+            if (targetUrl != null && targetUrl.isNotEmpty)
               _buildFullImage(targetUrl)
-            else if (assetUrl != null && assetUrl!.startsWith('assets/'))
-              Image.asset(
-                assetUrl!,
-                fit: fit,
-                errorBuilder: (context, error, stackTrace) => _buildErrorFallback(),
-              )
             else
               _buildErrorFallback(),
           ],
@@ -94,14 +104,6 @@ class KathaProgressiveImage extends StatelessWidget {
   }
 
   Widget _buildFullImage(String url) {
-    if (url.startsWith('assets/')) {
-      return Image.asset(
-        url,
-        fit: fit,
-        errorBuilder: (context, error, stackTrace) => _buildErrorFallback(),
-      );
-    }
-
     return Image.network(
       url,
       fit: fit,
@@ -116,43 +118,50 @@ class KathaProgressiveImage extends StatelessWidget {
         }
         return const SizedBox.shrink();
       },
-      errorBuilder: (context, error, stackTrace) {
-        // Fallback to local asset if network/CDN fails
-        if (assetUrl != null && assetUrl!.startsWith('assets/')) {
-          return Image.asset(assetUrl!, fit: fit);
-        }
-        return _buildErrorFallback();
-      },
+      errorBuilder: (context, error, stackTrace) => _buildErrorFallback(),
     );
   }
 
   Widget _buildErrorFallback() {
     return Container(
       color: AppColors.cardAlt,
-      child: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            const Icon(Icons.auto_stories, size: 36, color: AppColors.saffron),
-            if (altText != null && altText!.isNotEmpty) ...[
-              const SizedBox(height: 6),
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: Text(
-                  altText!,
-                  style: const TextStyle(
-                    fontSize: 11,
-                    color: AppColors.textSecondary,
-                    fontStyle: FontStyle.italic,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final isCompact = constraints.maxHeight < 80 || constraints.maxWidth < 80;
+          return Center(
+            child: Padding(
+              padding: const EdgeInsets.all(4.0),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(
+                    Icons.auto_stories,
+                    size: isCompact ? 22 : 36,
+                    color: AppColors.saffron,
                   ),
-                  textAlign: TextAlign.center,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                ),
+                  if (!isCompact && altText != null && altText!.isNotEmpty) ...[
+                    const SizedBox(height: 6),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 12),
+                      child: Text(
+                        altText!,
+                        style: const TextStyle(
+                          fontSize: 11,
+                          color: AppColors.textSecondary,
+                          fontStyle: FontStyle.italic,
+                        ),
+                        textAlign: TextAlign.center,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                  ],
+                ],
               ),
-            ],
-          ],
-        ),
+            ),
+          );
+        },
       ),
     );
   }

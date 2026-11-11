@@ -37,6 +37,17 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   }
 
   @override
+  void didUpdateWidget(KathaReaderPage oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.storyId != widget.storyId) {
+      final lang = context.read<LocaleBloc>().state.locale.languageCode;
+      context.read<KathaReaderBloc>().add(
+            StartStoryReaderEvent(storyId: widget.storyId, languageCode: lang),
+          );
+    }
+  }
+
+  @override
   void dispose() {
     _scrollController.dispose();
     super.dispose();
@@ -60,7 +71,9 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
       },
       child: BlocBuilder<KathaReaderBloc, KathaReaderState>(
         builder: (context, state) {
-          if (state is KathaReaderLoading || state is KathaReaderInitial) {
+          if (state is KathaReaderLoading ||
+              state is KathaReaderInitial ||
+              (state is KathaReaderLoaded && state.story.id != widget.storyId)) {
             return const Scaffold(
               backgroundColor: AppColors.pearlSurface,
               body: Center(child: CircularProgressIndicator(color: AppColors.saffron)),

@@ -15,6 +15,7 @@ class KathaUniverse extends Equatable {
   final String? longDescriptionGu;
   final String? longDescriptionHi;
   final String coverAssetUrl;
+  final Map<String, dynamic>? images;
   final int displayOrder;
   final KathaContentStatus status;
   final int storiesCount;
@@ -32,6 +33,7 @@ class KathaUniverse extends Equatable {
     this.longDescriptionGu,
     this.longDescriptionHi,
     required this.coverAssetUrl,
+    this.images,
     required this.displayOrder,
     this.status = KathaContentStatus.published,
     this.storiesCount = 0,
@@ -56,22 +58,26 @@ class KathaUniverse extends Equatable {
   }
 
   factory KathaUniverse.fromJson(Map<String, dynamic> json) {
+    final fallbackTitle = (json['titleEn'] ?? json['title_en'] ?? json['title']) as String? ?? '';
+    final fallbackDesc = (json['shortDescriptionEn'] ?? json['short_description_en'] ?? json['shortDescription'] ?? json['short_description'] ?? json['description']) as String? ?? '';
+
     return KathaUniverse(
       id: (json['id'] ?? json['_id']) as String? ?? '',
-      slug: json['slug'] as String? ?? '',
-      titleEn: json['titleEn'] as String? ?? '',
-      titleGu: json['titleGu'] as String? ?? '',
-      titleHi: json['titleHi'] as String? ?? '',
-      shortDescriptionEn: json['shortDescriptionEn'] as String? ?? '',
-      shortDescriptionGu: json['shortDescriptionGu'] as String? ?? '',
-      shortDescriptionHi: json['shortDescriptionHi'] as String? ?? '',
-      longDescriptionEn: json['longDescriptionEn'] as String?,
-      longDescriptionGu: json['longDescriptionGu'] as String?,
-      longDescriptionHi: json['longDescriptionHi'] as String?,
-      coverAssetUrl: json['coverAssetUrl'] as String? ?? '',
-      displayOrder: (json['displayOrder'] as num?)?.toInt() ?? 0,
+      slug: (json['slug']) as String? ?? '',
+      titleEn: (json['titleEn'] ?? json['title_en'] ?? json['title']) as String? ?? fallbackTitle,
+      titleGu: (json['titleGu'] ?? json['title_gu']) as String? ?? fallbackTitle,
+      titleHi: (json['titleHi'] ?? json['title_hi']) as String? ?? fallbackTitle,
+      shortDescriptionEn: (json['shortDescriptionEn'] ?? json['short_description_en'] ?? json['shortDescription'] ?? json['short_description']) as String? ?? fallbackDesc,
+      shortDescriptionGu: (json['shortDescriptionGu'] ?? json['short_description_gu']) as String? ?? fallbackDesc,
+      shortDescriptionHi: (json['shortDescriptionHi'] ?? json['short_description_hi']) as String? ?? fallbackDesc,
+      longDescriptionEn: (json['longDescriptionEn'] ?? json['long_description_en'] ?? json['longDescription'] ?? json['long_description']) as String?,
+      longDescriptionGu: (json['longDescriptionGu'] ?? json['long_description_gu']) as String?,
+      longDescriptionHi: (json['longDescriptionHi'] ?? json['long_description_hi']) as String?,
+      coverAssetUrl: (json['coverAssetUrl'] ?? json['cover_asset_url'] ?? json['coverUrl'] ?? json['cover_url'] ?? json['assetPath'] ?? json['asset_path']) as String? ?? '',
+      images: json['images'] as Map<String, dynamic>?,
+      displayOrder: ((json['displayOrder'] ?? json['display_order']) as num?)?.toInt() ?? 0,
       status: (json['status'] == 'draft') ? KathaContentStatus.draft : KathaContentStatus.published,
-      storiesCount: (json['storiesCount'] as num?)?.toInt() ?? 0,
+      storiesCount: ((json['storiesCount'] ?? json['stories_count']) as num?)?.toInt() ?? 0,
     );
   }
 
@@ -89,6 +95,7 @@ class KathaUniverse extends Equatable {
       if (longDescriptionGu != null) 'longDescriptionGu': longDescriptionGu,
       if (longDescriptionHi != null) 'longDescriptionHi': longDescriptionHi,
       'coverAssetUrl': coverAssetUrl,
+      if (images != null) 'images': images,
       'displayOrder': displayOrder,
       'status': status.name,
       'storiesCount': storiesCount,
@@ -106,6 +113,7 @@ class KathaUniverse extends Equatable {
         shortDescriptionGu,
         shortDescriptionHi,
         coverAssetUrl,
+        images,
         displayOrder,
         status,
         storiesCount,

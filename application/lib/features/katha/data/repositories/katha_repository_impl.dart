@@ -8,7 +8,6 @@ import '../../domain/entities/story.dart';
 import '../../domain/entities/universe.dart';
 import '../../domain/repositories/katha_repository.dart';
 import '../datasources/katha_local_datasource.dart';
-import '../datasources/katha_mock_data.dart';
 import '../datasources/katha_remote_datasource.dart';
 
 class KathaRepositoryImpl implements KathaRepository {
@@ -22,176 +21,120 @@ class KathaRepositoryImpl implements KathaRepository {
 
   @override
   Future<Result<List<KathaUniverse>>> getUniverses() async {
-    try {
-      // 1. Try local cache first (Instant 0ms UI load)
-      final cached = await localDataSource.getCachedUniverses();
-
-      // Trigger background sync if remote available
-      if (remoteDataSource != null) {
-        _syncUniversesInBackground();
-      }
-
-      if (cached != null && cached.isNotEmpty) {
-        return Success(cached);
-      }
-
-      // 2. If no cache, try remote immediately
-      if (remoteDataSource != null) {
+    // 1. Prioritize Remote API for fresh dynamic data
+    if (remoteDataSource != null) {
+      try {
         final remote = await remoteDataSource!.getUniverses();
         if (remote.isNotEmpty) {
           await localDataSource.cacheUniverses(remote);
           return Success(remote);
         }
-      }
-
-      // 3. Fallback to bundled mock data
-      final list = List<KathaUniverse>.from(KathaMockData.universes)
-        ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
-      return Success(list);
-    } catch (e) {
-      // Offline fallback
-      final list = List<KathaUniverse>.from(KathaMockData.universes)
-        ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
-      return Success(list);
+      } catch (_) {}
     }
-  }
 
-  void _syncUniversesInBackground() async {
+    // 2. Offline fallback: local cache
     try {
-      final remote = await remoteDataSource!.getUniverses();
-      if (remote.isNotEmpty) {
-        await localDataSource.cacheUniverses(remote);
+      final cached = await localDataSource.getCachedUniverses();
+      if (cached != null && cached.isNotEmpty) {
+        return Success(cached);
       }
     } catch (_) {}
+
+    return const Error(ServerFailure('Failed to load universes from network'));
   }
 
   @override
   Future<Result<KathaUniverse>> getUniverse(String universeId) async {
-    try {
-      final universesRes = await getUniverses();
-      if (universesRes is Success<List<KathaUniverse>>) {
-        final universe = universesRes.data.firstWhere(
-          (u) => u.id == universeId || u.slug == universeId,
-          orElse: () => throw Exception('Universe not found: $universeId'),
-        );
-        return Success(universe);
-      }
-      return Error(NotFoundFailure('Universe not found: $universeId'));
-    } catch (e) {
-      return Error(NotFoundFailure(e.toString()));
+    // 1. Prioritize Remote API
+    if (remoteDataSource != null) {
+      try {
+        final remote = await remoteDataSource!.getUniverse(universeId);
+        return Success(remote);
+      } catch (_) {}
     }
+
+    // 2. Offline fallback: local cache
+    try {
+      final cachedList = await localDataSource.getCachedUniverses();
+      if (cachedList != null && cachedList.isNotEmpty) {
+        final found = cachedList.where((u) => u.id == universeId || u.slug == universeId);
+        if (found.isNotEmpty) {
+          return Success(found.first);
+        }
+      }
+    } catch (_) {}
+
+    return Error(NotFoundFailure('Universe not found: $universeId'));
   }
 
   @override
   Future<Result<List<KathaStory>>> getStories(String universeId) async {
-    try {
-      // 1. Try local cache first
-      final cached = await localDataSource.getCachedStories(universeId);
-      if (remoteDataSource != null) {
-        _syncStoriesInBackground(universeId);
-      }
-
-      if (cached != null && cached.isNotEmpty) {
-        return Success(cached);
-      }
-
-      // 2. Fetch from remote
-      if (remoteDataSource != null) {
+    // 1. Prioritize Remote API
+    if (remoteDataSource != null) {
+      try {
         final remote = await remoteDataSource!.getStories(universeId: universeId);
         if (remote.isNotEmpty) {
           await localDataSource.cacheStories(universeId, remote);
           return Success(remote);
         }
-      }
-
-      // 3. Fallback to mock data
-      final stories = KathaMockData.stories
-          .where((s) => s.universeId == universeId)
-          .toList()
-        ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
-      return Success(stories);
-    } catch (e) {
-      final stories = KathaMockData.stories
-          .where((s) => s.universeId == universeId)
-          .toList()
-        ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
-      return Success(stories);
+      } catch (_) {}
     }
-  }
 
-  void _syncStoriesInBackground(String universeId) async {
+    // 2. Offline fallback: local cache
     try {
-      final remote = await remoteDataSource!.getStories(universeId: universeId);
-      if (remote.isNotEmpty) {
-        await localDataSource.cacheStories(universeId, remote);
+      final cached = await localDataSource.getCachedStories(universeId);
+      if (cached != null && cached.isNotEmpty) {
+        return Success(cached);
       }
     } catch (_) {}
+
+    return const Error(ServerFailure('Failed to load stories from network'));
   }
 
   @override
   Future<Result<KathaStory>> getStory(String storyId) async {
+    // 1. Prioritize Remote API
+    if (remoteDataSource != null) {
+      try {
+        final remote = await remoteDataSource!.getStory(storyId);
+        await localDataSource.cacheStory(remote);
+        return Success(remote);
+      } catch (_) {}
+    }
+
+    // 2. Offline fallback: local cache
     try {
-      // 1. Check local cache
       final cached = await localDataSource.getCachedStory(storyId);
       if (cached != null) {
         return Success(cached);
       }
+    } catch (_) {}
 
-      // 2. Fetch remote
-      if (remoteDataSource != null) {
-        final remote = await remoteDataSource!.getStory(storyId);
-        await localDataSource.cacheStory(remote);
-        return Success(remote);
-      }
-
-      // 3. Fallback to mock data
-      final story = KathaMockData.stories.firstWhere(
-        (s) => s.id == storyId || s.slug == storyId,
-        orElse: () => throw Exception('Story not found: $storyId'),
-      );
-      return Success(story);
-    } catch (e) {
-      return Error(NotFoundFailure(e.toString()));
-    }
+    return Error(NotFoundFailure('Failed to load story: $storyId'));
   }
 
   @override
   Future<Result<List<KathaSegment>>> getStoryFeed(String storyId, {String languageCode = 'gu'}) async {
-    try {
-      // 1. Check local cache
-      final cached = await localDataSource.getCachedSegments(storyId);
-      if (cached != null && cached.isNotEmpty) {
-        if (remoteDataSource != null) {
-          _syncStoryFeedInBackground(storyId);
-        }
-        return Success(cached);
-      }
-
-      // 2. Fetch from remote
-      if (remoteDataSource != null) {
-        final remote = await remoteDataSource!.getSegments(storyId);
+    // 1. Prioritize Remote API
+    if (remoteDataSource != null) {
+      try {
+        final remote = await remoteDataSource!.getSegments(storyId, lang: languageCode);
         if (remote.isNotEmpty) {
           await localDataSource.cacheSegments(storyId, remote);
           return Success(remote);
         }
-      }
-
-      // 3. Fallback to mock data
-      final segments = KathaMockData.segmentsByStoryId[storyId] ?? [];
-      return Success(segments);
-    } catch (e) {
-      final segments = KathaMockData.segmentsByStoryId[storyId] ?? [];
-      return Success(segments);
+      } catch (_) {}
     }
-  }
 
-  void _syncStoryFeedInBackground(String storyId) async {
+    // 2. Offline fallback: local cache
     try {
-      final remote = await remoteDataSource!.getSegments(storyId);
-      if (remote.isNotEmpty) {
-        await localDataSource.cacheSegments(storyId, remote);
+      final cached = await localDataSource.getCachedSegments(storyId);
+      if (cached != null && cached.isNotEmpty) {
+        return Success(cached);
       }
     } catch (_) {}
+
+    return Error(ServerFailure('Failed to load story feed for: $storyId'));
   }
 
   @override
@@ -199,21 +142,11 @@ class KathaRepositoryImpl implements KathaRepository {
     try {
       if (remoteDataSource != null) {
         final remote = await remoteDataSource!.searchStories(query, lang: languageCode);
-        if (remote.isNotEmpty) {
-          return Success(remote);
-        }
+        return Success(remote);
       }
-
-      final q = query.toLowerCase().trim();
-      final results = KathaMockData.stories.where((s) {
-        return s.titleEn.toLowerCase().contains(q) ||
-            s.titleGu.toLowerCase().contains(q) ||
-            s.titleHi.toLowerCase().contains(q) ||
-            s.introductionEn.toLowerCase().contains(q);
-      }).toList();
-      return Success(results);
+      return const Error(ServerFailure('Remote data source unavailable for search'));
     } catch (e) {
-      return Error(ServerFailure(e.toString()));
+      return Error(ServerFailure('Failed to search stories: ${e.toString()}'));
     }
   }
 

@@ -9,6 +9,7 @@ import '../bloc/universe/katha_universe_bloc.dart';
 import '../bloc/universe/katha_universe_event.dart';
 import '../bloc/universe/katha_universe_state.dart';
 import '../widgets/katha_app_bar.dart';
+import '../widgets/katha_progressive_image.dart';
 import '../widgets/katha_story_card.dart';
 
 class KathaUniverseDetailPage extends StatefulWidget {
@@ -121,12 +122,12 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
                       background: Stack(
                         fit: StackFit.expand,
                         children: [
-                          Image.asset(
-                            universe.coverAssetUrl,
+                          KathaProgressiveImage(
+                            assetUrl: universe.coverAssetUrl,
+                            images: universe.images,
+                            altText: title,
+                            aspectRatio: 16 / 9,
                             fit: BoxFit.cover,
-                            errorBuilder: (context, error, stackTrace) => Container(
-                              color: AppColors.saffronDark,
-                            ),
                           ),
                           Container(
                             decoration: BoxDecoration(

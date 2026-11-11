@@ -16,6 +16,7 @@ class KathaStory extends Equatable {
   final String retellingNoteGu;
   final String retellingNoteHi;
   final String coverAssetUrl;
+  final Map<String, dynamic>? images;
   final int displayOrder;
   final KathaContentStatus status;
   final int contentVersion;
@@ -36,6 +37,7 @@ class KathaStory extends Equatable {
     required this.retellingNoteGu,
     required this.retellingNoteHi,
     required this.coverAssetUrl,
+    this.images,
     required this.displayOrder,
     this.status = KathaContentStatus.published,
     this.contentVersion = 1,
@@ -62,29 +64,34 @@ class KathaStory extends Equatable {
   }
 
   factory KathaStory.fromJson(Map<String, dynamic> json) {
-    final rawSources = json['sources'] as List<dynamic>? ?? [];
+    final rawSources = (json['sources'] as List<dynamic>?) ?? [];
     final sources = rawSources
         .map((s) => KathaSource.fromJson(s as Map<String, dynamic>))
         .toList();
 
+    final fallbackTitle = (json['titleEn'] ?? json['title_en'] ?? json['title']) as String? ?? '';
+    final fallbackIntro = (json['introductionEn'] ?? json['introduction_en'] ?? json['introduction']) as String? ?? '';
+    final fallbackRetelling = (json['retellingNoteEn'] ?? json['retelling_note_en'] ?? json['retellingNote'] ?? json['retelling_note']) as String? ?? '';
+
     return KathaStory(
       id: (json['id'] ?? json['_id']) as String? ?? '',
-      universeId: json['universeId'] as String? ?? 'u-ancient-wisdom',
-      slug: json['slug'] as String? ?? '',
-      titleEn: json['titleEn'] as String? ?? '',
-      titleGu: json['titleGu'] as String? ?? '',
-      titleHi: json['titleHi'] as String? ?? '',
-      introductionEn: json['introductionEn'] as String? ?? '',
-      introductionGu: json['introductionGu'] as String? ?? '',
-      introductionHi: json['introductionHi'] as String? ?? '',
-      retellingNoteEn: json['retellingNoteEn'] as String? ?? '',
-      retellingNoteGu: json['retellingNoteGu'] as String? ?? '',
-      retellingNoteHi: json['retellingNoteHi'] as String? ?? '',
-      coverAssetUrl: json['coverAssetUrl'] as String? ?? '',
-      displayOrder: (json['displayOrder'] as num?)?.toInt() ?? 0,
+      universeId: (json['universeId'] ?? json['universe_id']) as String? ?? 'u-ancient-wisdom',
+      slug: (json['slug']) as String? ?? '',
+      titleEn: (json['titleEn'] ?? json['title_en'] ?? json['title']) as String? ?? fallbackTitle,
+      titleGu: (json['titleGu'] ?? json['title_gu']) as String? ?? fallbackTitle,
+      titleHi: (json['titleHi'] ?? json['title_hi']) as String? ?? fallbackTitle,
+      introductionEn: (json['introductionEn'] ?? json['introduction_en'] ?? json['introduction']) as String? ?? fallbackIntro,
+      introductionGu: (json['introductionGu'] ?? json['introduction_gu']) as String? ?? fallbackIntro,
+      introductionHi: (json['introductionHi'] ?? json['introduction_hi']) as String? ?? fallbackIntro,
+      retellingNoteEn: (json['retellingNoteEn'] ?? json['retelling_note_en'] ?? json['retellingNote'] ?? json['retelling_note']) as String? ?? fallbackRetelling,
+      retellingNoteGu: (json['retellingNoteGu'] ?? json['retelling_note_gu']) as String? ?? fallbackRetelling,
+      retellingNoteHi: (json['retellingNoteHi'] ?? json['retelling_note_hi']) as String? ?? fallbackRetelling,
+      coverAssetUrl: (json['coverAssetUrl'] ?? json['cover_asset_url'] ?? json['coverUrl'] ?? json['cover_url'] ?? json['assetPath'] ?? json['asset_path']) as String? ?? '',
+      images: json['images'] as Map<String, dynamic>?,
+      displayOrder: ((json['displayOrder'] ?? json['display_order']) as num?)?.toInt() ?? 0,
       status: (json['status'] == 'draft') ? KathaContentStatus.draft : KathaContentStatus.published,
-      contentVersion: (json['contentVersion'] as num?)?.toInt() ?? 1,
-      totalSegments: (json['totalSegments'] as num?)?.toInt() ?? 1,
+      contentVersion: ((json['contentVersion'] ?? json['content_version']) as num?)?.toInt() ?? 1,
+      totalSegments: ((json['totalSegments'] ?? json['total_segments']) as num?)?.toInt() ?? 1,
       sources: sources,
     );
   }
@@ -104,6 +111,7 @@ class KathaStory extends Equatable {
       'retellingNoteGu': retellingNoteGu,
       'retellingNoteHi': retellingNoteHi,
       'coverAssetUrl': coverAssetUrl,
+      if (images != null) 'images': images,
       'displayOrder': displayOrder,
       'status': status.name,
       'contentVersion': contentVersion,
@@ -127,6 +135,7 @@ class KathaStory extends Equatable {
         retellingNoteGu,
         retellingNoteHi,
         coverAssetUrl,
+        images,
         displayOrder,
         status,
         contentVersion,

@@ -3,6 +3,7 @@ import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../domain/entities/story.dart';
 import '../../domain/entities/universe.dart';
+import 'katha_progressive_image.dart';
 
 class KathaStoryCard extends StatelessWidget {
   final KathaStory story;
@@ -56,14 +57,12 @@ class KathaStoryCard extends StatelessWidget {
                     width: 76,
                     height: 76,
                     color: AppColors.cardAlt,
-                    child: Image.asset(
-                      story.coverAssetUrl,
+                    child: KathaProgressiveImage(
+                      assetUrl: story.coverAssetUrl,
+                      images: story.images,
+                      altText: title,
+                      aspectRatio: 1.0,
                       fit: BoxFit.cover,
-                      errorBuilder: (context, error, stackTrace) => const Icon(
-                        Icons.auto_stories,
-                        size: 32,
-                        color: AppColors.saffron,
-                      ),
                     ),
                   ),
                 ),
