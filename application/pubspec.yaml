@@ -2,7 +2,7 @@ name: bhaktivaani
 description: "ANVAY अन्वय — Sacred Devotional Gujarati Hymns, Stotras, Aartis and Chalisas."
 publish_to: 'none'
 
-version: 0.5.0+5
+version: 0.6.0+6
 
 environment:
   sdk: ^3.12.2
