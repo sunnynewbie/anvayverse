@@ -85,6 +85,21 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.5",
       "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.5/anvay-v0.5.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.7",
+      "buildNumber": 7,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-12T18:47:41.830Z",
+      "apkFileName": "anvay-v0.7.apk",
+      "apkSizeBytes": 59875063,
+      "apkSizeMb": 57.1,
+      "sha256": "3195a6677b4530b6c8a50444c61d8125b7e1373a87882902d7b634e3355829b4",
+      "notes": "- 98929f3 feat(app): implement pagination and infinite scroll across katha universes and stories\n- d7a806b feat(reader): support multi-stanza selection and verse ranges in sacred share cards\n- a33d5b4 feat(reader): visual social share cards with subtle corner watermark and Built-in Kotlin migration\n- 1237988 feat(app): add tap-to-share stanza visual cards for stories & deep links\n- 8f518f8 feat(katha): dynamic cdn images with cached_network_image, versioned cache invalidation, and remote-first reader feed",
+      "archivePath": "archive/apks/anvay-v0.7.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.7",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.7/anvay-v0.7.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }
