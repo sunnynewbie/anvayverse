@@ -18,6 +18,7 @@ const mediaAssetsRouter = require('./routes/media_assets');
 const languagesRouter = require('./routes/languages');
 const eventsRouter = require('./routes/events');
 const kathaRouter = require('./routes/katha');
+const shareRouter = require('./routes/share');
 const { swaggerSpec } = require('./swagger');
 const swaggerUi = require('swagger-ui-express');
 const { ApiShield } = require('../../packages/api_shield_node');
@@ -34,7 +35,10 @@ const shield = new ApiShield({
     /^\/api\/health/,
     /^\/api\/docs/,
     /^\/api\/events/,
+    /^\/api\/share(\/.*)?$/,
     /^\/api\/shield\/handshake/,
+    /^\/r(\/.*)?$/,
+    /^\/\.well-known(\/.*)?$/,
     /^\/favicon\.ico/,
   ],
   maxSkewSeconds: 60,
@@ -75,6 +79,15 @@ app.use(rateLimit({
 const path = require('path');
 const publicDir = path.resolve(__dirname, '../../public');
 
+// Android App Links & iOS Universal Links association files
+app.use('/.well-known', express.static(path.join(publicDir, '.well-known'), {
+  dotfiles: 'allow',
+  setHeaders: (res, filePath) => {
+    res.setHeader('Content-Type', 'application/json');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+  }
+}));
+
 // Strict static asset serving with security headers, traversal protection, and dotfile denial
 app.use(express.static(publicDir, {
   dotfiles: 'deny',
@@ -97,6 +110,9 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(publicDir, 'index.html'));
 });
 
+// Universal Link & Social Share Web Fallback (Sacred Reader Web Preview)
+app.get('/r/:slug/:stanzaIndex?', shareRouter.renderWebFallback);
+
 app.get('/api', (req, res) => {
   res.json({
     ok: true,
@@ -105,6 +121,7 @@ app.get('/api', (req, res) => {
     endpoints: {
       health: '/api/health',
       docs: '/api/docs',
+      share: '/api/share/:slug/:stanzaIndex?',
       languages: '/api/languages',
       katha: '/api/katha',
       works: '/api/works',
@@ -114,6 +131,9 @@ app.get('/api', (req, res) => {
     }
   });
 });
+
+// Public Social Share Metadata API
+app.get('/api/share/:slug/:stanzaIndex?', shareRouter.getShareMetadata);
 
 // Health is public
 app.get('/api/health', async (req, res) => {

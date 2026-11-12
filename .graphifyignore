@@ -1,0 +1,9 @@
+# graphify ignore patterns
+# Exclude test files, test suites, and test mocks to focus on core production architecture
+**/test/**
+**/tests/**
+**/*test*
+**/*Test*
+**/*Tests*
+scripts/verify_*.js
+scripts/test_*.py

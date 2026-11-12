@@ -11,8 +11,36 @@ import '../bloc/home/katha_home_state.dart';
 import '../widgets/katha_app_bar.dart';
 import '../widgets/katha_universe_card.dart';
 
-class KathaExplorePage extends StatelessWidget {
+class KathaExplorePage extends StatefulWidget {
   const KathaExplorePage({super.key});
+
+  @override
+  State<KathaExplorePage> createState() => _KathaExplorePageState();
+}
+
+class _KathaExplorePageState extends State<KathaExplorePage> {
+  late final ScrollController _scrollController;
+
+  @override
+  void initState() {
+    super.initState();
+    _scrollController = ScrollController()..addListener(_onScroll);
+  }
+
+  @override
+  void dispose() {
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  void _onScroll() {
+    if (!_scrollController.hasClients) return;
+    final maxScroll = _scrollController.position.maxScrollExtent;
+    final currentScroll = _scrollController.position.pixels;
+    if (maxScroll - currentScroll <= 300) {
+      context.read<KathaHomeBloc>().add(const LoadMoreKathaUniversesEvent());
+    }
+  }
 
   void _handleBack(BuildContext context) {
     if (context.canPop()) {
@@ -63,25 +91,51 @@ class KathaExplorePage extends StatelessWidget {
 
             if (state is KathaHomeLoaded) {
               final universes = state.data.universes;
-              return GridView.builder(
-                padding: const EdgeInsets.all(16),
-                itemCount: universes.length,
-                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 2,
-                  crossAxisSpacing: 12,
-                  mainAxisSpacing: 12,
-                  childAspectRatio: 0.76,
-                ),
-                itemBuilder: (context, index) {
-                  final universe = universes[index];
-                  return KathaUniverseCard(
-                    universe: universe,
-                    activeLanguage: activeLanguage,
-                    onTap: () {
-                      context.push('/katha/universe/${universe.id}');
-                    },
-                  );
-                },
+              return CustomScrollView(
+                controller: _scrollController,
+                physics: const BouncingScrollPhysics(),
+                slivers: [
+                  SliverPadding(
+                    padding: const EdgeInsets.all(16),
+                    sliver: SliverGrid(
+                      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: 2,
+                        crossAxisSpacing: 12,
+                        mainAxisSpacing: 12,
+                        childAspectRatio: 0.76,
+                      ),
+                      delegate: SliverChildBuilderDelegate(
+                        (context, index) {
+                          final universe = universes[index];
+                          return KathaUniverseCard(
+                            universe: universe,
+                            activeLanguage: activeLanguage,
+                            onTap: () {
+                              context.push('/katha/universe/${universe.id}');
+                            },
+                          );
+                        },
+                        childCount: universes.length,
+                      ),
+                    ),
+                  ),
+                  if (state.isLoadingMore)
+                    const SliverToBoxAdapter(
+                      child: Padding(
+                        padding: EdgeInsets.symmetric(vertical: 16),
+                        child: Center(
+                          child: SizedBox(
+                            width: 24,
+                            height: 24,
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2,
+                              color: AppColors.saffron,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
               );
             }
 

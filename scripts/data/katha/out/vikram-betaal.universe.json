@@ -1,0 +1,20 @@
+{
+  "_id": "u-vikram-betaal",
+  "slug": "vikram-betaal",
+  "titleEn": "Vikram & Betaal (Kathasaritsagara)",
+  "titleHi": "विक्रम और बेताल (कथासरित्सागर)",
+  "titleGu": "વિક્રમ અને બેતાલ (કથાસરિત્સાગર)",
+  "shortDescriptionEn": "King Vikramaditya, the Betaal, and twenty-five riddles of justice, duty and wisdom from Somadeva's Kathasaritsagara.",
+  "shortDescriptionHi": "राजा विक्रमादित्य, बेताल और न्याय, धर्म व बुद्धि की पच्चीस पहेलियाँ — सोमदेव के कथासरित्सागर से।",
+  "shortDescriptionGu": "રાજા વિક્રમાદિત્ય, બેતાલ અને ન્યાય, ધર્મ તથા બુદ્ધિની પચીસ પહેલીઓ — સોમદેવના કથાસરિત્સાગરમાંથી.",
+  "longDescriptionEn": "Drawn from the Vetala Panchavimshati (Book 12 of Somadeva's 11th-century Kathasaritsagara), these tales follow King Vikramaditya as he carries the Betaal from a cremation-ground banyan tree. Each night the Betaal tells a story ending in a moral riddle; if the king knows the answer he must speak, and the Betaal flies back to the tree.",
+  "longDescriptionHi": null,
+  "longDescriptionGu": null,
+  "coverAssetUrl": "",
+  "displayOrder": 5,
+  "status": "draft",
+  "storiesCount": 26,
+  "primarySourceWork": "Kathasaritsagara (Book 12: Shashankavati / Vetala Panchavimshati)",
+  "traditionVersion": "Somadeva (11th Century CE, Kashmiri Sanskrit Recension)",
+  "importBatch": "katha-vikram-betaal-universe.csv"
+}

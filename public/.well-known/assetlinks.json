@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bhaktivaani.bhaktivaani",
+      "sha256_cert_fingerprints": [
+        "14:6D:E9:7F:0F:52:EC:4B:31:98:A2:76:F8:79:33:6E:7A:B3:36:99:A5:76:D9:6A:F9:3B:56:56:4C:C8:55:01"
+      ]
+    }
+  }
+]

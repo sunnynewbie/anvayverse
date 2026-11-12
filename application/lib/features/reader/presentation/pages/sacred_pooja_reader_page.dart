@@ -2,16 +2,25 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:wakelock_plus/wakelock_plus.dart';
+import '../services/sacred_share_service.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_locale.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/utils/indic_transliterator.dart';
 import '../bloc/reader_bloc.dart';
+import '../widgets/sacred_share_card.dart';
+import '../widgets/stanza_share_bottom_sheet.dart';
 
 class SacredPoojaReaderPage extends StatefulWidget {
-  const SacredPoojaReaderPage({super.key});
+  final String? initialWorkSlug;
+  final int? initialStanzaIndex;
+
+  const SacredPoojaReaderPage({
+    super.key,
+    this.initialWorkSlug,
+    this.initialStanzaIndex,
+  });
 
   @override
   State<SacredPoojaReaderPage> createState() => _SacredPoojaReaderPageState();
@@ -20,14 +29,23 @@ class SacredPoojaReaderPage extends StatefulWidget {
 class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
   final ScrollController _scrollController = ScrollController();
   Timer? _autoScrollTimer;
+  bool _didInitialScroll = false;
 
   @override
   void initState() {
     super.initState();
     // Keep screen awake during sacred chanting
     try {
-      WakelockPlus.enable();
+      const SacredShareService().setWakelock(true);
     } catch (_) {}
+
+    if (widget.initialWorkSlug != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) {
+          context.read<ReaderBloc>().add(OpenWorkBySlugEvent(widget.initialWorkSlug!));
+        }
+      });
+    }
   }
 
   @override
@@ -35,9 +53,39 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     _autoScrollTimer?.cancel();
     _scrollController.dispose();
     try {
-      WakelockPlus.disable();
+      const SacredShareService().setWakelock(false);
     } catch (_) {}
     super.dispose();
+  }
+
+  List<ShareStanzaItem> _buildShareStanzaItems({
+    required dynamic work,
+    required String langCode,
+  }) {
+    final int total = (work.stanzas.length as int);
+    return [
+      for (int i = 0; i < total; i++) ...[
+        () {
+          final st = work.stanzas[i];
+          final String original = st.text;
+          final String? deva = st.textDeva;
+          final String localized;
+          if ((langCode == 'hi' || langCode == 'sa' || langCode == 'mr') &&
+              deva != null &&
+              deva.isNotEmpty) {
+            localized = deva;
+          } else {
+            localized = IndicTransliterator.transliterate(original, langCode);
+          }
+          return ShareStanzaItem(
+            order: i + 1,
+            label: st.label.forLocale(langCode),
+            textPrimary: localized,
+            textSecondary: st.iast,
+          );
+        }(),
+      ],
+    ];
   }
 
   void _handleAutoScroll(bool isScrolling, double speed) {
@@ -65,6 +113,27 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     return BlocConsumer<ReaderBloc, ReaderState>(
       listener: (context, state) {
         _handleAutoScroll(state.isAutoScrolling, state.scrollSpeed);
+        if (!_didInitialScroll &&
+            widget.initialStanzaIndex != null &&
+            state.activeWork != null &&
+            state.activeWork!.stanzas.isNotEmpty) {
+          _didInitialScroll = true;
+          WidgetsBinding.instance.addPostFrameCallback((_) {
+            if (_scrollController.hasClients) {
+              final targetIdx = (widget.initialStanzaIndex! - 1)
+                  .clamp(0, state.activeWork!.stanzas.length - 1);
+              final max = _scrollController.position.maxScrollExtent;
+              if (max > 0) {
+                final targetOffset = max * (targetIdx / state.activeWork!.stanzas.length);
+                _scrollController.animateTo(
+                  targetOffset,
+                  duration: const Duration(milliseconds: 500),
+                  curve: Curves.easeOutCubic,
+                );
+              }
+            }
+          });
+        }
       },
       builder: (context, state) {
         if (state.isLoading) {
@@ -104,7 +173,15 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                 Column(
                   children: [
                     // Header Bar (Figma Frame 7:1365)
-                    _buildReaderHeader(context, localizedTitle, work.title.gujlish),
+                    _buildReaderHeader(
+                      context: context,
+                      titleGu: localizedTitle,
+                      titleEng: work.title.gujlish,
+                      work: work,
+                      currentShlokaIndex: state.currentShlokaIndex,
+                      scriptMode: state.scriptMode,
+                      langCode: langCode,
+                    ),
 
                     // Script Mode Toggle Bar (Figma 1:1)
                     _buildScriptModeBar(context, state.scriptMode),
@@ -134,6 +211,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                               return _buildEndingBenediction(localizedTitle, langCode);
                             }
                             final stanza = work.stanzas[index];
+                            final allItems = _buildShareStanzaItems(work: work, langCode: langCode);
                             return _buildStanzaCard(
                               stanzaNumber: index + 1,
                               totalCount: work.stanzas.length,
@@ -144,6 +222,10 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                               scriptMode: state.scriptMode,
                               fontSize: state.fontSize,
                               langCode: langCode,
+                              workTitleGu: localizedTitle,
+                              workTitleEn: work.title.gujlish,
+                              workSlug: work.slug,
+                              availableStanzas: allItems,
                             );
                           },
                         ),
@@ -173,7 +255,15 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     );
   }
 
-  Widget _buildReaderHeader(BuildContext context, String titleGu, String titleEng) {
+  Widget _buildReaderHeader({
+    required BuildContext context,
+    required String titleGu,
+    required String titleEng,
+    required dynamic work,
+    required int currentShlokaIndex,
+    required ScriptMode scriptMode,
+    required String langCode,
+  }) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       decoration: const BoxDecoration(
@@ -223,17 +313,60 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
               ],
             ),
           ),
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-            decoration: BoxDecoration(
-              color: AppColors.saffronLight,
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: AppColors.saffron.withValues(alpha: 0.3)),
-            ),
-            child: Text(
-              AppLocalizations.of(context).poojaMode,
-              style: const TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: AppColors.saffron),
-            ),
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Semantics(
+                label: 'Share verse',
+                button: true,
+                child: InkWell(
+                  onTap: () {
+                    final int total = (work.stanzas.length as int);
+                    if (total > 0) {
+                      final int idx = currentShlokaIndex.clamp(0, total - 1).toInt();
+                      final st = work.stanzas[idx];
+                      final allItems = _buildShareStanzaItems(work: work, langCode: langCode);
+                      StanzaShareBottomSheet.show(
+                        context,
+                        workTitleGu: titleGu,
+                        workTitleEn: titleEng,
+                        stanzaLabel: st.label.forLocale(langCode),
+                        stanzaOrder: idx + 1,
+                        totalStanzas: total,
+                        textPrimary: allItems[idx].textPrimary,
+                        textSecondary: st.iast,
+                        workSlug: work.slug,
+                        initialScriptMode: scriptMode,
+                        availableStanzas: allItems,
+                      );
+                    }
+                  },
+                  borderRadius: BorderRadius.circular(12),
+                  child: Container(
+                    padding: const EdgeInsets.all(5),
+                    margin: const EdgeInsets.only(right: 6),
+                    decoration: BoxDecoration(
+                      color: AppColors.saffronLight,
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: AppColors.saffron.withValues(alpha: 0.3)),
+                    ),
+                    child: const Icon(Icons.share_outlined, size: 14, color: AppColors.saffron),
+                  ),
+                ),
+              ),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                decoration: BoxDecoration(
+                  color: AppColors.saffronLight,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: AppColors.saffron.withValues(alpha: 0.3)),
+                ),
+                child: Text(
+                  AppLocalizations.of(context).poojaMode,
+                  style: const TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: AppColors.saffron),
+                ),
+              ),
+            ],
           ),
         ],
       ),
@@ -336,6 +469,10 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     required ScriptMode scriptMode,
     required double fontSize,
     required String langCode,
+    required String workTitleGu,
+    required String workTitleEn,
+    required String workSlug,
+    required List<ShareStanzaItem> availableStanzas,
   }) {
     // If the language uses Devanagari (Hindi, Sanskrit, Marathi) and textDeva is available, use it directly!
     // Otherwise transliterate original Gujarati text into the selected script.
@@ -381,9 +518,45 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                     letterSpacing: 0.5,
                   ),
                 ),
-                Text(
-                  '${AppLocalizations.of(context).shlok} $stanzaNumber / $totalCount',
-                  style: const TextStyle(fontSize: 10, color: AppColors.textMuted),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      '${AppLocalizations.of(context).shlok} $stanzaNumber / $totalCount',
+                      style: const TextStyle(fontSize: 10, color: AppColors.textMuted),
+                    ),
+                    const SizedBox(width: 8),
+                    Semantics(
+                      label: 'Share $label',
+                      button: true,
+                      child: InkWell(
+                        onTap: () {
+                          StanzaShareBottomSheet.show(
+                            context,
+                            workTitleGu: workTitleGu,
+                            workTitleEn: workTitleEn,
+                            stanzaLabel: label,
+                            stanzaOrder: stanzaNumber,
+                            totalStanzas: totalCount,
+                            textPrimary: localizedScriptText,
+                            textSecondary: iastText,
+                            workSlug: workSlug,
+                            initialScriptMode: scriptMode,
+                            availableStanzas: availableStanzas,
+                          );
+                        },
+                        borderRadius: BorderRadius.circular(16),
+                        child: const Padding(
+                          padding: EdgeInsets.all(4),
+                          child: Icon(
+                            Icons.share_outlined,
+                            size: 15,
+                            color: AppColors.saffron,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ],
             ),

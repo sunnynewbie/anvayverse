@@ -15,3 +15,12 @@ class LoadKathaUniverseEvent extends KathaUniverseEvent {
   @override
   List<Object?> get props => [universeId];
 }
+
+class LoadMoreKathaStoriesEvent extends KathaUniverseEvent {
+  final String universeId;
+
+  const LoadMoreKathaStoriesEvent(this.universeId);
+
+  @override
+  List<Object?> get props => [universeId];
+}

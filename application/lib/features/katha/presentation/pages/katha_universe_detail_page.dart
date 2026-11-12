@@ -25,10 +25,28 @@ class KathaUniverseDetailPage extends StatefulWidget {
 }
 
 class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
+  late final ScrollController _scrollController;
+
   @override
   void initState() {
     super.initState();
+    _scrollController = ScrollController()..addListener(_onScroll);
     context.read<KathaUniverseBloc>().add(LoadKathaUniverseEvent(widget.universeId));
+  }
+
+  @override
+  void dispose() {
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  void _onScroll() {
+    if (!_scrollController.hasClients) return;
+    final maxScroll = _scrollController.position.maxScrollExtent;
+    final currentScroll = _scrollController.position.pixels;
+    if (maxScroll - currentScroll <= 300) {
+      context.read<KathaUniverseBloc>().add(LoadMoreKathaStoriesEvent(widget.universeId));
+    }
   }
 
   void _handleBack(BuildContext context) {
@@ -94,6 +112,7 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
               final desc = universe.getLongDescription(activeLanguage);
 
               return CustomScrollView(
+                controller: _scrollController,
                 physics: const BouncingScrollPhysics(),
                 slivers: [
                   SliverAppBar(
@@ -182,6 +201,20 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
                               },
                             );
                           }),
+                          if (state.isLoadingMore) ...[
+                            const SizedBox(height: 16),
+                            const Center(
+                              child: SizedBox(
+                                width: 24,
+                                height: 24,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2,
+                                  color: AppColors.saffron,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(height: 16),
+                          ],
                         ],
                       ),
                     ),

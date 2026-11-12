@@ -5,9 +5,9 @@ import '../../domain/entities/story.dart';
 import '../../domain/entities/universe.dart';
 
 abstract class KathaRemoteDataSource {
-  Future<List<KathaUniverse>> getUniverses();
+  Future<List<KathaUniverse>> getUniverses({int? page, int? limit, String? status});
   Future<KathaUniverse> getUniverse(String id);
-  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status});
+  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status, int? page, int? limit});
   Future<KathaStory> getStory(String idOrSlug, {String? lang});
   Future<List<KathaSegment>> getSegments(String storyId, {String? lang});
   Future<KathaSegment> getSegment(String segmentId, {String? lang});
@@ -21,8 +21,16 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
   KathaRemoteDataSourceImpl({required this.dioClient});
 
   @override
-  Future<List<KathaUniverse>> getUniverses() async {
-    final response = await dioClient.dio.get(ApiEndpoints.kathaUniverses);
+  Future<List<KathaUniverse>> getUniverses({int? page, int? limit, String? status}) async {
+    final queryParams = <String, dynamic>{};
+    if (page != null) queryParams['page'] = page;
+    if (limit != null) queryParams['limit'] = limit;
+    if (status != null) queryParams['status'] = status;
+
+    final response = await dioClient.dio.get(
+      ApiEndpoints.kathaUniverses,
+      queryParameters: queryParams.isNotEmpty ? queryParams : null,
+    );
     final data = response.data;
     if (data is Map && data['universes'] is List) {
       return (data['universes'] as List)
@@ -47,15 +55,23 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
   }
 
   @override
-  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status}) async {
+  Future<List<KathaStory>> getStories({
+    String? universeId,
+    String? lang,
+    String? status,
+    int? page,
+    int? limit,
+  }) async {
     final queryParams = <String, dynamic>{};
     if (universeId != null) queryParams['universeId'] = universeId;
     if (lang != null) queryParams['lang'] = lang;
     if (status != null) queryParams['status'] = status;
+    if (page != null) queryParams['page'] = page;
+    if (limit != null) queryParams['limit'] = limit;
 
     final response = await dioClient.dio.get(
       ApiEndpoints.kathaStories,
-      queryParameters: queryParams,
+      queryParameters: queryParams.isNotEmpty ? queryParams : null,
     );
     final data = response.data;
     if (data is Map && data['stories'] is List) {

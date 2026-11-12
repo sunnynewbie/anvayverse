@@ -10,3 +10,7 @@ abstract class KathaHomeEvent extends Equatable {
 class LoadKathaHomeEvent extends KathaHomeEvent {
   const LoadKathaHomeEvent();
 }
+
+class LoadMoreKathaUniversesEvent extends KathaHomeEvent {
+  const LoadMoreKathaUniversesEvent();
+}

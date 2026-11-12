@@ -18,11 +18,22 @@ class KathaUniverseLoading extends KathaUniverseState {
 
 class KathaUniverseLoaded extends KathaUniverseState {
   final KathaUniverseDetails details;
+  final bool isLoadingMore;
 
-  const KathaUniverseLoaded(this.details);
+  const KathaUniverseLoaded(this.details, {this.isLoadingMore = false});
 
   @override
-  List<Object?> get props => [details];
+  List<Object?> get props => [details, isLoadingMore];
+
+  KathaUniverseLoaded copyWith({
+    KathaUniverseDetails? details,
+    bool? isLoadingMore,
+  }) {
+    return KathaUniverseLoaded(
+      details ?? this.details,
+      isLoadingMore: isLoadingMore ?? this.isLoadingMore,
+    );
+  }
 }
 
 class KathaUniverseError extends KathaUniverseState {

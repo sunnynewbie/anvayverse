@@ -1,0 +1,280 @@
+{
+  "chapters": {
+    "75": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_75",
+      "retrievedAt": "2026-11-12T17:00:14.041799+00:00",
+      "revisionId": null,
+      "sha256": "d5cf6a7bda7135fb91ee71e40b388b0cfa1113c6c31fe22628600c1d6cfdd3c5",
+      "wordCount": 6534,
+      "storyCodes": [
+        "VB-00",
+        "VB-01"
+      ],
+      "file": "tawney-ch075.json"
+    },
+    "76": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_76",
+      "retrievedAt": "2026-11-12T17:00:18.970263+00:00",
+      "revisionId": null,
+      "sha256": "abdec6b8f9f8725509360c9a7829407e1e1baaf9345c435dbe42d081a989faca",
+      "wordCount": 2031,
+      "storyCodes": [
+        "VB-02"
+      ],
+      "file": "tawney-ch076.json"
+    },
+    "77": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_77",
+      "retrievedAt": "2026-11-12T17:00:38.302721+00:00",
+      "revisionId": null,
+      "sha256": "5f884195f56519b193d6b614fc5e50c97253489bdff326177e9d09c2b6935b38",
+      "wordCount": 3158,
+      "storyCodes": [
+        "VB-03"
+      ],
+      "file": "tawney-ch077.json"
+    },
+    "78": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_78",
+      "retrievedAt": "2026-11-12T17:00:43.124224+00:00",
+      "revisionId": null,
+      "sha256": "c0514f749cb0c3a3a842e3ad56bca1ec92b5a2fe3d1d48767bddb1cfa5d6219e",
+      "wordCount": 3615,
+      "storyCodes": [
+        "VB-04"
+      ],
+      "file": "tawney-ch078.json"
+    },
+    "79": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_79",
+      "retrievedAt": "2026-11-12T17:00:47.925331+00:00",
+      "revisionId": null,
+      "sha256": "ac31ef6dc23e4b2cb53459b883c6fd05594cca2444be68b73f1a34eb8819a652",
+      "wordCount": 7822,
+      "storyCodes": [
+        "VB-05"
+      ],
+      "file": "tawney-ch079.json"
+    },
+    "80": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_80",
+      "retrievedAt": "2026-11-12T17:00:53.009066+00:00",
+      "revisionId": null,
+      "sha256": "24ba99b36d0de6f23778f16235a38ad1557e268496a21762eda02c93cb917d10",
+      "wordCount": 6556,
+      "storyCodes": [
+        "VB-06"
+      ],
+      "file": "tawney-ch080.json"
+    },
+    "81": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_81",
+      "retrievedAt": "2026-11-12T17:00:58.019118+00:00",
+      "revisionId": null,
+      "sha256": "deaa8fd89184f6bbc020368239b50b424c342c1a566cbbe91f8d06d201045cd4",
+      "wordCount": 11056,
+      "storyCodes": [
+        "VB-07"
+      ],
+      "file": "tawney-ch081.json"
+    },
+    "82": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_82",
+      "retrievedAt": "2026-11-12T17:01:03.136880+00:00",
+      "revisionId": null,
+      "sha256": "7df9a0d80a493972d3cded0d4ec0fc423f531a37cf449c841d45def1c154edcf",
+      "wordCount": 7918,
+      "storyCodes": [
+        "VB-08"
+      ],
+      "file": "tawney-ch082.json"
+    },
+    "83": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_83",
+      "retrievedAt": "2026-11-12T17:01:08.521342+00:00",
+      "revisionId": null,
+      "sha256": "43ff5172b454817ba9b333ab3822a6b87a10ac5d610def4b28eb0f2348831897",
+      "wordCount": 4351,
+      "storyCodes": [
+        "VB-09"
+      ],
+      "file": "tawney-ch083.json"
+    },
+    "84": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_84",
+      "retrievedAt": "2026-11-12T17:01:13.037228+00:00",
+      "revisionId": null,
+      "sha256": "2d2d4a12415704ffca215753695ca0b79931741d728882ccf93835cdf76f5cdd",
+      "wordCount": 7510,
+      "storyCodes": [
+        "VB-10"
+      ],
+      "file": "tawney-ch084.json"
+    },
+    "85": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_85",
+      "retrievedAt": "2026-11-12T17:01:18.144991+00:00",
+      "revisionId": null,
+      "sha256": "1ab1ed6e7e5ae0ff7c5b5de55e1d8e3293e05e5e93c903a10288b7009ff7803c",
+      "wordCount": 5812,
+      "storyCodes": [
+        "VB-11"
+      ],
+      "file": "tawney-ch085.json"
+    },
+    "86": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_86",
+      "retrievedAt": "2026-11-12T17:01:23.533439+00:00",
+      "revisionId": null,
+      "sha256": "cf76c33bbccbfd43c68233d1a703257f6197f31c9ad331c733fd60afd5aa96db",
+      "wordCount": 14875,
+      "storyCodes": [
+        "VB-12"
+      ],
+      "file": "tawney-ch086.json"
+    },
+    "87": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_87",
+      "retrievedAt": "2026-11-12T17:01:28.052738+00:00",
+      "revisionId": null,
+      "sha256": "5c0aa8ff0117d11f00896dbd290b23c6ad5496104a32c2efb409d3845408f2ce",
+      "wordCount": 7471,
+      "storyCodes": [
+        "VB-13"
+      ],
+      "file": "tawney-ch087.json"
+    },
+    "88": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_88",
+      "retrievedAt": "2026-11-12T17:01:33.568133+00:00",
+      "revisionId": null,
+      "sha256": "f2b3e4d1bf7a61c74574c3bb57f2d96cdfbb00e03a7216ca3c5118d5ec8b64a8",
+      "wordCount": 5803,
+      "storyCodes": [
+        "VB-14"
+      ],
+      "file": "tawney-ch088.json"
+    },
+    "89": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_89",
+      "retrievedAt": "2026-11-12T17:01:38.814145+00:00",
+      "revisionId": null,
+      "sha256": "a0a923b2997aa1fa49343db5b2e36775ccaee273892d21900932deeb61f45351",
+      "wordCount": 11041,
+      "storyCodes": [
+        "VB-15"
+      ],
+      "file": "tawney-ch089.json"
+    },
+    "90": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_90",
+      "retrievedAt": "2026-11-12T17:01:45.380218+00:00",
+      "revisionId": null,
+      "sha256": "89e015bfa101c4ccc14a1508bfcbe1b74a1aa77c6473093ece09628976d56c48",
+      "wordCount": 18727,
+      "storyCodes": [
+        "VB-16"
+      ],
+      "file": "tawney-ch090.json"
+    },
+    "91": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_91",
+      "retrievedAt": "2026-11-12T17:01:50.703518+00:00",
+      "revisionId": null,
+      "sha256": "b293e9c04aca7d8d1882a7be5f804a146e488ef768894e9b6ed5de94a592f579",
+      "wordCount": 7513,
+      "storyCodes": [
+        "VB-17"
+      ],
+      "file": "tawney-ch091.json"
+    },
+    "92": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_92",
+      "retrievedAt": "2026-11-12T17:01:55.125982+00:00",
+      "revisionId": null,
+      "sha256": "5fa42d72ec18934cae87f0c7ca034132144b5944ac4f0b132389fb4007f6af30",
+      "wordCount": 11275,
+      "storyCodes": [
+        "VB-18"
+      ],
+      "file": "tawney-ch092.json"
+    },
+    "93": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_93",
+      "retrievedAt": "2026-11-12T17:02:00.172981+00:00",
+      "revisionId": null,
+      "sha256": "79f155aa6308d5734b1ac2e585ed3d8e03ef57bdd2a0d8e5512be5590a80d7b7",
+      "wordCount": 11188,
+      "storyCodes": [
+        "VB-19"
+      ],
+      "file": "tawney-ch093.json"
+    },
+    "94": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_94",
+      "retrievedAt": "2026-11-12T17:02:08.530205+00:00",
+      "revisionId": null,
+      "sha256": "9f46d5c7b2b78420a76ceb2bc78fb63391a6636d9bd7eba9a35747ee959d35ab",
+      "wordCount": 14161,
+      "storyCodes": [
+        "VB-20"
+      ],
+      "file": "tawney-ch094.json"
+    },
+    "95": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_95",
+      "retrievedAt": "2026-11-12T17:02:13.596104+00:00",
+      "revisionId": null,
+      "sha256": "b67608bbbc01e5ef7b84d63ee39397c9f3c2544e72332d9b0a12fd0958b56cf8",
+      "wordCount": 9136,
+      "storyCodes": [
+        "VB-21"
+      ],
+      "file": "tawney-ch095.json"
+    },
+    "96": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_96",
+      "retrievedAt": "2026-11-12T17:02:16.622126+00:00",
+      "revisionId": null,
+      "sha256": "53add6868faf18a0e2bc8e0469a17c5ee89706196fe499b2d61757f2a1d4f2f5",
+      "wordCount": 5860,
+      "storyCodes": [
+        "VB-22"
+      ],
+      "file": "tawney-ch096.json"
+    },
+    "97": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_97",
+      "retrievedAt": "2026-11-12T17:02:22.748354+00:00",
+      "revisionId": null,
+      "sha256": "2298f1306e3b6e2d126a32ab244c5cb69f0d5f2f518f34d12c8000fe489c1fbc",
+      "wordCount": 5878,
+      "storyCodes": [
+        "VB-23"
+      ],
+      "file": "tawney-ch097.json"
+    },
+    "98": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_98",
+      "retrievedAt": "2026-11-12T17:02:28.922611+00:00",
+      "revisionId": null,
+      "sha256": "12c1764d083f26a14fc81f71f1151c868ea5ff487a4581ee959cf48a83e0a926",
+      "wordCount": 7429,
+      "storyCodes": [
+        "VB-24"
+      ],
+      "file": "tawney-ch098.json"
+    },
+    "99": {
+      "url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_99",
+      "retrievedAt": "2026-11-12T17:02:33.250715+00:00",
+      "revisionId": null,
+      "sha256": "3e8bb099e9f6d1f4192c664ec502090e2cbb20809b8edba0026e294912a88e97",
+      "wordCount": 7588,
+      "storyCodes": [
+        "VB-25"
+      ],
+      "file": "tawney-ch099.json"
+    }
+  }
+}

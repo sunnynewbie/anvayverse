@@ -36,6 +36,18 @@ sources:
     tier: 1
     allowed: true
     use: Hindi verse text of public-domain works
+  - name: en-wikisource
+    apiUrl: ""
+    siteUrl: https://en.wikisource.org
+    robotsUrl: https://en.wikisource.org/robots.txt
+    robotsNote: "Checked 2026-11-12: /wiki/ article pages allowed for polite bots; /w/ (incl. api.php) disallowed; Crawl-delay 5 honoured"
+    licence: Public Domain (C. H. Tawney translation, 1884; translator d. 1922)
+    termsUrl: https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+    tier: 1
+    allowed: true
+    scope: "The Katha Sarit Sagara, Vol. 2, Book XII Ch. 75-99 (Vetala Panchavimshati) only"
+    use: KATHA Vikram & Betaal source text (Crawl4AI, /wiki/ pages only, >=5s between requests)
+    note: "Human approved 2026-11-12. Project Gutenberg excluded (site policy: human users only)."
   - name: commons
     apiUrl: https://commons.wikimedia.org/w/api.php
     siteUrl: https://commons.wikimedia.org

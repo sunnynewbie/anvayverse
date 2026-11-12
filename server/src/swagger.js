@@ -1125,6 +1125,8 @@ const options = {
           tags: ['KATHA'],
           parameters: [
             { name: 'status', in: 'query', schema: { type: 'string', enum: ['published', 'draft', 'all'] }, description: 'Filter by publication status' },
+            { name: 'page', in: 'query', schema: { type: 'integer', default: 1 }, description: 'Page number for pagination' },
+            { name: 'limit', in: 'query', schema: { type: 'integer', default: 20 }, description: 'Number of universes per page (max 100)' },
           ],
           responses: {
             '200': {
@@ -1197,6 +1199,8 @@ const options = {
             { name: 'universeId', in: 'query', schema: { type: 'string' }, description: 'Filter by universe ID (e.g. u-ancient-wisdom)' },
             { name: 'lang', in: 'query', schema: { type: 'string', enum: ['en', 'hi', 'gu'] }, description: 'Resolve title/intro for specified language' },
             { name: 'status', in: 'query', schema: { type: 'string', enum: ['published', 'draft', 'all'] }, description: 'Filter by status' },
+            { name: 'page', in: 'query', schema: { type: 'integer', default: 1 }, description: 'Page number for pagination' },
+            { name: 'limit', in: 'query', schema: { type: 'integer', default: 20 }, description: 'Number of stories per page (max 100)' },
           ],
           responses: {
             '200': {

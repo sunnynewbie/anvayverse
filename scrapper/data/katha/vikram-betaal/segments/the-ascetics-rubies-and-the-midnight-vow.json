@@ -1,0 +1,299 @@
+{
+  "authoring_schema": 1,
+  "story": {
+    "canonical_story_key": "vikram-betaal.vetala-panchavimshati.the-ascetics-rubies-and-the-midnight-vow",
+    "universe": "Vikram & Betaal",
+    "tradition_or_version": "Somadeva (11th Century CE, Kashmiri Sanskrit Recension), C. H. Tawney (1884)"
+  },
+  "canonical_segment_key": "vikram-betaal.vetala-panchavimshati.prologue-ascetics-rubies-and-midnight-vow",
+  "suggested_display_order": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "source": {
+        "work_title": "The Katha Sarit Sagara (Book XII: Shashankavati / Vetala Panchavimshati)",
+        "tradition_or_version": "Somadeva (11th Century CE, Kashmiri Sanskrit Recension)",
+        "edition": "C. H. Tawney (1884), Vol. 2, Ch. 75",
+        "translator": "C. H. Tawney (1837–1922)",
+        "publisher_or_repository": "Wikisource / Baptist Mission Press, Calcutta",
+        "publication_year": 1884,
+        "licence_name": "Public Domain",
+        "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+        "source_url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara/Chapter_75",
+        "accessed_at": "2026-11-12T22:30:00Z",
+        "notes": "Verified public domain text from Somadeva's Kathasaritsagara."
+      },
+      "passage_reference": "Kathasaritsagara, Vol. 2, Ch. 75, pp. 232–235",
+      "relevance_note": "Frame story setup: Ascetic Kshantisheela presents ruby-bearing fruit, reveals secret, and extracts the king's vow to fetch the corpse from the banyan tree on a new-moon night."
+    }
+  ],
+  "localizations": {
+    "en": {
+      "language_code": "en",
+      "title": "Prologue: The Ascetic's Rubies and the Midnight Vow",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "04375045-652b-4d9e-8a54-df1a259027d1",
+            "type": "paragraph",
+            "text": "In the illustrious city of Pratishthana on the banks of the Godavari ruled King Trivikramasena, whose valour and justice were famed across the earth. Every morning when the king held court, a mendicant ascetic named Kshantisheela appeared before the royal pavilion, bowed in silence, and placed a single fresh bilva fruit into the sovereign's palm before departing."
+          },
+          {
+            "id": "26ca7a4a-091f-4b4f-b8fe-d7adc44db811",
+            "type": "paragraph",
+            "text": "For ten long years, the king received this daily offering with courteous grace, passing each fruit unexamined to his royal treasurer. One morning, as the king stood inspecting his spirited war-steeds on the palace terrace, the mendicant approached once more and offered his customary fruit. At that moment, a playful pet monkey slipped from the arm of an attendant, snatched the fruit from the king's fingers, and cracked it open with sharp teeth."
+          },
+          {
+            "id": "8e809c1a-d7f2-4039-b744-a90b3277ad7c",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:vikram-prologue-monkey-reveals-ruby",
+            "altText": "A royal terrace where a pet monkey cracks open a bilva fruit, revealing a radiant crimson ruby glowing in the morning light before King Vikramaditya and the robed ascetic."
+          },
+          {
+            "id": "818f216a-bedc-4a7d-ad47-c3ca63e79b78",
+            "type": "paragraph",
+            "text": "From the split rind rolled a flawless, dazzling ruby of priceless splendour, radiating an ember-like glow across the marble floor. Astonished, King Trivikramasena summoned his treasurer and had the royal vaults unlocked. When the ten years of stored fruit were broken open, a mountainous heap of blazing rubies poured forth, without a single stone marred by blemish or flaw."
+          },
+          {
+            "id": "fa980d45-e3de-450c-b020-38c384afba34",
+            "type": "paragraph",
+            "text": "Turning to the mendicant, the king inquired why a humble ascetic had lavished a king's ransom upon him day after day. Kshantisheela replied that he was preparing a momentous magical rite that would grant him dominion over the spirit realm, but it could succeed only with the aid of a monarch of supreme courage and unyielding word. In return for the gems, he asked only that King Trivikramasena come alone to the cremation ground on the fourteenth night of the dark fortnight, clad in dark garments and bearing a drawn sword."
+          },
+          {
+            "id": "3219da6f-9a65-4ec4-8331-c685432af328",
+            "type": "paragraph",
+            "text": "Bound by royal honour, King Trivikramasena kept his pledge. On that pitch-black midnight, amidst the howls of scavengers and the flickering embers of funeral pyres, the king strode into the burial ground. The ascetic sat within a ritual circle inscribed with powdered bone, and commanded the king to walk south to an ancient banyan tree, take down the corpse hanging from its boughs, and carry it back upon his shoulder in complete silence."
+          },
+          {
+            "id": "60a99987-8e91-4035-b786-110a5ff7df49",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:vikram-prologue-corpse-on-banyan-tree",
+            "altText": "King Vikramaditya in dark royal attire with drawn sword reaching up to cut down a corpse hanging from a gnarled banyan tree under a moonless night sky."
+          },
+          {
+            "id": "3865b6ec-3923-4b90-b8cc-d1f942832652",
+            "type": "paragraph",
+            "text": "Without hesitation, the king climbed the gnarled branches, severed the cord, and hoisted the heavy corpse onto his broad shoulder. But as he turned to retrace his steps, a supernatural entity—the Vetala dwelling within the dead shell—stirred into life. With a mocking laugh, the spirit set an iron condition: to beguile the perilous journey, he would narrate a tale ending in a riddle. If the king knew the rightful verdict and held his tongue out of stubborn silence, his skull would burst into a hundred pieces; but if he uttered so much as a single word, the Vetala would take flight through the air and return to his branch."
+          },
+          {
+            "id": "6be3672f-3358-4dbb-89ba-66a0ba7ef5a4",
+            "type": "quote",
+            "text": "The wise man never flinches from a solemn promise once made, even should peril and phantom rise to bar the path.",
+            "attribution": "Somadeva, Kathasaritsagara (Book 12, Chapter 75)"
+          }
+        ]
+      }
+    },
+    "hi": {
+      "language_code": "hi",
+      "title": "प्रस्तावना: योगी के माणिक और आधी रात की प्रतिज्ञा",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "ac0ed0b2-b08f-48cb-95aa-31c38c4c95fb",
+            "type": "paragraph",
+            "text": "गोदावरी के तट पर स्थित प्रतिष्ठान नामक विख्यात नगरी में राजा त्रिविक्रमसेन राज्य करते थे, जिनका पराक्रम और न्यायप्रियता तीनों लोकों में प्रसिद्ध थी। प्रतिदिन राजसभा में शांतिशील नामक एक तपस्वी भिक्षु आता, नतमस्तक होकर राजा की हथेली पर एक ताजा बेल-फल भेंट करता और मौन भाव से लौट जाता।"
+          },
+          {
+            "id": "8433a890-72c7-4968-ad98-26da9a64e0b6",
+            "type": "paragraph",
+            "text": "दस वर्षों तक राजा बिना किसी जांच-पड़ताल के वह फल अपने कोषाध्यक्ष को सौंपते रहे। एक दिन जब राजा राजमहल की छत पर अपने अश्वों का निरीक्षण कर रहे थे, तभी भिक्षु ने पुनः एक फल अर्पित किया। उसी क्षण एक नटखट पालतू वानर सेवक के हाथ से छूटकर राजा की हथेली से फल छीनकर दांतों से तोड़ बैठा।"
+          },
+          {
+            "id": "e601a102-e4b8-40a5-8fd5-edd1eb6baacf",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:vikram-prologue-monkey-reveals-ruby",
+            "altText": "राजमहल की छत पर एक वानर बेल-फल को दांतों से फोड़ता है, जिसमें से चमकता हुआ माणिक राजा विक्रमादित्य और भिक्षु के सामने निकलता है।"
+          },
+          {
+            "id": "68e3dbcc-e2ee-4e52-b013-fd266177ea3a",
+            "type": "paragraph",
+            "text": "फल के फटते ही उसके भीतर से एक अत्यंत दुर्लभ, देदीप्यमान और अमूल्य माणिक निकलकर संगमरमर के फर्श पर लुढ़क गया। विस्मित होकर राजा ने कोषागार खुलवाया। जब दस वर्षों के संचित फल फोड़े गए, तो उनमें से निष्कलंक मणियों और हीरों का विशाल ढेर लग गया।"
+          },
+          {
+            "id": "b0d8f0ac-dd10-4af9-80f2-556d0bd224c0",
+            "type": "paragraph",
+            "text": "राजा ने तपस्वी से इस अगाध दान का मंतव्य पूछा। शांतिशील ने रहस्य खोला कि वह विद्याधरों के पद की प्राप्ति हेतु एक गूढ़ तांत्रिक अनुष्ठान कर रहा है, जो केवल एक असीम साहसी और सत्यवादी नरेश की सहायता से ही पूर्ण हो सकता है। उसने राजा से वचन मांगा कि वे कृष्ण पक्ष की चतुर्दशी की घोर रात्रि में अकेले श्मशान भूमि में उपस्थित हों।"
+          },
+          {
+            "id": "f6d100a1-209b-4636-8d7f-159189387bf8",
+            "type": "paragraph",
+            "text": "सत्यनिष्ठ राजा नियत समय पर हाथ में नग्न तलवार लिए धधकती चिताओं और गीदड़ों के रुदन के बीच श्मशान पहुंचे। अस्थि-भस्म के मंडल में बैठे तांत्रिक ने राजा को दक्षिण दिशा में स्थित एक पुराने वटवृक्ष से लटकते हुए शव को उतारकर मौन भाव से अपनी पीठ पर लाने का निर्देश दिया।"
+          },
+          {
+            "id": "3b65b5f2-dc6d-4148-a58f-52ad9578ac84",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:vikram-prologue-corpse-on-banyan-tree",
+            "altText": "घोर अंधेरी रात में राजा विक्रमादित्य श्मशान के विशाल वटवृक्ष की डाल पर चढ़कर लटकते हुए शव की रस्सी को तलवार से काटते हैं।"
+          },
+          {
+            "id": "6d150cb0-ef70-4020-b185-8671de105800",
+            "type": "paragraph",
+            "text": "राजा ने निर्भय होकर पेड़ पर चढ़कर रस्सी काट दी और शव को कंधे पर लाद लिया। तभी उस शव में प्रविष्ट बेताल अट्टहास कर उठा। उसने कठोर शर्त रखी: मार्ग की थकावट दूर करने के लिए वह एक गूढ़ पहेलीनुमा कथा सुनाएगा; यदि राजा उत्तर जानते हुए भी मौन रहे तो उनका सिर सौ टुकड़ों में फट जाएगा, और यदि उन्होंने मुख खोला तो बेताल उड़कर पुनः उसी डाल पर जा लटकेगा।"
+          },
+          {
+            "id": "e0441cab-5b9c-413e-894b-7ed10f9c9f60",
+            "type": "quote",
+            "text": "सत्यवादी वीर पुरुष जिस कार्य का एक बार संकल्प कर लेते हैं, प्राण संकट में पड़ने पर भी उससे विमुख नहीं होते।",
+            "attribution": "सोमदेव, कथासरित्सागर (द्वादश लम्बक, अध्याय ७५)"
+          }
+        ]
+      }
+    },
+    "gu": {
+      "language_code": "gu",
+      "title": "પ્રસ્તાવના: યોગીના માણેક અને મધરાતની પ્રતિજ્ઞા",
+      "content_version": 1,
+      "status": "draft",
+      "content": {
+        "schemaVersion": 1,
+        "blocks": [
+          {
+            "id": "69c86d9c-c6f4-4631-a524-0d41231a5733",
+            "type": "paragraph",
+            "text": "ગોદાવરી નદીના પવિત્ર તટે વસેલા પ્રતિષ્ઠાન નગરમાં રાજા ત્રિવિક્રમસેન રાજ્ય કરતા હતા, જેમનું શૌર્ય અને ન્યાયપ્રિયતા આખી પૃથ્વી પર સુપ્રસિદ્ધ હતા. દરરોજ સવારે રાજસભામાં શાંતિશીલ નામનો એક તાંત્રિક સાધુ આવતો, નમન કરીને રાજાની હથેળીમાં એક તાજું બીલીફળ મૂકીને મૂંગા મોઢે વિદાય લેતો."
+          },
+          {
+            "id": "bc4359e0-dbb1-4bf4-ad9a-75a4d5145169",
+            "type": "paragraph",
+            "text": "દસ વર્ષ સુધી રાજા આ ફળ તપાસ્યા વગર પોતાના ખજાનચીને સોંપતા રહ્યા. એક દિવસ રાજા જ્યારે મહેલના ઝરૂખે પોતાના અશ્વોનું નિરીક્ષણ કરી રહ્યા હતા, ત્યારે તે સાધુએ આવીને ફરી ફળ ભેટ ધર્યું. તે જ પળે એક પાળેલું વાંદરૂં હાથમાંથી છટકીને રાજાની હથેળીમાંથી ફળ આંચકી દાંતથી ફોડી નાખ્યું."
+          },
+          {
+            "id": "8ee39ba0-4be5-4458-af02-a6645cd11390",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:vikram-prologue-monkey-reveals-ruby",
+            "altText": "મહેલના ઝરૂખે એક વાંદરો બીલીફળ ફોડે છે અને તેમાંથી ઝળહળતો અમૂલ્ય લાલ માણેક રાજા વિક્રમાદિત્ય અને સાધુ સમક્ષ પ્રગટ થાય છે."
+          },
+          {
+            "id": "df5915e5-b7fe-47a9-91f2-dd3423fd57a9",
+            "type": "paragraph",
+            "text": "ફળ ફાટતાં જ તેમાંથી એક અતિ તેજસ્વી અને કિંમતી માણેક સંગેમરમરના ભોંયતળિયે ગબડી પડ્યું. આશ્ચર્યચકિત થઈને રાજાએ તિજોરી ખોલાવી. જ્યારે દસ વર્ષનાં તમામ ફળો ફોડવામાં આવ્યા, ત્યારે તેમાંથી એકપણ ખામી વગરના ઝગમગતા માણેકોનો વિશાળ ઢગલો ખડકાઈ ગયો."
+          },
+          {
+            "id": "59026ace-eb6e-45a0-a754-f126539f24b1",
+            "type": "paragraph",
+            "text": "રાજાએ સાધુને આટલા મોટા દાન પાછળનું રહસ્ય પૂછ્યું. શાંતિશીલે જણાવ્યું કે તે વિદ્યાધરોનું પદ મેળવવા માટે એક મહાન તંત્ર સિદ્ધિ કરી રહ્યો છે, જે માત્ર અડગ ધીરજવાન અને સત્યવાદી રાજાની સહાયથી જ સફળ થઈ શકે. તેણે રાજા પાસે વચન માગ્યું કે તેઓ કૃષ્ણ પક્ષની ચૌદશની મધરાતે એકલા સ્મશાનમાં હાજર થાય."
+          },
+          {
+            "id": "2b15ac03-a238-49d8-8598-87d2f5bc533d",
+            "type": "paragraph",
+            "text": "પોતાના વચનથી બંધાયેલા રાજા અડધી રાતે ખુલ્લી તલવાર સાથે ભડભડતી ચિતાઓ અને શિયાળોની લાળ વચ્ચે ભયાનક સ્મશાનમાં પહોંચ્યા. હાડકાંની ભસ્મના કુંડાળે બેઠેલા તાંત્રિકે રાજાને દક્ષિણ દિશાના વડલા પરથી લટકતા શબને નીચે ઉતારીને મૌન રહીને ખભે ઊંચકી લાવવા આદેશ આપ્યો."
+          },
+          {
+            "id": "d721d478-a1ba-44d6-ad45-bb3a305e3763",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:vikram-prologue-corpse-on-banyan-tree",
+            "altText": "ઘોર અંધારી રાતે રાજા વિક્રમાદિત્ય સ્મશાનના વડ પર ચડીને લટકતા શબની દોરી તલવારથી કાપી ખભે ઊંચકે છે."
+          },
+          {
+            "id": "c23f0b63-075f-4e52-95bc-8500d8001296",
+            "type": "paragraph",
+            "text": "રાજાએ વડ પર ચડીને દોરી કાપી અને શબને ખભે ઉપાડી લીધું. તે જ પળે શબમાં રહેલો બેતાલ અટ્ટહાસ્ય કરી બોલ્યો. તેણે એક આકરી શરત મૂકી: રસ્તાનો થાક ઉતારવા તે એક રહસ્યભરી વાર્તા કહેશે; જો રાજા ઉત્તર જાણતા હોવા છતાં મૌન રહેશે તો તેમનું મસ્તક સો ટુકડામાં ફાટી જશે, અને જો એક પણ શબ્દ બોલશે તો બેતાલ ઊડીને ફરી એ જ ડાળે લટકી જશે."
+          },
+          {
+            "id": "48431e16-6879-4475-8dc9-704a38218f97",
+            "type": "quote",
+            "text": "ધર્મપરાયણ અને બહાદુર પુરુષ જે વચન આપે છે, ગમે તેવો જીવલેણ ભય સામે આવે તોપણ તેમાંથી ક્યારેય પાછા હઠતા નથી.",
+            "attribution": "સોમદેવ, કથાસરિત્સાગર (બારમો લંબક, અધ્યાય ૭૫)"
+          }
+        ]
+      }
+    }
+  },
+  "illustration_briefs": [
+    {
+      "asset_ref": "ASSET_TODO:vikram-prologue-monkey-reveals-ruby",
+      "placement_hint": "after paragraph 2",
+      "moment": "A lively court scene where a playful pet monkey on a royal marble terrace cracks open a green bilva fruit, revealing a radiant crimson ruby glowing with light before King Vikram and the saffron-clad ascetic.",
+      "characters": [
+        "king_vikramaditya",
+        "ascetic_kshantisheela",
+        "pet_monkey"
+      ],
+      "setting": "Sunlit royal palace pavilion in ancient Pratishthana with marble balustrades and views of the Godavari river.",
+      "composition": "Medium shot centered on the glowing ruby, the startled monkey, and the calm enigmatic gaze of the ascetic meeting King Vikram's astonished eyes.",
+      "mood": "Wonder, curiosity, and emerging destiny.",
+      "tradition_notes": "Classical Indian royal attire; authentic Shaivite mendicant markings; ancient Ujjayini/Pratishthana architectural motifs.",
+      "no_text_in_image": true
+    },
+    {
+      "asset_ref": "ASSET_TODO:vikram-prologue-corpse-on-banyan-tree",
+      "placement_hint": "after paragraph 6",
+      "moment": "King Vikramaditya in dark night robes climbing a massive ancient banyan tree in a cremation ground, reaching with a gleaming sword to cut down a suspended corpse hanging by a cord under a moonless star-scattered sky.",
+      "characters": [
+        "king_vikramaditya",
+        "corpse_betaal"
+      ],
+      "setting": "Cremation ground at midnight with twisting banyan roots, embers of funeral pyres in distant mist, and skulls half-buried in earth.",
+      "composition": "Low-angle dynamic frame capturing the heroic resolve of the king against the imposing silhouettes of the sacred fig tree and the eerie cemetery.",
+      "mood": "Eerie tension, heroic determination, and supernatural suspense.",
+      "tradition_notes": "Traditional cremation ground iconography (Smashana); King Vikram carries an authentic Chandrahasa-style curved sword; no modern elements.",
+      "no_text_in_image": true
+    }
+  ],
+  "fidelity_notes": {
+    "beats": [
+      {
+        "beat": "Mendicant Kshantisheela offers King Trivikramasena a fruit every morning for ten years.",
+        "source_ref": "Ch. 75, p. 232",
+        "covered_in": [
+          "p1"
+        ]
+      },
+      {
+        "beat": "A pet monkey cracks a fruit open on the terrace, revealing a priceless ruby.",
+        "source_ref": "Ch. 75, p. 232",
+        "covered_in": [
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "beat": "Treasury vaults yield a mountain of gems from all stored fruits.",
+        "source_ref": "Ch. 75, p. 232",
+        "covered_in": [
+          "p4"
+        ]
+      },
+      {
+        "beat": "King inquires reason; mendicant asks for midnight aid at the cremation ground on 14th night of dark fortnight.",
+        "source_ref": "Ch. 75, p. 233",
+        "covered_in": [
+          "p5"
+        ]
+      },
+      {
+        "beat": "King arrives with sword, meets ascetic in circle of bone-powder, is directed to fetch corpse from banyan tree.",
+        "source_ref": "Ch. 75, p. 233",
+        "covered_in": [
+          "p6"
+        ]
+      },
+      {
+        "beat": "King cuts down corpse and hoists it; Betaal enters corpse, sets condition of riddle and silence.",
+        "source_ref": "Ch. 75, p. 234",
+        "covered_in": [
+          "p7",
+          "p8"
+        ]
+      },
+      {
+        "beat": "Moral reflection on royal integrity and unbreakable vows.",
+        "source_ref": "Ch. 75, p. 234",
+        "covered_in": [
+          "q1"
+        ]
+      }
+    ],
+    "tradition_notes": "Follows Somadeva's Kathasaritsagara 11th-century Kashmiri Sanskrit recension as translated by C. H. Tawney (1884). King is named Trivikramasena (Vikramaditya) of Pratishthana, and the mendicant is Kshantisheela.",
+    "design_choices": "Unified the 10-year fruit presentation and the cemetery descent into a focused, highly cinematic prologue scene. Balanced paragraph rhythm across all three languages (English, Hindi, Gujarati).",
+    "open_questions": []
+  }
+}
