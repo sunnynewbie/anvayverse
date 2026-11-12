@@ -5,11 +5,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:share_plus/share_plus.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 class SacredShareService {
+  static const MethodChannel _nativeChannel =
+      MethodChannel('com.anvay.bhaktivaani/native_bridge');
+
   const SacredShareService();
+
+  /// Controls the screen wake-lock using the native activity window flags
+  Future<void> setWakelock(bool enabled) async {
+    try {
+      await _nativeChannel.invokeMethod('setWakelock', {'enabled': enabled});
+    } catch (e) {
+      debugPrint('Error toggling native wakelock: $e');
+    }
+  }
 
   /// Captures a RenderRepaintBoundary to high-resolution PNG bytes
   Future<Uint8List?> capturePng(GlobalKey boundaryKey) async {
@@ -47,21 +57,20 @@ class SacredShareService {
   }
 
   /// Generic system share sheet for Instagram Feed, WhatsApp, Facebook, Telegram, etc.
-  Future<ShareResult?> shareGeneral({
+  Future<void> shareGeneral({
     required File imageFile,
     required String text,
     String? subject,
   }) async {
     try {
-      final xFile = XFile(imageFile.path, mimeType: 'image/png');
-      return await Share.shareXFiles(
-        [xFile],
-        text: text,
-        subject: subject ?? 'ANVAY (અન્વય) Sacred Devotional Card',
-      );
+      await _nativeChannel.invokeMethod('shareCard', {
+        'filePath': imageFile.path,
+        'text': text,
+        'subject': subject ?? 'ANVAY (અન્વય) Sacred Devotional Card',
+        'target': 'general',
+      });
     } catch (e) {
       debugPrint('Error sharing via system share: $e');
-      return null;
     }
   }
 
@@ -78,9 +87,11 @@ class SacredShareService {
     }
 
     try {
-      // Use system share with image and WhatsApp caption pre-filled
-      final xFile = XFile(imageFile.path, mimeType: 'image/png');
-      await Share.shareXFiles([xFile], text: text);
+      await _nativeChannel.invokeMethod('shareCard', {
+        'filePath': imageFile.path,
+        'text': text,
+        'target': 'whatsapp',
+      });
     } catch (e) {
       debugPrint('Error sharing to WhatsApp: $e');
     }
@@ -91,25 +102,18 @@ class SacredShareService {
     required File imageFile,
     required String contentUrl,
   }) async {
-    // 1. Copy deep link to clipboard for the Story Link Sticker
+    // Copy deep link to clipboard for the Story Link Sticker
     await copyLink(contentUrl);
 
-    // 2. Try launching Instagram Stories URL scheme if available (iOS / Android)
-    final instagramStoriesUri = Uri.parse('instagram-stories://share');
-    if (await canLaunchUrl(instagramStoriesUri)) {
-      try {
-        await launchUrl(instagramStoriesUri, mode: LaunchMode.externalApplication);
-        return;
-      } catch (_) {
-        // Fallback to system share
-      }
+    try {
+      await _nativeChannel.invokeMethod('shareCard', {
+        'filePath': imageFile.path,
+        'contentUrl': contentUrl,
+        'text': 'ANVAY • અન્વય — $contentUrl',
+        'target': 'instagram',
+      });
+    } catch (e) {
+      debugPrint('Error sharing to Instagram Stories: $e');
     }
-
-    // 3. Fallback to standard system share with image
-    final xFile = XFile(imageFile.path, mimeType: 'image/png');
-    await Share.shareXFiles(
-      [xFile],
-      text: 'ANVAY • અન્વય — $contentUrl',
-    );
   }
 }

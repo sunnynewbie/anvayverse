@@ -101,6 +101,41 @@ class SacredShareCard extends StatelessWidget {
     this.scriptMode = ScriptMode.gu,
   });
 
+  double _getPrimaryFontSize(bool isStory) {
+    final lineCount = textPrimary.split('\n').length;
+    final isDual = textSecondary != null &&
+        textSecondary!.trim().isNotEmpty &&
+        scriptMode == ScriptMode.dual;
+
+    if (isStory) {
+      if (isDual) {
+        if (lineCount > 6) return 13.5;
+        if (lineCount > 4) return 15.0;
+        return 16.5;
+      }
+      if (lineCount > 8) return 14.5;
+      if (lineCount > 6) return 16.0;
+      if (lineCount > 4) return 17.5;
+      return 19.0;
+    } else {
+      // 1:1 square post
+      if (isDual) {
+        if (lineCount > 4) return 11.5;
+        return 13.0;
+      }
+      if (lineCount > 8) return 12.0;
+      if (lineCount > 6) return 13.5;
+      if (lineCount > 4) return 14.5;
+      return 16.0;
+    }
+  }
+
+  double _getLineHeight(bool isStory) {
+    final lineCount = textPrimary.split('\n').length;
+    if (lineCount > 6) return isStory ? 1.55 : 1.45;
+    return isStory ? 1.75 : 1.6;
+  }
+
   @override
   Widget build(BuildContext context) {
     final isStory = format == ShareCardFormat.story;
@@ -136,30 +171,67 @@ class SacredShareCard extends StatelessWidget {
                 ),
               ),
 
+              // Subtle application watermark in bottom corner
+              Positioned(
+                right: isStory ? 22 : 18,
+                bottom: isStory ? 18 : 14,
+                child: Opacity(
+                  opacity: 0.55,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        '🪔',
+                        style: TextStyle(fontSize: isStory ? 9.5 : 8.0),
+                      ),
+                      const SizedBox(width: 4),
+                      Text(
+                        'અન્વય',
+                        style: TextStyle(
+                          fontSize: isStory ? 10.5 : 9.0,
+                          fontWeight: FontWeight.w600,
+                          letterSpacing: 0.8,
+                          color: theme.secondaryTextColor,
+                          fontFamilyFallback: AppTypography.fontFallbacks,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+
+              // Subtle fallback domain in opposite bottom corner
+              Positioned(
+                left: isStory ? 22 : 18,
+                bottom: isStory ? 18 : 14,
+                child: Opacity(
+                  opacity: 0.40,
+                  child: Text(
+                    'anvay.app',
+                    style: TextStyle(
+                      fontSize: isStory ? 9.5 : 8.0,
+                      fontWeight: FontWeight.w400,
+                      letterSpacing: 0.5,
+                      color: theme.secondaryTextColor,
+                      fontFamilyFallback: AppTypography.fontFallbacks,
+                    ),
+                  ),
+                ),
+              ),
+
               // Main Card Content
               Padding(
                 padding: EdgeInsets.symmetric(
-                  horizontal: isStory ? 28 : 22,
-                  vertical: isStory ? 36 : 22,
+                  horizontal: isStory ? 26 : 20,
+                  vertical: isStory ? 28 : 18,
                 ),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    // Top Section: Invocation & Sacred Work Title
+                    // Top Section: Sacred Work Title & Stanza Info
                     Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Text(
-                          '॥ श्री गणेशाय नमः ॥',
-                          style: TextStyle(
-                            fontSize: isStory ? 12 : 10,
-                            fontWeight: FontWeight.w600,
-                            color: theme.accentColor,
-                            letterSpacing: 1.5,
-                            fontFamilyFallback: AppTypography.fontFallbacks,
-                          ),
-                        ),
-                        SizedBox(height: isStory ? 8 : 4),
                         Text(
                           workTitleGu,
                           style: TextStyle(
@@ -190,9 +262,9 @@ class SacredShareCard extends StatelessWidget {
                             overflow: TextOverflow.ellipsis,
                           ),
                         ],
-                        SizedBox(height: isStory ? 10 : 6),
+                        SizedBox(height: isStory ? 8 : 5),
                         Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2.5),
                           decoration: BoxDecoration(
                             color: theme.accentColor.withValues(alpha: 0.15),
                             borderRadius: BorderRadius.circular(10),
@@ -204,7 +276,7 @@ class SacredShareCard extends StatelessWidget {
                           child: Text(
                             '$stanzaLabel  •  $stanzaOrder / $totalStanzas',
                             style: TextStyle(
-                              fontSize: isStory ? 10 : 9,
+                              fontSize: isStory ? 10 : 8.5,
                               fontWeight: FontWeight.w600,
                               color: theme.accentColor,
                               letterSpacing: 0.5,
@@ -215,81 +287,70 @@ class SacredShareCard extends StatelessWidget {
                       ],
                     ),
 
-                    // Middle Section: Sacred Verse Stanza
+                    // Middle Section: Sacred Verse Stanza (Scaled to fit 100% of text without truncation)
                     Expanded(
-                      child: Center(
-                        child: SingleChildScrollView(
-                          physics: const NeverScrollableScrollPhysics(),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(
-                                textPrimary,
-                                style: TextStyle(
-                                  fontSize: isStory ? 17 : 14,
-                                  fontWeight: FontWeight.w600,
-                                  color: theme.textColor,
-                                  height: isStory ? 1.8 : 1.6,
-                                  letterSpacing: 0.2,
-                                  fontFamilyFallback: AppTypography.fontFallbacks,
-                                ),
-                                textAlign: TextAlign.center,
+                      child: Padding(
+                        padding: EdgeInsets.symmetric(
+                          vertical: isStory ? 8 : 4,
+                          horizontal: isStory ? 4 : 2,
+                        ),
+                        child: Center(
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: Alignment.center,
+                            child: ConstrainedBox(
+                              constraints: BoxConstraints(
+                                maxWidth: isStory ? 480 : 420,
                               ),
-                              if (textSecondary != null &&
-                                  textSecondary!.trim().isNotEmpty &&
-                                  scriptMode == ScriptMode.dual) ...[
-                                SizedBox(height: isStory ? 14 : 8),
-                                Container(
-                                  width: 40,
-                                  height: 1,
-                                  color: theme.borderColor,
-                                ),
-                                SizedBox(height: isStory ? 12 : 8),
-                                Text(
-                                  textSecondary!,
-                                  style: TextStyle(
-                                    fontSize: isStory ? 12 : 10,
-                                    fontStyle: FontStyle.italic,
-                                    fontWeight: FontWeight.w400,
-                                    color: theme.secondaryTextColor,
-                                    height: 1.5,
-                                    letterSpacing: 0.1,
-                                    fontFamilyFallback: AppTypography.fontFallbacks,
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Text(
+                                    textPrimary,
+                                    style: TextStyle(
+                                      fontSize: _getPrimaryFontSize(isStory),
+                                      fontWeight: FontWeight.w600,
+                                      color: theme.textColor,
+                                      height: _getLineHeight(isStory),
+                                      letterSpacing: 0.25,
+                                      fontFamilyFallback: AppTypography.fontFallbacks,
+                                    ),
+                                    textAlign: TextAlign.center,
                                   ),
-                                  textAlign: TextAlign.center,
-                                ),
-                              ],
-                            ],
+                                  if (textSecondary != null &&
+                                      textSecondary!.trim().isNotEmpty &&
+                                      scriptMode == ScriptMode.dual) ...[
+                                    SizedBox(height: isStory ? 12 : 8),
+                                    Container(
+                                      width: 36,
+                                      height: 1,
+                                      color: theme.borderColor,
+                                    ),
+                                    SizedBox(height: isStory ? 10 : 6),
+                                    Text(
+                                      textSecondary!,
+                                      style: TextStyle(
+                                        fontSize: isStory ? 12 : 10,
+                                        fontStyle: FontStyle.italic,
+                                        fontWeight: FontWeight.w400,
+                                        color: theme.secondaryTextColor,
+                                        height: 1.45,
+                                        letterSpacing: 0.1,
+                                        fontFamilyFallback: AppTypography.fontFallbacks,
+                                      ),
+                                      textAlign: TextAlign.center,
+                                    ),
+                                  ],
+                                ],
+                              ),
+                            ),
                           ),
                         ),
                       ),
                     ),
 
-                    // Bottom Section: Subtle, Dignified Micro-Signature Watermark
-                    // Requirement: "promotion should be subtle not highliting"
-                    Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(
-                          '~ 🪔 ~',
-                          style: TextStyle(
-                            fontSize: 10,
-                            color: theme.accentColor.withValues(alpha: 0.8),
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          'અન્વય • anvay.app/r/$workSlug/$stanzaOrder',
-                          style: TextStyle(
-                            fontSize: isStory ? 10 : 8.5,
-                            fontWeight: FontWeight.w500,
-                            letterSpacing: 0.4,
-                            color: theme.secondaryTextColor.withValues(alpha: 0.75),
-                            fontFamilyFallback: AppTypography.fontFallbacks,
-                          ),
-                        ),
-                      ],
-                    ),
+                    // Bottom Spacing to ensure clean breathing room above corner watermarks
+                    SizedBox(height: isStory ? 20 : 14),
                   ],
                 ),
               ),

@@ -238,7 +238,7 @@ class _StanzaShareBottomSheetState extends State<StanzaShareBottomSheet> {
                     Center(
                       child: Container(
                         constraints: BoxConstraints(
-                          maxHeight: _format == ShareCardFormat.story ? 340 : 260,
+                          maxHeight: _format == ShareCardFormat.story ? 440 : 260,
                           maxWidth: 260,
                         ),
                         decoration: BoxDecoration(

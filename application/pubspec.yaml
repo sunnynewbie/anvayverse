@@ -18,7 +18,6 @@ dependencies:
   equatable: ^2.0.7
   get_it: ^8.0.3
   shared_preferences: ^2.3.5
-  wakelock_plus: ^1.2.10
   go_router: ^18.1.1
   dio: ^5.11.1
   crypto: ^3.0.6
@@ -26,7 +25,6 @@ dependencies:
   secure_api_shield:
     path: ../packages/secure_api_shield
   cached_network_image: ^3.4.1
-  share_plus: ^10.1.2
   path_provider: ^2.1.5
   url_launcher: ^6.3.1
 

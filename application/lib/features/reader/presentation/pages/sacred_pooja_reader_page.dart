@@ -2,7 +2,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:wakelock_plus/wakelock_plus.dart';
+import '../services/sacred_share_service.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_locale.dart';
@@ -35,7 +35,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     super.initState();
     // Keep screen awake during sacred chanting
     try {
-      WakelockPlus.enable();
+      const SacredShareService().setWakelock(true);
     } catch (_) {}
 
     if (widget.initialWorkSlug != null) {
@@ -52,7 +52,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     _autoScrollTimer?.cancel();
     _scrollController.dispose();
     try {
-      WakelockPlus.disable();
+      const SacredShareService().setWakelock(false);
     } catch (_) {}
     super.dispose();
   }
