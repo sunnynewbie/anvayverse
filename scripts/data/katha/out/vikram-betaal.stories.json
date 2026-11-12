@@ -1,0 +1,1874 @@
+[
+  {
+    "_id": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-ascetics-rubies-and-the-midnight-vow",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-ascetics-rubies-and-the-midnight-vow",
+    "sourceStoryCode": "VB-00",
+    "storySequence": 0,
+    "storyType": "frame_prologue",
+    "titleEn": "Prologue: The Ascetic's Rubies and the Midnight Vow",
+    "titleHi": "प्रस्तावना: योगी के माणिक और आधी रात की प्रतिज्ञा",
+    "titleGu": "પ્રસ્તાવના: યોગીના માણેક અને મધરાતની પ્રતિજ્ઞા",
+    "introductionEn": "For ten years, an ascetic gifts King Vikramaditya a fruit each day, concealing a priceless ruby inside. In return, the ascetic asks the king to fetch a corpse hanging from a Banyan tree in a cremation ground on a new-moon night—where the Betaal awaits.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Frame Story Setup: Will King Vikramaditya hold his silence and complete the perilous task, or will his sense of justice force him to speak?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The Betaal sets the condition: if Vikram knows the answer to a riddle and stays silent, his head will shatter; if he speaks, the Betaal will fly back to the tree.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Midnight Indigo",
+        "hex": "#1A1B41"
+      },
+      {
+        "name": "Cremation Ember",
+        "hex": "#D94E34"
+      },
+      {
+        "name": "Royal Gold",
+        "hex": "#E6B85C"
+      },
+      {
+        "name": "Moonlight Silver",
+        "hex": "#C9D6DF"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 1,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Kathasaritsagara (Book 12: Shashankavati / Vetala Panchavimshati)",
+          "tradition_or_version": "Somadeva (11th Century CE, Kashmiri Sanskrit Recension)",
+          "edition": "C. H. Tawney (1884), The Katha Sarit Sagara Vol. 2 (Baptist Mission Press, Calcutta) / Arthur W. Ryder (1917), Twenty-two Goblins",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Wikisource",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Kathasaritsagara (Book 12: Shashankavati / Vetala Panchavimshati)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+    "universeId": "u-vikram-betaal",
+    "slug": "prince-vajramukuta-and-princess-padmavatis-secret-signs",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.prince-vajramukuta-and-princess-padmavatis-secret-signs",
+    "sourceStoryCode": "VB-01",
+    "storySequence": 1,
+    "storyType": "riddle_tale",
+    "titleEn": "Prince Vajramukuta and Princess Padmavati's Secret Signs",
+    "titleHi": "राजकुमार वज्रमुकुट और राजकुमारी पद्मावती के गुप्त संकेत",
+    "titleGu": "રાજકુમાર વજ્રમુકુટ અને રાજકુમારી પદ્માવતીના ગુપ્ત સંકેતો",
+    "introductionEn": "Prince Vajramukuta sees Princess Padmavati by a lotus lake; she communicates her name and kingdom through wordless gestures with a lotus, ivory, and her heart. His minister's son Buddhidhari decodes them and helps him elope, though Padmavati's parents later die of grief.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Who bears the sin for the tragic death of Princess Padmavati's grieving parents—the Prince, the Princess, or the clever Minister's son?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "None of the three are guilty; the King of that land failed to protect his daughter and rule wisely, making the tragic outcome his own fault.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Lotus Pink",
+        "hex": "#E06D88"
+      },
+      {
+        "name": "Royal Teal",
+        "hex": "#1B5E63"
+      },
+      {
+        "name": "Palace Sandstone",
+        "hex": "#D8B48A"
+      },
+      {
+        "name": "Night Cobalt",
+        "hex": "#162447"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 2,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 1)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 75 / Arthur W. Ryder (1917), Ch. 1",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 1)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+    "universeId": "u-vikram-betaal",
+    "slug": "mandaravati-and-the-three-devoted-suitors",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.mandaravati-and-the-three-devoted-suitors",
+    "sourceStoryCode": "VB-02",
+    "storySequence": 2,
+    "storyType": "riddle_tale",
+    "titleEn": "Mandaravati and the Three Devoted Suitors",
+    "titleHi": "मंदारवती और तीन समर्पित प्रेमी",
+    "titleGu": "મંદારવતી અને ત્રણ સમર્પિત પ્રેમીઓ",
+    "introductionEn": "When the maiden Mandaravati dies of a sudden fever, three suitors respond differently: one builds a hut beside her ashes, one carries her bones to the Ganges, and one travels afar to learn a resurrection spell to bring her back to life.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "After Mandaravati is restored to life, which of the three suitors has the rightful claim to marry her?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The one who stayed beside her ashes—the one who gave her life acted as a father, the one who took her bones to the Ganges acted as a son, and the one who stayed with her acted as a husband.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Sacred Ganga Blue",
+        "hex": "#2B6CB0"
+      },
+      {
+        "name": "Ash Grey",
+        "hex": "#718096"
+      },
+      {
+        "name": "Marigold Saffron",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Ivory Cream",
+        "hex": "#FAF5E4"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 3,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 2)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 76 / Arthur W. Ryder (1917), Ch. 2",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 2)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-wise-parrot-and-the-clever-myna",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-wise-parrot-and-the-clever-myna",
+    "sourceStoryCode": "VB-03",
+    "storySequence": 3,
+    "storyType": "riddle_tale",
+    "titleEn": "The Wise Parrot and the Clever Myna",
+    "titleHi": "बुद्धिमान तोता और चतुर मैना का विवाद",
+    "titleGu": "બુદ્ધિમાન પોપટ અને ચતુર મેનાનો વિવાદ",
+    "introductionEn": "A learned parrot and a wise myna debate whether men or women are more deceitful, each telling a gripping tale of betrayal and false appearances in royal courts before revealing their true divine identities.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Between the parrot's tale and the myna's tale, who proved to be more deceitful—men or women?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "King Vikramaditya rules that deceit is a human flaw seen in both, though the myna's evidence exposes deeper malice in the merchant's conduct.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Emerald Plumage",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Golden Cage Ochre",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Crimson Velvet",
+        "hex": "#9B2C2C"
+      },
+      {
+        "name": "Palace Marble",
+        "hex": "#EDF2F7"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 4,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 3)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 77 / Arthur W. Ryder (1917), Ch. 3",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 3)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+    "universeId": "u-vikram-betaal",
+    "slug": "viravaras-supreme-loyalty-to-king-shudraka",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.viravaras-supreme-loyalty-to-king-shudraka",
+    "sourceStoryCode": "VB-04",
+    "storySequence": 4,
+    "storyType": "riddle_tale",
+    "titleEn": "Viravara's Supreme Loyalty to King Shudraka",
+    "titleHi": "वीरवर का राजभक्ति और आत्मबलिदान",
+    "titleGu": "વીરવરની રાજભક્તિ અને આત્મબલિદાન",
+    "introductionEn": "To save King Shudraka's life from a prophecy heard at the temple of Goddess Chandika, loyal guard Viravara sacrifices his own son; his wife and daughter die of grief, Viravara takes his own life, and King Shudraka prepares to follow before the Goddess restores all of them.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Among Viravara, his son, his wife, and King Shudraka, whose sacrifice was the greatest?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "King Shudraka's sacrifice was greatest: Viravara acted out of paid duty as a soldier, whereas the King was willing to give up his life and empire for a single servant.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Temple Vermilion",
+        "hex": "#C53030"
+      },
+      {
+        "name": "Torchlight Amber",
+        "hex": "#ED8936"
+      },
+      {
+        "name": "Monsoon Slate",
+        "hex": "#2D3748"
+      },
+      {
+        "name": "Royal Purple",
+        "hex": "#553C9A"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 5,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 4)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 78 / Arthur W. Ryder (1917), Ch. 4",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 4)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+    "universeId": "u-vikram-betaal",
+    "slug": "somaprabha-and-the-three-gifted-suitors",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.somaprabha-and-the-three-gifted-suitors",
+    "sourceStoryCode": "VB-05",
+    "storySequence": 5,
+    "storyType": "riddle_tale",
+    "titleEn": "Somaprabha and the Three Gifted Suitors",
+    "titleHi": "सोमप्रभा और तीन गुणी वर",
+    "titleGu": "સોમપ્રભા અને ત્રણ ગુણી વર",
+    "introductionEn": "Somaprabha is abducted by a demon. Three suitors—one who knows where she is through clairvoyance, one who builds a flying chariot, and one who slays the demon with archery—rescue her together.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Since all three men played an indispensable role in rescuing Somaprabha, who deserves to marry her?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The brave archer who fought and slew the demon; the seer and chariot-maker merely served as his instruments in battle.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Celestial Sky",
+        "hex": "#3182CE"
+      },
+      {
+        "name": "Forest Canopy",
+        "hex": "#276749"
+      },
+      {
+        "name": "Bronze Chariot",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Demon Shadow",
+        "hex": "#1A202C"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 6,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 5)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 79 / Arthur W. Ryder (1917), Ch. 5",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 5)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+    "universeId": "u-vikram-betaal",
+    "slug": "madanamala-and-the-transposed-heads",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.madanamala-and-the-transposed-heads",
+    "sourceStoryCode": "VB-06",
+    "storySequence": 6,
+    "storyType": "riddle_tale",
+    "titleEn": "Madanamala and the Transposed Heads",
+    "titleHi": "सिरों की अदला-बदली का रहस्य",
+    "titleGu": "મદનસુંદરી અને મસ્તકની અદલાબદલી",
+    "introductionEn": "A husband and his brother-in-law offer their heads at a temple of Goddess Gauri. Moved by the bride's devotion, the Goddess grants her power to reattach their heads, but in her haste, she places each head on the other's body.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "With heads and bodies swapped, which of the two revived men is her true husband?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The one bearing her husband's head, because the head is the seat of identity and governs the entire body.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Goddess Crimson",
+        "hex": "#B83280"
+      },
+      {
+        "name": "Temple Gold",
+        "hex": "#ECC94B"
+      },
+      {
+        "name": "Sacred Incense Smoke",
+        "hex": "#A0AEC0"
+      },
+      {
+        "name": "Deep Maroon",
+        "hex": "#63171B"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 7,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 6)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 80 / Arthur W. Ryder (1917), Ch. 6",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 6)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+    "universeId": "u-vikram-betaal",
+    "slug": "sattvasheela-and-the-sunken-ocean-kingdom",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.sattvasheela-and-the-sunken-ocean-kingdom",
+    "sourceStoryCode": "VB-07",
+    "storySequence": 7,
+    "storyType": "riddle_tale",
+    "titleEn": "Sattvasheela and the Sunken Ocean Kingdom",
+    "titleHi": "सत्त्वशील और समुद्र के नीचे स्वर्ण नगरी",
+    "titleGu": "સત્ત્વશીલ અને સમુદ્ર તળિયે સુવર્ણ નગરી",
+    "introductionEn": "A loyal warrior named Sattvasheela dives into the ocean to retrieve his king's lost treasures, discovering a submerged celestial city. He brings the king to marry the celestial princess and asks nothing in return.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Between the fearless warrior Sattvasheela and the generous King Chandasinha, who showed greater nobility?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "King Chandasinha showed greater nobility—a warrior is expected to risk his life for his lord, but giving away a hard-won kingdom effortlessly requires rare detachment.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Abyssal Ocean",
+        "hex": "#1A365D"
+      },
+      {
+        "name": "Coral Turquoise",
+        "hex": "#319795"
+      },
+      {
+        "name": "Sunken Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#F7FAFC"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 8,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 7)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 81 / Arthur W. Ryder (1917), Ch. 7",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 7)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-three-fastidious-brothers",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-three-fastidious-brothers",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-three-fastidious-brothers",
+    "sourceStoryCode": "VB-08",
+    "storySequence": 8,
+    "storyType": "riddle_tale",
+    "titleEn": "The Three Fastidious Brothers",
+    "titleHi": "तीन अति-संवेदनशील विद्वान भाई",
+    "titleGu": "ત્રણ અતિ-સંવેદનશીલ વિદ્વાન ભાઈઓ",
+    "introductionEn": "Three brothers with extraordinary sensory refinement are tested by a king: the first rejects royal rice because it was grown near a cremation ground, the second rejects a maiden because she smelled faintly of goat's milk, and the third refuses a bed of seven mattresses due to a single hair beneath them.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Which of the three fastidious brothers possessed the sharpest and most refined sensitivity?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The third brother—his physical bruise from a single hair beneath seven mattresses was immediately verifiable, whereas the others relied on inference or smell.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Silk Magenta",
+        "hex": "#97266D"
+      },
+      {
+        "name": "Saffron Silk",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Palace Ivory",
+        "hex": "#FEFCBF"
+      },
+      {
+        "name": "Charcoal Ink",
+        "hex": "#2D3748"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 9,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 8)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 82 / Arthur W. Ryder (1917), Ch. 8",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 8)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+    "universeId": "u-vikram-betaal",
+    "slug": "princess-anangarati-and-her-four-suitors",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.princess-anangarati-and-her-four-suitors",
+    "sourceStoryCode": "VB-09",
+    "storySequence": 9,
+    "storyType": "riddle_tale",
+    "titleEn": "Princess Anangarati and Her Four Suitors",
+    "titleHi": "राजकुमारी अनंगरति और चार योग्य वर",
+    "titleGu": "રાજકુમારી અનંગરતિ અને ચાર યોગ્ય વર",
+    "introductionEn": "Princess Anangarati refuses to marry unless she meets a suitor who is both handsome and skilled in an extraordinary art. Four suitors arrive: one weaves magic cloth, one knows the language of beasts, one commands unmatched swordsmanship, and one creates living illusions.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Which of the four accomplished suitors is the rightful match for Princess Anangarati?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The swordsman—a weaver is an artisan, a scholar belongs to the hermitage, and an illusionist is a conjurer, whereas a warrior of noble birth is fit for a princess.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Royal Burgundy",
+        "hex": "#702459"
+      },
+      {
+        "name": "Brocade Gold",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Emerald Jade",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Dusk Lavender",
+        "hex": "#553C9A"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 10,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 9)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 83 / Arthur W. Ryder (1917), Ch. 9",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 9)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-madanasenas-promise-of-truth",
+    "universeId": "u-vikram-betaal",
+    "slug": "madanasenas-promise-of-truth",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.madanasenas-promise-of-truth",
+    "sourceStoryCode": "VB-10",
+    "storySequence": 10,
+    "storyType": "riddle_tale",
+    "titleEn": "Madanasena's Promise of Truth",
+    "titleHi": "मदनसेना का सत्य वचन और तीन त्याग",
+    "titleGu": "મદનસેનાનું સત્ય વચન અને ત્રણ ત્યાગ",
+    "introductionEn": "Before her wedding, Madanasena promises an ardent admirer she will visit him once after her marriage. On her wedding night, her husband lets her keep her word; on the way, a robber spares her out of respect for her honesty, and the admirer lets her return untouched.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Between the husband, the robber, and the admirer, who displayed the greatest nobility?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The robber—the husband acted out of shame of forced love, and the admirer feared the king's punishment, but the robber gained nothing and spared wealth freely out of pure respect for truth.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Bridal Vermilion",
+        "hex": "#C53030"
+      },
+      {
+        "name": "Forest Midnight",
+        "hex": "#1C4532"
+      },
+      {
+        "name": "Lantern Gold",
+        "hex": "#F6E05E"
+      },
+      {
+        "name": "Shadow Slate",
+        "hex": "#2D3748"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 11,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 10)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 84",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Wikisource",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 10)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-three-delicate-queens-of-king-dharmadhvaja",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-three-delicate-queens-of-king-dharmadhvaja",
+    "sourceStoryCode": "VB-11",
+    "storySequence": 11,
+    "storyType": "riddle_tale",
+    "titleEn": "The Three Delicate Queens of King Dharmadhvaja",
+    "titleHi": "राजा धर्मध्वज की तीन अति-सुकुमार रानियां",
+    "titleGu": "રાજા ધર્મધ્વજની ત્રણ અતિ-સુકુમાર રાણીઓ",
+    "introductionEn": "King Dharmadhvaja has three extraordinarily delicate queens: the first is wounded by a falling lotus petal, the second is blistered by moonlight rays, and the third develops bruises on her hands merely from hearing the distant sound of a wooden pestle pounding grain.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Which of the three queens was the most delicate of all?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The third queen—the first two came into physical contact with a lotus petal and moonlight, whereas she was injured by sound alone without any physical touch.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Moonbeam Silver",
+        "hex": "#CBD5E0"
+      },
+      {
+        "name": "Lotus Blush",
+        "hex": "#FBB6CE"
+      },
+      {
+        "name": "Courtyard Terracotta",
+        "hex": "#C05621"
+      },
+      {
+        "name": "Midnight Blue",
+        "hex": "#2A4365"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 12,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 11)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 85 / Arthur W. Ryder (1917), Ch. 10",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 11)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+    "universeId": "u-vikram-betaal",
+    "slug": "king-yashahketu-and-the-loyal-ministers-broken-heart",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.king-yashahketu-and-the-loyal-ministers-broken-heart",
+    "sourceStoryCode": "VB-12",
+    "storySequence": 12,
+    "storyType": "riddle_tale",
+    "titleEn": "King Yashahketu and the Loyal Minister's Broken Heart",
+    "titleHi": "राजा यशकेतु और महामंत्री दीर्घदर्शी का बलिदान",
+    "titleGu": "રાજા યશકેતુ અને મહામંત્રી દીર્ઘદર્શીનું બલિદાન",
+    "introductionEn": "King Yashahketu abandons royal duties for a celestial bride. His loyal minister Dirghadarshin rescues the estranged couple using wisdom and magic, only to die of a broken heart when the king ignores governance once more.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Why did the wise minister Dirghadarshin die of a broken heart right after successfully reuniting his king with his beloved?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "He realized that all his perilous efforts had only pushed the king back into neglecting his kingdom and subjects.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Royal Sapphire",
+        "hex": "#2B6CB0"
+      },
+      {
+        "name": "Sage Olive",
+        "hex": "#4A5568"
+      },
+      {
+        "name": "Sunset Amber",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Celestial Gold",
+        "hex": "#ECC94B"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 13,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 12)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 86 / Arthur W. Ryder (1917), Ch. 11",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 12)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-poisoned-alms-who-is-to-blame",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-poisoned-alms-who-is-to-blame",
+    "sourceStoryCode": "VB-13",
+    "storySequence": 13,
+    "storyType": "riddle_tale",
+    "titleEn": "The Poisoned Alms: Who Is to Blame?",
+    "titleHi": "विषयुक्त भिक्षा: मृत्यु का अपराधी कौन?",
+    "titleGu": "ઝેરી ભિક્ષા: મૃત્યુનો અપરાધી કોણ?",
+    "introductionEn": "A hawk flying overhead carries a venomous snake; poison drips from the snake's fangs into a bowl of food being served by a generous housewife to a weary traveler, who dies upon eating it.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Who bears the moral sin for the traveler's death—the snake, the hawk, or the kind woman who served the food?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "None of them—the snake acted in self-defense, the hawk sought food by nature, and the woman acted out of pure charity; assigning blame blindly would be the real sin.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Venom Emerald",
+        "hex": "#276749"
+      },
+      {
+        "name": "Sunlit Ochre",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Hawk Umber",
+        "hex": "#744210"
+      },
+      {
+        "name": "Clay Terracotta",
+        "hex": "#9C4221"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 14,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 13)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 87 / Arthur W. Ryder (1917), Ch. 12",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 13)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-merchants-daughter-and-the-captured-thief",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-merchants-daughter-and-the-captured-thief",
+    "sourceStoryCode": "VB-14",
+    "storySequence": 14,
+    "storyType": "riddle_tale",
+    "titleEn": "The Merchant's Daughter and the Captured Thief",
+    "titleHi": "सेठ की पुत्री और चोर की अंतिम मुस्कान",
+    "titleGu": "શેઠની પુત્રી અને ચોરનું અંતિમ હાસ્ય",
+    "introductionEn": "A merchant's daughter falls in love with a captured thief being led to execution and offers her entire fortune to save him. The king refuses; at the gallows, the thief weeps loudly and then bursts into laughter before dying.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Why did the condemned thief first weep bitterly and then laugh joyfully in his final moments?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "He wept because he could never repay the merchant's daughter for her selfless devotion, and laughed at the irony of winning true love only at death's door.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Crimson Silk",
+        "hex": "#9B2C2C"
+      },
+      {
+        "name": "Iron Slate",
+        "hex": "#2D3748"
+      },
+      {
+        "name": "Gold Coin Amber",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Dawn Mist",
+        "hex": "#E2E8F0"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 15,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 14)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 88 / Arthur W. Ryder (1917), Ch. 13",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 14)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-magic-pill-of-transformation",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-magic-pill-of-transformation",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-magic-pill-of-transformation",
+    "sourceStoryCode": "VB-15",
+    "storySequence": 15,
+    "storyType": "riddle_tale",
+    "titleEn": "The Magic Pill of Transformation",
+    "titleHi": "चमत्कारी गुटिका और रूप परिवर्तन",
+    "titleGu": "ચમત્કારિક ગોળી અને રૂપ પરિવર્તન",
+    "introductionEn": "A scholar receives two magic pills from a sage—one turns him into a woman, the other restores him. While transformed into a woman, he marries a king and bears a son, sparking a dilemma when his original wife and new husband both claim him.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "To whom does the scholar rightfully belong—his first wife or the king he married while transformed?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "To the king—she bore him a child and shared lawful marriage vows in her transformed state, superseding the earlier bond.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Mystic Violet",
+        "hex": "#6B46C1"
+      },
+      {
+        "name": "Palace Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Lotus Rose",
+        "hex": "#D53F8C"
+      },
+      {
+        "name": "Forest Sage",
+        "hex": "#38A169"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 16,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 15)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 89 / Arthur W. Ryder (1917), Ch. 14",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 15)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+    "universeId": "u-vikram-betaal",
+    "slug": "prince-jimutavahana-and-the-nagas-sacrifice",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.prince-jimutavahana-and-the-nagas-sacrifice",
+    "sourceStoryCode": "VB-16",
+    "storySequence": 16,
+    "storyType": "riddle_tale",
+    "titleEn": "Prince Jimutavahana and the Naga's Sacrifice",
+    "titleHi": "राजकुमार जीमूतवाहन और नाग शंखचूड़ का त्याग",
+    "titleGu": "રાજકુમાર જીમૂતવાહન અને નાગ શંખચૂડનો ત્યાગ",
+    "introductionEn": "Prince Jimutavahana offers his own body to Garuda in place of the serpent Shankhachuda. When Shankhachuda returns and insists on taking his rightful place as Garuda's victim, Garuda is moved to spare all serpents.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Between Prince Jimutavahana and the serpent Shankhachuda, whose self-sacrifice was more admirable?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "Shankhachuda's—Jimutavahana was born into a noble lineage trained in charity, whereas Shankhachuda overcame his serpent nature and turned back from safety to honor his savior.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Garuda Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Serpent Emerald",
+        "hex": "#276749"
+      },
+      {
+        "name": "Cliffside Crimson",
+        "hex": "#9B2C2C"
+      },
+      {
+        "name": "Mountain Mist",
+        "hex": "#CBD5E0"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 17,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 16)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 90 / Arthur W. Ryder (1917), Ch. 15",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 16)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-unmadini-and-the-kings-oath",
+    "universeId": "u-vikram-betaal",
+    "slug": "unmadini-and-the-kings-oath",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.unmadini-and-the-kings-oath",
+    "sourceStoryCode": "VB-17",
+    "storySequence": 17,
+    "storyType": "riddle_tale",
+    "titleEn": "Unmadini and the King's Oath",
+    "titleHi": "उन्मादिनी और राजा का धर्म-संकट",
+    "titleGu": "ઉન્માદિની અને રાજાનો ધર્મ-સંકટ",
+    "introductionEn": "King Yashodhana refuses to marry Unmadini on his ministers' advice, so she weds his general. Later, seeing her beauty, the King falls fatally ill with longing, and the loyal general offers to step aside—yet the King refuses to break dharma.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Between King Yashodhana who died upholding dharma and the loyal general who offered everything for his sovereign, who showed greater virtue?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "King Yashodhana—a servant is bound by loyalty to serve his master, but a sovereign who sacrifices his own life rather than violate moral law upholds the world.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Royal Crimson",
+        "hex": "#9B2C2C"
+      },
+      {
+        "name": "Sandalwood Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Courtyard Ivory",
+        "hex": "#FAF5E4"
+      },
+      {
+        "name": "Deep Indigo",
+        "hex": "#2A4365"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 18,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 17)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 91 / Arthur W. Ryder (1917), Ch. 16",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 17)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-young-scholar-and-the-lost-spell",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-young-scholar-and-the-lost-spell",
+    "sourceStoryCode": "VB-18",
+    "storySequence": 18,
+    "storyType": "riddle_tale",
+    "titleEn": "The Young Scholar and the Lost Spell",
+    "titleHi": "युवा विद्यार्थी और नष्ट हुई महाविद्या",
+    "titleGu": "યુવાન વિદ્યાર્થી અને નષ્ટ થયેલી મહાવિદ્યા",
+    "introductionEn": "A young student masters every ritual and mantra required to summon a wish-fulfilling spirit, yet at the final step of the fire ritual, the spell vanishes completely without granting his wish.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Despite performing every syllable and ritual step accurately, why did the student's magic spell fail at the final moment?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "His mind wavered with fear and doubt at the moment of invocation; true mastery requires unwavering mental stillness alongside ritual precision.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Sacred Fire Orange",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Ash Charcoal",
+        "hex": "#2D3748"
+      },
+      {
+        "name": "Night Indigo",
+        "hex": "#1A202C"
+      },
+      {
+        "name": "Lamp Gold",
+        "hex": "#ECC94B"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 19,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 18)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 92 / Arthur W. Ryder (1917), Ch. 17",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 18)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-thiefs-son-and-the-ancestral-offering",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-thiefs-son-and-the-ancestral-offering",
+    "sourceStoryCode": "VB-19",
+    "storySequence": 19,
+    "storyType": "riddle_tale",
+    "titleEn": "The Thief's Son and the Ancestral Offering",
+    "titleHi": "चोर का पुत्र और पिंडदान का अधिकारी",
+    "titleGu": "ચોરનો પુત્ર અને પિંડદાનનો અધિકારી",
+    "introductionEn": "A king marries a merchant's widow whose son was secretly fathered by a noble thief. During a pilgrimage to Gaya, the ghosts of the merchant, the thief, and the king all stretch out their hands to receive the boy's sacred ancestral offering (Pinda).",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Which of the three spirits—the merchant, the thief, or the king—is the rightful recipient of the son's Pinda offering?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The thief—he was the boy's biological father, and the merchant had already sold his widow for wealth, severing his legal claim.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Gaya River Slate",
+        "hex": "#4A5568"
+      },
+      {
+        "name": "Sacred Marigold",
+        "hex": "#ED8936"
+      },
+      {
+        "name": "Ancestral Mist",
+        "hex": "#E2E8F0"
+      },
+      {
+        "name": "Earth Ochre",
+        "hex": "#9C4221"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 20,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 19)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 93",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Wikisource",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://en.wikisource.org/wiki/The_Katha_Sarit_Sagara",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 19)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+    "universeId": "u-vikram-betaal",
+    "slug": "why-the-seven-year-old-boy-laughed",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.why-the-seven-year-old-boy-laughed",
+    "sourceStoryCode": "VB-20",
+    "storySequence": 20,
+    "storyType": "riddle_tale",
+    "titleEn": "Why the Seven-Year-Old Boy Laughed",
+    "titleHi": "बलि के समय सात वर्ष का बालक क्यों हँसा?",
+    "titleGu": "બલિ સમયે સાત વર્ષનો બાળક કેમ હસ્યો?",
+    "introductionEn": "To save a king from an illness, a seven-year-old boy is willingly sold by his parents, held by the king, and raised by a demon's blade—yet at the exact moment of sacrifice, the child bursts out laughing.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Facing imminent death, why did the seven-year-old boy laugh aloud?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "He laughed at the absurdity of human attachment: his parents abandoned him for gold, the king took a life to save his own, and the demon sought blood—leaving only divine grace as his true protector.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Sacred Saffron",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Temple Stone",
+        "hex": "#4A5568"
+      },
+      {
+        "name": "Golden Aura",
+        "hex": "#F6E05E"
+      },
+      {
+        "name": "Shadow Maroon",
+        "hex": "#63171B"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 21,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 20)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 94 / Arthur W. Ryder (1917), Ch. 18",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 20)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
+    "universeId": "u-vikram-betaal",
+    "slug": "anangamanjari-and-the-three-broken-hearts",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.anangamanjari-and-the-three-broken-hearts",
+    "sourceStoryCode": "VB-21",
+    "storySequence": 21,
+    "storyType": "riddle_tale",
+    "titleEn": "Anangamanjari and the Three Broken Hearts",
+    "titleHi": "अनंगमंजरी और प्रेम में अंधे तीन लोग",
+    "titleGu": "અનંગમંજરી અને પ્રેમમાં અંધ ત્રણ લોકો",
+    "introductionEn": "Anangamanjari falls in love with a youth; when they cannot be together, the youth dies of heartbreak, Anangamanjari dies beside him in grief, and her husband dies of shock upon finding them.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Among the youth, Anangamanjari, and her husband, who was the most blinded by passion?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "Her husband—the youth and Anangamanjari grieved over separated love, whereas the husband died out of shock seeing his wife devoted to another man.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Twilight Rose",
+        "hex": "#B83280"
+      },
+      {
+        "name": "Garden Jade",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Moonlight Blue",
+        "hex": "#2B6CB0"
+      },
+      {
+        "name": "Dusk Violet",
+        "hex": "#44337A"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 22,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 21)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 95 / Arthur W. Ryder (1917), Ch. 19",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 21)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-four-brothers-who-revived-a-lion",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-four-brothers-who-revived-a-lion",
+    "sourceStoryCode": "VB-22",
+    "storySequence": 22,
+    "storyType": "riddle_tale",
+    "titleEn": "The Four Brothers Who Revived a Lion",
+    "titleHi": "मृत शेर को जीवित करने वाले चार भाई",
+    "titleGu": "મૃત સિંહને જીવતો કરનાર ચાર ભાઈઓ",
+    "introductionEn": "Four brothers find a dead lion's bones in a forest. Three use magical sciences to assemble its skeleton, flesh, and skin, while the fourth—despite warnings—breathes life into the beast, which immediately devours all four.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Which of the four brothers is truly responsible for their fatal mistake?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "The fourth brother who breathed life into the lion—the others merely assembled bones and hide, whereas he knowingly unleashed a deadly predator without common sense.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Savannah Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Deep Jungle Green",
+        "hex": "#1C4532"
+      },
+      {
+        "name": "Lion Ochre",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Shadow Umber",
+        "hex": "#2D3748"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 23,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 22)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 96 / Arthur W. Ryder (1917), Ch. 20",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 22)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+    "universeId": "u-vikram-betaal",
+    "slug": "why-the-old-hermit-wept-and-danced",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.why-the-old-hermit-wept-and-danced",
+    "sourceStoryCode": "VB-23",
+    "storySequence": 23,
+    "storyType": "riddle_tale",
+    "titleEn": "Why the Old Hermit Wept and Danced",
+    "titleHi": "बूढ़ा योगी पहले क्यों रोया और फिर क्यों नाचा?",
+    "titleGu": "વૃદ્ધ યોગી પહેલા કેમ રડ્યો અને પછી કેમ નાચ્યો?",
+    "introductionEn": "An aged yogi who knows the secret of transferring his soul into another body sees a grieving family carrying a deceased youth. Before entering the boy's body, the yogi first weeps bitterly and then dances in joy.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Why did the wise ascetic first weep and then dance before entering the young body?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "He wept to bid farewell to his old body that had served him through decades of penance, and danced with joy at gaining a youthful body to continue his spiritual quest.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Ascetic Ochre",
+        "hex": "#C05621"
+      },
+      {
+        "name": "Dawn Gold",
+        "hex": "#ECC94B"
+      },
+      {
+        "name": "Forest Twilight",
+        "hex": "#2A4365"
+      },
+      {
+        "name": "Ash Grey",
+        "hex": "#718096"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 24,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 23)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 97 / Arthur W. Ryder (1917), Ch. 21",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 23)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-riddle-of-the-two-footprints",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-riddle-of-the-two-footprints",
+    "sourceStoryCode": "VB-24",
+    "storySequence": 24,
+    "storyType": "riddle_tale",
+    "titleEn": "The Riddle of the Two Footprints",
+    "titleHi": "दो पदचिह्नों की पहेली: रिश्तों का गूढ़ प्रश्न",
+    "titleGu": "બે પગલાંની પહેલી: સંબંધોનો ગૂઢ પ્રશ્ન",
+    "introductionEn": "A king and his son discover two sets of footprints in the forest—one large, one small—and marry the two royal women who left them: the son marries the elder queen with the larger feet, and the father marries the younger princess with the smaller feet.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "How are the children later born to these two couples related to one another?",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "Unable to resolve the complex web of kinship, King Vikramaditya remains completely silent—allowing the Betaal to stay on his shoulder for the final stretch.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Royal Emerald",
+        "hex": "#276749"
+      },
+      {
+        "name": "Forest Path Amber",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Palace Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Deep Indigo",
+        "hex": "#1A202C"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 25,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 24)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 98 / Arthur W. Ryder (1917), Ch. 22.1",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 24)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  },
+  {
+    "_id": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+    "universeId": "u-vikram-betaal",
+    "slug": "the-betaals-warning-and-the-sorcerers-downfall",
+    "canonicalStoryKey": "vikram-betaal.vetala-panchavimshati.the-betaals-warning-and-the-sorcerers-downfall",
+    "sourceStoryCode": "VB-25",
+    "storySequence": 25,
+    "storyType": "frame_finale",
+    "titleEn": "Finale: The Betaal's Warning and the Sorcerer's Downfall",
+    "titleHi": "उपसंहार: बेताल की चेतावनी और तांत्रिक का अंत",
+    "titleGu": "ઉપસંહાર: બેતાલની ચેતવણી અને તાંત્રિકનો અંત",
+    "introductionEn": "Pleased by King Vikramaditya's wisdom, courage, and unbroken integrity across twenty-four trials, the Betaal warns him of the sorcerer Shantisheela's treacherous plot—enabling Vikram to defeat the sorcerer and receive divine blessings.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "betaalRiddleEn": "Resolution: Wisdom combined with humility triumphs over deceit.",
+    "betaalRiddleHi": "",
+    "betaalRiddleGu": "",
+    "vikramVerdictEn": "Vikramaditya follows the Betaal's counsel, foils the sorcerer's trap, and earns boons from Lord Shiva and the Betaal himself.",
+    "vikramVerdictHi": "",
+    "vikramVerdictGu": "",
+    "retellingNoteEn": "",
+    "retellingNoteHi": "",
+    "retellingNoteGu": "",
+    "colorPalette": [
+      {
+        "name": "Divine Cosmic Blue",
+        "hex": "#1A365D"
+      },
+      {
+        "name": "Sacred Fire Gold",
+        "hex": "#ECC94B"
+      },
+      {
+        "name": "Royal Crimson",
+        "hex": "#9B2C2C"
+      },
+      {
+        "name": "Moonlight Silver",
+        "hex": "#E2E8F0"
+      }
+    ],
+    "coverAssetUrl": "",
+    "images": null,
+    "displayOrder": 26,
+    "totalSegments": 0,
+    "status": "draft",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Vetala Panchavimshati (Tale 25 / Conclusion)",
+          "tradition_or_version": "Somadeva's Kathasaritsagara & Sivadasa Recension",
+          "edition": "C. H. Tawney (1884), Vol. 2, Ch. 99 / Arthur W. Ryder (1917), Ch. 22.2",
+          "translator": "TO_VERIFY",
+          "publisher_or_repository": "Project Gutenberg",
+          "publication_year": null,
+          "licence_name": "Public Domain",
+          "licence_url": null,
+          "public_domain_status": "Public Domain",
+          "source_url": "https://www.gutenberg.org/files/52309/52309-h/52309-h.htm",
+          "accessed_at": null,
+          "notes": ""
+        },
+        "passage_reference": "Vetala Panchavimshati (Tale 25 / Conclusion)",
+        "relevance_note": ""
+      }
+    ],
+    "fidelityNotes": {},
+    "importBatch": "katha-vikram-betaal-universe.csv"
+  }
+]
