@@ -129,7 +129,40 @@ final GoRouter appRouter = GoRouter(
       parentNavigatorKey: rootNavigatorKey,
       path: AppRoutes.reader,
       name: 'reader',
-      builder: (context, state) => const SacredPoojaReaderPage(),
+      builder: (context, state) {
+        final slug = state.uri.queryParameters['slug'];
+        final stanza = state.uri.queryParameters['stanza'];
+        return SacredPoojaReaderPage(
+          initialWorkSlug: slug,
+          initialStanzaIndex: stanza != null ? int.tryParse(stanza) : null,
+        );
+      },
+    ),
+
+    // Deep Link routes: /r/:workSlug/:stanzaIndex and /r/:workSlug
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: '/r/:workSlug/:stanzaIndex',
+      builder: (context, state) {
+        final workSlug = state.pathParameters['workSlug'];
+        final stanzaIndex = state.pathParameters['stanzaIndex'];
+        return SacredPoojaReaderPage(
+          initialWorkSlug: workSlug,
+          initialStanzaIndex: stanzaIndex != null ? int.tryParse(stanzaIndex) : null,
+        );
+      },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: '/r/:workSlug',
+      builder: (context, state) {
+        final workSlug = state.pathParameters['workSlug'];
+        final stanzaIndex = state.uri.queryParameters['stanza'];
+        return SacredPoojaReaderPage(
+          initialWorkSlug: workSlug,
+          initialStanzaIndex: stanzaIndex != null ? int.tryParse(stanzaIndex) : null,
+        );
+      },
     ),
 
     // Full-screen Privacy Policy & Play Store compliance view

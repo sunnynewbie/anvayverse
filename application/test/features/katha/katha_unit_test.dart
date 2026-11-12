@@ -541,6 +541,13 @@ void main() {
     });
 
     testWidgets('KathaReelSegmentCard renders properly with backdrop and floating rail', (tester) async {
+      tester.view.physicalSize = const Size(800, 1200);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(() {
+        tester.view.resetPhysicalSize();
+        tester.view.resetDevicePixelRatio();
+      });
+
       const story = KathaStory(
         id: 'test-story-1',
         universeId: 'u-panchatantra',

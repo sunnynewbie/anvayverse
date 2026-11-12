@@ -26,6 +26,9 @@ dependencies:
   secure_api_shield:
     path: ../packages/secure_api_shield
   cached_network_image: ^3.4.1
+  share_plus: ^10.1.2
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.1
 
 dev_dependencies:
   flutter_test:
