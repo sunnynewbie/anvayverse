@@ -9,6 +9,7 @@ import '../../../../core/localization/app_locale.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/utils/indic_transliterator.dart';
 import '../bloc/reader_bloc.dart';
+import '../widgets/sacred_share_card.dart';
 import '../widgets/stanza_share_bottom_sheet.dart';
 
 class SacredPoojaReaderPage extends StatefulWidget {
@@ -55,6 +56,36 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
       const SacredShareService().setWakelock(false);
     } catch (_) {}
     super.dispose();
+  }
+
+  List<ShareStanzaItem> _buildShareStanzaItems({
+    required dynamic work,
+    required String langCode,
+  }) {
+    final int total = (work.stanzas.length as int);
+    return [
+      for (int i = 0; i < total; i++) ...[
+        () {
+          final st = work.stanzas[i];
+          final String original = st.text;
+          final String? deva = st.textDeva;
+          final String localized;
+          if ((langCode == 'hi' || langCode == 'sa' || langCode == 'mr') &&
+              deva != null &&
+              deva.isNotEmpty) {
+            localized = deva;
+          } else {
+            localized = IndicTransliterator.transliterate(original, langCode);
+          }
+          return ShareStanzaItem(
+            order: i + 1,
+            label: st.label.forLocale(langCode),
+            textPrimary: localized,
+            textSecondary: st.iast,
+          );
+        }(),
+      ],
+    ];
   }
 
   void _handleAutoScroll(bool isScrolling, double speed) {
@@ -180,6 +211,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                               return _buildEndingBenediction(localizedTitle, langCode);
                             }
                             final stanza = work.stanzas[index];
+                            final allItems = _buildShareStanzaItems(work: work, langCode: langCode);
                             return _buildStanzaCard(
                               stanzaNumber: index + 1,
                               totalCount: work.stanzas.length,
@@ -193,6 +225,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                               workTitleGu: localizedTitle,
                               workTitleEn: work.title.gujlish,
                               workSlug: work.slug,
+                              availableStanzas: allItems,
                             );
                           },
                         ),
@@ -292,6 +325,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                     if (total > 0) {
                       final int idx = currentShlokaIndex.clamp(0, total - 1).toInt();
                       final st = work.stanzas[idx];
+                      final allItems = _buildShareStanzaItems(work: work, langCode: langCode);
                       StanzaShareBottomSheet.show(
                         context,
                         workTitleGu: titleGu,
@@ -299,10 +333,11 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                         stanzaLabel: st.label.forLocale(langCode),
                         stanzaOrder: idx + 1,
                         totalStanzas: total,
-                        textPrimary: st.text,
+                        textPrimary: allItems[idx].textPrimary,
                         textSecondary: st.iast,
                         workSlug: work.slug,
                         initialScriptMode: scriptMode,
+                        availableStanzas: allItems,
                       );
                     }
                   },
@@ -437,6 +472,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
     required String workTitleGu,
     required String workTitleEn,
     required String workSlug,
+    required List<ShareStanzaItem> availableStanzas,
   }) {
     // If the language uses Devanagari (Hindi, Sanskrit, Marathi) and textDeva is available, use it directly!
     // Otherwise transliterate original Gujarati text into the selected script.
@@ -506,6 +542,7 @@ class _SacredPoojaReaderPageState extends State<SacredPoojaReaderPage> {
                             textSecondary: iastText,
                             workSlug: workSlug,
                             initialScriptMode: scriptMode,
+                            availableStanzas: availableStanzas,
                           );
                         },
                         borderRadius: BorderRadius.circular(16),

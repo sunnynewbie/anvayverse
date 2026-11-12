@@ -15,6 +15,7 @@ class StanzaShareBottomSheet extends StatefulWidget {
   final String? textSecondary;
   final String workSlug;
   final ScriptMode initialScriptMode;
+  final List<ShareStanzaItem>? availableStanzas;
 
   const StanzaShareBottomSheet({
     super.key,
@@ -27,6 +28,7 @@ class StanzaShareBottomSheet extends StatefulWidget {
     this.textSecondary,
     required this.workSlug,
     this.initialScriptMode = ScriptMode.gu,
+    this.availableStanzas,
   });
 
   static Future<void> show(
@@ -40,6 +42,7 @@ class StanzaShareBottomSheet extends StatefulWidget {
     String? textSecondary,
     required String workSlug,
     ScriptMode initialScriptMode = ScriptMode.gu,
+    List<ShareStanzaItem>? availableStanzas,
   }) {
     return showModalBottomSheet(
       context: context,
@@ -55,6 +58,7 @@ class StanzaShareBottomSheet extends StatefulWidget {
         textSecondary: textSecondary,
         workSlug: workSlug,
         initialScriptMode: initialScriptMode,
+        availableStanzas: availableStanzas,
       ),
     );
   }
@@ -70,6 +74,7 @@ class _StanzaShareBottomSheetState extends State<StanzaShareBottomSheet> {
   late ShareCardFormat _format;
   late ShareCardTheme _theme;
   late ScriptMode _scriptMode;
+  late Set<int> _selectedOrders;
   bool _isGenerating = false;
 
   @override
@@ -78,15 +83,48 @@ class _StanzaShareBottomSheetState extends State<StanzaShareBottomSheet> {
     _format = ShareCardFormat.story;
     _theme = ShareCardTheme.kesari;
     _scriptMode = widget.initialScriptMode;
+    _selectedOrders = {widget.stanzaOrder};
   }
 
-  String get _webFallbackUrl =>
-      'https://anvay.app/r/${widget.workSlug}/${widget.stanzaOrder}';
+  List<ShareStanzaItem> get _effectiveAvailableStanzas {
+    if (widget.availableStanzas != null && widget.availableStanzas!.isNotEmpty) {
+      return widget.availableStanzas!;
+    }
+    return [
+      ShareStanzaItem(
+        order: widget.stanzaOrder,
+        label: widget.stanzaLabel,
+        textPrimary: widget.textPrimary,
+        textSecondary: widget.textSecondary,
+      ),
+    ];
+  }
+
+  List<ShareStanzaItem> get _selectedStanzas {
+    final list = _effectiveAvailableStanzas
+        .where((s) => _selectedOrders.contains(s.order))
+        .toList()
+      ..sort((a, b) => a.order.compareTo(b.order));
+    if (list.isEmpty) {
+      return [_effectiveAvailableStanzas.first];
+    }
+    return list;
+  }
+
+  String get _webFallbackUrl {
+    final sorted = _selectedOrders.toList()..sort();
+    final first = sorted.isNotEmpty ? sorted.first : widget.stanzaOrder;
+    return 'https://anvay.app/r/${widget.workSlug}/$first';
+  }
 
   String get _shareCaption {
-    final firstLine = widget.textPrimary.split('\n').first.trim();
-    final snippet = firstLine.length > 50 ? '${firstLine.substring(0, 47)}...' : firstLine;
-    return '"$snippet" — ${widget.workTitleGu} (${widget.stanzaLabel}) • $_webFallbackUrl';
+    final selected = _selectedStanzas;
+    final firstLine = selected.first.textPrimary.split('\n').first.trim();
+    final snippet = firstLine.length > 45 ? '${firstLine.substring(0, 42)}...' : firstLine;
+    final stanzaLabel = selected.length == 1
+        ? selected.first.label
+        : '${selected.first.label} ${selected.first.order}–${selected.last.order}';
+    return '"$snippet" — ${widget.workTitleGu} ($stanzaLabel) • $_webFallbackUrl';
   }
 
   Future<void> _handleShareAction(Future<void> Function() action) async {
@@ -256,12 +294,9 @@ class _StanzaShareBottomSheetState extends State<StanzaShareBottomSheet> {
                           child: SacredShareCard(
                             workTitleGu: widget.workTitleGu,
                             workTitleEn: widget.workTitleEn,
-                            stanzaLabel: widget.stanzaLabel,
-                            stanzaOrder: widget.stanzaOrder,
-                            totalStanzas: widget.totalStanzas,
-                            textPrimary: widget.textPrimary,
-                            textSecondary: widget.textSecondary,
                             workSlug: widget.workSlug,
+                            stanzas: _selectedStanzas,
+                            totalStanzas: widget.totalStanzas,
                             format: _format,
                             theme: _theme,
                             scriptMode: _scriptMode,
@@ -269,6 +304,106 @@ class _StanzaShareBottomSheetState extends State<StanzaShareBottomSheet> {
                         ),
                       ),
                     ),
+
+                    if (_effectiveAvailableStanzas.length > 1) ...[
+                      const SizedBox(height: 16),
+                      _buildSectionHeader('Select Stanzas (${_selectedOrders.length} selected)'),
+                      const SizedBox(height: 6),
+                      SizedBox(
+                        height: 38,
+                        child: ListView.separated(
+                          scrollDirection: Axis.horizontal,
+                          itemCount: _effectiveAvailableStanzas.length,
+                          separatorBuilder: (_, _) => const SizedBox(width: 6),
+                          itemBuilder: (ctx, index) {
+                            final item = _effectiveAvailableStanzas[index];
+                            final isSelected = _selectedOrders.contains(item.order);
+                            return FilterChip(
+                              label: Text(
+                                '${item.order}',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
+                                  color: isSelected ? Colors.white : AppColors.textPrimary,
+                                ),
+                              ),
+                              selected: isSelected,
+                              selectedColor: AppColors.saffron,
+                              backgroundColor: AppColors.cardSurface,
+                              showCheckmark: false,
+                              padding: const EdgeInsets.symmetric(horizontal: 4),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(10),
+                                side: BorderSide(
+                                  color: isSelected ? AppColors.saffron : AppColors.border,
+                                ),
+                              ),
+                              onSelected: (selected) {
+                                setState(() {
+                                  if (selected) {
+                                    if (_selectedOrders.length >= 6) {
+                                      ScaffoldMessenger.of(context).showSnackBar(
+                                        const SnackBar(
+                                          content: Text('Maximum 6 stanzas can be shared in a single card'),
+                                          duration: Duration(seconds: 2),
+                                        ),
+                                      );
+                                      return;
+                                    }
+                                    _selectedOrders.add(item.order);
+                                  } else {
+                                    if (_selectedOrders.length > 1) {
+                                      _selectedOrders.remove(item.order);
+                                    }
+                                  }
+                                });
+                              },
+                            );
+                          },
+                        ),
+                      ),
+                      const SizedBox(height: 6),
+                      Row(
+                        children: [
+                          TextButton.icon(
+                            icon: const Icon(Icons.add, size: 14),
+                            label: const Text('Add Next', style: TextStyle(fontSize: 11)),
+                            style: TextButton.styleFrom(
+                              visualDensity: VisualDensity.compact,
+                              foregroundColor: AppColors.saffron,
+                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                            ),
+                            onPressed: () {
+                              final maxOrder = _selectedOrders.fold(0, (m, o) => o > m ? o : m);
+                              if (maxOrder < widget.totalStanzas) {
+                                if (_selectedOrders.length >= 6) {
+                                  ScaffoldMessenger.of(context).showSnackBar(
+                                    const SnackBar(content: Text('Maximum 6 stanzas reached')),
+                                  );
+                                  return;
+                                }
+                                setState(() => _selectedOrders.add(maxOrder + 1));
+                              }
+                            },
+                          ),
+                          if (_selectedOrders.length > 1) ...[
+                            const SizedBox(width: 6),
+                            TextButton.icon(
+                              icon: const Icon(Icons.refresh, size: 14),
+                              label: const Text('Only This Stanza', style: TextStyle(fontSize: 11)),
+                              style: TextButton.styleFrom(
+                                visualDensity: VisualDensity.compact,
+                                foregroundColor: AppColors.textMuted,
+                                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                              ),
+                              onPressed: () {
+                                setState(() => _selectedOrders = {widget.stanzaOrder});
+                              },
+                            ),
+                          ],
+                        ],
+                      ),
+                    ],
 
                     const SizedBox(height: 18),
 

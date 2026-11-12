@@ -71,69 +71,153 @@ enum ShareCardTheme {
   });
 }
 
+/// Represents an individual verse stanza passed into the share card
+class ShareStanzaItem {
+  final int order;
+  final String label;
+  final String textPrimary;
+  final String? textSecondary;
+
+  const ShareStanzaItem({
+    required this.order,
+    required this.label,
+    required this.textPrimary,
+    this.textSecondary,
+  });
+}
+
 /// Common Visual Devotional Card for Shlok, Aarti, Chalisa, Stotra
 /// Excludes Katha as Katha has custom illustrated panels.
 class SacredShareCard extends StatelessWidget {
   final String workTitleGu;
   final String workTitleEn;
-  final String stanzaLabel;
-  final int stanzaOrder;
-  final int totalStanzas;
-  final String textPrimary;
-  final String? textSecondary;
   final String workSlug;
+  final List<ShareStanzaItem> stanzas;
+  final int totalStanzas;
   final ShareCardFormat format;
   final ShareCardTheme theme;
   final ScriptMode scriptMode;
 
-  const SacredShareCard({
+  SacredShareCard({
     super.key,
     required this.workTitleGu,
     required this.workTitleEn,
-    required this.stanzaLabel,
-    required this.stanzaOrder,
+    required this.workSlug,
+    List<ShareStanzaItem>? stanzas,
+    String? stanzaLabel,
+    int? stanzaOrder,
+    String? textPrimary,
+    String? textSecondary,
     required this.totalStanzas,
-    required this.textPrimary,
-    this.textSecondary,
+    this.format = ShareCardFormat.story,
+    this.theme = ShareCardTheme.kesari,
+    this.scriptMode = ScriptMode.gu,
+  }) : stanzas = stanzas ??
+            [
+              ShareStanzaItem(
+                order: stanzaOrder ?? 1,
+                label: stanzaLabel ?? '',
+                textPrimary: textPrimary ?? '',
+                textSecondary: textSecondary,
+              ),
+            ];
+
+  /// Single-stanza constructor for explicit single verse usage
+  SacredShareCard.single({
+    super.key,
+    required this.workTitleGu,
+    required this.workTitleEn,
+    required String stanzaLabel,
+    required int stanzaOrder,
+    required this.totalStanzas,
+    required String textPrimary,
+    String? textSecondary,
     required this.workSlug,
     this.format = ShareCardFormat.story,
     this.theme = ShareCardTheme.kesari,
     this.scriptMode = ScriptMode.gu,
-  });
+  }) : stanzas = [
+          ShareStanzaItem(
+            order: stanzaOrder,
+            label: stanzaLabel,
+            textPrimary: textPrimary,
+            textSecondary: textSecondary,
+          ),
+        ];
+
+  int get _totalLines => stanzas.fold<int>(
+        0,
+        (sum, s) =>
+            sum + s.textPrimary.split('\n').where((l) => l.trim().isNotEmpty).length,
+      );
+
+  int get _totalChars => stanzas.fold<int>(
+        0,
+        (sum, s) => sum + s.textPrimary.length,
+      );
 
   double _getPrimaryFontSize(bool isStory) {
-    final lineCount = textPrimary.split('\n').length;
-    final isDual = textSecondary != null &&
-        textSecondary!.trim().isNotEmpty &&
-        scriptMode == ScriptMode.dual;
+    final count = stanzas.length;
+    final lines = _totalLines;
+    final chars = _totalChars;
+    final isDual = scriptMode == ScriptMode.dual &&
+        stanzas.any((s) => s.textSecondary != null && s.textSecondary!.trim().isNotEmpty);
 
     if (isStory) {
       if (isDual) {
-        if (lineCount > 6) return 13.5;
-        if (lineCount > 4) return 15.0;
-        return 16.5;
+        if (count >= 3 || lines > 10 || chars > 350) return 10.5;
+        if (count == 2 || lines > 6 || chars > 200) return 12.0;
+        if (lines > 4) return 14.0;
+        return 16.0;
       }
-      if (lineCount > 8) return 14.5;
-      if (lineCount > 6) return 16.0;
-      if (lineCount > 4) return 17.5;
-      return 19.0;
+      if (count >= 4 || lines > 14 || chars > 450) return 10.5;
+      if (count == 3 || lines > 10 || chars > 300) return 12.0;
+      if (count == 2 || lines > 6 || chars > 180) return 14.0;
+      if (lines > 4) return 16.5;
+      return 18.5;
     } else {
       // 1:1 square post
       if (isDual) {
-        if (lineCount > 4) return 11.5;
-        return 13.0;
+        if (count >= 3 || lines > 8 || chars > 250) return 9.0;
+        if (count == 2 || lines > 5 || chars > 150) return 10.5;
+        return 12.0;
       }
-      if (lineCount > 8) return 12.0;
-      if (lineCount > 6) return 13.5;
-      if (lineCount > 4) return 14.5;
-      return 16.0;
+      if (count >= 4 || lines > 12 || chars > 350) return 9.5;
+      if (count == 3 || lines > 8 || chars > 240) return 11.0;
+      if (count == 2 || lines > 5 || chars > 140) return 13.0;
+      return 15.0;
     }
   }
 
   double _getLineHeight(bool isStory) {
-    final lineCount = textPrimary.split('\n').length;
-    if (lineCount > 6) return isStory ? 1.55 : 1.45;
+    if (stanzas.length >= 3 || _totalLines > 8) {
+      return isStory ? 1.45 : 1.35;
+    }
+    if (stanzas.length == 2 || _totalLines > 5) {
+      return isStory ? 1.55 : 1.45;
+    }
     return isStory ? 1.75 : 1.6;
+  }
+
+  int? _getMaxLinesPerStanza(bool isStory) {
+    if (stanzas.length >= 4) return isStory ? 4 : 3;
+    if (stanzas.length == 3) return isStory ? 5 : 4;
+    if (stanzas.length == 2) return isStory ? 7 : 5;
+    return null;
+  }
+
+  String _getStanzaBadgeLabel() {
+    if (stanzas.isEmpty) return '';
+    if (stanzas.length == 1) {
+      return '${stanzas.first.label}  •  ${stanzas.first.order} / $totalStanzas';
+    }
+
+    final orders = stanzas.map((s) => s.order).toList()..sort();
+    final isConsecutive = orders.last - orders.first == orders.length - 1;
+    if (isConsecutive) {
+      return '${stanzas.first.label} ${orders.first}–${orders.last}  •  ${stanzas.length} શ્લોક';
+    }
+    return '${stanzas.first.label} ${orders.join(", ")}  •  ${stanzas.length} શ્લોક';
   }
 
   @override
@@ -274,7 +358,7 @@ class SacredShareCard extends StatelessWidget {
                             ),
                           ),
                           child: Text(
-                            '$stanzaLabel  •  $stanzaOrder / $totalStanzas',
+                            _getStanzaBadgeLabel(),
                             style: TextStyle(
                               fontSize: isStory ? 10 : 8.5,
                               fontWeight: FontWeight.w600,
@@ -305,41 +389,76 @@ class SacredShareCard extends StatelessWidget {
                               child: Column(
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
-                                  Text(
-                                    textPrimary,
-                                    style: TextStyle(
-                                      fontSize: _getPrimaryFontSize(isStory),
-                                      fontWeight: FontWeight.w600,
-                                      color: theme.textColor,
-                                      height: _getLineHeight(isStory),
-                                      letterSpacing: 0.25,
-                                      fontFamilyFallback: AppTypography.fontFallbacks,
-                                    ),
-                                    textAlign: TextAlign.center,
-                                  ),
-                                  if (textSecondary != null &&
-                                      textSecondary!.trim().isNotEmpty &&
-                                      scriptMode == ScriptMode.dual) ...[
-                                    SizedBox(height: isStory ? 12 : 8),
-                                    Container(
-                                      width: 36,
-                                      height: 1,
-                                      color: theme.borderColor,
-                                    ),
-                                    SizedBox(height: isStory ? 10 : 6),
+                                  for (int i = 0; i < stanzas.length; i++) ...[
+                                    if (i > 0) ...[
+                                      SizedBox(height: isStory ? (stanzas.length > 2 ? 6 : 10) : 5),
+                                      Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          Container(
+                                            width: 14,
+                                            height: 1,
+                                            color: theme.borderColor,
+                                          ),
+                                          Padding(
+                                            padding: const EdgeInsets.symmetric(horizontal: 6),
+                                            child: Text(
+                                              '॥ ${stanzas[i].order} ॥',
+                                              style: TextStyle(
+                                                fontSize: isStory ? 9.5 : 8.0,
+                                                fontWeight: FontWeight.w600,
+                                                color: theme.accentColor,
+                                                fontFamilyFallback: AppTypography.fontFallbacks,
+                                              ),
+                                            ),
+                                          ),
+                                          Container(
+                                            width: 14,
+                                            height: 1,
+                                            color: theme.borderColor,
+                                          ),
+                                        ],
+                                      ),
+                                      SizedBox(height: isStory ? (stanzas.length > 2 ? 5 : 8) : 4),
+                                    ],
                                     Text(
-                                      textSecondary!,
+                                      stanzas[i].textPrimary,
                                       style: TextStyle(
-                                        fontSize: isStory ? 12 : 10,
-                                        fontStyle: FontStyle.italic,
-                                        fontWeight: FontWeight.w400,
-                                        color: theme.secondaryTextColor,
-                                        height: 1.45,
-                                        letterSpacing: 0.1,
+                                        fontSize: _getPrimaryFontSize(isStory),
+                                        fontWeight: FontWeight.w600,
+                                        color: theme.textColor,
+                                        height: _getLineHeight(isStory),
+                                        letterSpacing: 0.25,
                                         fontFamilyFallback: AppTypography.fontFallbacks,
                                       ),
                                       textAlign: TextAlign.center,
+                                      maxLines: _getMaxLinesPerStanza(isStory),
+                                      overflow: _getMaxLinesPerStanza(isStory) != null
+                                          ? TextOverflow.ellipsis
+                                          : TextOverflow.clip,
                                     ),
+                                    if (stanzas[i].textSecondary != null &&
+                                        stanzas[i].textSecondary!.trim().isNotEmpty &&
+                                        scriptMode == ScriptMode.dual) ...[
+                                      SizedBox(height: isStory ? 4 : 3),
+                                      Text(
+                                        stanzas[i].textSecondary!,
+                                        style: TextStyle(
+                                          fontSize: (_getPrimaryFontSize(isStory) * 0.75).clamp(8.0, 11.5),
+                                          fontStyle: FontStyle.italic,
+                                          fontWeight: FontWeight.w400,
+                                          color: theme.secondaryTextColor,
+                                          height: 1.35,
+                                          letterSpacing: 0.1,
+                                          fontFamilyFallback: AppTypography.fontFallbacks,
+                                        ),
+                                        textAlign: TextAlign.center,
+                                        maxLines: _getMaxLinesPerStanza(isStory) != null
+                                            ? (_getMaxLinesPerStanza(isStory)! - 1).clamp(2, 6)
+                                            : null,
+                                        overflow: TextOverflow.ellipsis,
+                                      ),
+                                    ],
                                   ],
                                 ],
                               ),

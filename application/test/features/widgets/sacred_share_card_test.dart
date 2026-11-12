@@ -8,7 +8,7 @@ void main() {
   group('SacredShareCard Widget Tests', () {
     testWidgets('renders Gujarati work title, stanza counter, and sacred text', (tester) async {
       await tester.pumpWidget(
-        const MaterialApp(
+        MaterialApp(
           home: Scaffold(
             body: Center(
               child: SacredShareCard(
@@ -29,8 +29,7 @@ void main() {
         ),
       );
 
-      // Verify invocation and title
-      expect(find.text('॥ श्री गणेशाय नमः ॥'), findsOneWidget);
+      // Verify work title
       expect(find.text('શિવ તાંડવ સ્તોત્રમ્'), findsOneWidget);
       expect(find.text('Shiv Tandav Stotram'), findsOneWidget);
 
@@ -43,14 +42,15 @@ void main() {
       // Verify secondary IAST phonetics in dual mode
       expect(find.text('Jatatavi galajjala pravaha...'), findsOneWidget);
 
-      // Verify subtle, non-intrusive watermark signature
-      expect(find.text('~ 🪔 ~'), findsOneWidget);
-      expect(find.text('અન્વય • anvay.app/r/shiv-tandav-stotram/1'), findsOneWidget);
+      // Verify subtle corner watermark signatures
+      expect(find.text('🪔'), findsOneWidget);
+      expect(find.text('અન્વય'), findsOneWidget);
+      expect(find.text('anvay.app'), findsOneWidget);
     });
 
     testWidgets('renders in Post (1:1) format correctly', (tester) async {
       await tester.pumpWidget(
-        const MaterialApp(
+        MaterialApp(
           home: Scaffold(
             body: Center(
               child: SacredShareCard(
@@ -71,12 +71,56 @@ void main() {
 
       expect(find.text('ૐ જય શિવ ઓમકારા'), findsOneWidget);
       expect(find.text('આરતી કડી ૧  •  1 / 8'), findsOneWidget);
-      expect(find.text('અન્વય • anvay.app/r/om-jai-shiv-omkara/1'), findsOneWidget);
+      expect(find.text('અન્વય'), findsOneWidget);
+    });
+
+    testWidgets('renders multiple stanzas with sequential separators and range badge', (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: Center(
+              child: SacredShareCard(
+                workTitleGu: 'શ્રી હનુમાન ચાલીસા',
+                workTitleEn: 'Shri Hanuman Chalisa',
+                workSlug: 'hanuman-chalisa',
+                totalStanzas: 43,
+                stanzas: const [
+                  ShareStanzaItem(
+                    order: 1,
+                    label: 'દોહા ૧',
+                    textPrimary: 'શ્રીગુરુ ચરન સરોજ રજ નિજ મનુ મુકુરુ સુધારી।',
+                  ),
+                  ShareStanzaItem(
+                    order: 2,
+                    label: 'દોહા ૨',
+                    textPrimary: 'બુદ્ધિહીન તનુ જાનિકે સુમિરૌ પવન-કુમાર।',
+                  ),
+                ],
+                format: ShareCardFormat.story,
+                theme: ShareCardTheme.kesari,
+              ),
+            ),
+          ),
+        ),
+      );
+
+      // Verify work title
+      expect(find.text('શ્રી હનુમાન ચાલીસા'), findsOneWidget);
+
+      // Verify multi-stanza badge label
+      expect(find.text('દોહા ૧ 1–2  •  2 શ્લોક'), findsOneWidget);
+
+      // Verify both stanza texts
+      expect(find.text('શ્રીગુરુ ચરન સરોજ રજ નિજ મનુ મુકુરુ સુધારી।'), findsOneWidget);
+      expect(find.text('બુદ્ધિહીન તનુ જાનિકે સુમિરૌ પવન-કુમાર।'), findsOneWidget);
+
+      // Verify verse separator for stanza 2
+      expect(find.text('॥ 2 ॥'), findsOneWidget);
     });
 
     testWidgets('renders Pavitra (Ivory) theme without error', (tester) async {
       await tester.pumpWidget(
-        const MaterialApp(
+        MaterialApp(
           home: Scaffold(
             body: Center(
               child: SacredShareCard(
