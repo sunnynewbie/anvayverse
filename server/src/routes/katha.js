@@ -68,6 +68,17 @@ function formatStory(s, lang) {
     contentVersion: typeof s.contentVersion === 'number' ? s.contentVersion : 1,
     sources: s.sources || [],
     fidelityNotes: s.fidelityNotes || {},
+    // Optional catalogue fields (e.g. Vikram & Betaal riddle tales)
+    sourceStoryCode: s.sourceStoryCode || null,
+    storySequence: typeof s.storySequence === 'number' ? s.storySequence : null,
+    storyType: s.storyType || null,
+    betaalRiddleEn: s.betaalRiddleEn || null,
+    betaalRiddleGu: s.betaalRiddleGu || null,
+    betaalRiddleHi: s.betaalRiddleHi || null,
+    vikramVerdictEn: s.vikramVerdictEn || null,
+    vikramVerdictGu: s.vikramVerdictGu || null,
+    vikramVerdictHi: s.vikramVerdictHi || null,
+    colorPalette: s.colorPalette || [],
   };
 
   if (lang) {
@@ -76,14 +87,20 @@ function formatStory(s, lang) {
       base.title = s.titleGu || s.titleEn;
       base.introduction = s.introductionGu || s.introductionEn;
       base.retellingNote = s.retellingNoteGu || s.retellingNoteEn;
+      base.betaalRiddle = s.betaalRiddleGu || s.betaalRiddleEn || null;
+      base.vikramVerdict = s.vikramVerdictGu || s.vikramVerdictEn || null;
     } else if (l === 'hi') {
       base.title = s.titleHi || s.titleEn;
       base.introduction = s.introductionHi || s.introductionEn;
       base.retellingNote = s.retellingNoteHi || s.retellingNoteEn;
+      base.betaalRiddle = s.betaalRiddleHi || s.betaalRiddleEn || null;
+      base.vikramVerdict = s.vikramVerdictHi || s.vikramVerdictEn || null;
     } else {
       base.title = s.titleEn;
       base.introduction = s.introductionEn;
       base.retellingNote = s.retellingNoteEn;
+      base.betaalRiddle = s.betaalRiddleEn || null;
+      base.vikramVerdict = s.vikramVerdictEn || null;
     }
     base.lang = l;
   }
@@ -158,6 +175,7 @@ function formatSegmentMeta(seg, lang) {
 // ============================================================================
 // 1. GET /api/katha/universes
 // Lists all universes from 'katha_universes' sorted by displayOrder.
+// Supports pagination via query params: page, limit.
 // ============================================================================
 router.get('/universes', async (req, res) => {
   try {
@@ -169,13 +187,37 @@ router.get('/universes', async (req, res) => {
       filter.status = { $ne: 'archived' };
     }
 
-    const universes = await db.collection('katha_universes')
+    const hasPagination = req.query.page !== undefined || req.query.limit !== undefined;
+    const page = Math.max(parseInt(req.query.page, 10) || 1, 1);
+    const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 20, 1), 100);
+
+    let query = db.collection('katha_universes')
       .find(filter)
-      .sort({ displayOrder: 1 })
-      .toArray();
+      .sort({ displayOrder: 1 });
+
+    if (hasPagination) {
+      query = query.skip((page - 1) * limit).limit(limit);
+    }
+
+    const [universes, total] = await Promise.all([
+      query.toArray(),
+      db.collection('katha_universes').countDocuments(filter),
+    ]);
 
     res.setHeader('Cache-Control', CACHE_HEADER);
-    return res.json(universes.map(formatUniverse));
+    const formatted = universes.map(formatUniverse);
+
+    if (hasPagination) {
+      return res.json({
+        universes: formatted,
+        total,
+        page,
+        limit,
+        totalPages: Math.ceil(total / limit),
+      });
+    }
+
+    return res.json(formatted);
   } catch (err) {
     console.error('Error fetching Katha universes:', err);
     return res.status(500).json({ error: 'Failed to fetch universes', details: err.message });
@@ -350,7 +392,8 @@ router.get('/search', async (req, res) => {
 
 // ============================================================================
 // 5. GET /api/katha/stories
-// Query params: universeId, lang ('en', 'hi', 'gu'), status.
+// Query params: universeId, lang ('en', 'hi', 'gu'), status, page, limit.
+// Supports pagination via query params: page, limit.
 // ============================================================================
 router.get('/stories', async (req, res) => {
   try {
@@ -368,14 +411,37 @@ router.get('/stories', async (req, res) => {
     }
 
     const lang = req.query.lang || null;
+    const hasPagination = req.query.page !== undefined || req.query.limit !== undefined;
+    const page = Math.max(parseInt(req.query.page, 10) || 1, 1);
+    const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 20, 1), 100);
 
-    const stories = await db.collection('katha_stories')
+    let query = db.collection('katha_stories')
       .find(filter)
-      .sort({ displayOrder: 1, _id: 1 })
-      .toArray();
+      .sort({ displayOrder: 1, _id: 1 });
+
+    if (hasPagination) {
+      query = query.skip((page - 1) * limit).limit(limit);
+    }
+
+    const [stories, total] = await Promise.all([
+      query.toArray(),
+      db.collection('katha_stories').countDocuments(filter),
+    ]);
 
     res.setHeader('Cache-Control', CACHE_HEADER);
-    return res.json(stories.map(s => formatStory(s, lang)));
+    const formatted = stories.map(s => formatStory(s, lang));
+
+    if (hasPagination) {
+      return res.json({
+        stories: formatted,
+        total,
+        page,
+        limit,
+        totalPages: Math.ceil(total / limit),
+      });
+    }
+
+    return res.json(formatted);
   } catch (err) {
     console.error('Error fetching Katha stories:', err);
     return res.status(500).json({ error: 'Failed to fetch stories', details: err.message });
