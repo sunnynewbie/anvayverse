@@ -7,9 +7,9 @@ import '../entities/story.dart';
 import '../entities/universe.dart';
 
 abstract class KathaRepository {
-  Future<Result<List<KathaUniverse>>> getUniverses();
+  Future<Result<List<KathaUniverse>>> getUniverses({int? page, int? limit, String? status});
   Future<Result<KathaUniverse>> getUniverse(String universeId);
-  Future<Result<List<KathaStory>>> getStories(String universeId);
+  Future<Result<List<KathaStory>>> getStories(String universeId, {int? page, int? limit, String? status});
   Future<Result<KathaStory>> getStory(String storyId);
   Future<Result<List<KathaSegment>>> getStoryFeed(String storyId, {String languageCode = 'gu'});
   Future<Result<List<KathaReadingPosition>>> getReadingPositions();

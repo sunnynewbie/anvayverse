@@ -20,13 +20,15 @@ class KathaRepositoryImpl implements KathaRepository {
   });
 
   @override
-  Future<Result<List<KathaUniverse>>> getUniverses() async {
+  Future<Result<List<KathaUniverse>>> getUniverses({int? page, int? limit, String? status}) async {
     // 1. Prioritize Remote API for fresh dynamic data
     if (remoteDataSource != null) {
       try {
-        final remote = await remoteDataSource!.getUniverses();
+        final remote = await remoteDataSource!.getUniverses(page: page, limit: limit, status: status);
         if (remote.isNotEmpty) {
-          await localDataSource.cacheUniverses(remote);
+          if (page == null || page == 1) {
+            await localDataSource.cacheUniverses(remote);
+          }
           return Success(remote);
         }
       } catch (_) {}
@@ -68,13 +70,25 @@ class KathaRepositoryImpl implements KathaRepository {
   }
 
   @override
-  Future<Result<List<KathaStory>>> getStories(String universeId) async {
+  Future<Result<List<KathaStory>>> getStories(
+    String universeId, {
+    int? page,
+    int? limit,
+    String? status,
+  }) async {
     // 1. Prioritize Remote API
     if (remoteDataSource != null) {
       try {
-        final remote = await remoteDataSource!.getStories(universeId: universeId);
+        final remote = await remoteDataSource!.getStories(
+          universeId: universeId,
+          page: page,
+          limit: limit,
+          status: status,
+        );
         if (remote.isNotEmpty) {
-          await localDataSource.cacheStories(universeId, remote);
+          if (page == null || page == 1) {
+            await localDataSource.cacheStories(universeId, remote);
+          }
           return Success(remote);
         }
       } catch (_) {}

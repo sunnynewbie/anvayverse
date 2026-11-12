@@ -30,10 +30,16 @@ class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
   bool shouldThrow = false;
 
   @override
-  Future<List<KathaUniverse>> getUniverses() async {
+  Future<List<KathaUniverse>> getUniverses({int? page, int? limit, String? status}) async {
     if (shouldThrow) throw Exception('Network connection error');
-    return List<KathaUniverse>.from(KathaMockData.universes)
+    var list = List<KathaUniverse>.from(KathaMockData.universes)
       ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
+    if (page != null && limit != null) {
+      final start = (page - 1) * limit;
+      if (start >= list.length) return [];
+      return list.skip(start).take(limit).toList();
+    }
+    return list;
   }
 
   @override
@@ -43,12 +49,24 @@ class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
   }
 
   @override
-  Future<List<KathaStory>> getStories({String? universeId, String? lang, String? status}) async {
+  Future<List<KathaStory>> getStories({
+    String? universeId,
+    String? lang,
+    String? status,
+    int? page,
+    int? limit,
+  }) async {
     if (shouldThrow) throw Exception('Network connection error');
-    return KathaMockData.stories
+    var list = KathaMockData.stories
         .where((s) => universeId == null || s.universeId == universeId)
         .toList()
       ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
+    if (page != null && limit != null) {
+      final start = (page - 1) * limit;
+      if (start >= list.length) return [];
+      return list.skip(start).take(limit).toList();
+    }
+    return list;
   }
 
   @override

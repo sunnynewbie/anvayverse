@@ -1,4 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
+import '../../../domain/entities/story.dart';
 import '../../../domain/usecases/get_katha_universe_usecase.dart';
 import 'katha_universe_event.dart';
 import 'katha_universe_state.dart';
@@ -9,6 +10,7 @@ class KathaUniverseBloc extends Bloc<KathaUniverseEvent, KathaUniverseState> {
   KathaUniverseBloc({required this.getKathaUniverseUseCase})
       : super(const KathaUniverseInitial()) {
     on<LoadKathaUniverseEvent>(_onLoadUniverse);
+    on<LoadMoreKathaStoriesEvent>(_onLoadMoreStories);
   }
 
   Future<void> _onLoadUniverse(
@@ -20,6 +22,43 @@ class KathaUniverseBloc extends Bloc<KathaUniverseEvent, KathaUniverseState> {
     result.when(
       success: (details) => emit(KathaUniverseLoaded(details)),
       failure: (failure) => emit(KathaUniverseError(failure.message)),
+    );
+  }
+
+  Future<void> _onLoadMoreStories(
+    LoadMoreKathaStoriesEvent event,
+    Emitter<KathaUniverseState> emit,
+  ) async {
+    final currentState = state;
+    if (currentState is! KathaUniverseLoaded) return;
+    if (currentState.isLoadingMore || !currentState.details.hasMore) return;
+
+    emit(currentState.copyWith(isLoadingMore: true));
+
+    final nextPage = currentState.details.currentPage + 1;
+    final result = await getKathaUniverseUseCase.loadMoreStories(
+      event.universeId,
+      page: nextPage,
+    );
+
+    result.when(
+      success: (newStories) {
+        final updatedStories = List<KathaStory>.from(currentState.details.stories)
+          ..addAll(newStories);
+        final hasMore = newStories.length >= GetKathaUniverseUseCase.pageSize;
+
+        emit(KathaUniverseLoaded(
+          currentState.details.copyWith(
+            stories: updatedStories,
+            currentPage: nextPage,
+            hasMore: hasMore,
+          ),
+          isLoadingMore: false,
+        ));
+      },
+      failure: (_) {
+        emit(currentState.copyWith(isLoadingMore: false));
+      },
     );
   }
 }

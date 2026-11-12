@@ -18,11 +18,22 @@ class KathaHomeLoading extends KathaHomeState {
 
 class KathaHomeLoaded extends KathaHomeState {
   final KathaHomeData data;
+  final bool isLoadingMore;
 
-  const KathaHomeLoaded(this.data);
+  const KathaHomeLoaded(this.data, {this.isLoadingMore = false});
 
   @override
-  List<Object?> get props => [data];
+  List<Object?> get props => [data, isLoadingMore];
+
+  KathaHomeLoaded copyWith({
+    KathaHomeData? data,
+    bool? isLoadingMore,
+  }) {
+    return KathaHomeLoaded(
+      data ?? this.data,
+      isLoadingMore: isLoadingMore ?? this.isLoadingMore,
+    );
+  }
 }
 
 class KathaHomeError extends KathaHomeState {
