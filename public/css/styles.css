@@ -3524,6 +3524,43 @@ img {
   color: var(--color-temple-maroon);
 }
 
+/* ==========================================================================
+   Universal Word Overflow & Grid Child Safety
+   ========================================================================== */
+.hero-metrics-grid > *,
+.devotional-category-grid > *,
+.devotional-grid-4 > *,
+.screen-suite-grid > *,
+.literature-grid-5 > *,
+.download-steps-grid > *,
+.download-two-grid > *,
+.footer-top-grid > *,
+.lang-grid-modal > *,
+.stats-grid > *,
+.features-3col-grid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.devotional-card-title,
+.devotional-card-desc,
+.caption-title,
+.caption-desc,
+.stat-label,
+.stat-value,
+.section-title,
+.section-subtitle,
+.heritage-paragraph,
+.closing-meaning-text,
+.closing-sanskrit-chant,
+.closing-salutation-text,
+.download-step-title,
+.download-step-desc {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  hyphens: auto;
+}
+
 /* Responsive Breakpoints with Content-Aware 1 or 2 Columns */
 @media (max-width: 992px) {
   .devotional-category-grid {
@@ -3624,6 +3661,13 @@ img {
   /* Ultra-compact screens: collapse 2-col categories to 1-col to ensure text never overflows */
   .devotional-category-grid,
   .literature-grid-5 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 360px) {
+  .stats-grid,
+  .hero-metrics-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
