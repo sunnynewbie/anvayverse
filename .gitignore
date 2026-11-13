@@ -51,10 +51,10 @@ application/scratch/
 # Deployment artifacts
 .vercel/
 
-# Binary APKs (Managed and distributed via GitHub Releases)
+# Binary APKs (Current production APK served via Vercel Web Portal)
 *.apk
 archive/apks/
-public/downloads/*.apk
+!public/downloads/*.apk
 !public/downloads/.gitkeep
 
 # Exclude backend scraper artifacts from mobile client bundle
