@@ -37,6 +37,8 @@ const shield = new ApiShield({
     /^\/api\/events/,
     /^\/api\/share(\/.*)?$/,
     /^\/api\/shield\/handshake/,
+    /^\/download(\/.*)?$/,
+    /^\/api\/download(\/.*)?$/,
     /^\/r(\/.*)?$/,
     /^\/\.well-known(\/.*)?$/,
     /^\/favicon\.ico/,
@@ -76,6 +78,7 @@ app.use(rateLimit({
   legacyHeaders: false,
 }));
 
+const fs = require('fs');
 const path = require('path');
 const publicDir = path.resolve(__dirname, '../../public');
 
@@ -108,6 +111,39 @@ app.use(express.static(publicDir, {
 // Root Launching Page
 app.get('/', (req, res) => {
   res.sendFile(path.join(publicDir, 'index.html'));
+});
+
+// Smart Multi-Architecture APK Download Router (Vercel Direct & GitHub Releases CDN)
+app.get(['/download', '/api/download'], (req, res) => {
+  let versionInfo = { version: '0.8' };
+  try {
+    const raw = fs.readFileSync(path.join(__dirname, '../../version.json'), 'utf8');
+    versionInfo = JSON.parse(raw);
+  } catch (_) {}
+
+  const currentVersion = versionInfo.version || '0.8';
+  const archMap = {
+    arm64: `anvay-v${currentVersion}-arm64-v8a.apk`,
+    'arm64-v8a': `anvay-v${currentVersion}-arm64-v8a.apk`,
+    armv7: `anvay-v${currentVersion}-armeabi-v7a.apk`,
+    'armeabi-v7a': `anvay-v${currentVersion}-armeabi-v7a.apk`,
+    x86_64: `anvay-v${currentVersion}-x86_64.apk`,
+    x86: `anvay-v${currentVersion}-x86_64.apk`,
+    universal: `anvay-v${currentVersion}-universal.apk`,
+  };
+
+  const requestedArch = (req.query.arch || 'arm64').toLowerCase();
+  const targetApk = archMap[requestedArch] || archMap.arm64;
+  const mirror = (req.query.mirror || 'github').toLowerCase();
+
+  // If client explicitly requests direct download from Vercel static storage
+  if (mirror === 'direct' || mirror === 'vercel') {
+    return res.redirect(302, `/downloads/${targetApk}`);
+  }
+
+  // Otherwise, transparent 302 redirect to high-speed global GitHub Releases CDN (0 Vercel bandwidth)
+  const githubUrl = `https://github.com/sunnynewbie/bhaktivani/releases/download/v${currentVersion}/${targetApk}`;
+  return res.redirect(302, githubUrl);
 });
 
 // Universal Link & Social Share Web Fallback (Sacred Reader Web Preview)

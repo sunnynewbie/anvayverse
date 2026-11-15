@@ -107,6 +107,44 @@
       "deployedAt": "2026-11-13T18:17:26.593Z",
       "notes": "Backend/API and web portal update. Mobile app APK unchanged.",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.8",
+      "buildNumber": 8,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-11-15T12:15:39.406Z",
+      "apkFileName": "anvay-v0.8-arm64-v8a.apk",
+      "apkSizeBytes": 19291296,
+      "apkSizeMb": 18.4,
+      "sha256": "d446b2dddc3f68f6a45682f8f618fb6ff9fd59b17637c160db73e0223fc73746",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.8-arm64-v8a.apk",
+          "sizeMb": 18.4,
+          "sha256": "d446b2dddc3f68f6a45682f8f618fb6ff9fd59b17637c160db73e0223fc73746",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.8-armeabi-v7a.apk",
+          "sizeMb": 15.8,
+          "sha256": "52e0bc5ffe8313ddf893542234eb21cbe0c5ff171353ea27b8908d4abbd3c32d"
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.8-x86_64.apk",
+          "sizeMb": 19.7,
+          "sha256": "7fdc3b1e2a1a1a37716a9a552b2f0a832b916adc2351a1553229fbf755077f00"
+        },
+        "universal": {
+          "fileName": "anvay-v0.8-universal.apk",
+          "sizeMb": 57.1,
+          "sha256": "d06a8720cc9b8b93257911f1fb1747a5645c7cbe3b81f18af36493702047e7a3"
+        }
+      },
+      "notes": "- f1d6b06 fix(mobile): resolve responsive UI grids, navigation routing, and update QA test suite\n- Multi-APK ABI-split distribution: 68% size reduction (from 57.1MB to 18.4MB for arm64)",
+      "archivePath": "archive/apks/anvay-v0.8-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.8",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.8/anvay-v0.8-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }
