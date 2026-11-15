@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../bloc/home/katha_home_bloc.dart';
@@ -38,7 +39,10 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
     final maxScroll = _scrollController.position.maxScrollExtent;
     final currentScroll = _scrollController.position.pixels;
     if (maxScroll - currentScroll <= 300) {
-      context.read<KathaHomeBloc>().add(const LoadMoreKathaUniversesEvent());
+      final state = context.read<KathaHomeBloc>().state;
+      if (state is KathaHomeLoaded && state.data.hasMore && !state.isLoadingMore) {
+        context.read<KathaHomeBloc>().add(const LoadMoreKathaUniversesEvent());
+      }
     }
   }
 
@@ -53,9 +57,10 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
   @override
   Widget build(BuildContext context) {
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
+    final l10n = AppLocalizations.of(context);
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -63,8 +68,8 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
         appBar: KathaAppBar(
-          title: activeLanguage == 'gu' ? 'સમગ્ર સંગ્રહ' : 'All Universes',
-          subtitle: 'રામાયણ, મહાભારત, પુરાણો અને પ્રાચીન જ્ઞાન',
+          title: l10n.kathaExploreByUniverse,
+          subtitle: l10n.kathaExploreSubtitle,
           onBack: () => _handleBack(context),
         ),
         body: BlocBuilder<KathaHomeBloc, KathaHomeState>(
@@ -82,7 +87,7 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
                     const SizedBox(height: 12),
                     ElevatedButton(
                       onPressed: () => context.read<KathaHomeBloc>().add(const LoadKathaHomeEvent()),
-                      child: const Text('ફરી પ્રયાસ કરો'),
+                      child: Text(l10n.kathaRetry),
                     ),
                   ],
                 ),
@@ -93,7 +98,7 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
               final universes = state.data.universes;
               return CustomScrollView(
                 controller: _scrollController,
-                physics: const BouncingScrollPhysics(),
+                physics: const AlwaysScrollableScrollPhysics(),
                 slivers: [
                   SliverPadding(
                     padding: const EdgeInsets.all(16),

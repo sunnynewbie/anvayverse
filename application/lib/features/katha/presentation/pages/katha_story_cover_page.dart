@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/di/injection.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../../../../core/utils/result.dart';
@@ -13,13 +14,30 @@ import '../../domain/usecases/get_katha_story_usecase.dart';
 import '../widgets/katha_app_bar.dart';
 import '../widgets/katha_progressive_image.dart';
 
-class KathaStoryCoverPage extends StatelessWidget {
+class KathaStoryCoverPage extends StatefulWidget {
   final String storyId;
+  final KathaStory? initialStory;
 
   const KathaStoryCoverPage({
     super.key,
     required this.storyId,
+    this.initialStory,
   });
+
+  @override
+  State<KathaStoryCoverPage> createState() => _KathaStoryCoverPageState();
+}
+
+class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
+  late Future<Result<KathaStory>> _storyFuture;
+  KathaStory? _currentStory;
+
+  @override
+  void initState() {
+    super.initState();
+    _currentStory = widget.initialStory;
+    _storyFuture = sl<GetKathaStoryUseCase>()(widget.storyId);
+  }
 
   void _handleBack(BuildContext context) {
     if (context.canPop()) {
@@ -29,17 +47,181 @@ class KathaStoryCoverPage extends StatelessWidget {
     }
   }
 
+  Widget _buildStoryBody(
+    BuildContext context,
+    KathaStory story,
+    String activeLanguage,
+    AppLocalizations l10n,
+  ) {
+    final title = story.getTitle(activeLanguage);
+    final intro = story.getIntroduction(activeLanguage);
+    final note = story.getRetellingNote(activeLanguage);
+
+    return SingleChildScrollView(
+      physics: const AlwaysScrollableScrollPhysics(),
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          // Story Hero Art with Progressive LQIP Caching
+          ClipRRect(
+            borderRadius: BorderRadius.circular(20),
+            child: KathaProgressiveImage(
+              assetUrl: story.coverAssetUrl,
+              images: story.images,
+              version: story.contentVersion,
+              altText: title,
+              aspectRatio: 16 / 9,
+              fit: BoxFit.cover,
+            ),
+          ),
+          const SizedBox(height: 18),
+
+          // Badges
+          Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(
+                  color: Colors.green.withValues(alpha: 0.1),
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                child: Row(
+                  children: [
+                    const Icon(Icons.verified, size: 14, color: Colors.green),
+                    const SizedBox(width: 4),
+                    Text(
+                      l10n.kathaVerifiedSource,
+                      style: const TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                        color: Colors.green,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 14),
+
+          // Title
+          Text(
+            title,
+            style: AppTypography.heroTitle.copyWith(
+              color: AppColors.saffronDark,
+              fontSize: 22,
+            ),
+          ),
+          const SizedBox(height: 10),
+
+          // Introduction
+          Text(
+            intro,
+            style: const TextStyle(
+              fontSize: 15,
+              height: 1.6,
+              color: AppColors.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 16),
+
+          // Retelling Note
+          if (note.isNotEmpty) ...[
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: AppColors.cardSurface,
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: AppColors.border),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      const Icon(Icons.info_outline, size: 16, color: AppColors.saffron),
+                      const SizedBox(width: 6),
+                      Text(
+                        l10n.kathaRetellingApproach,
+                        style: const TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.saffronDark,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    note,
+                    style: AppTypography.cardSubtitle.copyWith(
+                      fontStyle: FontStyle.italic,
+                      color: AppColors.textSecondary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 20),
+          ],
+
+          // Action Button
+          SizedBox(
+            width: double.infinity,
+            child: AppButton(
+              label: l10n.kathaBeginReading,
+              icon: const Icon(Icons.play_arrow_rounded),
+              onPressed: () => context.push('/katha/story/${story.id}/read'),
+            ),
+          ),
+          const SizedBox(height: 24),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
 
+    if (_currentStory != null) {
+      return PopScope(
+        canPop: context.canPop(),
+        onPopInvokedWithResult: (didPop, result) {
+          if (didPop) return;
+          _handleBack(context);
+        },
+        child: Scaffold(
+          backgroundColor: AppColors.pearlSurface,
+          appBar: KathaAppBar(
+            title: _currentStory!.getTitle(activeLanguage),
+            onBack: () => _handleBack(context),
+            actions: [
+              IconButton(
+                icon: const Icon(Icons.source_outlined, color: AppColors.saffron),
+                tooltip: l10n.kathaSourcesAndFidelity,
+                onPressed: () => context.push('/katha/story/${_currentStory!.id}/sources'),
+              ),
+            ],
+          ),
+          body: _buildStoryBody(context, _currentStory!, activeLanguage, l10n),
+        ),
+      );
+    }
+
     return FutureBuilder<Result<KathaStory>>(
-      future: sl<GetKathaStoryUseCase>()(storyId),
+      future: _storyFuture,
       builder: (context, snapshot) {
         if (snapshot.connectionState == ConnectionState.waiting) {
-          return const Scaffold(
+          return Scaffold(
             backgroundColor: AppColors.pearlSurface,
-            body: Center(child: CircularProgressIndicator(color: AppColors.saffron)),
+            appBar: KathaAppBar(
+              title: l10n.kathaTitle,
+              onBack: () => _handleBack(context),
+            ),
+            body: const Center(child: CircularProgressIndicator(color: AppColors.saffron)),
           );
         }
 
@@ -48,7 +230,7 @@ class KathaStoryCoverPage extends StatelessWidget {
           return Scaffold(
             backgroundColor: AppColors.pearlSurface,
             appBar: KathaAppBar(
-              title: activeLanguage == 'gu' ? 'કથા' : 'Katha Story',
+              title: l10n.kathaTitle,
               onBack: () => _handleBack(context),
             ),
             body: Center(
@@ -60,7 +242,7 @@ class KathaStoryCoverPage extends StatelessWidget {
                     const Icon(Icons.error_outline, size: 48, color: AppColors.saffron),
                     const SizedBox(height: 12),
                     Text(
-                      storyResult?.failureOrNull?.message ?? (activeLanguage == 'gu' ? 'કથા લોડ કરવામાં નિષ્ફળ' : 'Failed to load story'),
+                      storyResult?.failureOrNull?.message ?? l10n.kathaFailedToLoad,
                       style: AppTypography.cardTitle,
                       textAlign: TextAlign.center,
                     ),
@@ -70,8 +252,12 @@ class KathaStoryCoverPage extends StatelessWidget {
                         backgroundColor: AppColors.saffron,
                         foregroundColor: Colors.white,
                       ),
-                      onPressed: () => context.pushReplacement('/katha/story/$storyId'),
-                      child: Text(activeLanguage == 'gu' ? 'ફરી પ્રયાસ કરો' : 'Retry'),
+                      onPressed: () {
+                        setState(() {
+                          _storyFuture = sl<GetKathaStoryUseCase>()(widget.storyId);
+                        });
+                      },
+                      child: Text(l10n.kathaRetry),
                     ),
                   ],
                 ),
@@ -81,13 +267,8 @@ class KathaStoryCoverPage extends StatelessWidget {
         }
 
         final story = storyResult.dataOrNull!;
-
-        final title = story.getTitle(activeLanguage);
-        final intro = story.getIntroduction(activeLanguage);
-        final note = story.getRetellingNote(activeLanguage);
-
         return PopScope(
-          canPop: false,
+          canPop: context.canPop(),
           onPopInvokedWithResult: (didPop, result) {
             if (didPop) return;
             _handleBack(context);
@@ -95,138 +276,17 @@ class KathaStoryCoverPage extends StatelessWidget {
           child: Scaffold(
             backgroundColor: AppColors.pearlSurface,
             appBar: KathaAppBar(
-              title: title,
+              title: story.getTitle(activeLanguage),
               onBack: () => _handleBack(context),
               actions: [
                 IconButton(
                   icon: const Icon(Icons.source_outlined, color: AppColors.saffron),
-                  tooltip: 'સંદર્ભ અને પ્રમાણિકતા, Sources & Retelling',
+                  tooltip: l10n.kathaSourcesAndFidelity,
                   onPressed: () => context.push('/katha/story/${story.id}/sources'),
                 ),
               ],
             ),
-            body: SingleChildScrollView(
-              physics: const BouncingScrollPhysics(),
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  // Story Hero Art with Progressive LQIP Caching
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(20),
-                    child: KathaProgressiveImage(
-                      assetUrl: story.coverAssetUrl,
-                      images: story.images,
-                      version: story.contentVersion,
-                      altText: title,
-                      aspectRatio: 16 / 9,
-                      fit: BoxFit.cover,
-                    ),
-                  ),
-                  const SizedBox(height: 18),
-
-                  // Badges
-                  Row(
-                    children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                        decoration: BoxDecoration(
-                          color: Colors.green.withValues(alpha: 0.1),
-                          borderRadius: BorderRadius.circular(8),
-                        ),
-                        child: const Row(
-                          children: [
-                            Icon(Icons.verified, size: 14, color: Colors.green),
-                            SizedBox(width: 4),
-                            Text(
-                              'પ્રમાણિત સ્રોત, Verified',
-                              style: TextStyle(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w600,
-                                color: Colors.green,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 14),
-
-                  // Title
-                  Text(
-                    title,
-                    style: AppTypography.heroTitle.copyWith(
-                      color: AppColors.saffronDark,
-                      fontSize: 22,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-
-                  // Introduction
-                  Text(
-                    intro,
-                    style: const TextStyle(
-                      fontSize: 15,
-                      height: 1.6,
-                      color: AppColors.textPrimary,
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-
-                  // Retelling Note
-                  if (note.isNotEmpty) ...[
-                    Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: AppColors.cardSurface,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: AppColors.border),
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Row(
-                            children: [
-                              Icon(Icons.info_outline, size: 16, color: AppColors.saffron),
-                              SizedBox(width: 6),
-                              Text(
-                                'પરંપરા અને સંકલન નોંધ, Retelling Approach',
-                                style: TextStyle(
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w700,
-                                  color: AppColors.saffronDark,
-                                ),
-                              ),
-                            ],
-                          ),
-                          const SizedBox(height: 6),
-                          Text(
-                            note,
-                            style: AppTypography.cardSubtitle.copyWith(
-                              fontStyle: FontStyle.italic,
-                              color: AppColors.textSecondary,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(height: 20),
-                  ],
-
-                  // Action Button
-                  SizedBox(
-                    width: double.infinity,
-                    child: AppButton(
-                      label: 'વાંચન શરૂ કરો • Begin Reading',
-                      icon: const Icon(Icons.play_arrow_rounded),
-                      onPressed: () => context.push('/katha/story/${story.id}/read'),
-                    ),
-                  ),
-                  const SizedBox(height: 24),
-                ],
-              ),
-            ),
+            body: _buildStoryBody(context, story, activeLanguage, l10n),
           ),
         );
       },

@@ -65,7 +65,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   @override
   Widget build(BuildContext context) {
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -136,7 +136,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
               body: PageView.builder(
                 controller: _pageController,
                 scrollDirection: Axis.vertical,
-                physics: const BouncingScrollPhysics(),
+                physics: const ClampingScrollPhysics(),
                 itemCount: segments.length + 1,
                 onPageChanged: (index) {
                   if (index < segments.length) {

@@ -62,3 +62,8 @@ application/data/csv/
 application/data/review/
 application/data/raw/
 application/data/seed/
+
+# Video Pipeline & Generated Video Media
+scripts/video_pipeline/
+video_pipeline/
+

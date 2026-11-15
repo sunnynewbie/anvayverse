@@ -128,131 +128,139 @@ class _LibraryPageState extends State<LibraryPage>
           }
 
           if (state is LibraryLoaded) {
-            return SingleChildScrollView(
-              physics: const AlwaysScrollableScrollPhysics(
-                parent: BouncingScrollPhysics(),
-              ),
-              padding: const EdgeInsets.fromLTRB(16, 14, 16, 120),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              l10n.libraryTitle,
-                              style: AppTypography.sectionHeader,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                            const SizedBox(height: 1),
-                            Text(
-                              l10n.libraryTagline,
-                              style: AppTypography.cardSubtitle.copyWith(fontSize: 10),
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                        decoration: BoxDecoration(
-                          color: AppColors.saffronLight,
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(
-                            color: AppColors.saffron.withValues(alpha: 0.2),
-                          ),
-                        ),
-                        child: Text(
-                          '${state.displayedWorks.length} ${l10n.worksCount}',
-                          style: const TextStyle(
-                            fontSize: 10,
-                            fontWeight: FontWeight.bold,
-                            color: AppColors.saffron,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
-
-                  // Category Filter Pills (Figma 1:1)
-                  FilterPillBar(
-                    items: _buildCategoryPills(context, state, l10n),
-                    selectedId: state.selectedCategory,
-                    onSelected: (cat) {
-                      context.read<LibraryBloc>().add(FilterCategoryEvent(cat));
-                    },
-                  ),
-                  if (state.selectedDeityId != null) ...[
-                    const SizedBox(height: 8),
-                    Row(
+            return CustomScrollView(
+              physics: const AlwaysScrollableScrollPhysics(),
+              slivers: [
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+                  sliver: SliverToBoxAdapter(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                          decoration: BoxDecoration(
-                            color: AppColors.saffronLight,
-                            borderRadius: BorderRadius.circular(12),
-                            border: Border.all(
-                              color: AppColors.saffron.withValues(alpha: 0.3),
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    l10n.libraryTitle,
+                                    style: AppTypography.sectionHeader,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                  const SizedBox(height: 1),
+                                  Text(
+                                    l10n.libraryTagline,
+                                    style: AppTypography.cardSubtitle.copyWith(fontSize: 10),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                ],
+                              ),
                             ),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              const Text('🕉️ ', style: TextStyle(fontSize: 12)),
-                              Text(
-                                state.displayedWorks.isNotEmpty
-                                    ? state.displayedWorks.first.deity.forLocale(
-                                        Localizations.localeOf(context).languageCode,
-                                      )
-                                    : state.selectedDeityId!,
+                            const SizedBox(width: 8),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                              decoration: BoxDecoration(
+                                color: AppColors.saffronLight,
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(
+                                  color: AppColors.saffron.withValues(alpha: 0.2),
+                                ),
+                              ),
+                              child: Text(
+                                '${state.displayedWorks.length} ${l10n.worksCount}',
                                 style: const TextStyle(
-                                  fontSize: 11,
+                                  fontSize: 10,
                                   fontWeight: FontWeight.bold,
                                   color: AppColors.saffron,
                                 ),
                               ),
-                              const SizedBox(width: 6),
-                              InkWell(
-                                onTap: () {
-                                  context
-                                      .read<LibraryBloc>()
-                                      .add(const FilterCategoryEvent('all'));
-                                },
-                                child: const Icon(
-                                  Icons.close,
-                                  size: 14,
-                                  color: AppColors.saffron,
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 12),
+
+                        // Category Filter Pills (Figma 1:1)
+                        FilterPillBar(
+                          items: _buildCategoryPills(context, state, l10n),
+                          selectedId: state.selectedCategory,
+                          onSelected: (cat) {
+                            context.read<LibraryBloc>().add(FilterCategoryEvent(cat));
+                          },
+                        ),
+                        if (state.selectedDeityId != null) ...[
+                          const SizedBox(height: 8),
+                          Row(
+                            children: [
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                                decoration: BoxDecoration(
+                                  color: AppColors.saffronLight,
+                                  borderRadius: BorderRadius.circular(12),
+                                  border: Border.all(
+                                    color: AppColors.saffron.withValues(alpha: 0.3),
+                                  ),
+                                ),
+                                child: Row(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    const Text('🕉️ ', style: TextStyle(fontSize: 12)),
+                                    Text(
+                                      state.displayedWorks.isNotEmpty
+                                          ? state.displayedWorks.first.deity.forLocale(
+                                              Localizations.localeOf(context).languageCode,
+                                            )
+                                          : state.selectedDeityId!,
+                                      style: const TextStyle(
+                                        fontSize: 11,
+                                        fontWeight: FontWeight.bold,
+                                        color: AppColors.saffron,
+                                      ),
+                                    ),
+                                    const SizedBox(width: 6),
+                                    InkWell(
+                                      onTap: () {
+                                        context
+                                            .read<LibraryBloc>()
+                                            .add(const FilterCategoryEvent('all'));
+                                      },
+                                      child: const Icon(
+                                        Icons.close,
+                                        size: 14,
+                                        color: AppColors.saffron,
+                                      ),
+                                    ),
+                                  ],
                                 ),
                               ),
                             ],
                           ),
-                        ),
+                        ],
                       ],
                     ),
-                  ],
-                  const SizedBox(height: 14),
-
-                  if (state.displayedWorks.isEmpty)
-                    Container(
-                      padding: const EdgeInsets.symmetric(vertical: 40),
-                      alignment: Alignment.center,
-                      child: Text(
-                        l10n.noWorks,
-                        style: AppTypography.cardSubtitle,
+                  ),
+                ),
+                if (state.displayedWorks.isEmpty)
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 120),
+                    sliver: SliverToBoxAdapter(
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(vertical: 40),
+                        alignment: Alignment.center,
+                        child: Text(
+                          l10n.noWorks,
+                          style: AppTypography.cardSubtitle,
+                        ),
                       ),
-                    )
-                  else
-                    ListView.builder(
-                      shrinkWrap: true,
-                      physics: const NeverScrollableScrollPhysics(),
+                    ),
+                  )
+                else
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 120),
+                    sliver: SliverList.builder(
                       itemCount: state.displayedWorks.length,
                       itemBuilder: (context, index) {
                         final work = state.displayedWorks[index];
@@ -267,8 +275,8 @@ class _LibraryPageState extends State<LibraryPage>
                         );
                       },
                     ),
-                ],
-              ),
+                  ),
+              ],
             );
           }
 

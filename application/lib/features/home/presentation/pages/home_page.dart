@@ -97,36 +97,61 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
           }
 
           if (state is HomeLoaded) {
-            return SingleChildScrollView(
-              physics: const BouncingScrollPhysics(),
-              padding: const EdgeInsets.fromLTRB(16, 14, 16, 120),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  // 1. HERO CARD: આજનો વિશેષ પાઠ (Figma: Dynamic Daily Featured)
-                  _buildHeroCard(context, state),
-                  const SizedBox(height: 16),
+            return CustomScrollView(
+              physics: const AlwaysScrollableScrollPhysics(),
+              slivers: [
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+                  sliver: SliverToBoxAdapter(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        // 1. HERO CARD: આજનો વિશેષ પાઠ (Figma: Dynamic Daily Featured)
+                        _buildHeroCard(context, state),
+                        const SizedBox(height: 16),
 
-                  // 1.5 KATHA EMBEDDED STORYTELLING ENTRY CARD
-                  _buildKathaBannerCard(context),
-                  const SizedBox(height: 18),
+                        // 1.5 KATHA EMBEDDED STORYTELLING ENTRY CARD
+                        _buildKathaBannerCard(context),
+                        const SizedBox(height: 18),
 
-                  // 2. SECTION: દેવ દર્શન (Deity Darshan Reel)
-                  _buildDeitiesSection(context, state),
-                  const SizedBox(height: 18),
+                        // 2. SECTION: દેવ દર્શન (Deity Darshan Reel)
+                        _buildDeitiesSection(context, state),
+                        const SizedBox(height: 18),
 
-                  // 3. SECTION: પ્રકાર અનુસાર સંગ્રહ (Category Grid)
-                  _buildCategoriesGrid(context, state),
-                  const SizedBox(height: 18),
+                        // 3. SECTION: પ્રકાર અનુસાર સંગ્રહ (Category Grid)
+                        _buildCategoriesGrid(context, state),
+                        const SizedBox(height: 18),
 
-                  // 4. SECTION: લોકપ્રિય મહાસ્તોત્રો (Master Stotras List)
-                  _buildMasterStotrasSection(context, state),
-                  const SizedBox(height: 16),
-
-                  // 5. SACRED DAILY QUOTE PILL (Figma Frame 7:435 bottom)
-                  _buildSacredQuotePill(),
-                ],
-              ),
+                        // 4. SECTION HEADER: લોકપ્રિય મહાસ્તોત્રો
+                        _buildMasterStotrasHeader(context),
+                        const SizedBox(height: 10),
+                      ],
+                    ),
+                  ),
+                ),
+                SliverPadding(
+                  padding: const EdgeInsets.symmetric(horizontal: 16),
+                  sliver: SliverList.builder(
+                    itemCount: state.popularWorks.length,
+                    itemBuilder: (context, index) {
+                      final work = state.popularWorks[index];
+                      return WorkCardTile(
+                        work: work,
+                        onTap: () {
+                          context.read<ReaderBloc>().add(OpenWorkForReadingEvent(work));
+                          context.push(AppRoutes.reader);
+                        },
+                      );
+                    },
+                  ),
+                ),
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 120),
+                  sliver: SliverToBoxAdapter(
+                    child: _buildSacredQuotePill(),
+                  ),
+                ),
+              ],
             );
           }
 
@@ -224,10 +249,11 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
   }
 
   Widget _buildKathaBannerCard(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Semantics(
       button: true,
-      label: 'કથા, પવિત્ર ભારતીય કથા સાહિત્ય, Katha embedded stories',
-      hint: 'કથા વિભાગ ખોલવા માટે ટેપ કરો, Tap to explore sacred stories from Ramayana and Mahabharata',
+      label: '${l10n.kathaTitle}, ${l10n.kathaSubtitle}',
+      hint: l10n.kathaSemanticsBanner,
       child: InkWell(
         onTap: () => context.push(AppRoutes.katha),
         borderRadius: BorderRadius.circular(18),
@@ -288,9 +314,9 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
                           ),
                         ),
                         const SizedBox(width: 6),
-                        const Text(
-                          'પવિત્ર ગાથાઓ',
-                          style: TextStyle(
+                        Text(
+                          l10n.kathaBannerTag,
+                          style: const TextStyle(
                             fontSize: 10,
                             fontWeight: FontWeight.w600,
                             color: AppColors.saffron,
@@ -299,9 +325,9 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
                       ],
                     ),
                     const SizedBox(height: 4),
-                    const Text(
-                      'કથા મંચ — રામાયણ અને મહાભારત',
-                      style: TextStyle(
+                    Text(
+                      l10n.kathaBannerTitle,
+                      style: const TextStyle(
                         fontSize: 13,
                         fontWeight: FontWeight.bold,
                         color: AppColors.textPrimary,
@@ -310,9 +336,9 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
                       overflow: TextOverflow.ellipsis,
                     ),
                     const SizedBox(height: 2),
-                    const Text(
-                      'પ્રમાણિત સ્રોતો સાથે સતત ઊર્ધ્વ વાચન ફીડ',
-                      style: TextStyle(fontSize: 10, color: AppColors.textMuted),
+                    Text(
+                      l10n.kathaBannerSubtitle,
+                      style: const TextStyle(fontSize: 10, color: AppColors.textMuted),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
@@ -387,7 +413,7 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
                 height: 94,
                 child: ListView.builder(
                   scrollDirection: Axis.horizontal,
-                  physics: const BouncingScrollPhysics(),
+                  physics: const ClampingScrollPhysics(),
                   itemCount: deitiesList.length,
                   itemBuilder: (context, index) {
                     final deity = deitiesList[index];
@@ -525,47 +551,26 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin 
     );
   }
 
-  Widget _buildMasterStotrasSection(BuildContext context, HomeLoaded state) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+  Widget _buildMasterStotrasHeader(BuildContext context) {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Expanded(
-              child: Text(
-                AppLocalizations.of(context).masterStotrasSectionHeader,
-                style: AppTypography.sectionHeader,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-              ),
-            ),
-            const SizedBox(width: 8),
-            Text(
-              AppLocalizations.of(context).dualScriptBadge,
-              style: AppTypography.cardSubtitle.copyWith(
-                fontSize: 10,
-                color: AppColors.saffron,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-          ],
+        Expanded(
+          child: Text(
+            AppLocalizations.of(context).masterStotrasSectionHeader,
+            style: AppTypography.sectionHeader,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
         ),
-        const SizedBox(height: 10),
-        ListView.builder(
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          itemCount: state.popularWorks.length,
-          itemBuilder: (context, index) {
-            final work = state.popularWorks[index];
-            return WorkCardTile(
-              work: work,
-              onTap: () {
-                context.read<ReaderBloc>().add(OpenWorkForReadingEvent(work));
-                context.push(AppRoutes.reader);
-              },
-            );
-          },
+        const SizedBox(width: 8),
+        Text(
+          AppLocalizations.of(context).dualScriptBadge,
+          style: AppTypography.cardSubtitle.copyWith(
+            fontSize: 10,
+            color: AppColors.saffron,
+            fontWeight: FontWeight.bold,
+          ),
         ),
       ],
     );

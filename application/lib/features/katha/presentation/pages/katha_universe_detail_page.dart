@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../bloc/universe/katha_universe_bloc.dart';
@@ -45,7 +46,10 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
     final maxScroll = _scrollController.position.maxScrollExtent;
     final currentScroll = _scrollController.position.pixels;
     if (maxScroll - currentScroll <= 300) {
-      context.read<KathaUniverseBloc>().add(LoadMoreKathaStoriesEvent(widget.universeId));
+      final state = context.read<KathaUniverseBloc>().state;
+      if (state is KathaUniverseLoaded && state.details.hasMore && !state.isLoadingMore) {
+        context.read<KathaUniverseBloc>().add(LoadMoreKathaStoriesEvent(widget.universeId));
+      }
     }
   }
 
@@ -59,10 +63,11 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -74,7 +79,7 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
             if (state is KathaUniverseLoading || state is KathaUniverseInitial) {
               return Scaffold(
                 appBar: KathaAppBar(
-                  title: 'કથા સંગ્રહ',
+                  title: l10n.kathaExploreByUniverse,
                   onBack: () => _handleBack(context),
                 ),
                 body: const Center(child: CircularProgressIndicator(color: AppColors.saffron)),
@@ -84,7 +89,7 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
             if (state is KathaUniverseError) {
               return Scaffold(
                 appBar: KathaAppBar(
-                  title: 'કથા સંગ્રહ',
+                  title: l10n.kathaExploreByUniverse,
                   onBack: () => _handleBack(context),
                 ),
                 body: Center(
@@ -97,7 +102,7 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
                         onPressed: () => context.read<KathaUniverseBloc>().add(
                               LoadKathaUniverseEvent(widget.universeId),
                             ),
-                        child: const Text('ફરી પ્રયાસ કરો'),
+                        child: Text(l10n.kathaRetry),
                       ),
                     ],
                   ),
@@ -113,7 +118,7 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
 
               return CustomScrollView(
                 controller: _scrollController,
-                physics: const BouncingScrollPhysics(),
+                physics: const AlwaysScrollableScrollPhysics(),
                 slivers: [
                   SliverAppBar(
                     expandedHeight: 220,
@@ -164,9 +169,9 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
                       ),
                     ),
                   ),
-                  SliverToBoxAdapter(
-                    child: Padding(
-                      padding: const EdgeInsets.all(16),
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
+                    sliver: SliverToBoxAdapter(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -188,36 +193,47 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
                           ),
                           const SizedBox(height: 20),
                           Text(
-                            activeLanguage == 'gu' ? 'પ્રમુખ કથાઓ' : 'Major Stories',
+                            l10n.kathaMajorStories,
                             style: AppTypography.sectionHeader.copyWith(fontSize: 16),
                           ),
-                          const SizedBox(height: 12),
-                          ...stories.map((story) {
-                            return KathaStoryCard(
-                              story: story,
-                              activeLanguage: activeLanguage,
-                              onTap: () {
-                                context.push('/katha/story/${story.id}');
-                              },
-                            );
-                          }),
-                          if (state.isLoadingMore) ...[
-                            const SizedBox(height: 16),
-                            const Center(
-                              child: SizedBox(
-                                width: 24,
-                                height: 24,
-                                child: CircularProgressIndicator(
-                                  strokeWidth: 2,
-                                  color: AppColors.saffron,
-                                ),
-                              ),
-                            ),
-                            const SizedBox(height: 16),
-                          ],
                         ],
                       ),
                     ),
+                  ),
+                  SliverPadding(
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    sliver: SliverList.builder(
+                      itemCount: stories.length,
+                      itemBuilder: (context, index) {
+                        final story = stories[index];
+                        return KathaStoryCard(
+                          story: story,
+                          activeLanguage: activeLanguage,
+                          onTap: () {
+                            context.push('/katha/story/${story.id}', extra: story);
+                          },
+                        );
+                      },
+                    ),
+                  ),
+                  if (state.isLoadingMore)
+                    const SliverToBoxAdapter(
+                      child: Padding(
+                        padding: EdgeInsets.symmetric(vertical: 16),
+                        child: Center(
+                          child: SizedBox(
+                            width: 24,
+                            height: 24,
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2,
+                              color: AppColors.saffron,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  const SliverToBoxAdapter(
+                    child: SizedBox(height: 32),
                   ),
                 ],
               );

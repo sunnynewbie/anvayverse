@@ -59,7 +59,7 @@ class KathaSourcesPage extends StatelessWidget {
         final sources = story.sources;
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -72,7 +72,7 @@ class KathaSourcesPage extends StatelessWidget {
           onBack: () => _handleBack(context),
         ),
         body: ListView(
-          physics: const BouncingScrollPhysics(),
+          physics: const AlwaysScrollableScrollPhysics(),
           padding: const EdgeInsets.all(16),
           children: [
             // 1. ABOUT THIS RETELLING EDITORIAL DISCLOSURE

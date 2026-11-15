@@ -48,7 +48,7 @@ class _KathaReportPageState extends State<KathaReportPage> {
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);

@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../../../../shared/widgets/accessible_icon_button.dart';
@@ -37,10 +38,11 @@ class _KathaHomePageState extends State<KathaHomePage> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -48,19 +50,19 @@ class _KathaHomePageState extends State<KathaHomePage> {
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
         appBar: KathaAppBar(
-          title: 'કથા • KATHA',
-          subtitle: 'પવિત્ર ભારતીય કથા સાહિત્ય',
+          title: '${l10n.kathaTitle} • KATHA',
+          subtitle: l10n.kathaSubtitle,
           onBack: () => _handleBack(context),
           actions: [
             AccessibleIconButton(
               icon: const Icon(Icons.search, color: AppColors.saffron, size: 20),
-              semanticLabel: 'શોધો, Search Katha',
+              semanticLabel: l10n.kathaSearchTitle,
               onTap: () => context.push('/katha/search'),
             ),
             const SizedBox(width: 4),
             AccessibleIconButton(
               icon: const Icon(Icons.bookmark_outline, color: AppColors.saffron, size: 20),
-              semanticLabel: 'બુકમાર્ક્સ, Bookmarks',
+              semanticLabel: l10n.kathaBookmarks,
               onTap: () => context.push('/katha/bookmarks'),
             ),
           ],
@@ -96,7 +98,7 @@ class _KathaHomePageState extends State<KathaHomePage> {
                             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                           ),
                           onPressed: () => context.read<KathaHomeBloc>().add(const LoadKathaHomeEvent()),
-                          child: const Text('ફરી પ્રયાસ કરો (Retry)'),
+                          child: Text(l10n.kathaRetry),
                         ),
                       ],
                     ),
@@ -109,7 +111,7 @@ class _KathaHomePageState extends State<KathaHomePage> {
                 final continueReading = state.data.continueReading;
 
                 return ListView(
-                  physics: const AlwaysScrollableScrollPhysics(parent: BouncingScrollPhysics()),
+                  physics: const AlwaysScrollableScrollPhysics(),
                   padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
                   children: [
                     // 1. CONTINUE READING (Shown ONLY when unfinished reading exists - Section 5.1)
@@ -131,18 +133,12 @@ class _KathaHomePageState extends State<KathaHomePage> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              activeLanguage == 'gu'
-                                  ? 'સંગ્રહ અનુસાર કથાઓ'
-                                  : activeLanguage == 'hi'
-                                      ? 'गाथा संग्रह (Universe)'
-                                      : 'Explore by Universe',
+                              l10n.kathaExploreByUniverse,
                               style: AppTypography.sectionHeader.copyWith(fontSize: 15),
                             ),
                             const SizedBox(height: 2),
                             Text(
-                              activeLanguage == 'gu'
-                                  ? 'મહાકાવ્યો અને પુરાણોની પ્રમાણિત ગાથાઓ'
-                                  : 'Authentic epics, puranas and ancient lore',
+                              l10n.kathaExploreSubtitle,
                               style: AppTypography.cardSubtitle,
                             ),
                           ],
@@ -150,7 +146,7 @@ class _KathaHomePageState extends State<KathaHomePage> {
                         TextButton(
                           onPressed: () => context.push('/katha/explore'),
                           child: Text(
-                            activeLanguage == 'gu' ? 'બધા જુઓ' : 'View all',
+                            l10n.viewAll,
                             style: const TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.bold,

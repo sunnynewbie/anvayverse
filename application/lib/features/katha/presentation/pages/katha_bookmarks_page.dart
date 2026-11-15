@@ -3,7 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
-import '../../../../core/localization/bloc/locale_bloc.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/router/app_router.dart';
 import '../bloc/bookmark/katha_bookmark_bloc.dart';
 import '../bloc/bookmark/katha_bookmark_event.dart';
@@ -44,10 +44,10 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
 
   @override
   Widget build(BuildContext context) {
-    final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
+    final l10n = AppLocalizations.of(context);
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -55,8 +55,8 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
         appBar: KathaAppBar(
-          title: activeLanguage == 'gu' ? 'મારા બુકમાર્ક્સ' : 'Saved Bookmarks',
-          subtitle: 'સાચવેલી કથાઓ અને પ્રસંગો',
+          title: l10n.kathaBookmarks,
+          subtitle: l10n.kathaBookmarksSubtitle,
           onBack: () => _handleBack(context),
         ),
         body: Column(
@@ -70,8 +70,8 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
                 unselectedLabelColor: AppColors.textMuted,
                 labelStyle: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
                 tabs: [
-                  Tab(text: activeLanguage == 'gu' ? 'કથાઓ (Stories)' : 'Stories'),
-                  Tab(text: activeLanguage == 'gu' ? 'અંશ (Excerpts)' : 'Excerpts'),
+                  Tab(text: l10n.kathaTabStories),
+                  Tab(text: l10n.kathaTabExcerpts),
                 ],
               ),
             ),
@@ -88,11 +88,7 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
                       children: [
                         // Story Bookmarks
                         state.storyBookmarks.isEmpty
-                            ? _buildEmptyState(
-                                activeLanguage == 'gu'
-                                    ? 'હજી સુધી કોઈ કથા બુકમાર્ક કરેલ નથી.'
-                                    : 'No stories bookmarked yet.',
-                              )
+                            ? _buildEmptyState(l10n.kathaNoBookmarksYet)
                             : ListView.builder(
                                 padding: const EdgeInsets.all(16),
                                 itemCount: state.storyBookmarks.length,
@@ -123,11 +119,7 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
 
                         // Segment Bookmarks
                         state.segmentBookmarks.isEmpty
-                            ? _buildEmptyState(
-                                activeLanguage == 'gu'
-                                    ? 'હજી સુધી કોઈ અંશ બુકમાર્ક કરેલ નથી.'
-                                    : 'No excerpts bookmarked yet.',
-                              )
+                            ? _buildEmptyState(l10n.kathaNoExcerptsYet)
                             : ListView.builder(
                                 padding: const EdgeInsets.all(16),
                                 itemCount: state.segmentBookmarks.length,

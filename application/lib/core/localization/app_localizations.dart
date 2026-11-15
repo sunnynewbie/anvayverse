@@ -195,6 +195,39 @@ class AppLocalizations {
       'semanticsFontIncrease': 'અક્ષરનું કદ મોટું કરો',
       'semanticsBack': 'પાછા જાઓ',
       'semanticsSelectScript': 'લિપિ પસંદ કરો',
+      // KATHA Embedded Storytelling
+      'kathaTitle': 'કથા',
+      'kathaSubtitle': 'પવિત્ર ભારતીય કથા સાહિત્ય',
+      'kathaBannerTitle': 'કથા મંચ — રામાયણ, મહાભારત અને જાતક કથાઓ',
+      'kathaBannerSubtitle': 'પ્રમાણિત સ્રોતો સાથે શાશ્વત ઊર્ધ્વ વાચન ફીડ',
+      'kathaBannerTag': 'પવિત્ર ગાથાઓ',
+      'kathaExploreByUniverse': 'સંગ્રહ અનુસાર કથાઓ',
+      'kathaExploreSubtitle': 'મહાકાવ્યો અને પુરાણોની પ્રમાણિત ગાથાઓ',
+      'kathaContinueReading': 'ચાલુ વાચન',
+      'kathaPercentCompleted': 'પૂર્ણ',
+      'kathaKeepReading': 'વાંચન ચાલુ રાખો',
+      'kathaReadNext': 'આગળ વાંચો',
+      'kathaStoriesCount': 'કથાઓ',
+      'kathaMajorStories': 'પ્રમુખ કથાઓ',
+      'kathaComingSoon': 'ટૂંક સમયમાં',
+      'kathaVerifiedSource': 'પ્રમાણિત સ્રોત',
+      'kathaRetellingApproach': 'પરંપરા અને સંકલન નોંધ',
+      'kathaBeginReading': 'વાંચન શરૂ કરો',
+      'kathaFailedToLoad': 'કથા લોડ કરવામાં નિષ્ફળ',
+      'kathaRetry': 'ફરી પ્રયાસ કરો',
+      'kathaSourcesAndFidelity': 'સંદર્ભ અને પ્રમાણિકતા',
+      'kathaBookmarks': 'મારા બુકમાર્ક્સ',
+      'kathaBookmarksSubtitle': 'સાચવેલી કથાઓ અને પ્રસંગો',
+      'kathaTabStories': 'કથાઓ',
+      'kathaTabExcerpts': 'અંશ',
+      'kathaNoBookmarksYet': 'હજી સુધી કોઈ કથા બુકમાર્ક કરેલ નથી.',
+      'kathaNoExcerptsYet': 'હજી સુધી કોઈ અંશ બુકમાર્ક કરેલ નથી.',
+      'kathaSearchTitle': 'કથા શોધો',
+      'kathaSearchHint': 'કથાનું નામ, પાત્ર કે વિષય શોધો...',
+      'kathaSemanticsStoryCard': 'કથા વાંચવા માટે ટેપ કરો',
+      'kathaSemanticsUniverseCard': 'આ સંગ્રહની કથાઓ જોવા માટે ટેપ કરો',
+      'kathaSemanticsBanner': 'કથા વિભાગ ખોલવા માટે ટેપ કરો',
+      'kathaSemanticsUnavailable': 'હાલમાં અનુપલબ્ધ',
     },
     'hi': {
       'appName': 'अन्वय',
@@ -371,6 +404,39 @@ class AppLocalizations {
       'semanticsFontIncrease': 'अक्षर आकार बढ़ाएं',
       'semanticsBack': 'वापस जाएं',
       'semanticsSelectScript': 'लिपि चुनें',
+      // KATHA Embedded Storytelling
+      'kathaTitle': 'कथा',
+      'kathaSubtitle': 'पवित्र भारतीय कथा साहित्य',
+      'kathaBannerTitle': 'कथा मंच — रामायण, महाभारत एवं जातक कथाएँ',
+      'kathaBannerSubtitle': 'प्रामाणिक संदर्भों के साथ पावन ऊर्ध्व वाचन',
+      'kathaBannerTag': 'पावन गाथाएँ',
+      'kathaExploreByUniverse': 'गाथा संग्रह (Universe)',
+      'kathaExploreSubtitle': 'महाकाव्यों और पुराणों की प्रामाणिक गाथाएँ',
+      'kathaContinueReading': 'जारी रखें',
+      'kathaPercentCompleted': 'पूर्ण',
+      'kathaKeepReading': 'वाचन जारी रखें',
+      'kathaReadNext': 'आगे पढ़ें',
+      'kathaStoriesCount': 'कथाएँ',
+      'kathaMajorStories': 'प्रमुख कथाएँ',
+      'kathaComingSoon': 'शीघ्र उपलब्ध',
+      'kathaVerifiedSource': 'प्रमाणित स्रोत',
+      'kathaRetellingApproach': 'परंपरा एवं संकलन संदर्भ',
+      'kathaBeginReading': 'वाचन आरंभ करें',
+      'kathaFailedToLoad': 'कथा लोड करने में विफल',
+      'kathaRetry': 'पुनः प्रयास करें',
+      'kathaSourcesAndFidelity': 'संदर्भ एवं प्रामाणिकता',
+      'kathaBookmarks': 'सहेजी गई कथाएँ (Bookmarks)',
+      'kathaBookmarksSubtitle': 'सहेजी गई कथाएँ और प्रसंग',
+      'kathaTabStories': 'कथाएँ',
+      'kathaTabExcerpts': 'प्रसंग',
+      'kathaNoBookmarksYet': 'अभी तक कोई कथा सहेजी नहीं गई है।',
+      'kathaNoExcerptsYet': 'अभी तक कोई प्रसंग सहेजा नहीं गया है।',
+      'kathaSearchTitle': 'कथा खोजें',
+      'kathaSearchHint': 'कथा का नाम, पात्र या विषय खोजें...',
+      'kathaSemanticsStoryCard': 'कथा पढ़ने के लिए टैप करें',
+      'kathaSemanticsUniverseCard': 'इस संग्रह की कथाएँ देखने के लिए टैप करें',
+      'kathaSemanticsBanner': 'कथा अनुभाग खोलने के लिए टैप करें',
+      'kathaSemanticsUnavailable': 'वर्तमान में अनुपलब्ध',
     },
     'sa': {
       'appName': 'अन्वय',
@@ -1427,6 +1493,39 @@ class AppLocalizations {
       'semanticsFontIncrease': 'Increase font size',
       'semanticsBack': 'Go back',
       'semanticsSelectScript': 'Select script',
+      // KATHA Embedded Storytelling
+      'kathaTitle': 'Katha',
+      'kathaSubtitle': 'Sacred Indian Storytelling',
+      'kathaBannerTitle': 'Katha Arena — Epics, Puranas & Jataka Tales',
+      'kathaBannerSubtitle': 'Authentic continuous vertical reading feed',
+      'kathaBannerTag': 'Sacred Lore',
+      'kathaExploreByUniverse': 'Explore by Universe',
+      'kathaExploreSubtitle': 'Authentic epics, puranas and folklore',
+      'kathaContinueReading': 'Continue Reading',
+      'kathaPercentCompleted': 'completed',
+      'kathaKeepReading': 'Keep Reading',
+      'kathaReadNext': 'Read Next',
+      'kathaStoriesCount': 'Stories',
+      'kathaMajorStories': 'Major Stories',
+      'kathaComingSoon': 'Coming Soon',
+      'kathaVerifiedSource': 'Verified Source',
+      'kathaRetellingApproach': 'Retelling Approach & Tradition',
+      'kathaBeginReading': 'Begin Reading',
+      'kathaFailedToLoad': 'Failed to load story',
+      'kathaRetry': 'Retry',
+      'kathaSourcesAndFidelity': 'Sources & Fidelity',
+      'kathaBookmarks': 'Saved Bookmarks',
+      'kathaBookmarksSubtitle': 'Saved stories and excerpts',
+      'kathaTabStories': 'Stories',
+      'kathaTabExcerpts': 'Excerpts',
+      'kathaNoBookmarksYet': 'No stories bookmarked yet.',
+      'kathaNoExcerptsYet': 'No excerpts bookmarked yet.',
+      'kathaSearchTitle': 'Search Katha',
+      'kathaSearchHint': 'Search story title, character or theme...',
+      'kathaSemanticsStoryCard': 'Tap to open this sacred story',
+      'kathaSemanticsUniverseCard': 'Tap to view stories in this collection',
+      'kathaSemanticsBanner': 'Tap to explore sacred stories from Ramayana, Mahabharata and folklore',
+      'kathaSemanticsUnavailable': 'Currently unavailable',
     },
   };
 
@@ -1676,6 +1775,40 @@ class AppLocalizations {
   String get semanticsFontIncrease => translate('semanticsFontIncrease');
   String get semanticsBack => translate('semanticsBack');
   String get semanticsSelectScript => translate('semanticsSelectScript');
+
+  // KATHA Embedded Storytelling
+  String get kathaTitle => translate('kathaTitle');
+  String get kathaSubtitle => translate('kathaSubtitle');
+  String get kathaBannerTitle => translate('kathaBannerTitle');
+  String get kathaBannerSubtitle => translate('kathaBannerSubtitle');
+  String get kathaBannerTag => translate('kathaBannerTag');
+  String get kathaExploreByUniverse => translate('kathaExploreByUniverse');
+  String get kathaExploreSubtitle => translate('kathaExploreSubtitle');
+  String get kathaContinueReading => translate('kathaContinueReading');
+  String get kathaPercentCompleted => translate('kathaPercentCompleted');
+  String get kathaKeepReading => translate('kathaKeepReading');
+  String get kathaReadNext => translate('kathaReadNext');
+  String get kathaStoriesCount => translate('kathaStoriesCount');
+  String get kathaMajorStories => translate('kathaMajorStories');
+  String get kathaComingSoon => translate('kathaComingSoon');
+  String get kathaVerifiedSource => translate('kathaVerifiedSource');
+  String get kathaRetellingApproach => translate('kathaRetellingApproach');
+  String get kathaBeginReading => translate('kathaBeginReading');
+  String get kathaFailedToLoad => translate('kathaFailedToLoad');
+  String get kathaRetry => translate('kathaRetry');
+  String get kathaSourcesAndFidelity => translate('kathaSourcesAndFidelity');
+  String get kathaBookmarks => translate('kathaBookmarks');
+  String get kathaBookmarksSubtitle => translate('kathaBookmarksSubtitle');
+  String get kathaTabStories => translate('kathaTabStories');
+  String get kathaTabExcerpts => translate('kathaTabExcerpts');
+  String get kathaNoBookmarksYet => translate('kathaNoBookmarksYet');
+  String get kathaNoExcerptsYet => translate('kathaNoExcerptsYet');
+  String get kathaSearchTitle => translate('kathaSearchTitle');
+  String get kathaSearchHint => translate('kathaSearchHint');
+  String get kathaSemanticsStoryCard => translate('kathaSemanticsStoryCard');
+  String get kathaSemanticsUniverseCard => translate('kathaSemanticsUniverseCard');
+  String get kathaSemanticsBanner => translate('kathaSemanticsBanner');
+  String get kathaSemanticsUnavailable => translate('kathaSemanticsUnavailable');
 }
 
 class AppLocalizationsDelegate
