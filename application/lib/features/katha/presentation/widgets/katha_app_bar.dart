@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/router/app_router.dart';
 import '../../../../shared/widgets/accessible_icon_button.dart';
 
@@ -24,6 +25,7 @@ class KathaAppBar extends StatelessWidget implements PreferredSizeWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Container(
       decoration: const BoxDecoration(
         color: AppColors.pearlSurface,
@@ -39,8 +41,8 @@ class KathaAppBar extends StatelessWidget implements PreferredSizeWidget {
             children: [
               AccessibleIconButton(
                 icon: const Icon(Icons.arrow_back_ios_new, size: 18, color: AppColors.saffron),
-                semanticLabel: 'પાછળ જાઓ, Go Back',
-                semanticHint: 'પાછલા પૃષ્ઠ પર પાછા જવા માટે ટેપ કરો, Tap to navigate back',
+                semanticLabel: l10n.semanticsBack,
+                semanticHint: l10n.semanticsBack,
                 onTap: onBack ??
                     () {
                       if (context.canPop()) {

@@ -76,14 +76,15 @@ class _DeityExplorerPageState extends State<DeityExplorerPage>
           }
 
           if (state is DeityLoaded) {
-            return SingleChildScrollView(
-              physics: const AlwaysScrollableScrollPhysics(
-                parent: BouncingScrollPhysics(),
-              ),
-              padding: const EdgeInsets.fromLTRB(16, 14, 16, 120),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
+            return CustomScrollView(
+              physics: const AlwaysScrollableScrollPhysics(),
+              slivers: [
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+                  sliver: SliverToBoxAdapter(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
@@ -138,14 +139,15 @@ class _DeityExplorerPageState extends State<DeityExplorerPage>
                       context.read<DeityBloc>().add(FilterDeityFamilyEvent(fam));
                     },
                   ),
-                  const SizedBox(height: 14),
-
-                  // Deities List Grid
-                  ListView.builder(
-                    shrinkWrap: true,
-                    physics: const NeverScrollableScrollPhysics(),
-                    itemCount: state.displayedDeities.length,
-                    itemBuilder: (context, index) {
+                ],
+              ),
+            ),
+          ),
+          SliverPadding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 120),
+            sliver: SliverList.builder(
+              itemCount: state.displayedDeities.length,
+              itemBuilder: (context, index) {
                       final deity = state.displayedDeities[index];
                       final deityName = deity.nameForLocale(
                         Localizations.localeOf(context).languageCode,
@@ -268,8 +270,8 @@ class _DeityExplorerPageState extends State<DeityExplorerPage>
                       );
                     },
                   ),
-                ],
-              ),
+                ),
+              ],
             );
           }
 

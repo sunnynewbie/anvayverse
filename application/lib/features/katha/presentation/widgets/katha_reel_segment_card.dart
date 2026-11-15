@@ -228,7 +228,7 @@ class KathaReelSegmentCard extends StatelessWidget {
                                     // Scrollable Narrative & Dialogue Content
                                     Flexible(
                                       child: SingleChildScrollView(
-                                        physics: const BouncingScrollPhysics(),
+                                        physics: const ClampingScrollPhysics(),
                                         child: Column(
                                           crossAxisAlignment: CrossAxisAlignment.start,
                                           children: [

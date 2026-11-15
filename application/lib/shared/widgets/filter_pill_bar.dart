@@ -25,7 +25,7 @@ class FilterPillBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return SingleChildScrollView(
       scrollDirection: Axis.horizontal,
-      physics: const BouncingScrollPhysics(),
+      physics: const ClampingScrollPhysics(),
       child: Row(
         children: items.map((item) {
           final isSelected = item.id == selectedId;

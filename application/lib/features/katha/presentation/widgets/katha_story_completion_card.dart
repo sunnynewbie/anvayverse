@@ -70,7 +70,7 @@ class KathaStoryCompletionCard extends StatelessWidget {
             // Main Celebration Content
             Center(
               child: SingleChildScrollView(
-                physics: const BouncingScrollPhysics(),
+                physics: const ClampingScrollPhysics(),
                 padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,

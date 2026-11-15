@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../domain/entities/reading_position.dart';
 
 class KathaContinueReadingCard extends StatelessWidget {
@@ -15,6 +16,7 @@ class KathaContinueReadingCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final progress = position.progress;
     final percent = (progress * 100).toInt();
 
@@ -48,9 +50,9 @@ class KathaContinueReadingCard extends StatelessWidget {
                   color: AppColors.saffron.withValues(alpha: 0.12),
                   borderRadius: BorderRadius.circular(10),
                 ),
-                child: const Text(
-                  'ચાલુ વાચન • Continue Reading',
-                  style: TextStyle(
+                child: Text(
+                  l10n.kathaContinueReading,
+                  style: const TextStyle(
                     fontSize: 9,
                     fontWeight: FontWeight.w700,
                     color: AppColors.saffron,
@@ -58,7 +60,7 @@ class KathaContinueReadingCard extends StatelessWidget {
                 ),
               ),
               Text(
-                '$percent% પૂર્ણ',
+                '$percent% ${l10n.kathaPercentCompleted}',
                 style: const TextStyle(
                   fontSize: 10,
                   fontWeight: FontWeight.w600,
@@ -76,7 +78,7 @@ class KathaContinueReadingCard extends StatelessWidget {
           ),
           const SizedBox(height: 2),
           Text(
-            position.universeTitle.isNotEmpty ? position.universeTitle : 'વાંચન ચાલુ રાખો',
+            position.universeTitle.isNotEmpty ? position.universeTitle : l10n.kathaKeepReading,
             style: AppTypography.cardSubtitle.copyWith(fontSize: 11),
           ),
           const SizedBox(height: 10),
@@ -104,9 +106,9 @@ class KathaContinueReadingCard extends StatelessWidget {
               ),
               onPressed: onResume,
               icon: const Icon(Icons.play_arrow, size: 16),
-              label: const Text(
-                'વાચન ચાલુ રાખો (Resume)',
-                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
+              label: Text(
+                l10n.kathaReadNext,
+                style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
               ),
             ),
           ),

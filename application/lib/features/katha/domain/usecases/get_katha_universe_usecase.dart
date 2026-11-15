@@ -49,12 +49,17 @@ class GetKathaUniverseUseCase {
       return Error(storiesResult.failureOrNull!);
     }
 
+    final universe = universeResult.dataOrNull!;
     final stories = storiesResult.dataOrNull!;
+    final totalCount = universe.storiesCount;
+    final reachedTotal = totalCount > 0 && stories.length >= totalCount;
+    final hasMore = !reachedTotal && stories.length >= limit;
+
     return Success(KathaUniverseDetails(
-      universe: universeResult.dataOrNull!,
+      universe: universe,
       stories: stories,
       currentPage: page,
-      hasMore: stories.length >= limit,
+      hasMore: hasMore,
     ));
   }
 

@@ -39,8 +39,27 @@ class KathaHomeBloc extends Bloc<KathaHomeEvent, KathaHomeState> {
 
     result.when(
       success: (newUniverses) {
+        if (newUniverses.isEmpty) {
+          emit(KathaHomeLoaded(
+            currentState.data.copyWith(hasMore: false),
+            isLoadingMore: false,
+          ));
+          return;
+        }
+
+        final existingIds = currentState.data.universes.map((u) => u.id).toSet();
+        final uniqueNewUniverses = newUniverses.where((u) => !existingIds.contains(u.id)).toList();
+
+        if (uniqueNewUniverses.isEmpty) {
+          emit(KathaHomeLoaded(
+            currentState.data.copyWith(hasMore: false),
+            isLoadingMore: false,
+          ));
+          return;
+        }
+
         final updatedUniverses = List<KathaUniverse>.from(currentState.data.universes)
-          ..addAll(newUniverses);
+          ..addAll(uniqueNewUniverses);
         final hasMore = newUniverses.length >= GetKathaHomeUseCase.pageSize;
 
         emit(KathaHomeLoaded(

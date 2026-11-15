@@ -66,9 +66,7 @@ class _NityaNiyamPageState extends State<NityaNiyamPage>
           }).take(4).toList();
 
           return SingleChildScrollView(
-            physics: const AlwaysScrollableScrollPhysics(
-              parent: BouncingScrollPhysics(),
-            ),
+            physics: const AlwaysScrollableScrollPhysics(),
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 120),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

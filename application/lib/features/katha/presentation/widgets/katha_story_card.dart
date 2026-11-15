@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../domain/entities/story.dart';
 import '../../domain/entities/universe.dart';
 import 'katha_progressive_image.dart';
@@ -19,16 +20,17 @@ class KathaStoryCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final title = story.getTitle(activeLanguage);
     final intro = story.getIntroduction(activeLanguage);
     final isAvailable = story.status == KathaContentStatus.published;
 
     return Semantics(
       button: isAvailable,
-      label: '$title કથા, $title story',
+      label: '$title, ${l10n.kathaTitle}',
       hint: isAvailable
-          ? 'કથા વાંચવા માટે ટેપ કરો, Tap to open this sacred story'
-          : 'હાલમાં અનુપલબ્ધ, Currently unavailable in this language',
+          ? l10n.kathaSemanticsStoryCard
+          : l10n.kathaSemanticsUnavailable,
       child: Container(
         margin: const EdgeInsets.only(bottom: 12),
         decoration: BoxDecoration(
@@ -81,9 +83,9 @@ class KathaStoryCard extends StatelessWidget {
                                 color: Colors.grey.shade200,
                                 borderRadius: BorderRadius.circular(6),
                               ),
-                              child: const Text(
-                                'ટૂંક સમયમાં',
-                                style: TextStyle(
+                              child: Text(
+                                l10n.kathaComingSoon,
+                                style: const TextStyle(
                                   fontSize: 9,
                                   fontWeight: FontWeight.bold,
                                   color: Colors.grey,

@@ -369,6 +369,32 @@ void main() {
       expect(searchRes.failureOrNull?.message, contains('Failed to search stories'));
     });
 
+    test('Pagination stops cleanly when page exceeds available items and never loops cached page 1', () async {
+      // 1. Initial page loads and caches stories
+      final page1Res = await repository.getStories('u-ramayana', page: 1, limit: 10);
+      expect(page1Res.isSuccess, isTrue);
+      expect(page1Res.dataOrNull!.isNotEmpty, isTrue);
+
+      // 2. Beyond limit (page 99) remote returns empty list
+      final page99Res = await repository.getStories('u-ramayana', page: 99, limit: 10);
+      expect(page99Res.isSuccess, isTrue);
+      expect(page99Res.dataOrNull!.isEmpty, isTrue, reason: 'Page beyond limit must return empty list, not repeat page 1 cache');
+
+      // 3. Beyond limit for universes
+      final uniPage1Res = await repository.getUniverses(page: 1, limit: 10);
+      expect(uniPage1Res.isSuccess, isTrue);
+
+      final uniPage99Res = await repository.getUniverses(page: 99, limit: 10);
+      expect(uniPage99Res.isSuccess, isTrue);
+      expect(uniPage99Res.dataOrNull!.isEmpty, isTrue, reason: 'Universe page beyond limit must return empty list');
+
+      // 4. Offline mode for page > 1 returns empty list instead of duplicating cache
+      fakeRemoteDataSource.shouldThrow = true;
+      final offlinePage2Res = await repository.getStories('u-ramayana', page: 2, limit: 10);
+      expect(offlinePage2Res.isSuccess, isTrue);
+      expect(offlinePage2Res.dataOrNull!.isEmpty, isTrue, reason: 'Offline page > 1 must return empty list to terminate pagination');
+    });
+
     test('Entities gracefully deserialize both snake_case and camelCase API models and responsive images', () {
       // 1. KathaUniverse snake_case
       final universeJson = {

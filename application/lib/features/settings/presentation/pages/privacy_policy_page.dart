@@ -83,7 +83,7 @@ class PrivacyPolicyPage extends StatelessWidget {
         ],
       ),
       body: SingleChildScrollView(
-        physics: const BouncingScrollPhysics(),
+        physics: const AlwaysScrollableScrollPhysics(),
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 48),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

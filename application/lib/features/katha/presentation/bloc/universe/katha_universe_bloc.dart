@@ -43,9 +43,31 @@ class KathaUniverseBloc extends Bloc<KathaUniverseEvent, KathaUniverseState> {
 
     result.when(
       success: (newStories) {
+        if (newStories.isEmpty) {
+          emit(KathaUniverseLoaded(
+            currentState.details.copyWith(hasMore: false),
+            isLoadingMore: false,
+          ));
+          return;
+        }
+
+        final existingIds = currentState.details.stories.map((s) => s.id).toSet();
+        final uniqueNewStories = newStories.where((s) => !existingIds.contains(s.id)).toList();
+
+        if (uniqueNewStories.isEmpty) {
+          emit(KathaUniverseLoaded(
+            currentState.details.copyWith(hasMore: false),
+            isLoadingMore: false,
+          ));
+          return;
+        }
+
         final updatedStories = List<KathaStory>.from(currentState.details.stories)
-          ..addAll(newStories);
-        final hasMore = newStories.length >= GetKathaUniverseUseCase.pageSize;
+          ..addAll(uniqueNewStories);
+
+        final totalCount = currentState.details.universe.storiesCount;
+        final reachedUniverseCount = totalCount > 0 && updatedStories.length >= totalCount;
+        final hasMore = !reachedUniverseCount && newStories.length >= GetKathaUniverseUseCase.pageSize;
 
         emit(KathaUniverseLoaded(
           currentState.details.copyWith(

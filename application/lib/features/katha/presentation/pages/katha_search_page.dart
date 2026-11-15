@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/di/injection.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../../domain/entities/story.dart';
@@ -76,9 +77,10 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
   @override
   Widget build(BuildContext context) {
     final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
+    final l10n = AppLocalizations.of(context);
 
     return PopScope(
-      canPop: false,
+      canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         _handleBack(context);
@@ -86,8 +88,8 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
         appBar: KathaAppBar(
-          title: activeLanguage == 'gu' ? 'કથા શોધો' : 'Search Katha',
-          subtitle: 'રામાયણ, મહાભારત, પુરાણો અને પંચતંત્ર',
+          title: l10n.kathaSearchTitle,
+          subtitle: l10n.kathaSubtitle,
           onBack: () => _handleBack(context),
         ),
         body: Column(
@@ -98,9 +100,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
                 controller: _searchController,
                 autofocus: true,
                 decoration: InputDecoration(
-                  hintText: activeLanguage == 'gu'
-                      ? 'પાત્ર, પ્રસંગ અથવા નીતિ બોધ શોધો...'
-                      : 'Search by character, fable or moral...',
+                  hintText: l10n.kathaSearchHint,
                   prefixIcon: const Icon(Icons.search, color: AppColors.saffron),
                   suffixIcon: _searchController.text.isNotEmpty
                       ? IconButton(
@@ -138,14 +138,14 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
                           Text(
                             activeLanguage == 'gu'
                                 ? 'કોઈ કથા મળી નથી'
-                                : 'No matching stories found',
+                                : (activeLanguage == 'hi' ? 'कोई कथा नहीं मिली' : 'No matching stories found'),
                             style: AppTypography.cardTitle.copyWith(color: AppColors.textSecondary),
                           ),
                         ],
                       ),
                     )
                   : ListView.builder(
-                      physics: const BouncingScrollPhysics(),
+                      physics: const AlwaysScrollableScrollPhysics(),
                       padding: const EdgeInsets.symmetric(horizontal: 16),
                       itemCount: _results.length,
                       itemBuilder: (context, index) {
@@ -153,7 +153,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
                         return KathaStoryCard(
                           story: story,
                           activeLanguage: activeLanguage,
-                          onTap: () => context.push('/katha/story/${story.id}'),
+                          onTap: () => context.push('/katha/story/${story.id}', extra: story),
                         );
                       },
                     ),

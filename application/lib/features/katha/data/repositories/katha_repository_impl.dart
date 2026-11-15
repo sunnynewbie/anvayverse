@@ -25,22 +25,27 @@ class KathaRepositoryImpl implements KathaRepository {
     if (remoteDataSource != null) {
       try {
         final remote = await remoteDataSource!.getUniverses(page: page, limit: limit, status: status);
-        if (remote.isNotEmpty) {
-          if (page == null || page == 1) {
+        if (page == null || page == 1) {
+          if (remote.isNotEmpty) {
             await localDataSource.cacheUniverses(remote);
           }
-          return Success(remote);
         }
+        return Success(remote);
       } catch (_) {}
     }
 
-    // 2. Offline fallback: local cache
-    try {
-      final cached = await localDataSource.getCachedUniverses();
-      if (cached != null && cached.isNotEmpty) {
-        return Success(cached);
-      }
-    } catch (_) {}
+    // 2. Offline fallback: local cache ONLY for initial page
+    if (page == null || page == 1) {
+      try {
+        final cached = await localDataSource.getCachedUniverses();
+        if (cached != null && cached.isNotEmpty) {
+          return Success(cached);
+        }
+      } catch (_) {}
+    } else {
+      // For page > 1 when offline or exhausted, return empty list to stop pagination
+      return const Success([]);
+    }
 
     return const Error(ServerFailure('Failed to load universes from network'));
   }
@@ -85,22 +90,30 @@ class KathaRepositoryImpl implements KathaRepository {
           limit: limit,
           status: status,
         );
-        if (remote.isNotEmpty) {
-          if (page == null || page == 1) {
+        if (page == null || page == 1) {
+          if (remote.isNotEmpty) {
             await localDataSource.cacheStories(universeId, remote);
           }
-          return Success(remote);
         }
+        for (final story in remote) {
+          await localDataSource.cacheStory(story);
+        }
+        return Success(remote);
       } catch (_) {}
     }
 
-    // 2. Offline fallback: local cache
-    try {
-      final cached = await localDataSource.getCachedStories(universeId);
-      if (cached != null && cached.isNotEmpty) {
-        return Success(cached);
-      }
-    } catch (_) {}
+    // 2. Offline fallback: local cache ONLY for initial page
+    if (page == null || page == 1) {
+      try {
+        final cached = await localDataSource.getCachedStories(universeId);
+        if (cached != null && cached.isNotEmpty) {
+          return Success(cached);
+        }
+      } catch (_) {}
+    } else {
+      // For page > 1 when offline or exhausted, return empty list to stop pagination
+      return const Success([]);
+    }
 
     return const Error(ServerFailure('Failed to load stories from network'));
   }
@@ -121,6 +134,19 @@ class KathaRepositoryImpl implements KathaRepository {
       final cached = await localDataSource.getCachedStory(storyId);
       if (cached != null) {
         return Success(cached);
+      }
+      final universes = await localDataSource.getCachedUniverses();
+      if (universes != null) {
+        for (final u in universes) {
+          final cachedStories = await localDataSource.getCachedStories(u.id);
+          if (cachedStories != null) {
+            final match = cachedStories.where((s) => s.id == storyId || s.slug == storyId);
+            if (match.isNotEmpty) {
+              await localDataSource.cacheStory(match.first);
+              return Success(match.first);
+            }
+          }
+        }
       }
     } catch (_) {}
 

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../domain/entities/universe.dart';
 import 'katha_progressive_image.dart';
 
@@ -18,13 +19,14 @@ class KathaUniverseCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final title = universe.getTitle(activeLanguage);
     final desc = universe.getShortDescription(activeLanguage);
 
     return Semantics(
       button: true,
-      label: '$title સંગ્રહ, $title collection',
-      hint: 'આ સંગ્રહની કથાઓ જોવા માટે ટેપ કરો, Tap to view stories in this collection',
+      label: '$title, ${l10n.kathaTitle}',
+      hint: l10n.kathaSemanticsUniverseCard,
       child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(16),
@@ -83,7 +85,7 @@ class KathaUniverseCard extends StatelessWidget {
                             borderRadius: BorderRadius.circular(8),
                           ),
                           child: Text(
-                            '${universe.storiesCount} કથાઓ',
+                            '${universe.storiesCount} ${l10n.kathaStoriesCount}',
                             style: const TextStyle(
                               fontSize: 9,
                               fontWeight: FontWeight.w600,

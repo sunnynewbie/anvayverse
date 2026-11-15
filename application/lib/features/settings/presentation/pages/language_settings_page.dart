@@ -54,9 +54,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
               onRefresh: () async =>
                   _settingsBloc.add(const LoadContentVersionEvent()),
               child: SingleChildScrollView(
-                physics: const AlwaysScrollableScrollPhysics(
-                  parent: BouncingScrollPhysics(),
-                ),
+                physics: const AlwaysScrollableScrollPhysics(),
                 padding: const EdgeInsets.fromLTRB(16, 14, 16, 120),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -78,7 +76,13 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
                           Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
-                              Text(l10n.interfaceLanguage, style: AppTypography.cardTitle),
+                              Expanded(
+                                child: Text(
+                                  l10n.interfaceLanguage,
+                                  style: AppTypography.cardTitle,
+                                ),
+                              ),
+                              const SizedBox(width: 8),
                               Container(
                                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                                 decoration: BoxDecoration(

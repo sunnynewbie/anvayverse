@@ -10,6 +10,7 @@ import '../../features/search/presentation/pages/search_page.dart';
 import '../../features/settings/presentation/pages/language_settings_page.dart';
 import '../../features/settings/presentation/pages/privacy_policy_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
+import '../../features/katha/domain/entities/story.dart';
 import '../../features/katha/presentation/pages/katha_home_page.dart';
 import '../../features/katha/presentation/pages/katha_explore_page.dart';
 import '../../features/katha/presentation/pages/katha_universe_detail_page.dart';
@@ -201,7 +202,8 @@ final GoRouter appRouter = GoRouter(
       name: 'katha_story',
       builder: (context, state) {
         final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
-        return KathaStoryCoverPage(storyId: storyId);
+        final story = state.extra as KathaStory?;
+        return KathaStoryCoverPage(storyId: storyId, initialStory: story);
       },
     ),
     GoRoute(

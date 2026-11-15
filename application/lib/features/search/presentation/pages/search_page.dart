@@ -64,85 +64,98 @@ class _SearchPageState extends State<SearchPage>
         }
       },
       builder: (context, state) {
-        return SingleChildScrollView(
-          physics: const BouncingScrollPhysics(),
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 120),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(l10n.searchTitle, style: AppTypography.sectionHeader),
-              const SizedBox(height: 1),
-              Text(
-                l10n.searchSubtitle,
-                style: AppTypography.cardSubtitle.copyWith(fontSize: 10),
-              ),
-              const SizedBox(height: 14),
+        return CustomScrollView(
+          physics: const AlwaysScrollableScrollPhysics(),
+          slivers: [
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+              sliver: SliverToBoxAdapter(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(l10n.searchTitle, style: AppTypography.sectionHeader),
+                    const SizedBox(height: 1),
+                    Text(
+                      l10n.searchSubtitle,
+                      style: AppTypography.cardSubtitle.copyWith(fontSize: 10),
+                    ),
+                    const SizedBox(height: 14),
 
-              // Search Input Bar
-              AppTextField(
-                controller: _searchController,
-                onChanged: _onSearchChanged,
-                hintText: l10n.searchHint,
-                prefixIcon: const Icon(Icons.search, size: 18, color: AppColors.textMuted),
-                showClearButton: true,
-                semanticLabel: '${l10n.searchTitle}, ${l10n.searchHint}',
-              ),
-              const SizedBox(height: 10),
+                    // Search Input Bar
+                    AppTextField(
+                      controller: _searchController,
+                      onChanged: _onSearchChanged,
+                      hintText: l10n.searchHint,
+                      prefixIcon: const Icon(Icons.search, size: 18, color: AppColors.textMuted),
+                      showClearButton: true,
+                      semanticLabel: '${l10n.searchTitle}, ${l10n.searchHint}',
+                    ),
+                    const SizedBox(height: 10),
 
-              // Suggestion Chips (Dynamically fetched from API / BLoC)
-              if (state.isLoadingSuggestions && state.suggestions.isEmpty)
-                const SizedBox(height: 32)
-              else if (state.suggestions.isNotEmpty)
-                SingleChildScrollView(
-                  scrollDirection: Axis.horizontal,
-                  physics: const BouncingScrollPhysics(),
-                  child: Row(
-                    children: state.suggestions.map((sug) {
-                      return Padding(
-                        padding: const EdgeInsets.only(right: 6),
-                        child: ActionChip(
-                          label: Text(sug),
-                          labelStyle: const TextStyle(
-                            fontSize: 10,
-                            fontWeight: FontWeight.w600,
-                            color: AppColors.textPrimary,
-                          ),
-                          backgroundColor: AppColors.cardSurface,
-                          side: const BorderSide(color: AppColors.border),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                          onPressed: () {
-                            _onSearchChanged(sug);
-                          },
+                    // Suggestion Chips (Dynamically fetched from API / BLoC)
+                    if (state.isLoadingSuggestions && state.suggestions.isEmpty)
+                      const SizedBox(height: 32)
+                    else if (state.suggestions.isNotEmpty)
+                      SingleChildScrollView(
+                        scrollDirection: Axis.horizontal,
+                        physics: const ClampingScrollPhysics(),
+                        child: Row(
+                          children: state.suggestions.map((sug) {
+                            return Padding(
+                              padding: const EdgeInsets.only(right: 6),
+                              child: ActionChip(
+                                label: Text(sug),
+                                labelStyle: const TextStyle(
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.w600,
+                                  color: AppColors.textPrimary,
+                                ),
+                                backgroundColor: AppColors.cardSurface,
+                                side: const BorderSide(color: AppColors.border),
+                                shape: RoundedRectangleBorder(
+                                  borderRadius: BorderRadius.circular(12),
+                                ),
+                                onPressed: () {
+                                  _onSearchChanged(sug);
+                                },
+                              ),
+                            );
+                          }).toList(),
                         ),
-                      );
-                    }).toList(),
-                  ),
+                      ),
+                  ],
                 ),
-              const SizedBox(height: 16),
+              ),
+            ),
 
-              // Search Results
-              if (state.status == SearchStatus.loading)
-                const Center(
+            // Search Results
+            if (state.status == SearchStatus.loading)
+              const SliverToBoxAdapter(
+                child: Center(
                   child: Padding(
                     padding: EdgeInsets.symmetric(vertical: 40),
                     child: CircularProgressIndicator(color: AppColors.saffron),
                   ),
-                )
-              else if (state.searchResults.isEmpty)
-                Container(
-                  padding: const EdgeInsets.symmetric(vertical: 40),
-                  alignment: Alignment.center,
-                  child: Text(
-                    l10n.noResults,
-                    style: AppTypography.cardSubtitle,
+                ),
+              )
+            else if (state.searchResults.isEmpty)
+              SliverPadding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 120),
+                sliver: SliverToBoxAdapter(
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(vertical: 40),
+                    alignment: Alignment.center,
+                    child: Text(
+                      l10n.noResults,
+                      style: AppTypography.cardSubtitle,
+                    ),
                   ),
-                )
-              else
-                ListView.builder(
-                  shrinkWrap: true,
-                  physics: const NeverScrollableScrollPhysics(),
+                ),
+              )
+            else
+              SliverPadding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 120),
+                sliver: SliverList.builder(
                   itemCount: state.searchResults.length,
                   itemBuilder: (context, index) {
                     final work = state.searchResults[index];
@@ -155,8 +168,8 @@ class _SearchPageState extends State<SearchPage>
                     );
                   },
                 ),
-            ],
-          ),
+              ),
+          ],
         );
       },
     );
