@@ -1,0 +1,1462 @@
+[
+  {
+    "_id": "story-jataka-tales-the-golden-bowl",
+    "universeId": "u-jataka-tales",
+    "slug": "the-golden-bowl",
+    "canonicalStoryKey": "jataka-tales.the-golden-bowl",
+    "sourceStoryCode": "JT-01",
+    "storySequence": 1,
+    "storyType": "fable_allegory",
+    "titleEn": "The Golden Bowl (Serivanija Jataka)",
+    "titleHi": "सोने का कटोरा",
+    "titleGu": "સોનાનો વાટકો",
+    "introductionEn": "Two merchants visit a city to sell their wares. A poor grandmother and granddaughter offer an old, grimy bowl in exchange for a trinket. The greedy merchant lies, saying the bowl (which is solid gold) is worthless, hoping to get it for free later. The honest merchant (Bodhisatta) pays fairly and earns their blessing.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Golden Brass",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Tarnish Charcoal",
+        "hex": "#2D3748"
+      },
+      {
+        "name": "Earthy Ochre",
+        "hex": "#9C4221"
+      },
+      {
+        "name": "Village Clay",
+        "hex": "#DD6B20"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-golden-bowl-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-golden-bowl-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-golden-bowl_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-golden-bowl_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 1,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), The Jātaka or Stories of the Buddha's Former Births, Vol 1 (Tale 3)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1006.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), The Jātaka or Stories of the Buddha's Former Births, Vol 1 (Tale 3)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The honest hawker who tells the truth about the bowl's value.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The honest hawker who tells the truth about the bowl's value.",
+      "moral_lesson": "Greed blinds the foolish and costs them their fortune, while honesty brings lasting reward."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-banyan-deer",
+    "universeId": "u-jataka-tales",
+    "slug": "the-banyan-deer",
+    "canonicalStoryKey": "jataka-tales.the-banyan-deer",
+    "sourceStoryCode": "JT-02",
+    "storySequence": 2,
+    "storyType": "fable_allegory",
+    "titleEn": "The Banyan Deer (Nigrodhamiga Jataka)",
+    "titleHi": "बरगद का हिरण",
+    "titleGu": "વડનો હરણ",
+    "introductionEn": "A king loves hunting deer. To save the herds from terror, two deer kings agree to a lottery system. When a pregnant doe draws the fatal lot, the Banyan Deer King offers his own life in her place, moving the human king to spare all creatures.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Golden Deer Hide",
+        "hex": "#ECC94B"
+      },
+      {
+        "name": "Royal Maroon",
+        "hex": "#702459"
+      },
+      {
+        "name": "Forest Emerald",
+        "hex": "#276749"
+      },
+      {
+        "name": "Canopy Shadow",
+        "hex": "#1C4532"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-banyan-deer-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-banyan-deer-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-banyan-deer_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-banyan-deer_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 2,
+    "totalSegments": 5,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 12)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1015.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 12)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Banyan Deer King who offers his life for a pregnant doe.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Banyan Deer King who offers his life for a pregnant doe.",
+      "moral_lesson": "True leadership is rooted in supreme compassion and self-sacrifice."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-talkative-tortoise",
+    "universeId": "u-jataka-tales",
+    "slug": "the-talkative-tortoise",
+    "canonicalStoryKey": "jataka-tales.the-talkative-tortoise",
+    "sourceStoryCode": "JT-03",
+    "storySequence": 3,
+    "storyType": "fable_allegory",
+    "titleEn": "The Talkative Tortoise (Kacchapa Jataka)",
+    "titleHi": "बातूनी कछुआ",
+    "titleGu": "વાતોડિયો કાચબો",
+    "introductionEn": "A tortoise wants to fly with his swan friends. They carry him on a stick he bites onto, but he opens his mouth to yell at mocking village children below, falling to his demise.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Pond Water Blue",
+        "hex": "#3182CE"
+      },
+      {
+        "name": "Swan White",
+        "hex": "#F7FAFC"
+      },
+      {
+        "name": "Tortoise Shell Green",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Sky Azure",
+        "hex": "#90CDF4"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-talkative-tortoise-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-talkative-tortoise-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-talkative-tortoise_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 3,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 2 (Tale 215)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j2/j2068.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 2 (Tale 215)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The wise minister who interprets the event for the King.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The wise minister who interprets the event for the King.",
+      "moral_lesson": "Those who cannot control their tongues bring about their own downfall."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-donkey-in-the-lions-skin",
+    "universeId": "u-jataka-tales",
+    "slug": "the-donkey-in-the-lions-skin",
+    "canonicalStoryKey": "jataka-tales.the-donkey-in-the-lions-skin",
+    "sourceStoryCode": "JT-04",
+    "storySequence": 4,
+    "storyType": "fable_allegory",
+    "titleEn": "The Donkey in the Lion's Skin (Sihacamma Jataka)",
+    "titleHi": "शेर की खाल में गधा",
+    "titleGu": "સિંહની ચામડીમાં ગધેડો",
+    "introductionEn": "A merchant dresses his donkey in a lion's skin to let it graze safely in village fields. The villagers are terrified until the donkey brays, revealing its true nature.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Barley Gold",
+        "hex": "#ECC94B"
+      },
+      {
+        "name": "Lion Mane Ochre",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Donkey Slate",
+        "hex": "#718096"
+      },
+      {
+        "name": "Village Dust",
+        "hex": "#C05621"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-donkey-in-the-lions-skin-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-donkey-in-the-lions-skin-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 4,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 2 (Tale 189)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j2/j2041.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 2 (Tale 189)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The wise farmer who observes the event.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The wise farmer who observes the event.",
+      "moral_lesson": "A fool may deceive others with appearances, but his words will reveal his true nature."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-great-monkey-king",
+    "universeId": "u-jataka-tales",
+    "slug": "the-great-monkey-king",
+    "canonicalStoryKey": "jataka-tales.the-great-monkey-king",
+    "sourceStoryCode": "JT-05",
+    "storySequence": 5,
+    "storyType": "fable_allegory",
+    "titleEn": "The Great Monkey King (Mahakapi Jataka)",
+    "titleHi": "महान वानर राज",
+    "titleGu": "મહાન વાનર રાજ",
+    "introductionEn": "To save his troop from human archers, a monkey king stretches his own body across a river to form a bridge. His wicked cousin jumps on his back to break it, but the human king is deeply moved by the monkey's sacrifice.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Mango Orange",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Jungle Green",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "River Rapid Blue",
+        "hex": "#3182CE"
+      },
+      {
+        "name": "Tree Bark Brown",
+        "hex": "#744210"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-great-monkey-king-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-great-monkey-king-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-great-monkey-king_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-great-monkey-king_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 5,
+    "totalSegments": 5,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 3 (Tale 407)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j3/j3058.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 3 (Tale 407)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Great Monkey King.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Great Monkey King.",
+      "moral_lesson": "A true leader bears the weight of his followers and protects them at the cost of his own life."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-crane-and-the-crab-baka-jataka",
+    "universeId": "u-jataka-tales",
+    "slug": "the-crane-and-the-crab-baka-jataka",
+    "canonicalStoryKey": "jataka-tales.the-crane-and-the-crab-baka-jataka",
+    "sourceStoryCode": "JT-06",
+    "storySequence": 6,
+    "storyType": "fable_allegory",
+    "titleEn": "The Crane and the Crab (Baka Jataka)",
+    "titleHi": "बगुला और केकड़ा",
+    "titleGu": "બગલો અને કરચલો",
+    "introductionEn": "A deceitful crane tricks fish into letting him carry them to a 'better pond,' only to eat them. A wise crab realizes the trick and pinches the crane's neck, saving the pond.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Crane White",
+        "hex": "#F7FAFC"
+      },
+      {
+        "name": "Muddy Pond",
+        "hex": "#744210"
+      },
+      {
+        "name": "Crab Shell Crimson",
+        "hex": "#C53030"
+      },
+      {
+        "name": "Sky Blue",
+        "hex": "#63B3ED"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-crane-and-the-crab-baka-jataka-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-crane-and-the-crab-baka-jataka-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 6,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 38)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1041.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 38)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The tree sprite who observes the events and states the moral.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The tree sprite who observes the events and states the moral.",
+      "moral_lesson": "The deceiver eventually falls victim to his own deceit."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-lion-and-the-woodpecker",
+    "universeId": "u-jataka-tales",
+    "slug": "the-lion-and-the-woodpecker",
+    "canonicalStoryKey": "jataka-tales.the-lion-and-the-woodpecker",
+    "sourceStoryCode": "JT-07",
+    "storySequence": 7,
+    "storyType": "fable_allegory",
+    "titleEn": "The Lion and the Woodpecker (Javasakuna Jataka)",
+    "titleHi": "शेर और कठफोड़वा",
+    "titleGu": "સિંહ અને લક્કડખોદ",
+    "introductionEn": "A woodpecker removes a painful bone stuck in a lion's throat. Later, when the starving bird asks the lion for a share of his prey, the ungrateful lion refuses and threatens him.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Lion Mane Amber",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Woodpecker Crest Red",
+        "hex": "#E53E3E"
+      },
+      {
+        "name": "Jungle Shadow",
+        "hex": "#2D3748"
+      },
+      {
+        "name": "Bone Ivory",
+        "hex": "#FAF5E4"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-lion-and-the-woodpecker-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-lion-and-the-woodpecker-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 7,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 3 (Tale 308)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j3/j3010.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 3 (Tale 308)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The wise woodpecker.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The wise woodpecker.",
+      "moral_lesson": "Do not expect gratitude from the unrighteous; move on without bitterness."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-hare-in-the-moon",
+    "universeId": "u-jataka-tales",
+    "slug": "the-hare-in-the-moon",
+    "canonicalStoryKey": "jataka-tales.the-hare-in-the-moon",
+    "sourceStoryCode": "JT-08",
+    "storySequence": 8,
+    "storyType": "fable_allegory",
+    "titleEn": "The Hare in the Moon (Sasa Jataka)",
+    "titleHi": "चाँद में खरगोश",
+    "titleGu": "ચંદ્રમાં સસલું",
+    "introductionEn": "Four animal friends resolve to give charity on a holy day. A beggar (the god Sakka in disguise) asks for food. The hare, having only grass, throws himself into the fire to feed the beggar. Sakka paints the hare's image on the moon.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Moonlit Silver",
+        "hex": "#E2E8F0"
+      },
+      {
+        "name": "Sacred Fire Orange",
+        "hex": "#DD6B20"
+      },
+      {
+        "name": "Night Sky Indigo",
+        "hex": "#1A202C"
+      },
+      {
+        "name": "Forest Moss",
+        "hex": "#38A169"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-hare-in-the-moon-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-hare-in-the-moon-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 8,
+    "totalSegments": 5,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 3 (Tale 316)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j3/j3018.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 3 (Tale 316)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The self-sacrificing Hare.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The self-sacrificing Hare.",
+      "moral_lesson": "Supreme generosity and selflessness leave an eternal mark on the universe."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-sandy-road",
+    "universeId": "u-jataka-tales",
+    "slug": "the-sandy-road",
+    "canonicalStoryKey": "jataka-tales.the-sandy-road",
+    "sourceStoryCode": "JT-09",
+    "storySequence": 9,
+    "storyType": "fable_allegory",
+    "titleEn": "The Sandy Road (Vannupatha Jataka)",
+    "titleHi": "रेगिस्तान का रास्ता",
+    "titleGu": "રણનો રસ્તો",
+    "introductionEn": "A caravan runs out of water in the desert. While the crew despairs, the caravan leader notices a patch of green grass, realizes water is underneath, and encourages a boy to dig through solid rock to find the spring.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Desert Sand",
+        "hex": "#F6AD55"
+      },
+      {
+        "name": "Sun Blazing Orange",
+        "hex": "#ED8936"
+      },
+      {
+        "name": "Kusa Grass Green",
+        "hex": "#48BB78"
+      },
+      {
+        "name": "Water Crystal Blue",
+        "hex": "#4299E1"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-sandy-road-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-sandy-road-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-sandy-road_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-sandy-road_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 9,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 2)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1005.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 2)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The caravan leader who refuses to despair.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The caravan leader who refuses to despair.",
+      "moral_lesson": "Unyielding perseverance and observation can overcome what seems like certain defeat."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-golden-mallard",
+    "universeId": "u-jataka-tales",
+    "slug": "the-golden-mallard",
+    "canonicalStoryKey": "jataka-tales.the-golden-mallard",
+    "sourceStoryCode": "JT-10",
+    "storySequence": 10,
+    "storyType": "fable_allegory",
+    "titleEn": "The Golden Mallard (Suvannahamsa Jataka)",
+    "titleHi": "सोने का हंस",
+    "titleGu": "સોનાનો હંસ",
+    "introductionEn": "A father is reborn as a golden goose and visits his impoverished wife and daughters, leaving them one golden feather at a time. The greedy wife tries to pluck all his feathers at once, but they turn into ordinary white feathers.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Feather Gold",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Crane White",
+        "hex": "#E2E8F0"
+      },
+      {
+        "name": "Woven Brown",
+        "hex": "#8B4513"
+      },
+      {
+        "name": "Village Terracotta",
+        "hex": "#DD6B20"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-golden-mallard-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-golden-mallard-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-golden-mallard_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-golden-mallard_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 10,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 136)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1139.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 136)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Golden Goose.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Golden Goose.",
+      "moral_lesson": "Greed destroys its own source; be content with what is freely given."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-timid-hare-and-the-falling-sky",
+    "universeId": "u-jataka-tales",
+    "slug": "the-timid-hare-and-the-falling-sky",
+    "canonicalStoryKey": "jataka-tales.the-timid-hare-and-the-falling-sky",
+    "sourceStoryCode": "JT-11",
+    "storySequence": 11,
+    "storyType": "fable_allegory",
+    "titleEn": "The Timid Hare and the Falling Sky (Daddabha Jataka)",
+    "titleHi": "डरपोक खरगोश और गिरता आसमान",
+    "titleGu": "ડરપોક સસલું અને પડતું આકાશ",
+    "introductionEn": "A hare hears a fruit drop and panics, believing the earth is collapsing. He starts a blind stampede of all the jungle animals until a wise lion investigates and proves it was just a falling fruit.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Palm Frond Green",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Dust Cloud Grey",
+        "hex": "#A0AEC0"
+      },
+      {
+        "name": "Lion Mane Amber",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Rabbit White",
+        "hex": "#F7FAFC"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-timid-hare-and-the-falling-sky-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-timid-hare-and-the-falling-sky-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 11,
+    "totalSegments": 5,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 3 (Tale 322)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j3/j3024.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 3 (Tale 322)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Wise Lion who halts the stampede.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Wise Lion who halts the stampede.",
+      "moral_lesson": "Do not blindly follow rumors or panic without investigating the truth."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-water-demons-of-the-desert",
+    "universeId": "u-jataka-tales",
+    "slug": "the-water-demons-of-the-desert",
+    "canonicalStoryKey": "jataka-tales.the-water-demons-of-the-desert",
+    "sourceStoryCode": "JT-12",
+    "storySequence": 12,
+    "storyType": "fable_allegory",
+    "titleEn": "The Water Demons of the Desert (Apannaka Jataka)",
+    "titleHi": "रेगिस्तान के जल राक्षस",
+    "titleGu": "રણના જળ રાક્ષસો",
+    "introductionEn": "Two merchant caravans cross a deadly desert. The foolish leader is tricked by water demons into dumping his water and perishes; the wise leader trusts his reason over the demons' illusions and survives.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Desert Dune",
+        "hex": "#F6AD55"
+      },
+      {
+        "name": "Demon Turquoise",
+        "hex": "#319795"
+      },
+      {
+        "name": "Bone White",
+        "hex": "#EDF2F7"
+      },
+      {
+        "name": "Water Indigo",
+        "hex": "#2B6CB0"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-water-demons-of-the-desert-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-water-demons-of-the-desert-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 12,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 1)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1004.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 1)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Wise Caravan Leader.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Wise Caravan Leader.",
+      "moral_lesson": "A wise person relies on observation and reason, not the false promises of strangers."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-royal-elephant-and-the-stray-dog",
+    "universeId": "u-jataka-tales",
+    "slug": "the-royal-elephant-and-the-stray-dog",
+    "canonicalStoryKey": "jataka-tales.the-royal-elephant-and-the-stray-dog",
+    "sourceStoryCode": "JT-13",
+    "storySequence": 13,
+    "storyType": "fable_allegory",
+    "titleEn": "The Royal Elephant and the Stray Dog (Abhinha Jataka)",
+    "titleHi": "शाही हाथी और आवारा कुत्ता",
+    "titleGu": "શાહી હાથી અને રખડતો કૂતરો",
+    "introductionEn": "A mighty state elephant forms a deep bond with a stray dog. When the dog is sold away, the heartbroken elephant refuses to eat until a wise minister reunites them.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Elephant Slate",
+        "hex": "#718096"
+      },
+      {
+        "name": "Dog Fur Ochre",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Royal Stable Crimson",
+        "hex": "#9B2C2C"
+      },
+      {
+        "name": "Rice White",
+        "hex": "#F7FAFC"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-royal-elephant-and-the-stray-dog-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-royal-elephant-and-the-stray-dog-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 13,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 27)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1030.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 27)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Wise Minister.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Wise Minister.",
+      "moral_lesson": "True friendship sees no difference in size, status, or species."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-partridge-the-monkey-and-the-elephant",
+    "universeId": "u-jataka-tales",
+    "slug": "the-partridge-the-monkey-and-the-elephant",
+    "canonicalStoryKey": "jataka-tales.the-partridge-the-monkey-and-the-elephant",
+    "sourceStoryCode": "JT-14",
+    "storySequence": 14,
+    "storyType": "fable_allegory",
+    "titleEn": "The Partridge, the Monkey, and the Elephant (Tittira Jataka)",
+    "titleHi": "तीतर, बंदर और हाथी",
+    "titleGu": "તેતર, વાંદરો અને હાથી",
+    "introductionEn": "Three animal friends argue over who is the most senior and deserving of leadership. By recalling their earliest memory of a grand banyan tree, they realize true seniority comes from age and wisdom, not size.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Banyan Leaf Green",
+        "hex": "#2F855A"
+      },
+      {
+        "name": "Elephant Grey",
+        "hex": "#4A5568"
+      },
+      {
+        "name": "Partridge Brown",
+        "hex": "#744210"
+      },
+      {
+        "name": "Canopy Sun",
+        "hex": "#D69E2E"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-partridge-the-monkey-and-the-elephant-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-partridge-the-monkey-and-the-elephant-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 14,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 37)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1040.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 37)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Wise Partridge.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Wise Partridge.",
+      "moral_lesson": "Respect is earned through age, experience, and wisdom, not physical size or strength."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey",
+    "universeId": "u-jataka-tales",
+    "slug": "the-patient-buffalo-and-the-mischievous-monkey",
+    "canonicalStoryKey": "jataka-tales.the-patient-buffalo-and-the-mischievous-monkey",
+    "sourceStoryCode": "JT-15",
+    "storySequence": 15,
+    "storyType": "fable_allegory",
+    "titleEn": "The Patient Buffalo and the Mischievous Monkey (Mahisa Jataka)",
+    "titleHi": "धैर्यवान भैंस और शरारती बंदर",
+    "titleGu": "ધૈર્યવાન ભેંસ અને તોફાની વાંદરો",
+    "introductionEn": "A noble buffalo patiently endures the abuse of a wicked monkey. When a tree sprite asks why he doesn't retaliate, the buffalo explains that patience is his virtue, and the monkey's own nature will eventually destroy him.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Buffalo Charcoal",
+        "hex": "#2D3748"
+      },
+      {
+        "name": "Meadow Grass",
+        "hex": "#48BB78"
+      },
+      {
+        "name": "Monkey Rust",
+        "hex": "#9C4221"
+      },
+      {
+        "name": "Tree Sprite Azure",
+        "hex": "#4299E1"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-patient-buffalo-and-the-mischievous-monkey-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-patient-buffalo-and-the-mischievous-monkey-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 15,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 2 (Tale 278)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j2/j2133.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 2 (Tale 278)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Patient Buffalo.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Patient Buffalo.",
+      "moral_lesson": "The wise conquer through patience, while the wicked are destroyed by their own bad habits."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-quails-and-the-fowlers-net",
+    "universeId": "u-jataka-tales",
+    "slug": "the-quails-and-the-fowlers-net",
+    "canonicalStoryKey": "jataka-tales.the-quails-and-the-fowlers-net",
+    "sourceStoryCode": "JT-16",
+    "storySequence": 16,
+    "storyType": "fable_allegory",
+    "titleEn": "The Quails and the Fowler's Net (Sammodamana Jataka)",
+    "titleHi": "बटेर और शिकारी का जाल",
+    "titleGu": "તેતર અને શિકારીની જાળ",
+    "introductionEn": "A flock of quails escapes a hunter's net by flying upwards in perfect unison. But when they later bicker over a petty argument, they fail to cooperate and are all caught.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Quail Speckle",
+        "hex": "#B7791F"
+      },
+      {
+        "name": "Net Hemp",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Thorn Bush Green",
+        "hex": "#276749"
+      },
+      {
+        "name": "Sky Blue",
+        "hex": "#90CDF4"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-quails-and-the-fowlers-net-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-quails-and-the-fowlers-net-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 16,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 33)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1036.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 33)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Quail King.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Quail King.",
+      "moral_lesson": "Unity brings strength and survival; division brings ruin."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope",
+    "universeId": "u-jataka-tales",
+    "slug": "the-woodpecker-the-tortoise-and-the-antelope",
+    "canonicalStoryKey": "jataka-tales.the-woodpecker-the-tortoise-and-the-antelope",
+    "sourceStoryCode": "JT-17",
+    "storySequence": 17,
+    "storyType": "fable_allegory",
+    "titleEn": "The Woodpecker, the Tortoise, and the Antelope (Kurunga Miga Jataka)",
+    "titleHi": "कठफोड़वा, कछुआ और हिरण",
+    "titleGu": "લક્કડખોદ, કાચબો અને હરણ",
+    "introductionEn": "An antelope is caught in a hunter's snare. His two best friends, a tortoise and a woodpecker, risk their own lives in a coordinated rescue to set him free.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Antelope Fawn",
+        "hex": "#D69E2E"
+      },
+      {
+        "name": "Woodpecker Red",
+        "hex": "#C53030"
+      },
+      {
+        "name": "Tortoise Shell Green",
+        "hex": "#276749"
+      },
+      {
+        "name": "Hunter Leather",
+        "hex": "#744210"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 17,
+    "totalSegments": 5,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 2 (Tale 206)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j2/j2058.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 2 (Tale 206)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Antelope.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Antelope.",
+      "moral_lesson": "True friends do not abandon each other in times of danger."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-flattered-crow-and-the-deceitful-jackal",
+    "universeId": "u-jataka-tales",
+    "slug": "the-flattered-crow-and-the-deceitful-jackal",
+    "canonicalStoryKey": "jataka-tales.the-flattered-crow-and-the-deceitful-jackal",
+    "sourceStoryCode": "JT-18",
+    "storySequence": 18,
+    "storyType": "fable_allegory",
+    "titleEn": "The Flattered Crow and the Deceitful Jackal (Jambu-Khadaka Jataka)",
+    "titleHi": "कौवा और चापलूस सियार",
+    "titleGu": "કાગડો અને ખુશામતખોર શિયાળ",
+    "introductionEn": "A hungry jackal flatters an ugly crow sitting in a rose-apple tree. The crow, blinded by vanity, flatters him back and drops a sweet fruit, proving that liars easily manipulate the vain.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Rose Apple Red",
+        "hex": "#C53030"
+      },
+      {
+        "name": "Crow Black",
+        "hex": "#1A202C"
+      },
+      {
+        "name": "Jackal Rust",
+        "hex": "#C05621"
+      },
+      {
+        "name": "Branch Brown",
+        "hex": "#744210"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-flattered-crow-and-the-deceitful-jackal-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-flattered-crow-and-the-deceitful-jackal-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 18,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 2 (Tale 294)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j2/j2151.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 2 (Tale 294)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Tree Sprite.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Tree Sprite.",
+      "moral_lesson": "Flattery is the weapon of the deceitful and the downfall of the vain."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-kings-appraiser-and-the-measure-of-rice",
+    "universeId": "u-jataka-tales",
+    "slug": "the-kings-appraiser-and-the-measure-of-rice",
+    "canonicalStoryKey": "jataka-tales.the-kings-appraiser-and-the-measure-of-rice",
+    "sourceStoryCode": "JT-19",
+    "storySequence": 19,
+    "storyType": "fable_allegory",
+    "titleEn": "The King's Appraiser and the Measure of Rice (Tandulanali Jataka)",
+    "titleHi": "मूर्ख मूल्यवान और एक मुट्ठी चावल",
+    "titleGu": "મૂર્ખ મૂલ્યાંકનકાર અને એક મુઠ્ઠી ચોખા",
+    "introductionEn": "A greedy king replaces his honest appraiser with a foolish peasant to save money. The fool prices 500 prime horses at a single measure of rice, bringing mockery upon the entire kingdom.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Rice Pearl",
+        "hex": "#EDF2F7"
+      },
+      {
+        "name": "Royal Purple",
+        "hex": "#6B46C1"
+      },
+      {
+        "name": "Horse Chestnut",
+        "hex": "#744210"
+      },
+      {
+        "name": "Coin Gold",
+        "hex": "#D69E2E"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-kings-appraiser-and-the-measure-of-rice-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-kings-appraiser-and-the-measure-of-rice-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 19,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 1 (Tale 5)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j1/j1008.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 1 (Tale 5)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Honest Appraiser.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Honest Appraiser.",
+      "moral_lesson": "Greed and cheapness ultimately bring humiliation and ruin."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  },
+  {
+    "_id": "story-jataka-tales-the-cloud-horse-and-the-demon-isle",
+    "universeId": "u-jataka-tales",
+    "slug": "the-cloud-horse-and-the-demon-isle",
+    "canonicalStoryKey": "jataka-tales.the-cloud-horse-and-the-demon-isle",
+    "sourceStoryCode": "JT-20",
+    "storySequence": 20,
+    "storyType": "fable_allegory",
+    "titleEn": "The Cloud Horse and the Demon Isle (Valahassa Jataka)",
+    "titleHi": "सफेद उड़न घोड़ा और राक्षसी द्वीप",
+    "titleGu": "સફેદ ઉડતો ઘોડો અને રાક્ષસી ટાપુ",
+    "introductionEn": "Shipwrecked merchants wash ashore on an island ruled by beautiful but deadly goblin women. A magical flying horse offers rescue, but only half the men have the willpower to leave their illusions behind.",
+    "introductionHi": "",
+    "introductionGu": "",
+    "retellingNoteEn": "Faithfully retold from the Pali Jātakaṭṭhavaṇṇanā and E. B. Cowell's 1895 Cambridge edition, preserving all original story beats, Bodhisatta virtues, and moral lessons.",
+    "retellingNoteHi": "पालि जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के कैम्ब्रिज संस्करण के प्रामाणिक संदर्भों पर आधारित।",
+    "retellingNoteGu": "પાલી જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલના 1895ના કેમ્બ્રિજ સંસ્કરણના અધિકૃત સંદર્ભો આધારિત.",
+    "colorPalette": [
+      {
+        "name": "Cloud White",
+        "hex": "#F7FAFC"
+      },
+      {
+        "name": "Island Turquoise",
+        "hex": "#319795"
+      },
+      {
+        "name": "Demon Coral",
+        "hex": "#E53E3E"
+      },
+      {
+        "name": "Ocean Deep",
+        "hex": "#1A365D"
+      }
+    ],
+    "coverAssetUrl": "/assets/images/katha/stories/jataka-tales-the-cloud-horse-and-the-demon-isle-cover.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/stories/jataka-tales-the-cloud-horse-and-the-demon-isle-cover.webp",
+      "thumbWebp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 20,
+    "totalSegments": 4,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Jatakaṭṭhavaṇṇanā (Jataka Tales)",
+          "tradition_or_version": "Pali Canon (Theravada Buddhism)",
+          "edition": "E. B. Cowell (1895), Vol 2 (Tale 196)",
+          "translator": "E. B. Cowell (1895)",
+          "publisher_or_repository": "Sacred Texts / Cambridge University Press",
+          "publication_year": 1895,
+          "licence_name": "Public Domain",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://sacred-texts.com/bud/j2/j2048.htm",
+          "notes": "Public Domain historical text from the Pali Buddhist Canon."
+        },
+        "passage_reference": "E. B. Cowell (1895), Vol 2 (Tale 196)",
+        "relevance_note": "Original Jataka tale chronicling the Bodhisatta as The Flying Cloud Horse.."
+      }
+    ],
+    "fidelityNotes": {
+      "bodhisatta_role": "The Flying Cloud Horse.",
+      "moral_lesson": "Yielding to short-term, superficial desires leads to ultimate destruction."
+    },
+    "importBatch": "katha-jataka-tales-universe.csv"
+  }
+]

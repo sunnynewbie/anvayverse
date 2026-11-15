@@ -1,0 +1,20 @@
+{
+  "_id": "u-jataka-tales",
+  "slug": "jataka-tales",
+  "titleEn": "Jataka Tales (Buddhist Folklore)",
+  "titleHi": "जातक कथाएँ (बोधिसत्व गाथाएँ)",
+  "titleGu": "જાતક કથાઓ (બોધિસત્વ બોધકથાઓ)",
+  "shortDescriptionEn": "Timeless fables of supreme compassion, self-sacrifice, and moral discernment from the ancient Pali Buddhist tradition.",
+  "shortDescriptionHi": "प्राचीन पालि बौद्ध परंपरा की अमर बोधिसत्व गाथाएँ — करुणा, त्याग और शाश्वत नीति का अनुपम संगम।",
+  "shortDescriptionGu": "પ્રાચીન પાલી બૌદ્ધ પરંપરાની અમર બોધિસત્વ કથાઓ — કરુણા, ત્યાગ અને શાશ્વત નીતિનો અદ્ભુત સંગમ.",
+  "longDescriptionEn": "Rooted in the ancient Pali Canon (Jātakaṭṭhavaṇṇanā) and classical recensions translated by E. B. Cowell (1895), these profound allegories follow the Bodhisatta across diverse incarnations as king, merchant, animal, or ascetic, illuminating the virtues of truth, sacrifice, and right action.",
+  "longDescriptionHi": "पालि त्रिपिटक के जातकट्ठवण्णना एवं ई. बी. कॉवेल (1895) के प्रामाणिक अनुवाद पर आधारित ये कथाएँ बोधिसत्व के विभिन्न जन्मों — राजा, व्यापारी, पशु अथवा तपस्वी — के माध्यम से सत्य, करुणा और धर्म का शाश्वत संदेश देती हैं।",
+  "longDescriptionGu": "પાલી ત્રિપિટકના જાતકટ્ઠવણ્ણના અને ઇ. બી. કાવેલ (1895)ના અધિકૃત અનુવાદ આધારિત આ બોધકથાઓ બોધિસત્વના વિવિધ જન્મો — રાજા, વેપારી, પશુ કે તપસ્વી — દ્વારા સત્ય, કરુણા અને ધર્મનો શાશ્વત સંદેશ આપે છે.",
+  "coverAssetUrl": "/assets/images/katha/universes/jataka-tales-cover.webp",
+  "displayOrder": 6,
+  "status": "published",
+  "storiesCount": 20,
+  "primarySourceWork": "Jātakaṭṭhavaṇṇanā (Jataka Tales, Pali Canon)",
+  "traditionVersion": "Pali Canon (Theravada Buddhism) / E. B. Cowell (1895)",
+  "importBatch": "katha-jataka-tales-universe.csv"
+}
