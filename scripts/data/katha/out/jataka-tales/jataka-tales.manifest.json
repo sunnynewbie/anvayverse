@@ -1,0 +1,148 @@
+{
+  "universe": "Jataka Tales (Buddhist Folklore)",
+  "universe_id": "u-jataka-tales",
+  "total_stories": 20,
+  "total_segments": 82,
+  "stories": [
+    {
+      "story_id": "JT-01",
+      "_id": "story-jataka-tales-the-golden-bowl",
+      "slug": "the-golden-bowl",
+      "title_en": "The Golden Bowl (Serivanija Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-02",
+      "_id": "story-jataka-tales-the-banyan-deer",
+      "slug": "the-banyan-deer",
+      "title_en": "The Banyan Deer (Nigrodhamiga Jataka)",
+      "total_segments": 5
+    },
+    {
+      "story_id": "JT-03",
+      "_id": "story-jataka-tales-the-talkative-tortoise",
+      "slug": "the-talkative-tortoise",
+      "title_en": "The Talkative Tortoise (Kacchapa Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-04",
+      "_id": "story-jataka-tales-the-donkey-in-the-lions-skin",
+      "slug": "the-donkey-in-the-lions-skin",
+      "title_en": "The Donkey in the Lion's Skin (Sihacamma Jataka)",
+      "total_segments": 3
+    },
+    {
+      "story_id": "JT-05",
+      "_id": "story-jataka-tales-the-great-monkey-king",
+      "slug": "the-great-monkey-king",
+      "title_en": "The Great Monkey King (Mahakapi Jataka)",
+      "total_segments": 5
+    },
+    {
+      "story_id": "JT-06",
+      "_id": "story-jataka-tales-the-crane-and-the-crab-baka-jataka",
+      "slug": "the-crane-and-the-crab-baka-jataka",
+      "title_en": "The Crane and the Crab (Baka Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-07",
+      "_id": "story-jataka-tales-the-lion-and-the-woodpecker",
+      "slug": "the-lion-and-the-woodpecker",
+      "title_en": "The Lion and the Woodpecker (Javasakuna Jataka)",
+      "total_segments": 3
+    },
+    {
+      "story_id": "JT-08",
+      "_id": "story-jataka-tales-the-hare-in-the-moon",
+      "slug": "the-hare-in-the-moon",
+      "title_en": "The Hare in the Moon (Sasa Jataka)",
+      "total_segments": 5
+    },
+    {
+      "story_id": "JT-09",
+      "_id": "story-jataka-tales-the-sandy-road",
+      "slug": "the-sandy-road",
+      "title_en": "The Sandy Road (Vannupatha Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-10",
+      "_id": "story-jataka-tales-the-golden-mallard",
+      "slug": "the-golden-mallard",
+      "title_en": "The Golden Mallard (Suvannahamsa Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-11",
+      "_id": "story-jataka-tales-the-timid-hare-and-the-falling-sky",
+      "slug": "the-timid-hare-and-the-falling-sky",
+      "title_en": "The Timid Hare and the Falling Sky (Daddabha Jataka)",
+      "total_segments": 5
+    },
+    {
+      "story_id": "JT-12",
+      "_id": "story-jataka-tales-the-water-demons-of-the-desert",
+      "slug": "the-water-demons-of-the-desert",
+      "title_en": "The Water Demons of the Desert (Apannaka Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-13",
+      "_id": "story-jataka-tales-the-royal-elephant-and-the-stray-dog",
+      "slug": "the-royal-elephant-and-the-stray-dog",
+      "title_en": "The Royal Elephant and the Stray Dog (Abhinha Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-14",
+      "_id": "story-jataka-tales-the-partridge-the-monkey-and-the-elephant",
+      "slug": "the-partridge-the-monkey-and-the-elephant",
+      "title_en": "The Partridge, the Monkey, and the Elephant (Tittira Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-15",
+      "_id": "story-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey",
+      "slug": "the-patient-buffalo-and-the-mischievous-monkey",
+      "title_en": "The Patient Buffalo and the Mischievous Monkey (Mahisa Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-16",
+      "_id": "story-jataka-tales-the-quails-and-the-fowlers-net",
+      "slug": "the-quails-and-the-fowlers-net",
+      "title_en": "The Quails and the Fowler's Net (Sammodamana Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-17",
+      "_id": "story-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope",
+      "slug": "the-woodpecker-the-tortoise-and-the-antelope",
+      "title_en": "The Woodpecker, the Tortoise, and the Antelope (Kurunga Miga Jataka)",
+      "total_segments": 5
+    },
+    {
+      "story_id": "JT-18",
+      "_id": "story-jataka-tales-the-flattered-crow-and-the-deceitful-jackal",
+      "slug": "the-flattered-crow-and-the-deceitful-jackal",
+      "title_en": "The Flattered Crow and the Deceitful Jackal (Jambu-Khadaka Jataka)",
+      "total_segments": 3
+    },
+    {
+      "story_id": "JT-19",
+      "_id": "story-jataka-tales-the-kings-appraiser-and-the-measure-of-rice",
+      "slug": "the-kings-appraiser-and-the-measure-of-rice",
+      "title_en": "The King's Appraiser and the Measure of Rice (Tandulanali Jataka)",
+      "total_segments": 4
+    },
+    {
+      "story_id": "JT-20",
+      "_id": "story-jataka-tales-the-cloud-horse-and-the-demon-isle",
+      "slug": "the-cloud-horse-and-the-demon-isle",
+      "title_en": "The Cloud Horse and the Demon Isle (Valahassa Jataka)",
+      "total_segments": 4
+    }
+  ]
+}
