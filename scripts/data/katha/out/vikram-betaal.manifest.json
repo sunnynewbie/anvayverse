@@ -1,0 +1,190 @@
+{
+  "universe": "Vikram & Betaal (Kathasaritsagara)",
+  "universe_id": "u-vikram-betaal",
+  "total_stories": 26,
+  "total_segments": 107,
+  "stories": [
+    {
+      "story_id": "VB-00",
+      "_id": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+      "slug": "the-ascetics-rubies-and-the-midnight-vow",
+      "title_en": "Prologue: The Ascetic's Rubies and the Midnight Vow",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-01",
+      "_id": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "slug": "prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "title_en": "Prince Vajramukuta and Princess Padmavati's Secret Signs",
+      "total_segments": 5
+    },
+    {
+      "story_id": "VB-02",
+      "_id": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+      "slug": "mandaravati-and-the-three-devoted-suitors",
+      "title_en": "Mandaravati and the Three Devoted Suitors",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-03",
+      "_id": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "slug": "the-wise-parrot-and-the-clever-myna",
+      "title_en": "The Wise Parrot and the Clever Myna",
+      "total_segments": 5
+    },
+    {
+      "story_id": "VB-04",
+      "_id": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "slug": "viravaras-supreme-loyalty-to-king-shudraka",
+      "title_en": "Viravara's Supreme Loyalty to King Shudraka",
+      "total_segments": 5
+    },
+    {
+      "story_id": "VB-05",
+      "_id": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+      "slug": "somaprabha-and-the-three-gifted-suitors",
+      "title_en": "Somaprabha and the Three Gifted Suitors",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-06",
+      "_id": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+      "slug": "madanamala-and-the-transposed-heads",
+      "title_en": "Madanamala and the Transposed Heads",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-07",
+      "_id": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "slug": "sattvasheela-and-the-sunken-ocean-kingdom",
+      "title_en": "Sattvasheela and the Sunken Ocean Kingdom",
+      "total_segments": 5
+    },
+    {
+      "story_id": "VB-08",
+      "_id": "story-vikram-betaal-the-three-fastidious-brothers",
+      "slug": "the-three-fastidious-brothers",
+      "title_en": "The Three Fastidious Brothers",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-09",
+      "_id": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+      "slug": "princess-anangarati-and-her-four-suitors",
+      "title_en": "Princess Anangarati and Her Four Suitors",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-10",
+      "_id": "story-vikram-betaal-madanasenas-promise-of-truth",
+      "slug": "madanasenas-promise-of-truth",
+      "title_en": "Madanasena's Promise of Truth",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-11",
+      "_id": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
+      "slug": "the-three-delicate-queens-of-king-dharmadhvaja",
+      "title_en": "The Three Delicate Queens of King Dharmadhvaja",
+      "total_segments": 3
+    },
+    {
+      "story_id": "VB-12",
+      "_id": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "slug": "king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "title_en": "King Yashahketu and the Loyal Minister's Broken Heart",
+      "total_segments": 5
+    },
+    {
+      "story_id": "VB-13",
+      "_id": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
+      "slug": "the-poisoned-alms-who-is-to-blame",
+      "title_en": "The Poisoned Alms: Who Is to Blame?",
+      "total_segments": 3
+    },
+    {
+      "story_id": "VB-14",
+      "_id": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+      "slug": "the-merchants-daughter-and-the-captured-thief",
+      "title_en": "The Merchant's Daughter and the Captured Thief",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-15",
+      "_id": "story-vikram-betaal-the-magic-pill-of-transformation",
+      "slug": "the-magic-pill-of-transformation",
+      "title_en": "The Magic Pill of Transformation",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-16",
+      "_id": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "slug": "prince-jimutavahana-and-the-nagas-sacrifice",
+      "title_en": "Prince Jimutavahana and the Naga's Sacrifice",
+      "total_segments": 5
+    },
+    {
+      "story_id": "VB-17",
+      "_id": "story-vikram-betaal-unmadini-and-the-kings-oath",
+      "slug": "unmadini-and-the-kings-oath",
+      "title_en": "Unmadini and the King's Oath",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-18",
+      "_id": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
+      "slug": "the-young-scholar-and-the-lost-spell",
+      "title_en": "The Young Scholar and the Lost Spell",
+      "total_segments": 3
+    },
+    {
+      "story_id": "VB-19",
+      "_id": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+      "slug": "the-thiefs-son-and-the-ancestral-offering",
+      "title_en": "The Thief's Son and the Ancestral Offering",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-20",
+      "_id": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+      "slug": "why-the-seven-year-old-boy-laughed",
+      "title_en": "Why the Seven-Year-Old Boy Laughed",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-21",
+      "_id": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
+      "slug": "anangamanjari-and-the-three-broken-hearts",
+      "title_en": "Anangamanjari and the Three Broken Hearts",
+      "total_segments": 3
+    },
+    {
+      "story_id": "VB-22",
+      "_id": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+      "slug": "the-four-brothers-who-revived-a-lion",
+      "title_en": "The Four Brothers Who Revived a Lion",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-23",
+      "_id": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+      "slug": "why-the-old-hermit-wept-and-danced",
+      "title_en": "Why the Old Hermit Wept and Danced",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-24",
+      "_id": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+      "slug": "the-riddle-of-the-two-footprints",
+      "title_en": "The Riddle of the Two Footprints",
+      "total_segments": 4
+    },
+    {
+      "story_id": "VB-25",
+      "_id": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "slug": "the-betaals-warning-and-the-sorcerers-downfall",
+      "title_en": "Finale: The Betaal's Warning and the Sorcerer's Downfall",
+      "total_segments": 5
+    }
+  ]
+}

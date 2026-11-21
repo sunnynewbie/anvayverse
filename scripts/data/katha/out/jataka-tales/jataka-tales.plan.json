@@ -1,52 +1,46 @@
 {
-  "mode": "apply",
-  "timestamp": "2026-11-14T06:08:18.790Z",
+  "mode": "offline",
+  "timestamp": "2026-11-21T09:18:34.380Z",
   "universe": {
-    "op": "unchanged",
+    "op": "insert",
     "_id": "u-jataka-tales",
-    "title": "Jataka Tales (Buddhist Folklore)",
-    "changed": []
+    "title": "Jataka Tales (Buddhist Folklore)"
   },
   "stories": [
     {
-      "op": "unchanged",
+      "op": "insert",
       "_id": "story-jataka-tales-the-golden-bowl",
       "code": "JT-01",
       "title": "The Golden Bowl (Serivanija Jataka)",
-      "segments": 4,
-      "changed": []
+      "segments": 4
     },
     {
-      "op": "unchanged",
+      "op": "insert",
       "_id": "story-jataka-tales-the-banyan-deer",
       "code": "JT-02",
       "title": "The Banyan Deer (Nigrodhamiga Jataka)",
-      "segments": 5,
-      "changed": []
+      "segments": 5
     },
     {
-      "op": "unchanged",
+      "op": "insert",
       "_id": "story-jataka-tales-the-talkative-tortoise",
       "code": "JT-03",
       "title": "The Talkative Tortoise (Kacchapa Jataka)",
-      "segments": 4,
-      "changed": []
+      "segments": 4
     },
     {
-      "op": "unchanged",
+      "op": "insert",
       "_id": "story-jataka-tales-the-donkey-in-the-lions-skin",
       "code": "JT-04",
       "title": "The Donkey in the Lion's Skin (Sihacamma Jataka)",
-      "segments": 3,
-      "changed": []
+      "segments": 3
     },
     {
-      "op": "unchanged",
+      "op": "insert",
       "_id": "story-jataka-tales-the-great-monkey-king",
       "code": "JT-05",
       "title": "The Great Monkey King (Mahakapi Jataka)",
-      "segments": 5,
-      "changed": []
+      "segments": 5
     },
     {
       "op": "insert",
@@ -649,11 +643,11 @@
     }
   ],
   "summary": {
-    "universe": "unchanged",
+    "universe": "insert",
     "stories": {
-      "insert": 15,
+      "insert": 20,
       "update": 0,
-      "unchanged": 5
+      "unchanged": 0
     },
     "segments": {
       "insert": 82,

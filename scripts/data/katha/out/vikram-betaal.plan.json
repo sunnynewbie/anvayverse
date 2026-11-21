@@ -1,145 +1,852 @@
 {
-  "mode": "apply",
-  "plan": {
-    "universe": {
-      "op": "insert",
-      "_id": "u-vikram-betaal"
-    },
-    "stories": [
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
-        "code": "VB-00"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
-        "code": "VB-01"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
-        "code": "VB-02"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
-        "code": "VB-03"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
-        "code": "VB-04"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
-        "code": "VB-05"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-madanamala-and-the-transposed-heads",
-        "code": "VB-06"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
-        "code": "VB-07"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-three-fastidious-brothers",
-        "code": "VB-08"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
-        "code": "VB-09"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-madanasenas-promise-of-truth",
-        "code": "VB-10"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
-        "code": "VB-11"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
-        "code": "VB-12"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
-        "code": "VB-13"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
-        "code": "VB-14"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-magic-pill-of-transformation",
-        "code": "VB-15"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
-        "code": "VB-16"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-unmadini-and-the-kings-oath",
-        "code": "VB-17"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
-        "code": "VB-18"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
-        "code": "VB-19"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
-        "code": "VB-20"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
-        "code": "VB-21"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
-        "code": "VB-22"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
-        "code": "VB-23"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-riddle-of-the-two-footprints",
-        "code": "VB-24"
-      },
-      {
-        "op": "insert",
-        "_id": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
-        "code": "VB-25"
-      }
-    ]
+  "mode": "offline",
+  "timestamp": "2026-11-21T09:29:01.111Z",
+  "universe": {
+    "op": "insert",
+    "_id": "u-vikram-betaal",
+    "titleEn": "Vikram & Betaal (Kathasaritsagara)"
   },
-  "conflicts": [],
-  "warnings": [
-    "VB-06: EN title says \"Madanamala\" but GU title names \"મદનસુંદરી\"; HI title has no name. Verify before publishing."
-  ]
+  "stories": [
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+      "code": "VB-00",
+      "titleEn": "Prologue: The Ascetic's Rubies and the Midnight Vow",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "code": "VB-01",
+      "titleEn": "Prince Vajramukuta and Princess Padmavati's Secret Signs",
+      "scenes": 5
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+      "code": "VB-02",
+      "titleEn": "Mandaravati and the Three Devoted Suitors",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "code": "VB-03",
+      "titleEn": "The Wise Parrot and the Clever Myna",
+      "scenes": 5
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "code": "VB-04",
+      "titleEn": "Viravara's Supreme Loyalty to King Shudraka",
+      "scenes": 5
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+      "code": "VB-05",
+      "titleEn": "Somaprabha and the Three Gifted Suitors",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+      "code": "VB-06",
+      "titleEn": "Madanamala and the Transposed Heads",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "code": "VB-07",
+      "titleEn": "Sattvasheela and the Sunken Ocean Kingdom",
+      "scenes": 5
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-three-fastidious-brothers",
+      "code": "VB-08",
+      "titleEn": "The Three Fastidious Brothers",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+      "code": "VB-09",
+      "titleEn": "Princess Anangarati and Her Four Suitors",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-madanasenas-promise-of-truth",
+      "code": "VB-10",
+      "titleEn": "Madanasena's Promise of Truth",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
+      "code": "VB-11",
+      "titleEn": "The Three Delicate Queens of King Dharmadhvaja",
+      "scenes": 3
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "code": "VB-12",
+      "titleEn": "King Yashahketu and the Loyal Minister's Broken Heart",
+      "scenes": 5
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
+      "code": "VB-13",
+      "titleEn": "The Poisoned Alms: Who Is to Blame?",
+      "scenes": 3
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+      "code": "VB-14",
+      "titleEn": "The Merchant's Daughter and the Captured Thief",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-magic-pill-of-transformation",
+      "code": "VB-15",
+      "titleEn": "The Magic Pill of Transformation",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "code": "VB-16",
+      "titleEn": "Prince Jimutavahana and the Naga's Sacrifice",
+      "scenes": 5
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-unmadini-and-the-kings-oath",
+      "code": "VB-17",
+      "titleEn": "Unmadini and the King's Oath",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
+      "code": "VB-18",
+      "titleEn": "The Young Scholar and the Lost Spell",
+      "scenes": 3
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+      "code": "VB-19",
+      "titleEn": "The Thief's Son and the Ancestral Offering",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+      "code": "VB-20",
+      "titleEn": "Why the Seven-Year-Old Boy Laughed",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
+      "code": "VB-21",
+      "titleEn": "Anangamanjari and the Three Broken Hearts",
+      "scenes": 3
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+      "code": "VB-22",
+      "titleEn": "The Four Brothers Who Revived a Lion",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+      "code": "VB-23",
+      "titleEn": "Why the Old Hermit Wept and Danced",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+      "code": "VB-24",
+      "titleEn": "The Riddle of the Two Footprints",
+      "scenes": 4
+    },
+    {
+      "op": "insert",
+      "_id": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "code": "VB-25",
+      "titleEn": "Finale: The Betaal's Warning and the Sorcerer's Downfall",
+      "scenes": 5
+    }
+  ],
+  "segments": [
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow-1",
+      "storyId": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow-2",
+      "storyId": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow-3",
+      "storyId": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow-4",
+      "storyId": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs-1",
+      "storyId": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs-2",
+      "storyId": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs-3",
+      "storyId": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs-4",
+      "storyId": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs-5",
+      "storyId": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
+      "scene": 5
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-mandaravati-and-the-three-devoted-suitors-1",
+      "storyId": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-mandaravati-and-the-three-devoted-suitors-2",
+      "storyId": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-mandaravati-and-the-three-devoted-suitors-3",
+      "storyId": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-mandaravati-and-the-three-devoted-suitors-4",
+      "storyId": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-wise-parrot-and-the-clever-myna-1",
+      "storyId": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-wise-parrot-and-the-clever-myna-2",
+      "storyId": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-wise-parrot-and-the-clever-myna-3",
+      "storyId": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-wise-parrot-and-the-clever-myna-4",
+      "storyId": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-wise-parrot-and-the-clever-myna-5",
+      "storyId": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
+      "scene": 5
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka-1",
+      "storyId": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka-2",
+      "storyId": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka-3",
+      "storyId": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka-4",
+      "storyId": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka-5",
+      "storyId": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
+      "scene": 5
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-somaprabha-and-the-three-gifted-suitors-1",
+      "storyId": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-somaprabha-and-the-three-gifted-suitors-2",
+      "storyId": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-somaprabha-and-the-three-gifted-suitors-3",
+      "storyId": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-somaprabha-and-the-three-gifted-suitors-4",
+      "storyId": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanamala-and-the-transposed-heads-1",
+      "storyId": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanamala-and-the-transposed-heads-2",
+      "storyId": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanamala-and-the-transposed-heads-3",
+      "storyId": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanamala-and-the-transposed-heads-4",
+      "storyId": "story-vikram-betaal-madanamala-and-the-transposed-heads",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom-1",
+      "storyId": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom-2",
+      "storyId": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom-3",
+      "storyId": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom-4",
+      "storyId": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom-5",
+      "storyId": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
+      "scene": 5
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-fastidious-brothers-1",
+      "storyId": "story-vikram-betaal-the-three-fastidious-brothers",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-fastidious-brothers-2",
+      "storyId": "story-vikram-betaal-the-three-fastidious-brothers",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-fastidious-brothers-3",
+      "storyId": "story-vikram-betaal-the-three-fastidious-brothers",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-fastidious-brothers-4",
+      "storyId": "story-vikram-betaal-the-three-fastidious-brothers",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-princess-anangarati-and-her-four-suitors-1",
+      "storyId": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-princess-anangarati-and-her-four-suitors-2",
+      "storyId": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-princess-anangarati-and-her-four-suitors-3",
+      "storyId": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-princess-anangarati-and-her-four-suitors-4",
+      "storyId": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanasenas-promise-of-truth-1",
+      "storyId": "story-vikram-betaal-madanasenas-promise-of-truth",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanasenas-promise-of-truth-2",
+      "storyId": "story-vikram-betaal-madanasenas-promise-of-truth",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanasenas-promise-of-truth-3",
+      "storyId": "story-vikram-betaal-madanasenas-promise-of-truth",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-madanasenas-promise-of-truth-4",
+      "storyId": "story-vikram-betaal-madanasenas-promise-of-truth",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja-1",
+      "storyId": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja-2",
+      "storyId": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja-3",
+      "storyId": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart-1",
+      "storyId": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart-2",
+      "storyId": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart-3",
+      "storyId": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart-4",
+      "storyId": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart-5",
+      "storyId": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
+      "scene": 5
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-poisoned-alms-who-is-to-blame-1",
+      "storyId": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-poisoned-alms-who-is-to-blame-2",
+      "storyId": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-poisoned-alms-who-is-to-blame-3",
+      "storyId": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-merchants-daughter-and-the-captured-thief-1",
+      "storyId": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-merchants-daughter-and-the-captured-thief-2",
+      "storyId": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-merchants-daughter-and-the-captured-thief-3",
+      "storyId": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-merchants-daughter-and-the-captured-thief-4",
+      "storyId": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-magic-pill-of-transformation-1",
+      "storyId": "story-vikram-betaal-the-magic-pill-of-transformation",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-magic-pill-of-transformation-2",
+      "storyId": "story-vikram-betaal-the-magic-pill-of-transformation",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-magic-pill-of-transformation-3",
+      "storyId": "story-vikram-betaal-the-magic-pill-of-transformation",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-magic-pill-of-transformation-4",
+      "storyId": "story-vikram-betaal-the-magic-pill-of-transformation",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice-1",
+      "storyId": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice-2",
+      "storyId": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice-3",
+      "storyId": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice-4",
+      "storyId": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice-5",
+      "storyId": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
+      "scene": 5
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-unmadini-and-the-kings-oath-1",
+      "storyId": "story-vikram-betaal-unmadini-and-the-kings-oath",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-unmadini-and-the-kings-oath-2",
+      "storyId": "story-vikram-betaal-unmadini-and-the-kings-oath",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-unmadini-and-the-kings-oath-3",
+      "storyId": "story-vikram-betaal-unmadini-and-the-kings-oath",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-unmadini-and-the-kings-oath-4",
+      "storyId": "story-vikram-betaal-unmadini-and-the-kings-oath",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-young-scholar-and-the-lost-spell-1",
+      "storyId": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-young-scholar-and-the-lost-spell-2",
+      "storyId": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-young-scholar-and-the-lost-spell-3",
+      "storyId": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-thiefs-son-and-the-ancestral-offering-1",
+      "storyId": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-thiefs-son-and-the-ancestral-offering-2",
+      "storyId": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-thiefs-son-and-the-ancestral-offering-3",
+      "storyId": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-thiefs-son-and-the-ancestral-offering-4",
+      "storyId": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-seven-year-old-boy-laughed-1",
+      "storyId": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-seven-year-old-boy-laughed-2",
+      "storyId": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-seven-year-old-boy-laughed-3",
+      "storyId": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-seven-year-old-boy-laughed-4",
+      "storyId": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-anangamanjari-and-the-three-broken-hearts-1",
+      "storyId": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-anangamanjari-and-the-three-broken-hearts-2",
+      "storyId": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-anangamanjari-and-the-three-broken-hearts-3",
+      "storyId": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-four-brothers-who-revived-a-lion-1",
+      "storyId": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-four-brothers-who-revived-a-lion-2",
+      "storyId": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-four-brothers-who-revived-a-lion-3",
+      "storyId": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-four-brothers-who-revived-a-lion-4",
+      "storyId": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-old-hermit-wept-and-danced-1",
+      "storyId": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-old-hermit-wept-and-danced-2",
+      "storyId": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-old-hermit-wept-and-danced-3",
+      "storyId": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-why-the-old-hermit-wept-and-danced-4",
+      "storyId": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-riddle-of-the-two-footprints-1",
+      "storyId": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-riddle-of-the-two-footprints-2",
+      "storyId": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-riddle-of-the-two-footprints-3",
+      "storyId": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-riddle-of-the-two-footprints-4",
+      "storyId": "story-vikram-betaal-the-riddle-of-the-two-footprints",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall-1",
+      "storyId": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "scene": 1
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall-2",
+      "storyId": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "scene": 2
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall-3",
+      "storyId": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "scene": 3
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall-4",
+      "storyId": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "scene": 4
+    },
+    {
+      "op": "insert",
+      "_id": "segment-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall-5",
+      "storyId": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
+      "scene": 5
+    }
+  ],
+  "summary": {
+    "universe": "insert",
+    "stories": {
+      "total": 26,
+      "insert": 26,
+      "update": 0,
+      "unchanged": 0
+    },
+    "segments": {
+      "total": 107,
+      "insert": 107,
+      "update": 0,
+      "unchanged": 0
+    }
+  }
 }
