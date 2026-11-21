@@ -134,16 +134,16 @@ app.get(['/download', '/api/download'], (req, res) => {
 
   const requestedArch = (req.query.arch || 'arm64').toLowerCase();
   const targetApk = archMap[requestedArch] || archMap.arm64;
-  const mirror = (req.query.mirror || 'github').toLowerCase();
+  const mirror = (req.query.mirror || 'vercel').toLowerCase();
 
-  // If client explicitly requests direct download from Vercel static storage
-  if (mirror === 'direct' || mirror === 'vercel') {
-    return res.redirect(302, `/downloads/${targetApk}`);
+  // Optional GitHub mirror only if explicitly requested (note: requires public releases repo)
+  if (mirror === 'github') {
+    const githubUrl = `https://github.com/sunnynewbie/bhaktivani/releases/download/v${currentVersion}/${targetApk}`;
+    return res.redirect(302, githubUrl);
   }
 
-  // Otherwise, transparent 302 redirect to high-speed global GitHub Releases CDN (0 Vercel bandwidth)
-  const githubUrl = `https://github.com/sunnynewbie/bhaktivani/releases/download/v${currentVersion}/${targetApk}`;
-  return res.redirect(302, githubUrl);
+  // Default: serve directly from Vercel Edge CDN static downloads
+  return res.redirect(302, `/downloads/${targetApk}`);
 });
 
 // Universal Link & Social Share Web Fallback (Sacred Reader Web Preview)
