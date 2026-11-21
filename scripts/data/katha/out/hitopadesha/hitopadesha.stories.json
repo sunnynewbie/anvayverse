@@ -1,0 +1,882 @@
+[
+  {
+    "_id": "story-hitopadesha-the-pigeons-and-the-fowlers-net",
+    "universeId": "u-hitopadesha",
+    "slug": "the-pigeons-and-the-fowlers-net",
+    "canonicalStoryKey": "hitopadesha.the-pigeons-and-the-fowlers-net",
+    "sourceStoryCode": "HT-01",
+    "storySequence": 1,
+    "storyType": "fable_counsel",
+    "titleEn": "The Pigeons and the Fowler's Net",
+    "titleHi": "कबूतर और बहेलिये का जाल",
+    "titleGu": "કબૂતરો અને પારધીની જાળ",
+    "introductionEn": "Pigeon King Chitragriva leads his trapped flock to fly upward together with the fowler's net, then seeks his friend Hiranyaka the mouse to gnaw them free.",
+    "introductionHi": "कबूतर और बहेलिये का जाल: Pigeon King Chitragriva leads his trapped flock to fly upward together with the fowler's net, then seeks his friend Hiranyaka the mouse to gnaw them free.",
+    "introductionGu": "કબૂતરો અને પારધીની જાળ: Pigeon King Chitragriva leads his trapped flock to fly upward together with the fowler's net, then seeks his friend Hiranyaka the mouse to gnaw them free.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqjnWs3//39gA/vNxv6oh4G+6ukdkLCRRofjFtNHZY6xyi4fFrcHmU58TSlvrYJ2ma1HxYVp3p5nhuqDEOUPghtd5URoD4tWfiAAA"
+    },
+    "displayOrder": 1,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book I: Mitralabha: The Pigeons and the Fowler's Net",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book I: Mitralabha",
+      "moral_lesson": "Unity turns the smallest creatures into an unconquerable force."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-old-tiger-and-the-golden-bangle",
+    "universeId": "u-hitopadesha",
+    "slug": "the-old-tiger-and-the-golden-bangle",
+    "canonicalStoryKey": "hitopadesha.the-old-tiger-and-the-golden-bangle",
+    "sourceStoryCode": "HT-02",
+    "storySequence": 2,
+    "storyType": "fable_counsel",
+    "titleEn": "The Old Tiger and the Golden Bangle",
+    "titleHi": "बूढ़ा बाघ और सोने का कंगन",
+    "titleGu": "વૃદ્ધ વાઘ અને સોનાનું કંકણ",
+    "introductionEn": "An aging tiger holds out a gleaming golden bangle by a marshy lake, luring a greedy traveler into the deep mud where he cannot escape.",
+    "introductionHi": "बूढ़ा बाघ और सोने का कंगन: An aging tiger holds out a gleaming golden bangle by a marshy lake, luring a greedy traveler into the deep mud where he cannot escape.",
+    "introductionGu": "વૃદ્ધ વાઘ અને સોનાનું કંકણ: An aging tiger holds out a gleaming golden bangle by a marshy lake, luring a greedy traveler into the deep mud where he cannot escape.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJQBOiP/wHkBCVMVon4zvvHOAA/vHNyFENxt8S1mL8AUEonnc+/MjQNPiXEnvMPsMnPxaYRuaUEgt/bekm9BqwRyRYc5j/rjmxgtg0cEL7XitbYCavcunT6y8AAA=="
+    },
+    "displayOrder": 2,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book I: Mitralabha: The Old Tiger and the Golden Bangle",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book I: Mitralabha",
+      "moral_lesson": "Never trust the sudden generosity of a lifelong predator."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-deer-the-crow-and-the-jackal",
+    "universeId": "u-hitopadesha",
+    "slug": "the-deer-the-crow-and-the-jackal",
+    "canonicalStoryKey": "hitopadesha.the-deer-the-crow-and-the-jackal",
+    "sourceStoryCode": "HT-03",
+    "storySequence": 3,
+    "storyType": "fable_counsel",
+    "titleEn": "The Deer, the Crow, and the Jackal",
+    "titleHi": "हिरण, कौआ और धूर्त सियार",
+    "titleGu": "હરણ, કાગડો અને ધૂર્ત શિયાળ",
+    "introductionEn": "A cunning jackal leads a trusting deer into a farmer's snare, but the deer's loyal friend the crow devises a clever feigned-death plan to rescue him.",
+    "introductionHi": "हिरण, कौआ और धूर्त सियार: A cunning jackal leads a trusting deer into a farmer's snare, but the deer's loyal friend the crow devises a clever feigned-death plan to rescue him.",
+    "introductionGu": "હરણ, કાગડો અને ધૂર્ત શિયાળ: A cunning jackal leads a trusting deer into a farmer's snare, but the deer's loyal friend the crow devises a clever feigned-death plan to rescue him.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOmUABp3IHwyz66LEbQAP7zcb+qIeBvurpHZCxjcmvUTbTR2bpS/ZZzv5fKcyqh2dkxGqbg0OQRuqmi1sEKqbpuMuaNmYycAAAA"
+    },
+    "displayOrder": 3,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book I: Mitralabha: The Deer, the Crow, and the Jackal",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book I: Mitralabha",
+      "moral_lesson": "True friendship is proven in adversity, while flattery hides treachery."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-blind-vulture-and-the-cat",
+    "universeId": "u-hitopadesha",
+    "slug": "the-blind-vulture-and-the-cat",
+    "canonicalStoryKey": "hitopadesha.the-blind-vulture-and-the-cat",
+    "sourceStoryCode": "HT-04",
+    "storySequence": 4,
+    "storyType": "fable_counsel",
+    "titleEn": "The Blind Vulture and the Cat",
+    "titleHi": "अंधा गिद्ध और बिल्ली",
+    "titleGu": "આંધળું ગીધ અને બિલાડી",
+    "introductionEn": "A blind vulture shelters a smooth-talking cat in his hollow tree, only to be blamed when the cat secretly devours the nestlings.",
+    "introductionHi": "अंधा गिद्ध और बिल्ली: A blind vulture shelters a smooth-talking cat in his hollow tree, only to be blamed when the cat secretly devours the nestlings.",
+    "introductionGu": "આંધળું ગીધ અને બિલાડી: A blind vulture shelters a smooth-talking cat in his hollow tree, only to be blamed when the cat secretly devours the nestlings.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOgBDxCqjnWs4AjgGAA/vNxv6oh4G+6ukdkLCRRofjFtNHZY6xuiGAbfXwLUR8qXqT9KqzPK8Cfcmu2Qy11tlYiJFzGQyivJWIw6PAAAA=="
+    },
+    "displayOrder": 4,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book I: Mitralabha: The Blind Vulture and the Cat",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book I: Mitralabha",
+      "moral_lesson": "Know a stranger's true character before granting shelter."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-bull-sanjivaka-and-the-lion-pingalaka",
+    "universeId": "u-hitopadesha",
+    "slug": "the-bull-sanjivaka-and-the-lion-pingalaka",
+    "canonicalStoryKey": "hitopadesha.the-bull-sanjivaka-and-the-lion-pingalaka",
+    "sourceStoryCode": "HT-05",
+    "storySequence": 5,
+    "storyType": "fable_counsel",
+    "titleEn": "The Bull Sanjivaka and the Lion Pingalaka",
+    "titleHi": "बैल संजीवक और सिंह पिंगलक",
+    "titleGu": "બળદ સંજીવક અને સિંહ પિંગલક",
+    "introductionEn": "An abandoned bull becomes the closest companion of the Lion King, until a jealous jackal poisons both their minds with whispered suspicions.",
+    "introductionHi": "बैल संजीवक और सिंह पिंगलक: An abandoned bull becomes the closest companion of the Lion King, until a jealous jackal poisons both their minds with whispered suspicions.",
+    "introductionGu": "બળદ સંજીવક અને સિંહ પિંગલક: An abandoned bull becomes the closest companion of the Lion King, until a jealous jackal poisons both their minds with whispered suspicions.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCq1hNbWAYcoAA/vNxv6oh4G+6ukdkK4OKJymTLSG2in7tVF7LgM5Q2tz/l5lOe+VMKmccaHIJX7QTdW8+cpqjKiNAmGm6iwAAAA=="
+    },
+    "displayOrder": 5,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book II: Suhridbheda: The Bull Sanjivaka and the Lion Pingalaka",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book II: Suhridbheda",
+      "moral_lesson": "Listening to envious whispers destroys the noblest friendships."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-washermans-donkey-and-the-watchdog",
+    "universeId": "u-hitopadesha",
+    "slug": "the-washermans-donkey-and-the-watchdog",
+    "canonicalStoryKey": "hitopadesha.the-washermans-donkey-and-the-watchdog",
+    "sourceStoryCode": "HT-06",
+    "storySequence": 6,
+    "storyType": "fable_counsel",
+    "titleEn": "The Washerman's Donkey and the Watchdog",
+    "titleHi": "धोबी का गधा और पहरेदार कुत्ता",
+    "titleGu": "ધોબીનો ગધેડો અને ચોકીદાર કૂતરો",
+    "introductionEn": "When a thief enters at night, the donkey brays loudly to do the watchdog's duty, waking his tired master who beats him in anger.",
+    "introductionHi": "धोबी का गधा और पहरेदार कुत्ता: When a thief enters at night, the donkey brays loudly to do the watchdog's duty, waking his tired master who beats him in anger.",
+    "introductionGu": "ધોબીનો ગધેડો અને ચોકીદાર કૂતરો: When a thief enters at night, the donkey brays loudly to do the watchdog's duty, waking his tired master who beats him in anger.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDxCq5R/lJYEeAAA/vNxv6oh4G+6ukdkJZ7k18hl+b9W0cxuEf0aaFVfcm/LC5iQpdSyCkSnaxAa7W9Hsp2MhlFeT13F0eAA"
+    },
+    "displayOrder": 6,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book II: Suhridbheda: The Washerman's Donkey and the Watchdog",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book II: Suhridbheda",
+      "moral_lesson": "Meddling in another's duty often brings unintended harm."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-lion-the-mouse-and-the-cat",
+    "universeId": "u-hitopadesha",
+    "slug": "the-lion-the-mouse-and-the-cat",
+    "canonicalStoryKey": "hitopadesha.the-lion-the-mouse-and-the-cat",
+    "sourceStoryCode": "HT-07",
+    "storySequence": 7,
+    "storyType": "fable_counsel",
+    "titleEn": "The Lion, the Mouse, and the Cat",
+    "titleHi": "सिंह, चूहा और बिल्ली",
+    "titleGu": "સિંહ, ઉંદર અને બિલાડી",
+    "introductionEn": "A lion hires a cat to guard his cave from a mouse; once the cat catches the mouse, the lion stops feeding the cat, teaching a lesson on indispensable service.",
+    "introductionHi": "सिंह, चूहा और बिल्ली: A lion hires a cat to guard his cave from a mouse; once the cat catches the mouse, the lion stops feeding the cat, teaching a lesson on indispensable service.",
+    "introductionGu": "સિંહ, ઉંદર અને બિલાડી: A lion hires a cat to guard his cave from a mouse; once the cat catches the mouse, the lion stops feeding the cat, teaching a lesson on indispensable service.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqbSN5/nxQIAA/vNxv6oh4G+6ukdkJZ7k18rMYT2sz98dSdTWmhVX3JvyvJKAmM6wH0s5oTEmxQDHjBTsc20sMN3FIcbFHAA="
+    },
+    "displayOrder": 7,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book II: Suhridbheda: The Lion, the Mouse, and the Cat",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book II: Suhridbheda",
+      "moral_lesson": "Wisdom remembers gratitude even after a danger has passed."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-bell-of-the-mountain-demon",
+    "universeId": "u-hitopadesha",
+    "slug": "the-bell-of-the-mountain-demon",
+    "canonicalStoryKey": "hitopadesha.the-bell-of-the-mountain-demon",
+    "sourceStoryCode": "HT-08",
+    "storySequence": 8,
+    "storyType": "fable_counsel",
+    "titleEn": "The Bell of the Mountain Demon",
+    "titleHi": "पर्वत के राक्षस की घंटी",
+    "titleGu": "પર્વતના રાક્ષસનો ઘંટ",
+    "introductionEn": "A town flees in terror from a ringing bell on a hilltop until a sharp-witted woman discovers it is only a troop of monkeys playing with a stolen bell.",
+    "introductionHi": "पर्वत के राक्षस की घंटी: A town flees in terror from a ringing bell on a hilltop until a sharp-witted woman discovers it is only a troop of monkeys playing with a stolen bell.",
+    "introductionGu": "પર્વતના રાક્ષસનો ઘંટ: A town flees in terror from a ringing bell on a hilltop until a sharp-witted woman discovers it is only a troop of monkeys playing with a stolen bell.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBOmUGdACTTz+20l3z2HgAD+83G/qiHgb7q6R2QlnuTbH8iNs1B2Tur0m4kIqtoKwyASFSLYf/FwnsNn8i+IiIE+qPB1YtcIrgAA"
+    },
+    "displayOrder": 8,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book II: Suhridbheda: The Bell of the Mountain Demon",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book II: Suhridbheda",
+      "moral_lesson": "Calm investigation dispels the fiercest rumors."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-swans-and-the-peacocks",
+    "universeId": "u-hitopadesha",
+    "slug": "the-swans-and-the-peacocks",
+    "canonicalStoryKey": "hitopadesha.the-swans-and-the-peacocks",
+    "sourceStoryCode": "HT-09",
+    "storySequence": 9,
+    "storyType": "fable_counsel",
+    "titleEn": "The Swans and the Peacocks",
+    "titleHi": "हंस और मोरों का युद्ध",
+    "titleGu": "હંસ અને મોરનું યુદ્ધ",
+    "introductionEn": "Rivalry between the Swan King Hiranyagarbha and the Peacock King Chitravarna escalates into war, testing the counsel of wise ministers.",
+    "introductionHi": "हंस और मोरों का युद्ध: Rivalry between the Swan King Hiranyagarbha and the Peacock King Chitravarna escalates into war, testing the counsel of wise ministers.",
+    "introductionGu": "હંસ અને મોરનું યુદ્ધ: Rivalry between the Swan King Hiranyagarbha and the Peacock King Chitravarna escalates into war, testing the counsel of wise ministers.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoYAA4APtFYpkwoJSOiMAgBABoJYwCdEf/gPICCbGMXOtlEQAD+8c3IUQ3HWwG0DcQR275LJgEJlNOREBw7mn1VJPeYMazlSARwjBXnRxq9wnFO8+Ky0XYgDvTyZjuhWw+d7RpGYMVRx7UGwCYXWbhsAAA="
+    },
+    "displayOrder": 9,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book III: Vigraha: The Swans and the Peacocks",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book III: Vigraha",
+      "moral_lesson": "A ruler's greatest strength lies in calm, farsighted counsel."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-hares-and-the-elephant-king",
+    "universeId": "u-hitopadesha",
+    "slug": "the-hares-and-the-elephant-king",
+    "canonicalStoryKey": "hitopadesha.the-hares-and-the-elephant-king",
+    "sourceStoryCode": "HT-10",
+    "storySequence": 10,
+    "storyType": "fable_counsel",
+    "titleEn": "The Hares and the Elephant King",
+    "titleHi": "खरगोश और हाथीराज",
+    "titleGu": "સસલાં અને હાથીરાજ",
+    "introductionEn": "When a herd of elephants tramples the hares' burrows by the Moon Lake, clever hare Vijaya points to the trembling moon reflection to persuade the Elephant King to depart.",
+    "introductionHi": "खरगोश और हाथीराज: When a herd of elephants tramples the hares' burrows by the Moon Lake, clever hare Vijaya points to the trembling moon reflection to persuade the Elephant King to depart.",
+    "introductionGu": "સસલાં અને હાથીરાજ: When a herd of elephants tramples the hares' burrows by the Moon Lake, clever hare Vijaya points to the trembling moon reflection to persuade the Elephant King to depart.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQBACdASoYAA4APtFapkyoJSOiMAgBABoJYwCdEf/gPICEqYrRPxneiwsAAP7xzchRDca2mLROqVM6rjQnx8S5SnPIAxbGYmUHSaI395u6pg4fZ/+/ysyVne9AhbL+XyAbszSOKkjQ7WtAVGsvAAAA"
+    },
+    "displayOrder": 10,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book III: Vigraha: The Hares and the Elephant King",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book III: Vigraha",
+      "moral_lesson": "Tact and intelligence accomplish what brute strength cannot."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-crow-and-the-quail-on-the-road",
+    "universeId": "u-hitopadesha",
+    "slug": "the-crow-and-the-quail-on-the-road",
+    "canonicalStoryKey": "hitopadesha.the-crow-and-the-quail-on-the-road",
+    "sourceStoryCode": "HT-11",
+    "storySequence": 11,
+    "storyType": "fable_counsel",
+    "titleEn": "The Crow and the Quail on the Road",
+    "titleHi": "कौआ और बटेर की यात्रा",
+    "titleGu": "કાગડો અને તેતરની મુસાફરી",
+    "introductionEn": "A gentle quail travels with a mischievous crow who steals curds from a sleeping traveler, leaving the innocent quail to suffer the blame.",
+    "introductionHi": "कौआ और बटेर की यात्रा: A gentle quail travels with a mischievous crow who steals curds from a sleeping traveler, leaving the innocent quail to suffer the blame.",
+    "introductionGu": "કાગડો અને તેતરની મુસાફરી: A gentle quail travels with a mischievous crow who steals curds from a sleeping traveler, leaving the innocent quail to suffer the blame.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqjnWs3//39gA/vNxv6oh4G+6ukdkLCRRofjFtNHZY6xyi4fFrcHmU58TSlvrYJ2ma1HxYVp3p5nhuqDEOUPghtd5URoD4tWfiAAA"
+    },
+    "displayOrder": 11,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book III: Vigraha: The Crow and the Quail on the Road",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book III: Vigraha",
+      "moral_lesson": "The company you keep shapes your fate."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-potter-who-became-a-warrior",
+    "universeId": "u-hitopadesha",
+    "slug": "the-potter-who-became-a-warrior",
+    "canonicalStoryKey": "hitopadesha.the-potter-who-became-a-warrior",
+    "sourceStoryCode": "HT-12",
+    "storySequence": 12,
+    "storyType": "fable_counsel",
+    "titleEn": "The Potter Who Became a Warrior",
+    "titleHi": "योद्धा बना कुम्हार",
+    "titleGu": "યોદ્ધો બનેલો કુંભાર",
+    "introductionEn": "A humble potter with a forehead scar from broken pottery is mistaken for a fearless hero by a king, until the eve of battle reveals his true craft.",
+    "introductionHi": "योद्धा बना कुम्हार: A humble potter with a forehead scar from broken pottery is mistaken for a fearless hero by a king, until the eve of battle reveals his true craft.",
+    "introductionGu": "યોદ્ધો બનેલો કુંભાર: A humble potter with a forehead scar from broken pottery is mistaken for a fearless hero by a king, until the eve of battle reveals his true craft.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDv1spJXXSaaAAD+56syG5JE6ibEFnl1Xw17xaRq9Dd5+kCLxG9VJu2uj6dL1u7pRA2tATiAAAA="
+    },
+    "displayOrder": 12,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book III: Vigraha: The Potter Who Became a Warrior",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book III: Vigraha",
+      "moral_lesson": "Truth eventually outshines every borrowed reputation."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-sage-and-the-mouse-turned-tiger",
+    "universeId": "u-hitopadesha",
+    "slug": "the-sage-and-the-mouse-turned-tiger",
+    "canonicalStoryKey": "hitopadesha.the-sage-and-the-mouse-turned-tiger",
+    "sourceStoryCode": "HT-13",
+    "storySequence": 13,
+    "storyType": "fable_counsel",
+    "titleEn": "The Sage and the Mouse Turned Tiger",
+    "titleHi": "मुनि और बाघ बना चूहा",
+    "titleGu": "મુનિ અને વાઘ બનેલો ઉંદર",
+    "introductionEn": "A compassionate sage transforms a frightened mouse into a cat, a dog, and finally a tiger—only to turn him back into a mouse when arrogance makes him turn on his benefactor.",
+    "introductionHi": "मुनि और बाघ बना चूहा: A compassionate sage transforms a frightened mouse into a cat, a dog, and finally a tiger—only to turn him back into a mouse when arrogance makes him turn on his benefactor.",
+    "introductionGu": "મુનિ અને વાઘ બનેલો ઉંદર: A compassionate sage transforms a frightened mouse into a cat, a dog, and finally a tiger—only to turn him back into a mouse when arrogance makes him turn on his benefactor.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqbSN5/nxQIAA/vNxv6oh4G+6ukdkJZ7k18rMYT2sz98dSdTWmhVX3JvyvJKAmM6wH0s5oTEmxQDHjBTsc20sMN3FIcbFHAA="
+    },
+    "displayOrder": 13,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book IV: Sandhi: The Sage and the Mouse Turned Tiger",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book IV: Sandhi",
+      "moral_lesson": "Ingratitude strips away every unearned blessing."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-brahmin-and-the-three-rogues",
+    "universeId": "u-hitopadesha",
+    "slug": "the-brahmin-and-the-three-rogues",
+    "canonicalStoryKey": "hitopadesha.the-brahmin-and-the-three-rogues",
+    "sourceStoryCode": "HT-14",
+    "storySequence": 14,
+    "storyType": "fable_counsel",
+    "titleEn": "The Brahmin and the Three Rogues",
+    "titleHi": "ब्राह्मण और तीन ठग",
+    "titleGu": "બ્રાહ્મણ અને ત્રણ ઠગ",
+    "introductionEn": "Three clever rogues stand along a road and each insist that the sacrificial goat on a brahmin's shoulders is an unclean dog, making him abandon it.",
+    "introductionHi": "ब्राह्मण और तीन ठग: Three clever rogues stand along a road and each insist that the sacrificial goat on a brahmin's shoulders is an unclean dog, making him abandon it.",
+    "introductionGu": "બ્રાહ્મણ અને ત્રણ ઠગ: Three clever rogues stand along a road and each insist that the sacrificial goat on a brahmin's shoulders is an unclean dog, making him abandon it.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBOmUABp3IH7ldIf5uKvgAD+83G/qiHgb7qe9UsAAEtiVcdk9I0ShgQMLW9UpFlhoGSF5mzvySt5cd/nFnG6yjnHqiEvQsCC8O7bmjYOxlAA"
+    },
+    "displayOrder": 14,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book IV: Sandhi: The Brahmin and the Three Rogues",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book IV: Sandhi",
+      "moral_lesson": "Doubt planted by repeated falsehood can shake even clear eyes."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-snake-and-the-frogs",
+    "universeId": "u-hitopadesha",
+    "slug": "the-snake-and-the-frogs",
+    "canonicalStoryKey": "hitopadesha.the-snake-and-the-frogs",
+    "sourceStoryCode": "HT-15",
+    "storySequence": 15,
+    "storyType": "fable_counsel",
+    "titleEn": "The Snake and the Frogs",
+    "titleHi": "बूढ़ा सर्प और मेंढक",
+    "titleGu": "વૃદ્ધ સાપ અને દેડકા",
+    "introductionEn": "An old serpent pretends humility to serve as a carriage for the Frog King, gradually devouring the frogs who mistook weakness for virtue.",
+    "introductionHi": "बूढ़ा सर्प और मेंढक: An old serpent pretends humility to serve as a carriage for the Frog King, gradually devouring the frogs who mistook weakness for virtue.",
+    "introductionGu": "વૃદ્ધ સાપ અને દેડકા: An old serpent pretends humility to serve as a carriage for the Frog King, gradually devouring the frogs who mistook weakness for virtue.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBACdASoYAA4APtFYpkwoJSOiMAgBABoJYwCdEf/gPICCHR30udbJchAAAP7xzchRDcdbAbQNxBHe8ksaMLkCgu1YCnREk2Cn7ES6nPM1zIPwWRSL+pLe99aKGdKnm61ncM4IwnTyZjuhoycFhD/KElvsLqxDyR2lcOIQAAA="
+    },
+    "displayOrder": 15,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book IV: Sandhi: The Snake and the Frogs",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book IV: Sandhi",
+      "moral_lesson": "Never invite an ancient enemy into your inner circle."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  },
+  {
+    "_id": "story-hitopadesha-the-wise-minister-and-the-treaty-of-peace",
+    "universeId": "u-hitopadesha",
+    "slug": "the-wise-minister-and-the-treaty-of-peace",
+    "canonicalStoryKey": "hitopadesha.the-wise-minister-and-the-treaty-of-peace",
+    "sourceStoryCode": "HT-16",
+    "storySequence": 16,
+    "storyType": "fable_counsel",
+    "titleEn": "The Wise Minister and the Treaty of Peace",
+    "titleHi": "विद्वान मंत्री और शांति संधि",
+    "titleGu": "વિદ્વાન મંત્રી અને શાંતિ સંધિ",
+    "introductionEn": "Through patience, diplomacy, and truthful negotiation, the wise minister Chakravaka reconciles warring kingdoms and establishes an enduring treaty of peace.",
+    "introductionHi": "विद्वान मंत्री और शांति संधि: Through patience, diplomacy, and truthful negotiation, the wise minister Chakravaka reconciles warring kingdoms and establishes an enduring treaty of peace.",
+    "introductionGu": "વિદ્વાન મંત્રી અને શાંતિ સંધિ: Through patience, diplomacy, and truthful negotiation, the wise minister Chakravaka reconciles warring kingdoms and establishes an enduring treaty of peace.",
+    "retellingNoteEn": "Faithfully adapted from Narayana's Sanskrit Hitopadesha and Sir Edwin Arnold's 1861 Public Domain translation.",
+    "retellingNoteHi": "नारायण के संस्कृत हितोपदेश और १८६१ के पब्लिक डोमेन संस्करण पर आधारित।",
+    "retellingNoteGu": "નારાયણના સંસ્કૃત હિતોપદેશ અને ૧૮૬૧ના પબ્લિક ડોમેન સંસ્કરણ આધારિત.",
+    "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdACHfrEgQLVu22AD+56sx1ty4GUBqmaDVwZkXR3U1Yo4TqpDV+YGiM/6ZZD1JJOiFtVBA7WgAAAA="
+    },
+    "displayOrder": 16,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "hasAudioNarration": false,
+    "audioLanguages": [],
+    "sources": [
+      {
+        "source": {
+          "work_title": "Hitopadesha (Book of Good Counsels)",
+          "tradition_or_version": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+          "edition": "Sir Edwin Arnold (1861), The Book of Good Counsels (London: Smith, Elder & Co.)",
+          "translator": "Sir Edwin Arnold (1832-1904)",
+          "publisher_or_repository": "Project Gutenberg (#37191) / Internet Archive",
+          "publication_year": 1861,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://www.gutenberg.org/ebooks/37191",
+          "notes": "Verified Public Domain classical Sanskrit fable text. Zero PII; original KATHA trilingual retelling."
+        },
+        "passage_reference": "Book IV: Sandhi: The Wise Minister and the Treaty of Peace",
+        "relevance_note": "Public Domain verified fable."
+      }
+    ],
+    "fidelityNotes": {
+      "book": "Book IV: Sandhi",
+      "moral_lesson": "Honourable peace is the highest victory of statesmanship."
+    },
+    "importBatch": "hitopadesha-edwin-arnold-1861"
+  }
+]

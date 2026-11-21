@@ -1,193 +1,588 @@
 {
-  "mode": "offline",
-  "timestamp": "2026-11-21T09:29:01.111Z",
+  "mode": "apply",
+  "timestamp": "2026-11-21T10:14:56.631Z",
   "universe": {
-    "op": "insert",
+    "op": "update",
     "_id": "u-vikram-betaal",
-    "titleEn": "Vikram & Betaal (Kathasaritsagara)"
+    "changedFields": [
+      "longDescriptionHi",
+      "longDescriptionGu",
+      "coverAssetUrl",
+      "status"
+    ]
   },
   "stories": [
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-ascetics-rubies-and-the-midnight-vow",
       "code": "VB-00",
-      "titleEn": "Prologue: The Ascetic's Rubies and the Midnight Vow",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-prince-vajramukuta-and-princess-padmavatis-secret-signs",
       "code": "VB-01",
-      "titleEn": "Prince Vajramukuta and Princess Padmavati's Secret Signs",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-mandaravati-and-the-three-devoted-suitors",
       "code": "VB-02",
-      "titleEn": "Mandaravati and the Three Devoted Suitors",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-wise-parrot-and-the-clever-myna",
       "code": "VB-03",
-      "titleEn": "The Wise Parrot and the Clever Myna",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-viravaras-supreme-loyalty-to-king-shudraka",
       "code": "VB-04",
-      "titleEn": "Viravara's Supreme Loyalty to King Shudraka",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-somaprabha-and-the-three-gifted-suitors",
       "code": "VB-05",
-      "titleEn": "Somaprabha and the Three Gifted Suitors",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-madanamala-and-the-transposed-heads",
       "code": "VB-06",
-      "titleEn": "Madanamala and the Transposed Heads",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-sattvasheela-and-the-sunken-ocean-kingdom",
       "code": "VB-07",
-      "titleEn": "Sattvasheela and the Sunken Ocean Kingdom",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-three-fastidious-brothers",
       "code": "VB-08",
-      "titleEn": "The Three Fastidious Brothers",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-princess-anangarati-and-her-four-suitors",
       "code": "VB-09",
-      "titleEn": "Princess Anangarati and Her Four Suitors",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-madanasenas-promise-of-truth",
       "code": "VB-10",
-      "titleEn": "Madanasena's Promise of Truth",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-three-delicate-queens-of-king-dharmadhvaja",
       "code": "VB-11",
-      "titleEn": "The Three Delicate Queens of King Dharmadhvaja",
-      "scenes": 3
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-king-yashahketu-and-the-loyal-ministers-broken-heart",
       "code": "VB-12",
-      "titleEn": "King Yashahketu and the Loyal Minister's Broken Heart",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-poisoned-alms-who-is-to-blame",
       "code": "VB-13",
-      "titleEn": "The Poisoned Alms: Who Is to Blame?",
-      "scenes": 3
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-merchants-daughter-and-the-captured-thief",
       "code": "VB-14",
-      "titleEn": "The Merchant's Daughter and the Captured Thief",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-magic-pill-of-transformation",
       "code": "VB-15",
-      "titleEn": "The Magic Pill of Transformation",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-prince-jimutavahana-and-the-nagas-sacrifice",
       "code": "VB-16",
-      "titleEn": "Prince Jimutavahana and the Naga's Sacrifice",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-unmadini-and-the-kings-oath",
       "code": "VB-17",
-      "titleEn": "Unmadini and the King's Oath",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-young-scholar-and-the-lost-spell",
       "code": "VB-18",
-      "titleEn": "The Young Scholar and the Lost Spell",
-      "scenes": 3
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-thiefs-son-and-the-ancestral-offering",
       "code": "VB-19",
-      "titleEn": "The Thief's Son and the Ancestral Offering",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-why-the-seven-year-old-boy-laughed",
       "code": "VB-20",
-      "titleEn": "Why the Seven-Year-Old Boy Laughed",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-anangamanjari-and-the-three-broken-hearts",
       "code": "VB-21",
-      "titleEn": "Anangamanjari and the Three Broken Hearts",
-      "scenes": 3
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-four-brothers-who-revived-a-lion",
       "code": "VB-22",
-      "titleEn": "The Four Brothers Who Revived a Lion",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-why-the-old-hermit-wept-and-danced",
       "code": "VB-23",
-      "titleEn": "Why the Old Hermit Wept and Danced",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-riddle-of-the-two-footprints",
       "code": "VB-24",
-      "titleEn": "The Riddle of the Two Footprints",
-      "scenes": 4
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "story-vikram-betaal-the-betaals-warning-and-the-sorcerers-downfall",
       "code": "VB-25",
-      "titleEn": "Finale: The Betaal's Warning and the Sorcerer's Downfall",
-      "scenes": 5
+      "changedFields": [
+        "introductionHi",
+        "introductionGu",
+        "betaalRiddleHi",
+        "betaalRiddleGu",
+        "vikramVerdictHi",
+        "vikramVerdictGu",
+        "retellingNoteEn",
+        "retellingNoteHi",
+        "retellingNoteGu",
+        "coverAssetUrl",
+        "images",
+        "totalSegments",
+        "status",
+        "sources",
+        "fidelityNotes"
+      ]
     }
   ],
   "segments": [
@@ -835,11 +1230,11 @@
     }
   ],
   "summary": {
-    "universe": "insert",
+    "universe": "update",
     "stories": {
       "total": 26,
-      "insert": 26,
-      "update": 0,
+      "insert": 0,
+      "update": 26,
       "unchanged": 0
     },
     "segments": {

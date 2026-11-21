@@ -1,657 +1,924 @@
 {
-  "mode": "offline",
-  "timestamp": "2026-11-21T09:18:34.380Z",
+  "mode": "apply",
+  "timestamp": "2026-11-21T10:14:51.694Z",
   "universe": {
-    "op": "insert",
+    "op": "unchanged",
     "_id": "u-jataka-tales",
-    "title": "Jataka Tales (Buddhist Folklore)"
+    "title": "Jataka Tales (Buddhist Folklore)",
+    "changed": []
   },
   "stories": [
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-golden-bowl",
       "code": "JT-01",
       "title": "The Golden Bowl (Serivanija Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-banyan-deer",
       "code": "JT-02",
       "title": "The Banyan Deer (Nigrodhamiga Jataka)",
-      "segments": 5
+      "segments": 5,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-talkative-tortoise",
       "code": "JT-03",
       "title": "The Talkative Tortoise (Kacchapa Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-donkey-in-the-lions-skin",
       "code": "JT-04",
       "title": "The Donkey in the Lion's Skin (Sihacamma Jataka)",
-      "segments": 3
+      "segments": 3,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-great-monkey-king",
       "code": "JT-05",
       "title": "The Great Monkey King (Mahakapi Jataka)",
-      "segments": 5
+      "segments": 5,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-crane-and-the-crab-baka-jataka",
       "code": "JT-06",
       "title": "The Crane and the Crab (Baka Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-lion-and-the-woodpecker",
       "code": "JT-07",
       "title": "The Lion and the Woodpecker (Javasakuna Jataka)",
-      "segments": 3
+      "segments": 3,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-hare-in-the-moon",
       "code": "JT-08",
       "title": "The Hare in the Moon (Sasa Jataka)",
-      "segments": 5
+      "segments": 5,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-sandy-road",
       "code": "JT-09",
       "title": "The Sandy Road (Vannupatha Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-golden-mallard",
       "code": "JT-10",
       "title": "The Golden Mallard (Suvannahamsa Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-timid-hare-and-the-falling-sky",
       "code": "JT-11",
       "title": "The Timid Hare and the Falling Sky (Daddabha Jataka)",
-      "segments": 5
+      "segments": 5,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-water-demons-of-the-desert",
       "code": "JT-12",
       "title": "The Water Demons of the Desert (Apannaka Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-royal-elephant-and-the-stray-dog",
       "code": "JT-13",
       "title": "The Royal Elephant and the Stray Dog (Abhinha Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-partridge-the-monkey-and-the-elephant",
       "code": "JT-14",
       "title": "The Partridge, the Monkey, and the Elephant (Tittira Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey",
       "code": "JT-15",
       "title": "The Patient Buffalo and the Mischievous Monkey (Mahisa Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-quails-and-the-fowlers-net",
       "code": "JT-16",
       "title": "The Quails and the Fowler's Net (Sammodamana Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope",
       "code": "JT-17",
       "title": "The Woodpecker, the Tortoise, and the Antelope (Kurunga Miga Jataka)",
-      "segments": 5
+      "segments": 5,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-flattered-crow-and-the-deceitful-jackal",
       "code": "JT-18",
       "title": "The Flattered Crow and the Deceitful Jackal (Jambu-Khadaka Jataka)",
-      "segments": 3
+      "segments": 3,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-kings-appraiser-and-the-measure-of-rice",
       "code": "JT-19",
       "title": "The King's Appraiser and the Measure of Rice (Tandulanali Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     },
     {
-      "op": "insert",
+      "op": "unchanged",
       "_id": "story-jataka-tales-the-cloud-horse-and-the-demon-isle",
       "code": "JT-20",
       "title": "The Cloud Horse and the Demon Isle (Valahassa Jataka)",
-      "segments": 4
+      "segments": 4,
+      "changed": []
     }
   ],
   "segments": [
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-bowl-1",
       "key": "jataka-tales.the-golden-bowl.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-bowl-2",
       "key": "jataka-tales.the-golden-bowl.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-bowl-3",
       "key": "jataka-tales.the-golden-bowl.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-bowl-4",
       "key": "jataka-tales.the-golden-bowl.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-banyan-deer-1",
       "key": "jataka-tales.the-banyan-deer.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-banyan-deer-2",
       "key": "jataka-tales.the-banyan-deer.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-banyan-deer-3",
       "key": "jataka-tales.the-banyan-deer.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-banyan-deer-4",
       "key": "jataka-tales.the-banyan-deer.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-banyan-deer-5",
       "key": "jataka-tales.the-banyan-deer.scene-5",
-      "scene": 5
+      "scene": 5,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-talkative-tortoise-1",
       "key": "jataka-tales.the-talkative-tortoise.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-talkative-tortoise-2",
       "key": "jataka-tales.the-talkative-tortoise.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-talkative-tortoise-3",
       "key": "jataka-tales.the-talkative-tortoise.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-talkative-tortoise-4",
       "key": "jataka-tales.the-talkative-tortoise.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-donkey-in-the-lions-skin-1",
       "key": "jataka-tales.the-donkey-in-the-lions-skin.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-donkey-in-the-lions-skin-2",
       "key": "jataka-tales.the-donkey-in-the-lions-skin.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-donkey-in-the-lions-skin-3",
       "key": "jataka-tales.the-donkey-in-the-lions-skin.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-great-monkey-king-1",
       "key": "jataka-tales.the-great-monkey-king.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-great-monkey-king-2",
       "key": "jataka-tales.the-great-monkey-king.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-great-monkey-king-3",
       "key": "jataka-tales.the-great-monkey-king.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-great-monkey-king-4",
       "key": "jataka-tales.the-great-monkey-king.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-great-monkey-king-5",
       "key": "jataka-tales.the-great-monkey-king.scene-5",
-      "scene": 5
+      "scene": 5,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-crane-and-the-crab-baka-jataka-1",
       "key": "jataka-tales.the-crane-and-the-crab-baka-jataka.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-crane-and-the-crab-baka-jataka-2",
       "key": "jataka-tales.the-crane-and-the-crab-baka-jataka.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-crane-and-the-crab-baka-jataka-3",
       "key": "jataka-tales.the-crane-and-the-crab-baka-jataka.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-crane-and-the-crab-baka-jataka-4",
       "key": "jataka-tales.the-crane-and-the-crab-baka-jataka.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-lion-and-the-woodpecker-1",
       "key": "jataka-tales.the-lion-and-the-woodpecker.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-lion-and-the-woodpecker-2",
       "key": "jataka-tales.the-lion-and-the-woodpecker.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-lion-and-the-woodpecker-3",
       "key": "jataka-tales.the-lion-and-the-woodpecker.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-hare-in-the-moon-1",
       "key": "jataka-tales.the-hare-in-the-moon.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-hare-in-the-moon-2",
       "key": "jataka-tales.the-hare-in-the-moon.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-hare-in-the-moon-3",
       "key": "jataka-tales.the-hare-in-the-moon.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-hare-in-the-moon-4",
       "key": "jataka-tales.the-hare-in-the-moon.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-hare-in-the-moon-5",
       "key": "jataka-tales.the-hare-in-the-moon.scene-5",
-      "scene": 5
+      "scene": 5,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-sandy-road-1",
       "key": "jataka-tales.the-sandy-road.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-sandy-road-2",
       "key": "jataka-tales.the-sandy-road.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-sandy-road-3",
       "key": "jataka-tales.the-sandy-road.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-sandy-road-4",
       "key": "jataka-tales.the-sandy-road.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-mallard-1",
       "key": "jataka-tales.the-golden-mallard.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-mallard-2",
       "key": "jataka-tales.the-golden-mallard.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-mallard-3",
       "key": "jataka-tales.the-golden-mallard.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-golden-mallard-4",
       "key": "jataka-tales.the-golden-mallard.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-timid-hare-and-the-falling-sky-1",
       "key": "jataka-tales.the-timid-hare-and-the-falling-sky.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-timid-hare-and-the-falling-sky-2",
       "key": "jataka-tales.the-timid-hare-and-the-falling-sky.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-timid-hare-and-the-falling-sky-3",
       "key": "jataka-tales.the-timid-hare-and-the-falling-sky.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-timid-hare-and-the-falling-sky-4",
       "key": "jataka-tales.the-timid-hare-and-the-falling-sky.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-timid-hare-and-the-falling-sky-5",
       "key": "jataka-tales.the-timid-hare-and-the-falling-sky.scene-5",
-      "scene": 5
+      "scene": 5,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-water-demons-of-the-desert-1",
       "key": "jataka-tales.the-water-demons-of-the-desert.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-water-demons-of-the-desert-2",
       "key": "jataka-tales.the-water-demons-of-the-desert.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-water-demons-of-the-desert-3",
       "key": "jataka-tales.the-water-demons-of-the-desert.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-water-demons-of-the-desert-4",
       "key": "jataka-tales.the-water-demons-of-the-desert.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-royal-elephant-and-the-stray-dog-1",
       "key": "jataka-tales.the-royal-elephant-and-the-stray-dog.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-royal-elephant-and-the-stray-dog-2",
       "key": "jataka-tales.the-royal-elephant-and-the-stray-dog.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-royal-elephant-and-the-stray-dog-3",
       "key": "jataka-tales.the-royal-elephant-and-the-stray-dog.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-royal-elephant-and-the-stray-dog-4",
       "key": "jataka-tales.the-royal-elephant-and-the-stray-dog.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-partridge-the-monkey-and-the-elephant-1",
       "key": "jataka-tales.the-partridge-the-monkey-and-the-elephant.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-partridge-the-monkey-and-the-elephant-2",
       "key": "jataka-tales.the-partridge-the-monkey-and-the-elephant.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-partridge-the-monkey-and-the-elephant-3",
       "key": "jataka-tales.the-partridge-the-monkey-and-the-elephant.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-partridge-the-monkey-and-the-elephant-4",
       "key": "jataka-tales.the-partridge-the-monkey-and-the-elephant.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey-1",
       "key": "jataka-tales.the-patient-buffalo-and-the-mischievous-monkey.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey-2",
       "key": "jataka-tales.the-patient-buffalo-and-the-mischievous-monkey.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey-3",
       "key": "jataka-tales.the-patient-buffalo-and-the-mischievous-monkey.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-patient-buffalo-and-the-mischievous-monkey-4",
       "key": "jataka-tales.the-patient-buffalo-and-the-mischievous-monkey.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-quails-and-the-fowlers-net-1",
       "key": "jataka-tales.the-quails-and-the-fowlers-net.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-quails-and-the-fowlers-net-2",
       "key": "jataka-tales.the-quails-and-the-fowlers-net.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-quails-and-the-fowlers-net-3",
       "key": "jataka-tales.the-quails-and-the-fowlers-net.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-quails-and-the-fowlers-net-4",
       "key": "jataka-tales.the-quails-and-the-fowlers-net.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-1",
       "key": "jataka-tales.the-woodpecker-the-tortoise-and-the-antelope.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-2",
       "key": "jataka-tales.the-woodpecker-the-tortoise-and-the-antelope.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-3",
       "key": "jataka-tales.the-woodpecker-the-tortoise-and-the-antelope.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-4",
       "key": "jataka-tales.the-woodpecker-the-tortoise-and-the-antelope.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-woodpecker-the-tortoise-and-the-antelope-5",
       "key": "jataka-tales.the-woodpecker-the-tortoise-and-the-antelope.scene-5",
-      "scene": 5
+      "scene": 5,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-flattered-crow-and-the-deceitful-jackal-1",
       "key": "jataka-tales.the-flattered-crow-and-the-deceitful-jackal.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-flattered-crow-and-the-deceitful-jackal-2",
       "key": "jataka-tales.the-flattered-crow-and-the-deceitful-jackal.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-flattered-crow-and-the-deceitful-jackal-3",
       "key": "jataka-tales.the-flattered-crow-and-the-deceitful-jackal.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-kings-appraiser-and-the-measure-of-rice-1",
       "key": "jataka-tales.the-kings-appraiser-and-the-measure-of-rice.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-kings-appraiser-and-the-measure-of-rice-2",
       "key": "jataka-tales.the-kings-appraiser-and-the-measure-of-rice.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-kings-appraiser-and-the-measure-of-rice-3",
       "key": "jataka-tales.the-kings-appraiser-and-the-measure-of-rice.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-kings-appraiser-and-the-measure-of-rice-4",
       "key": "jataka-tales.the-kings-appraiser-and-the-measure-of-rice.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-cloud-horse-and-the-demon-isle-1",
       "key": "jataka-tales.the-cloud-horse-and-the-demon-isle.scene-1",
-      "scene": 1
+      "scene": 1,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-cloud-horse-and-the-demon-isle-2",
       "key": "jataka-tales.the-cloud-horse-and-the-demon-isle.scene-2",
-      "scene": 2
+      "scene": 2,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-cloud-horse-and-the-demon-isle-3",
       "key": "jataka-tales.the-cloud-horse-and-the-demon-isle.scene-3",
-      "scene": 3
+      "scene": 3,
+      "changed": [
+        "localizedBlocks"
+      ]
     },
     {
-      "op": "insert",
+      "op": "update",
       "_id": "segment-jataka-tales-the-cloud-horse-and-the-demon-isle-4",
       "key": "jataka-tales.the-cloud-horse-and-the-demon-isle.scene-4",
-      "scene": 4
+      "scene": 4,
+      "changed": [
+        "localizedBlocks"
+      ]
     }
   ],
   "summary": {
-    "universe": "insert",
+    "universe": "unchanged",
     "stories": {
-      "insert": 20,
+      "insert": 0,
       "update": 0,
-      "unchanged": 0
+      "unchanged": 20
     },
     "segments": {
-      "insert": 82,
-      "update": 0,
+      "insert": 0,
+      "update": 82,
       "unchanged": 0
     }
   }
