@@ -1,0 +1,266 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import '../../../../../core/utils/result.dart';
+import '../../../domain/entities/bookmark.dart';
+import '../../../domain/entities/reading_position.dart';
+import '../../../domain/entities/segment.dart';
+import '../../../domain/entities/story.dart';
+import '../../../domain/entities/universe.dart';
+import '../../../domain/usecases/get_katha_feed_usecase.dart';
+import '../../../domain/usecases/get_katha_story_usecase.dart';
+import '../../../domain/usecases/get_katha_universe_usecase.dart';
+import '../../../domain/usecases/katha_bookmark_usecase.dart';
+import '../../../domain/usecases/katha_reading_position_usecase.dart';
+import 'katha_reader_event.dart';
+import 'katha_reader_state.dart';
+
+class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
+  final GetKathaStoryUseCase getKathaStoryUseCase;
+  final GetKathaFeedUseCase getKathaFeedUseCase;
+  final GetKathaUniverseUseCase getKathaUniverseUseCase;
+  final KathaReadingPositionUseCase readingPositionUseCase;
+  final KathaBookmarkUseCase bookmarkUseCase;
+
+  KathaReaderBloc({
+    required this.getKathaStoryUseCase,
+    required this.getKathaFeedUseCase,
+    required this.getKathaUniverseUseCase,
+    required this.readingPositionUseCase,
+    required this.bookmarkUseCase,
+  }) : super(const KathaReaderInitial()) {
+    on<StartStoryReaderEvent>(_onStartReader);
+    on<ChangeReaderLanguageEvent>(_onChangeLanguage);
+    on<StepReaderFontSizeEvent>(_onStepFontSize);
+    on<UpdateVisibleSegmentEvent>(_onUpdateVisibleSegment);
+    on<BookmarkCurrentSegmentEvent>(_onBookmarkCurrentSegment);
+  }
+
+  Future<void> _onStartReader(
+    StartStoryReaderEvent event,
+    Emitter<KathaReaderState> emit,
+  ) async {
+    final prevFontSize = state is KathaReaderLoaded ? (state as KathaReaderLoaded).fontSize : 18.0;
+    emit(const KathaReaderLoading());
+
+    final rawLang = event.languageCode.toLowerCase();
+    final effectiveLang = (rawLang == 'gu' || rawLang == 'hi' || rawLang == 'en')
+        ? rawLang
+        : (rawLang == 'sa' || rawLang == 'mr' ? 'hi' : 'gu');
+
+    // Fetch story metadata (if not already provided), segments, and bookmarks in parallel
+    final storyFuture = event.initialStory != null
+        ? Future<Result<KathaStory>>.value(Success(event.initialStory!))
+        : getKathaStoryUseCase(event.storyId);
+    final feedFuture = getKathaFeedUseCase(
+      event.storyId,
+      languageCode: effectiveLang,
+    );
+    final bookmarksFuture = bookmarkUseCase.getBookmarks();
+
+    final results = await Future.wait([storyFuture, feedFuture, bookmarksFuture]);
+    final storyResult = results[0] as Result<KathaStory>;
+    final feedResult = results[1] as Result<List<KathaSegment>>;
+    final bookmarksResult = results[2] as Result<List<KathaBookmark>>;
+
+    if (storyResult.isFailure) {
+      emit(KathaReaderError(storyResult.failureOrNull!.message));
+      return;
+    }
+
+    if (feedResult.isFailure) {
+      emit(KathaReaderError(feedResult.failureOrNull!.message));
+      return;
+    }
+
+    final story = storyResult.dataOrNull!;
+    final segments = feedResult.dataOrNull!;
+
+    final bookmarkedIds = <String>{};
+    if (bookmarksResult.isSuccess) {
+      for (final b in bookmarksResult.dataOrNull!) {
+        if (b.storyId == story.id && b.segmentId != null) {
+          bookmarkedIds.add(b.segmentId!);
+        }
+      }
+    }
+
+    emit(KathaReaderLoaded(
+      story: story,
+      segments: segments,
+      activeLanguage: effectiveLang,
+      fontSize: prevFontSize,
+      bookmarkedSegmentIds: bookmarkedIds,
+    ));
+
+    // Resolve universe details to obtain localized universeTitle and next story
+    KathaUniverse? universe;
+    final universeResult = await getKathaUniverseUseCase(
+      story.universeId,
+      page: 1,
+      limit: 50,
+    );
+
+    KathaStory? nextStory;
+    String? universeTitle;
+
+    if (universeResult.isSuccess) {
+      final details = universeResult.dataOrNull!;
+      universe = details.universe;
+      universeTitle = universe.getTitle(effectiveLang);
+
+      final sortedStories = List<KathaStory>.from(details.stories)
+        ..sort((a, b) => a.displayOrder.compareTo(b.displayOrder));
+      final currentIndex = sortedStories.indexWhere((s) => s.id == story.id);
+      nextStory = (currentIndex >= 0 && currentIndex + 1 < sortedStories.length)
+          ? sortedStories[currentIndex + 1]
+          : null;
+
+      if (!emit.isDone && state is KathaReaderLoaded && (state as KathaReaderLoaded).story.id == story.id) {
+        final current = state as KathaReaderLoaded;
+        emit(current.copyWith(
+          universe: universe,
+          universeTitle: universeTitle,
+          nextStory: nextStory,
+          clearNextStory: nextStory == null,
+        ));
+      }
+    }
+
+    // Save initial reading position with proper localized universe title
+    if (segments.isNotEmpty) {
+      await readingPositionUseCase.savePosition(
+        KathaReadingPosition(
+          storyId: story.id,
+          storyTitle: story.getTitle(effectiveLang),
+          universeId: story.universeId,
+          universeTitle: universeTitle ?? universe?.getTitle(effectiveLang) ?? story.universeId,
+          languageCode: effectiveLang,
+          segmentId: segments.first.id,
+          segmentIndex: 0,
+          totalSegments: segments.length,
+          updatedAt: DateTime.now(),
+        ),
+      );
+    }
+  }
+
+  Future<void> _onChangeLanguage(
+    ChangeReaderLanguageEvent event,
+    Emitter<KathaReaderState> emit,
+  ) async {
+    if (state is! KathaReaderLoaded) return;
+    final current = state as KathaReaderLoaded;
+    final newLang = event.languageCode.toLowerCase();
+    if (current.activeLanguage == newLang) return;
+
+    final newUniverseTitle = current.universe?.getTitle(newLang) ?? current.universeTitle;
+
+    // Check if in-memory segments already have non-empty blocks for newLang
+    final hasInMemoryBlocks = current.segments.isNotEmpty &&
+        current.segments.every((s) => s.localizedBlocks.containsKey(newLang) && s.localizedBlocks[newLang]!.isNotEmpty);
+
+    emit(current.copyWith(
+      activeLanguage: newLang,
+      universeTitle: newUniverseTitle,
+    ));
+
+    // Update reading position with new language and localized titles
+    if (current.segments.isNotEmpty && current.currentSegmentIndex < current.segments.length) {
+      final seg = current.segments[current.currentSegmentIndex];
+      await readingPositionUseCase.savePosition(
+        KathaReadingPosition(
+          storyId: current.story.id,
+          storyTitle: current.story.getTitle(newLang),
+          universeId: current.story.universeId,
+          universeTitle: newUniverseTitle ?? current.story.universeId,
+          languageCode: newLang,
+          segmentId: seg.id,
+          segmentIndex: current.currentSegmentIndex,
+          totalSegments: current.segments.length,
+          updatedAt: DateTime.now(),
+        ),
+      );
+    }
+
+    // Only fetch remote feed if in-memory blocks are missing for this language
+    if (!hasInMemoryBlocks) {
+      final feedResult = await getKathaFeedUseCase(
+        current.story.id,
+        languageCode: newLang,
+      );
+      if (feedResult.isSuccess && !emit.isDone && state is KathaReaderLoaded) {
+        final latest = state as KathaReaderLoaded;
+        if (latest.story.id == current.story.id && latest.activeLanguage == newLang) {
+          emit(latest.copyWith(segments: feedResult.dataOrNull!));
+        }
+      }
+    }
+  }
+
+  void _onStepFontSize(
+    StepReaderFontSizeEvent event,
+    Emitter<KathaReaderState> emit,
+  ) {
+    if (state is! KathaReaderLoaded) return;
+    final current = state as KathaReaderLoaded;
+    final newSize = (current.fontSize + event.delta).clamp(14.0, 30.0);
+    emit(current.copyWith(fontSize: newSize));
+  }
+
+  Future<void> _onUpdateVisibleSegment(
+    UpdateVisibleSegmentEvent event,
+    Emitter<KathaReaderState> emit,
+  ) async {
+    if (state is! KathaReaderLoaded) return;
+    final current = state as KathaReaderLoaded;
+    if (event.segmentIndex < 0 || event.segmentIndex >= current.segments.length) return;
+
+    emit(current.copyWith(currentSegmentIndex: event.segmentIndex));
+
+    final seg = current.segments[event.segmentIndex];
+    await readingPositionUseCase.savePosition(
+      KathaReadingPosition(
+        storyId: current.story.id,
+        storyTitle: current.story.getTitle(current.activeLanguage),
+        universeId: current.story.universeId,
+        universeTitle: current.universe?.getTitle(current.activeLanguage) ?? current.universeTitle ?? current.story.universeId,
+        languageCode: current.activeLanguage,
+        segmentId: seg.id,
+        segmentIndex: event.segmentIndex,
+        totalSegments: current.segments.length,
+        updatedAt: DateTime.now(),
+      ),
+    );
+  }
+
+  Future<void> _onBookmarkCurrentSegment(
+    BookmarkCurrentSegmentEvent event,
+    Emitter<KathaReaderState> emit,
+  ) async {
+    if (state is! KathaReaderLoaded) return;
+    final current = state as KathaReaderLoaded;
+    final updatedBookmarks = Set<String>.from(current.bookmarkedSegmentIds);
+
+    if (updatedBookmarks.contains(event.segmentId)) {
+      updatedBookmarks.remove(event.segmentId);
+      await bookmarkUseCase.removeBookmark('bm-seg-${event.segmentId}');
+    } else {
+      updatedBookmarks.add(event.segmentId);
+      final seg = current.segments.firstWhere((s) => s.id == event.segmentId);
+      final segTitle = seg.getTitle(current.activeLanguage) ?? current.story.getTitle(current.activeLanguage);
+      await bookmarkUseCase.addBookmark(
+        KathaBookmark(
+          id: 'bm-seg-${event.segmentId}',
+          type: KathaBookmarkType.segment,
+          storyId: current.story.id,
+          storyTitle: current.story.getTitle(current.activeLanguage),
+          universeId: current.story.universeId,
+          segmentId: seg.id,
+          segmentTitle: segTitle,
+          createdAt: DateTime.now(),
+        ),
+      );
+    }
+
+    emit(current.copyWith(bookmarkedSegmentIds: updatedBookmarks));
+  }
+}

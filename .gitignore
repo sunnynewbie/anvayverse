@@ -1,0 +1,79 @@
+# Environment & Secrets (Never commit credentials)
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!server/.env.example
+!scrapper/.env.example
+scrapper/atlas-credentials.env
+*.keystore
+*.jks
+key.properties
+*.pem
+*.key
+*.cert
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Builds & Caches
+build/
+application/build/
+graphify-out/
+application/graphify-out/cache/
+.dart_tool/
+application/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.cache/
+.pytest_cache/
+logs/
+*.log
+
+# Scratch & Agent Internal Logs
+.agents/*
+!.agents/rules/
+application/.agents/
+scratch/
+application/scratch/
+
+# IDE & Editor
+.idea/
+.vscode/
+.opencode/
+*.iml
+
+# Deployment artifacts
+.vercel/
+
+# Binary APKs (Current production APK served via Vercel Web Portal)
+*.apk
+archive/apks/
+!public/downloads/*.apk
+!public/downloads/.gitkeep
+
+# Exclude backend scraper artifacts from mobile client bundle
+application/data/csv/
+application/data/review/
+application/data/raw/
+application/data/seed/
+
+# Video Pipeline & Generated Video Media
+scripts/video_pipeline/
+video_pipeline/
+
+# Private Scraper, Raw/Seeded Datasets & Ingestion Scripts (hosted in private anvayverse-pipeline repo)
+scrapper/
+scripts/data/
+application/data/
+scripts/build_*.py
+scripts/generate_*.py
+scripts/seed_*.js
+scripts/migrate_*.*
+
+

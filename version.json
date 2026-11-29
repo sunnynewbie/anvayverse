@@ -1,0 +1,52 @@
+{
+  "version": "0.11",
+  "buildNumber": 11,
+  "isFirstDeployment": false,
+  "lastDeployedAt": "2026-11-29T11:48:59.359Z",
+  "apkFileName": "anvay-v0.11-arm64-v8a.apk",
+  "apkSizeMb": 20.7,
+  "sha256": "6935087101a97be9350d58aa3ebc08b2376845971808b7d51b4a5d38ad9631ab",
+  "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.11",
+  "apks": {
+    "arm64": {
+      "fileName": "anvay-v0.11-arm64-v8a.apk",
+      "architecture": "arm64-v8a",
+      "title": "Modern Smartphones (64-bit ARM)",
+      "sizeBytes": 21751617,
+      "sizeMb": 20.7,
+      "sha256": "6935087101a97be9350d58aa3ebc08b2376845971808b7d51b4a5d38ad9631ab",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-arm64-v8a.apk",
+      "isRecommended": true
+    },
+    "armv7": {
+      "fileName": "anvay-v0.11-armeabi-v7a.apk",
+      "architecture": "armeabi-v7a",
+      "title": "Older Phones (32-bit ARM)",
+      "sizeBytes": 19584573,
+      "sizeMb": 18.7,
+      "sha256": "db6b793b5ac4fcbd3a4e86ff717e8d379303ecf3f8deba56eafafba326a288c0",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-armeabi-v7a.apk",
+      "isRecommended": false
+    },
+    "x86_64": {
+      "fileName": "anvay-v0.11-x86_64.apk",
+      "architecture": "x86_64",
+      "title": "Emulators & PC (x86_64)",
+      "sizeBytes": 23052565,
+      "sizeMb": 22,
+      "sha256": "bf1d6e4d266e1fcb0900886767d4e7109fed3660bfdc689698b20655b6cee284",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-x86_64.apk",
+      "isRecommended": false
+    },
+    "universal": {
+      "fileName": "anvay-v0.11-universal.apk",
+      "architecture": "universal",
+      "title": "Universal All-in-One (All Devices)",
+      "sizeBytes": 59163519,
+      "sizeMb": 56.4,
+      "sha256": "066e6a219dc6e3fb0dfa1e7589bc0dcf88ecab36409ec6e4d54d4411d65a5e2b",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-universal.apk",
+      "isRecommended": false
+    }
+  }
+}

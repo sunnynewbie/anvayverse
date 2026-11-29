@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANVAY Story World (અન્વય કથા વિશ્વ) — Illustrated Indian Tales</title>
+  <link rel="icon" type="image/png" href="/assets/images/branding/story_world_icon.png" />
+  <meta name="description" content="ANVAY Story World — Illustrated public-domain Indian stories from Panchatantra, Jataka Tales, Vikram & Betaal, and Hitopadesha in Gujarati, Hindi, and English." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ANVAY Story World (અન્વય કથા વિશ્વ)" />
+  <meta property="og:description" content="Explore 75+ illustrated public-domain Indian stories across Panchatantra, Jataka Tales, Vikram & Betaal, and Hitopadesha in Gujarati, Hindi, and English." />
+  <meta property="og:image" content="/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/story-world.css" />
+</head>
+<body>
+  <header class="sw-header">
+    <div class="container sw-header-inner">
+      <a href="#top" class="sw-brand">
+        <span class="sw-brand-badge" aria-hidden="true">📖</span>
+        <div>
+          <div class="sw-brand-title" data-i18n="brandTitle">ANVAY Story World</div>
+          <div class="sw-brand-sub" data-i18n="brandSub">અન્વય કથા વિશ્વ</div>
+        </div>
+      </a>
+
+      <nav class="sw-nav" aria-label="Primary Navigation">
+        <a href="#worlds" data-i18n="navWorlds">Story Worlds</a>
+        <a href="#screens" data-i18n="navScreens">App Preview</a>
+        <a href="#download" data-i18n="navDownload">Download App</a>
+        <a href="/legacy.html" data-i18n="navLegacy">Archive (v1)</a>
+      </nav>
+
+      <div class="sw-lang-pills" role="group" aria-label="Language Selector">
+        <button type="button" class="sw-lang-btn active" data-lang="gu">ગુજરાતી</button>
+        <button type="button" class="sw-lang-btn" data-lang="hi">हिन्दी</button>
+        <button type="button" class="sw-lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="sw-hero">
+      <div class="container sw-hero-grid">
+        <div>
+          <span class="sw-eyebrow" data-i18n="heroEyebrow">✨ Illustrated Indian Storytelling World</span>
+          <h1 data-i18n="heroTitle">Timeless Indian Stories, Reimagined in 16:9 Art.</h1>
+          <p class="sw-hero-desc" data-i18n="heroDesc">
+            Explore public-domain tales from Panchatantra, Jataka Tales, Vikram &amp; Betaal, and Hitopadesha — with scene-by-scene illustrations in Gujarati, Hindi, and English.
+          </p>
+          <div class="sw-hero-actions">
+            <a href="#worlds" class="btn-primary" data-i18n="heroCtaExplore">Explore Story Worlds</a>
+            <a href="#download" class="btn-secondary" data-i18n="heroCtaDownload">Download Android APK (v0.10)</a>
+          </div>
+        </div>
+
+        <div class="sw-hero-showcase">
+          <div class="sw-hero-frame">
+            <img
+              src="/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp"
+              alt="ANVAY Story World 16:9 Scene Illustration"
+              loading="eager"
+            />
+          </div>
+          <div class="sw-hero-caption">
+            <span><strong data-i18n="heroFeaturedLabel">Featured World:</strong> <span data-i18n="heroFeaturedTitle">Panchatantra • The Blue Jackal</span></span>
+            <span>16:9 Scene Art</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sw-metrics" aria-label="Story World Highlights">
+      <div class="container sw-metrics-grid">
+        <div class="sw-metric-card">
+          <div class="sw-metric-value" id="metric-worlds">4</div>
+          <div class="sw-metric-label" data-i18n="metricWorlds">Story Worlds</div>
+        </div>
+        <div class="sw-metric-card">
+          <div class="sw-metric-value" id="metric-stories">75+</div>
+          <div class="sw-metric-label" data-i18n="metricStories">Illustrated Stories</div>
+        </div>
+        <div class="sw-metric-card">
+          <div class="sw-metric-value">276+</div>
+          <div class="sw-metric-label" data-i18n="metricScenes">16:9 Scene Artworks</div>
+        </div>
+        <div class="sw-metric-card">
+          <div class="sw-metric-value">GU · HI · EN</div>
+          <div class="sw-metric-label" data-i18n="metricLangs">3 Native Languages</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="worlds" class="sw-section alt">
+      <div class="container">
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="worldsTitle">Story Universes &amp; Tales</h2>
+            <p data-i18n="worldsSub">Browse live stories from the ANVAY Story World catalog. Click any tale to read its illustrated scenes.</p>
+          </div>
+        </div>
+
+        <div class="sw-controls">
+          <div class="sw-pills" id="universe-filters" role="tablist" aria-label="Filter by Story Universe">
+            <button type="button" class="sw-pill active" data-universe="all" data-i18n="filterAll">All Worlds</button>
+          </div>
+          <input
+            type="search"
+            id="story-search"
+            class="sw-search-input"
+            placeholder="Search stories..."
+            aria-label="Search stories"
+          />
+        </div>
+
+        <div class="sw-grid" id="stories-grid">
+          <div class="sw-empty" data-i18n="loadingStories">Loading Story Worlds...</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promise" class="sw-section">
+      <div class="container">
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="promiseTitle">Why ANVAY Story World?</h2>
+            <p data-i18n="promiseSub">Crafted for families, young readers, and diaspora communities who want authentic Indian storytelling without clutter.</p>
+          </div>
+        </div>
+
+        <div class="sw-spotlight-grid">
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">📜</span>
+            <h3 data-i18n="promise1Title">Source-Grounded Classics</h3>
+            <p data-i18n="promise1Desc">Public-domain tales from Panchatantra, Jataka, Vikram-Betaal, and Hitopadesha with clear provenance.</p>
+          </div>
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">🎨</span>
+            <h3 data-i18n="promise2Title">16:9 Scene Artwork</h3>
+            <p data-i18n="promise2Desc">Unified paper-cutout widescreen illustrations crafted for every story segment.</p>
+          </div>
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">🌐</span>
+            <h3 data-i18n="promise3Title">Gujarati, Hindi &amp; English</h3>
+            <p data-i18n="promise3Desc">Switch languages instantly so elders and younger generations can read together.</p>
+          </div>
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">📴</span>
+            <h3 data-i18n="promise4Title">Offline &amp; Ad-Free</h3>
+            <p data-i18n="promise4Desc">Zero banner ads, zero pop-ups, and offline-ready reading anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="sw-section alt">
+      <div class="container">
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="screensTitle">Inside the Mobile App</h2>
+            <p data-i18n="screensSub">A distraction-free 5-tab Story World built with Flutter for smooth vertical reading.</p>
+          </div>
+        </div>
+
+        <div class="sw-screens-grid">
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_02_worlds.png" alt="ANVAY Story Worlds" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen2Cap">Story Worlds</div>
+          </div>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_03_universe.png" alt="Universe Stories List" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen1Cap">Story Catalog</div>
+          </div>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_04_cover.png" alt="Story Cover and Provenance" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen3Cap">Story Cover</div>
+          </div>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_05_reader.png" alt="Illustrated 16:9 Story Reader" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen4Cap">16:9 Reader</div>
+          </div>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_07_settings.png" alt="Language Settings" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen5Cap">GU / HI / EN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="sw-section">
+      <div class="container">
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="downloadTitle">Download ANVAY Story World (v0.10)</h2>
+            <p data-i18n="downloadSub">Choose the Android APK build for your device architecture. Offline-ready and ad-free.</p>
+          </div>
+        </div>
+
+        <div class="sw-apk-grid">
+          <div class="sw-apk-card recommended">
+            <span class="sw-apk-badge" data-i18n="apkRecommended">Recommended</span>
+            <div class="sw-apk-title">arm64-v8a</div>
+            <div class="sw-apk-sub" data-i18n="apkArm64Desc">Modern Android Phones (64-bit)</div>
+            <div class="sw-apk-size">20.4 MB</div>
+            <a href="/download?arch=arm64" class="btn-primary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
+
+          <div class="sw-apk-card">
+            <span class="sw-apk-badge">32-bit ARM</span>
+            <div class="sw-apk-title">armeabi-v7a</div>
+            <div class="sw-apk-sub" data-i18n="apkArmv7Desc">Older Android Devices</div>
+            <div class="sw-apk-size">18.1 MB</div>
+            <a href="/download?arch=armv7" class="btn-secondary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
+
+          <div class="sw-apk-card">
+            <span class="sw-apk-badge">Emulator / PC</span>
+            <div class="sw-apk-title">x86_64</div>
+            <div class="sw-apk-sub" data-i18n="apkX86Desc">Android Emulators &amp; Chromebooks</div>
+            <div class="sw-apk-size">21.8 MB</div>
+            <a href="/download?arch=x86_64" class="btn-secondary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
+
+          <div class="sw-apk-card">
+            <span class="sw-apk-badge">All-in-One</span>
+            <div class="sw-apk-title">Universal</div>
+            <div class="sw-apk-sub" data-i18n="apkUnivDesc">Works on any Android architecture</div>
+            <div class="sw-apk-size">~58 MB</div>
+            <a href="/download?arch=universal" class="btn-secondary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
+        </div>
+
+        <div class="sw-checksum-bar">
+          <div>
+            <strong>arm64-v8a SHA-256:</strong>
+            <span class="sw-checksum-code" id="sha256-text">d02ed552876b343a71f2ca7a327f24c28df8e79d4e7c3ba830e9efe630132c43</span>
+          </div>
+          <button type="button" class="btn-secondary" id="copy-sha-btn" style="padding: 6px 14px; font-size: 0.8rem;" data-i18n="copySha">Copy SHA-256</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sw-modal-backdrop" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="modal-story-title">
+    <div class="sw-modal">
+      <div class="sw-modal-head">
+        <div>
+          <h3 id="modal-story-title">Story Title</h3>
+          <p id="modal-story-sub" style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 4px;"></p>
+        </div>
+        <button type="button" class="sw-modal-close" id="close-story-modal" aria-label="Close Story Reader">✕</button>
+      </div>
+      <div id="modal-story-scenes"></div>
+    </div>
+  </div>
+
+  <footer class="sw-footer">
+    <div class="container sw-footer-inner">
+      <div><strong>ANVAY Story World (અન્વય કથા વિશ્વ)</strong> — Public-Domain Indian Storytelling</div>
+      <div>
+        <a href="/legacy.html" style="text-decoration: underline;">Archived v1 Portal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/story-world.js"></script>
+</body>
+</html>

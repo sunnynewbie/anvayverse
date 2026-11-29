@@ -1,0 +1,328 @@
+{
+  "deployments": [
+    {
+      "version": "2.4.1",
+      "buildNumber": 108,
+      "deployedAt": "2026-11-07T15:29:03.000Z",
+      "apkFileName": "bhakti-vani-v2.4.1.apk",
+      "apkSizeMb": 55.8,
+      "sha256": "15a0ea051cb22692931c530bac4deafbb27ffa35dd5ddcda5a568823b26164d2",
+      "archivePath": "archive/apks/bhakti-vani-v2.4.1.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v2.4.1",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v2.4.1/bhakti-vani-v2.4.1.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app",
+      "notes": "Initial release with UI zero count fix published to GitHub Releases"
+    },
+    {
+      "version": "0.1",
+      "buildNumber": 1,
+      "deployedAt": "2026-11-07T10:46:45.911Z",
+      "apkFileName": "bhakti-vani-v0.1.apk",
+      "apkSizeBytes": 58552566,
+      "apkSizeMb": 55.8,
+      "sha256": "4eb7f6d6b382a6c9ffdfc619bf658a348077cdf991f963c1c7e75c2422916d85",
+      "archivePath": "archive/apks/bhakti-vani-v0.1.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.1",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.1/bhakti-vani-v0.1.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.2",
+      "buildNumber": 2,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-07T14:10:45.719Z",
+      "apkFileName": "bhakti-vani-v0.2.apk",
+      "apkSizeBytes": 58569038,
+      "apkSizeMb": 55.9,
+      "sha256": "3754f203892872b92dc09acc74dc2e97ef2872a782e06924b3f9fe83694e2256",
+      "notes": "- ef84edc feat(accessibility): standardize semantics hints across 8 languages and add clear button to ongoing player",
+      "archivePath": "archive/apks/bhakti-vani-v0.2.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.2",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.2/bhakti-vani-v0.2.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.3",
+      "buildNumber": 3,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-09T08:41:32.039Z",
+      "apkFileName": "anvay-v0.3.apk",
+      "apkSizeBytes": 59557796,
+      "apkSizeMb": 56.8,
+      "sha256": "3d9e5cea3da5dd700113cfcc14fe722a7af5fad8755ae776b8dbe546b475f596",
+      "notes": "- 5b54ad2 feat: update app icons & latest figma screen suite and complete ANVAY rebranding",
+      "archivePath": "archive/apks/anvay-v0.3.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.3",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.3/anvay-v0.3.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.4",
+      "buildNumber": 4,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-09T10:07:55.369Z",
+      "apkFileName": "anvay-v0.4.apk",
+      "apkSizeBytes": 59547044,
+      "apkSizeMb": 56.8,
+      "sha256": "fb8444d5ecb2a9a6a20555dae80a8a8e268d863ae21103d4a9129839dd753aee",
+      "notes": "- 9ad4afa perf(application): reduce local data footprint from 44.7MB to 753KB and add sync script",
+      "archivePath": "archive/apks/anvay-v0.4.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.4",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.4/anvay-v0.4.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.5",
+      "buildNumber": 5,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-10T09:45:52.820Z",
+      "apkFileName": "anvay-v0.5.apk",
+      "apkSizeBytes": 58662966,
+      "apkSizeMb": 55.9,
+      "sha256": "2331301f689d26525aa5eb63bb9f18fb3b672f347282dac64a079fa2debc230c",
+      "notes": "- f55d757 chore(branding): update app icons, asset scripts, and graphify report\n- 07e670c feat(mobile): implement KATHA vertical reader, BLoC state, and navigation\n- a3290eb fix(security): resolve invalid request signature with dual-secret support",
+      "archivePath": "archive/apks/anvay-v0.5.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.5",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.5/anvay-v0.5.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.7",
+      "buildNumber": 7,
+      "type": "Mobile APK + Vercel Portal",
+      "deployedAt": "2026-11-12T18:47:41.830Z",
+      "apkFileName": "anvay-v0.7.apk",
+      "apkSizeBytes": 59875063,
+      "apkSizeMb": 57.1,
+      "sha256": "3195a6677b4530b6c8a50444c61d8125b7e1373a87882902d7b634e3355829b4",
+      "notes": "- 98929f3 feat(app): implement pagination and infinite scroll across katha universes and stories\n- d7a806b feat(reader): support multi-stanza selection and verse ranges in sacred share cards\n- a33d5b4 feat(reader): visual social share cards with subtle corner watermark and Built-in Kotlin migration\n- 1237988 feat(app): add tap-to-share stanza visual cards for stories & deep links\n- 8f518f8 feat(katha): dynamic cdn images with cached_network_image, versioned cache invalidation, and remote-first reader feed",
+      "archivePath": "archive/apks/anvay-v0.7.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.7",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.7/anvay-v0.7.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.7",
+      "type": "Vercel API & Portal (Backend Only)",
+      "deployedAt": "2026-11-13T18:17:26.593Z",
+      "notes": "Backend/API and web portal update. Mobile app APK unchanged.",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.8",
+      "buildNumber": 8,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-11-15T12:15:39.406Z",
+      "apkFileName": "anvay-v0.8-arm64-v8a.apk",
+      "apkSizeBytes": 19291296,
+      "apkSizeMb": 18.4,
+      "sha256": "d446b2dddc3f68f6a45682f8f618fb6ff9fd59b17637c160db73e0223fc73746",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.8-arm64-v8a.apk",
+          "sizeMb": 18.4,
+          "sha256": "d446b2dddc3f68f6a45682f8f618fb6ff9fd59b17637c160db73e0223fc73746",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.8-armeabi-v7a.apk",
+          "sizeMb": 15.8,
+          "sha256": "52e0bc5ffe8313ddf893542234eb21cbe0c5ff171353ea27b8908d4abbd3c32d"
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.8-x86_64.apk",
+          "sizeMb": 19.7,
+          "sha256": "7fdc3b1e2a1a1a37716a9a552b2f0a832b916adc2351a1553229fbf755077f00"
+        },
+        "universal": {
+          "fileName": "anvay-v0.8-universal.apk",
+          "sizeMb": 57.1,
+          "sha256": "d06a8720cc9b8b93257911f1fb1747a5645c7cbe3b81f18af36493702047e7a3"
+        }
+      },
+      "notes": "- f1d6b06 fix(mobile): resolve responsive UI grids, navigation routing, and update QA test suite\n- Multi-APK ABI-split distribution: 68% size reduction (from 57.1MB to 18.4MB for arm64)",
+      "archivePath": "archive/apks/anvay-v0.8-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.8",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.8/anvay-v0.8-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.9",
+      "buildNumber": 9,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-11-21T07:22:59.533Z",
+      "apkFileName": "anvay-v0.9-arm64-v8a.apk",
+      "apkSizeBytes": 21405173,
+      "apkSizeMb": 20.4,
+      "sha256": "12c5d22a662d57b89d2a5dba6c532790252bba5a199a6c82a32adec4023b7a8b",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.9-arm64-v8a.apk",
+          "architecture": "arm64-v8a",
+          "title": "Modern Smartphones (64-bit ARM)",
+          "sizeBytes": 21405173,
+          "sizeMb": 20.4,
+          "sha256": "12c5d22a662d57b89d2a5dba6c532790252bba5a199a6c82a32adec4023b7a8b",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.9/anvay-v0.9-arm64-v8a.apk",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.9-armeabi-v7a.apk",
+          "architecture": "armeabi-v7a",
+          "title": "Older Phones (32-bit ARM)",
+          "sizeBytes": 19030789,
+          "sizeMb": 18.1,
+          "sha256": "81beb48c935af71342c5414470b23e5a4251b73feb4a5767947ad79df6678457",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.9/anvay-v0.9-armeabi-v7a.apk",
+          "isRecommended": false
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.9-x86_64.apk",
+          "architecture": "x86_64",
+          "title": "Emulators & PC (x86_64)",
+          "sizeBytes": 22862993,
+          "sizeMb": 21.8,
+          "sha256": "423b6ec8cee3563e4571d6e75651ca16e5620b336e1b778942ed37659f496d74",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.9/anvay-v0.9-x86_64.apk",
+          "isRecommended": false
+        },
+        "universal": {
+          "fileName": "anvay-v0.9-universal.apk",
+          "architecture": "universal",
+          "title": "Universal All-in-One (All Devices)",
+          "sizeBytes": 59875063,
+          "sizeMb": 57.1,
+          "sha256": "998d0e262ec71621a494eb4cb2166101f8bf5e8d02f3f26cb56e1619e72c8c6d",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.9/anvay-v0.9-universal.apk",
+          "isRecommended": false
+        }
+      },
+      "notes": "Fresh v0.9 multi-APK split-per-ABI build and Vercel Direct CDN deployment",
+      "archivePath": "archive/apks/anvay-v0.9-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.9",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.9/anvay-v0.9-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.10",
+      "buildNumber": 10,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-11-21T09:56:21.010Z",
+      "apkFileName": "anvay-v0.10-arm64-v8a.apk",
+      "apkSizeBytes": 21405173,
+      "apkSizeMb": 20.4,
+      "sha256": "d02ed552876b343a71f2ca7a327f24c28df8e79d4e7c3ba830e9efe630132c43",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.10-arm64-v8a.apk",
+          "architecture": "arm64-v8a",
+          "title": "Modern Smartphones (64-bit ARM)",
+          "sizeBytes": 21405173,
+          "sizeMb": 20.4,
+          "sha256": "d02ed552876b343a71f2ca7a327f24c28df8e79d4e7c3ba830e9efe630132c43",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-arm64-v8a.apk",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.10-armeabi-v7a.apk",
+          "architecture": "armeabi-v7a",
+          "title": "Older Phones (32-bit ARM)",
+          "sizeBytes": 19030793,
+          "sizeMb": 18.1,
+          "sha256": "b82bb2731c9a1895572b7e5ab953da9c7444b24bf4dc20e176fd6ab7017026d8",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-armeabi-v7a.apk",
+          "isRecommended": false
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.10-x86_64.apk",
+          "architecture": "x86_64",
+          "title": "Emulators & PC (x86_64)",
+          "sizeBytes": 22862993,
+          "sizeMb": 21.8,
+          "sha256": "c3c094cbf6c4b2893ccdaa575a380794969c61cc91efb622152ab312f48a6381",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-x86_64.apk",
+          "isRecommended": false
+        },
+        "universal": {
+          "fileName": "anvay-v0.10-universal.apk",
+          "architecture": "universal",
+          "title": "Universal All-in-One (All Devices)",
+          "sizeBytes": 59875067,
+          "sizeMb": 57.1,
+          "sha256": "761e944a15d8389f1cd87ab7dc4c22a968e4c76e77d887420ce1cbcea311cbd8",
+          "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-universal.apk",
+          "isRecommended": false
+        }
+      },
+      "notes": "Unified 16:9 paper-cutout scene illustrations across all 3 KATHA worlds (Panchatantra 39, Jataka Tales 82, Vikram & Betaal 107 = 228 scenes) and multi-APK v0.10 release",
+      "archivePath": "archive/apks/anvay-v0.10-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.10",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.10",
+      "type": "Vercel API & Portal (Backend Only)",
+      "deployedAt": "2026-11-21T10:19:30.261Z",
+      "notes": "Backend/API and web portal update. Mobile app APK unchanged.",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.11",
+      "buildNumber": 11,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-11-29T11:48:59.359Z",
+      "apkFileName": "anvay-v0.11-arm64-v8a.apk",
+      "apkSizeBytes": 21751617,
+      "apkSizeMb": 20.7,
+      "sha256": "6935087101a97be9350d58aa3ebc08b2376845971808b7d51b4a5d38ad9631ab",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.11-arm64-v8a.apk",
+          "architecture": "arm64-v8a",
+          "title": "Modern Smartphones (64-bit ARM)",
+          "sizeBytes": 21751617,
+          "sizeMb": 20.7,
+          "sha256": "6935087101a97be9350d58aa3ebc08b2376845971808b7d51b4a5d38ad9631ab",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-arm64-v8a.apk",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.11-armeabi-v7a.apk",
+          "architecture": "armeabi-v7a",
+          "title": "Older Phones (32-bit ARM)",
+          "sizeBytes": 19584573,
+          "sizeMb": 18.7,
+          "sha256": "db6b793b5ac4fcbd3a4e86ff717e8d379303ecf3f8deba56eafafba326a288c0",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-armeabi-v7a.apk",
+          "isRecommended": false
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.11-x86_64.apk",
+          "architecture": "x86_64",
+          "title": "Emulators & PC (x86_64)",
+          "sizeBytes": 23052565,
+          "sizeMb": 22,
+          "sha256": "bf1d6e4d266e1fcb0900886767d4e7109fed3660bfdc689698b20655b6cee284",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-x86_64.apk",
+          "isRecommended": false
+        },
+        "universal": {
+          "fileName": "anvay-v0.11-universal.apk",
+          "architecture": "universal",
+          "title": "Universal All-in-One (All Devices)",
+          "sizeBytes": 59163519,
+          "sizeMb": 56.4,
+          "sha256": "066e6a219dc6e3fb0dfa1e7589bc0dcf88ecab36409ec6e4d54d4411d65a5e2b",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-universal.apk",
+          "isRecommended": false
+        }
+      },
+      "notes": "- 6a42afc feat(story-world): convert app, API, web portal, icons, and docs to ANVAY Story World\n- 9c79619 chore(release): bump mobile version to v0.10 (build 10)\n- d7f88c3 chore(release): bump mobile version to v0.9 (build 9)",
+      "archivePath": "archive/apks/anvay-v0.11-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.11",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    }
+  ]
+}
