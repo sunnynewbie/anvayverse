@@ -156,11 +156,11 @@ class _SplashPageState extends State<SplashPage>
                     ),
                     const SizedBox(height: 12),
                     Text(
-                      '॥ ॐ नमः शिवाय ॥',
+                      l10n.kathaSubtitle,
                       style: AppTypography.cardSubtitle.copyWith(
                         fontSize: 12,
                         color: AppColors.textMuted,
-                        letterSpacing: 1.2,
+                        letterSpacing: 0.8,
                       ),
                     ),
                   ],

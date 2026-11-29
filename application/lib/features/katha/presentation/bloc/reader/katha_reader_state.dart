@@ -1,6 +1,7 @@
 import 'package:equatable/equatable.dart';
 import '../../../domain/entities/segment.dart';
 import '../../../domain/entities/story.dart';
+import '../../../domain/entities/universe.dart';
 
 abstract class KathaReaderState extends Equatable {
   const KathaReaderState();
@@ -24,6 +25,9 @@ class KathaReaderLoaded extends KathaReaderState {
   final double fontSize;
   final int currentSegmentIndex;
   final Set<String> bookmarkedSegmentIds;
+  final KathaStory? nextStory;
+  final String? universeTitle;
+  final KathaUniverse? universe;
 
   const KathaReaderLoaded({
     required this.story,
@@ -32,6 +36,9 @@ class KathaReaderLoaded extends KathaReaderState {
     this.fontSize = 18.0,
     this.currentSegmentIndex = 0,
     this.bookmarkedSegmentIds = const {},
+    this.nextStory,
+    this.universeTitle,
+    this.universe,
   });
 
   KathaReaderLoaded copyWith({
@@ -41,6 +48,10 @@ class KathaReaderLoaded extends KathaReaderState {
     double? fontSize,
     int? currentSegmentIndex,
     Set<String>? bookmarkedSegmentIds,
+    KathaStory? nextStory,
+    bool clearNextStory = false,
+    String? universeTitle,
+    KathaUniverse? universe,
   }) {
     return KathaReaderLoaded(
       story: story ?? this.story,
@@ -49,6 +60,9 @@ class KathaReaderLoaded extends KathaReaderState {
       fontSize: fontSize ?? this.fontSize,
       currentSegmentIndex: currentSegmentIndex ?? this.currentSegmentIndex,
       bookmarkedSegmentIds: bookmarkedSegmentIds ?? this.bookmarkedSegmentIds,
+      nextStory: clearNextStory ? null : (nextStory ?? this.nextStory),
+      universeTitle: universeTitle ?? this.universeTitle,
+      universe: universe ?? this.universe,
     );
   }
 
@@ -60,6 +74,9 @@ class KathaReaderLoaded extends KathaReaderState {
         fontSize,
         currentSegmentIndex,
         bookmarkedSegmentIds,
+        nextStory,
+        universeTitle,
+        universe,
       ];
 }
 

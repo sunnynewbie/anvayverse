@@ -13,7 +13,9 @@ import '../widgets/katha_app_bar.dart';
 import '../widgets/katha_universe_card.dart';
 
 class KathaExplorePage extends StatefulWidget {
-  const KathaExplorePage({super.key});
+  final bool showAppBar;
+
+  const KathaExplorePage({super.key, this.showAppBar = true});
 
   @override
   State<KathaExplorePage> createState() => _KathaExplorePageState();
@@ -67,11 +69,13 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
       },
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
-        appBar: KathaAppBar(
-          title: l10n.kathaExploreByUniverse,
-          subtitle: l10n.kathaExploreSubtitle,
-          onBack: () => _handleBack(context),
-        ),
+        appBar: widget.showAppBar
+            ? KathaAppBar(
+                title: l10n.kathaExploreByUniverse,
+                subtitle: l10n.kathaExploreSubtitle,
+                onBack: () => _handleBack(context),
+              )
+            : null,
         body: BlocBuilder<KathaHomeBloc, KathaHomeState>(
           builder: (context, state) {
             if (state is KathaHomeLoading || state is KathaHomeInitial) {
@@ -101,7 +105,7 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
                 physics: const AlwaysScrollableScrollPhysics(),
                 slivers: [
                   SliverPadding(
-                    padding: const EdgeInsets.all(16),
+                    padding: EdgeInsets.fromLTRB(16, 16, 16, widget.showAppBar ? 16 : 96),
                     sliver: SliverGrid(
                       gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                         crossAxisCount: 2,

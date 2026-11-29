@@ -334,5 +334,293 @@
       "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
     ],
     "open_questions": []
-  }
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "scene_number": 1,
+      "canonical_segment_key": "panchatantra.mitrabheda.three-fishes-fisherman-net-escape.scene_1",
+      "title_en": "The Tale of Three Fishes — Scene 1",
+      "title_hi": "तीन मछलियों की कथा — प्रसंग 1",
+      "title_gu": "ત્રણ માછલીઓની વાર્તા — પ્રસંગ 1",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "6029467b-0859-4b3d-8b54-7d0417c394f6",
+            "type": "paragraph",
+            "text": "In a secluded forest lake lived three large fish who had been constant companions since their youth. The first was named Anagatavidhata, the Forethoughtful, who always prepared against coming perils; the second was Pratyutpannamati, the Quick-Witted, who could devise instant escapes in crisis; and the third was Yadbhavishya, the Fatalist, who believed that whatever was destined to happen could never be altered."
+          },
+          {
+            "id": "385d49a0-bb16-46ef-bd33-8e7e3d6c58e1",
+            "type": "paragraph",
+            "text": "One late afternoon, several fishermen returning from the river passed along the shore of the lake. Seeing the deep water teeming with shoals, they agreed among themselves to return at sunrise with heavy drag-nets to empty the pool."
+          },
+          {
+            "id": "590575ed-b196-46d7-a1aa-075aaa316731",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-1-lotus-council",
+            "altText": "Three large fish conferring beneath lotus pads in a split-level lake view as fishermen silhouettes walk along the sunset bank.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdEf/gPIKtjLHLAwZvgAD+8c3IUQ3HWsX7XcuqrlJiBExViGrQBgzBPQqfotxVOWWjAkTEgjY9qDYcUVUcxCAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "f3734a15-bf2b-416f-b7ba-29a01169a31d",
+            "type": "paragraph",
+            "text": "एक शांत जलाशय में तीन बड़ी मछलियां रहती थीं जो गहरी सहेलियां थीं। पहली का नाम अनागतविधाता था, जो भविष्य में आने वाले संकट का पहले ही उपाय कर लेती थी। दूसरी का नाम प्रत्युत्पन्नमति था, जो संकट आने पर तुरंत युक्ति निकाल लेती थी। तीसरी का नाम यद्भविष्य था, जो भाग्य के भरोसे बैठकर सब कुछ किस्मत पर छोड़ देती थी।"
+          },
+          {
+            "id": "f91c77cf-9204-43e2-8611-cd74ca46afa3",
+            "type": "paragraph",
+            "text": "एक शाम कुछ मछुआरे उस जलाशय के पास से निकले और उन्होंने देखा कि यह ताल मछलियों से भरा है। उन्होंने निश्चय किया कि कल सुबह आकर जाल डालकर सारी मछलियां पकड़ लेंगे।"
+          },
+          {
+            "id": "8636fcac-ae50-4bb6-ba9b-0dc92f5b5757",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-1-lotus-council",
+            "altText": "कमल के पत्तों के नीचे तैरती तीन मछलियां और शाम के धुंधलके में तट पर जाल लिए खड़े मछुआरे।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdEf/gPIKtjLHLAwZvgAD+8c3IUQ3HWsX7XcuqrlJiBExViGrQBgzBPQqfotxVOWWjAkTEgjY9qDYcUVUcxCAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "50e0839f-f148-4442-b821-1b1e56854a4a",
+            "type": "paragraph",
+            "text": "એક સરોવરમાં ત્રણ મોટી માછલીઓ રહેતી હતી. પહેલીનું નામ અનાગતવિધાતા હતું, જે આવનારી આપત્તિનો પહેલેથી વિચાર કરતી. બીજીનું નામ પ્રત્યુત્પન્નમતિ હતું, જે મુસીબત વખતે ત્વરિત ઉપાય શોધી લેતી. ત્રીજીનું નામ યદ્ભવિષ્ય હતું, જે નસીબના ભરોસે બેસી રહેતી."
+          },
+          {
+            "id": "0d368ae9-ed12-4f39-9ede-c10fb62fc97b",
+            "type": "paragraph",
+            "text": "એક સંધ્યાકાળે કેટલાક માછીમારો ત્યાંથી નીકળ્યા અને જળાશયમાં પુષ્કળ માછલીઓ જોઈને બીજે દિવસે સવારે જાળ નાખવાનું નક્કી કર્યું."
+          },
+          {
+            "id": "591ba80b-a01e-489a-99d3-ec6691762eb7",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-1-lotus-council",
+            "altText": "કમળના પાંદડા નીચે ગુસપુસ કરતી ત્રણ માછલીઓ અને સંધ્યાકાળે કાંઠે જાળ સાથે ઊભેલા માછીમારો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdEf/gPIKtjLHLAwZvgAD+8c3IUQ3HWsX7XcuqrlJiBExViGrQBgzBPQqfotxVOWWjAkTEgjY9qDYcUVUcxCAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 2,
+      "canonical_segment_key": "panchatantra.mitrabheda.three-fishes-fisherman-net-escape.scene_2",
+      "title_en": "The Tale of Three Fishes — Scene 2",
+      "title_hi": "तीन मछलियों की कथा — प्रसंग 2",
+      "title_gu": "ત્રણ માછલીઓની વાર્તા — પ્રસંગ 2",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "49dcb472-f9ea-4d90-bb8f-9655d1912f35",
+            "type": "paragraph",
+            "text": "Overhearing the fishermen's words, the Forethoughtful fish immediately called his companions. He urged that they depart that very night through an open irrigation channel leading to the river before the morning hunters arrived."
+          },
+          {
+            "id": "a0669947-696d-49dd-8e10-78f5562c7b76",
+            "type": "paragraph",
+            "text": "The Quick-Witted fish replied that while danger was real, he would rely on his presence of mind when the emergency arose. The Fatalist fish dismissed both, declaring that life and death were decreed by fate, and that abandoning their ancestral home over mere rumours was folly."
+          },
+          {
+            "id": "1fc3ac34-c25d-46ab-973b-6ccf6b32183a",
+            "type": "paragraph",
+            "text": "Seeing their refusal, the Forethoughtful fish swam alone through the channel that night and reached the safety of the wide river. At dawn, the fishermen arrived and cast their broad nets, enclosing the entire pool in tight mesh."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f808",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-2-night-channel",
+            "altText": "The wise golden fish swimming alone through a moonlit stone water channel escaping into the wide open river.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYAA4ALplotFoiqCgoCACYSgC7Ef/geiDfQlRvQluBSblAAP72hWtLWTiDU0gcVckd2MCkTfDPfTG+jfF5aKAMWea1bCewh5VRxsCumQ80I/ho/u0FRGxJS8D/9PRIoY9pAAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "b3a5de84-8140-43b2-8302-c424ff881a75",
+            "type": "paragraph",
+            "text": "उनकी बात सुनकर अनागतविधाता ने दोनों से कहा कि रात में ही नाले के रास्ते नदी में चले जाना चाहिए।"
+          },
+          {
+            "id": "7d694bc3-4fb7-406e-a913-79b9a15dbaaa",
+            "type": "paragraph",
+            "text": "प्रत्युत्पन्नमति ने कहा कि वह संकट आने पर अपनी बुद्धि से उपाय कर लेगी। वहीं यद्भविष्य ने कहा कि जो भाग्य में लिखा है वह होकर रहेगा, इसलिए स्थान छोड़कर भागना व्यर्थ है।"
+          },
+          {
+            "id": "42f4dd55-08aa-4523-8350-8bcf65440e19",
+            "type": "paragraph",
+            "text": "अनागतविधाता उसी रात अकेले ही नाले से निकलकर गहरी नदी में चली गई। सुबह मछुआरों ने आकर पूरे जलाशय में बड़ा जाल फैला दिया।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f809",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-2-night-channel",
+            "altText": "चांदनी रात में पत्थर के नाले से तैरकर गहरी नदी में सुरक्षित जाती बुद्धिमान सुनहरी मछली।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYAA4ALplotFoiqCgoCACYSgC7Ef/geiDfQlRvQluBSblAAP72hWtLWTiDU0gcVckd2MCkTfDPfTG+jfF5aKAMWea1bCewh5VRxsCumQ80I/ho/u0FRGxJS8D/9PRIoY9pAAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "ca83172e-57db-4de2-8969-e932beead9d0",
+            "type": "paragraph",
+            "text": "આ સાંભળીને અનાગતવિધાતાએ બંને મિત્રોને કહ્યું કે આજે રાત્રે જ નહેર વાટે નદીમાં નીકળી જવું જોઈએ."
+          },
+          {
+            "id": "6e6dd466-6149-477c-b100-1c69074c64c7",
+            "type": "paragraph",
+            "text": "પ્રત્યુત્પન્નમતિએ કહ્યું કે જ્યારે સંકટ આવશે ત્યારે તે બુદ્ધિપૂર્વક રસ્તો કાઢી લેશે. યદ્ભવિષ્યે કહ્યું કે જે નસીબમાં લખ્યું હશે તે થશે, તેથી ઘર છોડીને ભાગવું નકામું છે."
+          },
+          {
+            "id": "16a0db5a-9ce5-426c-a554-54f738267e60",
+            "type": "paragraph",
+            "text": "અનાગતવિધાતા તે જ રાત્રે એકલી નહેર વાટે નદીમાં પહોંચી ગઈ. સવારે માછીમારોએ આખા સરોવરમાં મોટી જાળ પાથરી દીધી."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f810",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-2-night-channel",
+            "altText": "રાત્રિના ચાંદનીના અજવાળામાં નહેર વાટે નદી તરફ વહી જતી સાવધ સોનેરી માછલી.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYAA4ALplotFoiqCgoCACYSgC7Ef/geiDfQlRvQluBSblAAP72hWtLWTiDU0gcVckd2MCkTfDPfTG+jfF5aKAMWea1bCewh5VRxsCumQ80I/ho/u0FRGxJS8D/9PRIoY9pAAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 3,
+      "canonical_segment_key": "panchatantra.mitrabheda.three-fishes-fisherman-net-escape.scene_3",
+      "title_en": "The Tale of Three Fishes — Scene 3",
+      "title_hi": "तीन मछलियों की कथा — प्रसंग 3",
+      "title_gu": "ત્રણ માછલીઓની વાર્તા — પ્રસંગ 3",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "384247be-b89f-484d-bb59-3bfaaceb853d",
+            "type": "paragraph",
+            "text": "Finding himself trapped, the Quick-Witted fish rolled onto his back, floating motionless with stiffened gills, pretending to be dead. Believing him spoiled, a fisherman tossed him onto the wet grass near the bank, whereupon the clever fish leaped into the current and darted away."
+          },
+          {
+            "id": "b7cba1c4-af74-4e78-b695-f88209e68198",
+            "type": "paragraph",
+            "text": "The Fatalist fish, meanwhile, drifted helplessly in the tangled cords waiting on fate, until a fisherman hauled him ashore and struck him dead with a club."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f803",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-3-net-and-feigned-death",
+            "altText": "The clever silver fish leaping from the grassy bank back into deep water as the fatalist fish remains trapped in the hauled net.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtmO6LGWVnAAD+8c3IUQ3HWsX7XHyVUT4+Jcp+xEupzXmWxWhiXAM4C0HGhmGRyIw80I2Pag2ATaxfxCAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp"
+          },
+          {
+            "id": "c9b21214-8e42-454f-8d43-4e69f3cd64f4",
+            "type": "quote",
+            "text": "Forethought prospers and Quick-Wit thrives in adversity, but the Fatalist who waits upon destiny is destroyed.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ],
+        "hi": [
+          {
+            "id": "824be38c-c2b8-45a0-a612-c35f8739dfa9",
+            "type": "paragraph",
+            "text": "जाल में फंसते ही प्रत्युत्पन्नमति ने पेट के बल तैरकर सांस रोक ली और मरने का नाटक किया। मछुआरे ने उसे मरा समझकर पानी के किनारे फेंक दिया, जहां से वह छलांग लगाकर गहरे पानी में सुरक्षित भाग निकली।"
+          },
+          {
+            "id": "08155fdb-bff7-4f0b-abc0-31a3665a867b",
+            "type": "paragraph",
+            "text": "किंतु यद्भविष्य जाल में छटपटाती रही और मछुआरों ने उसे डंडे से मारकर समाप्त कर दिया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f804",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-3-net-and-feigned-death",
+            "altText": "घास पर से छलांग लगाकर पानी में भागती चतुर मछली और जाल में फंसी भाग्यवादी मछली।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtmO6LGWVnAAD+8c3IUQ3HWsX7XHyVUT4+Jcp+xEupzXmWxWhiXAM4C0HGhmGRyIw80I2Pag2ATaxfxCAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp"
+          },
+          {
+            "id": "d88ccb69-2a9c-4935-8f6a-4073027825af",
+            "type": "quote",
+            "text": "अनागतविधाता च प्रत्युत्पन्नमतिस्तथा। द्वावेतौ सुखमेधेते यद्भविष्यो विनश्यति — जो समय से पहले विचार करता है और जो संकट में तुरंत बुद्धि चलाता है, वे दोनों सुखी रहते हैं, किंतु भाग्य के भरोसे रहने वाला नष्ट हो जाता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ],
+        "gu": [
+          {
+            "id": "7d7f091b-f255-4b2f-b183-fd6ae56483fa",
+            "type": "paragraph",
+            "text": "જાળમાં ફસાતાં જ પ્રત્યુત્પન્નમતિએ શ્વાસ રોકીને મરી જવાનો ઢોંગ કર્યો. માછીમારે તેને મરેલી સમજીને કાંઠે ફેંકી કે તરત જ તેણે કૂદકો મારીને ઊંડા પાણીમાં જીવ બચાવી લીધો."
+          },
+          {
+            "id": "ab99c9da-7281-4aff-aaf1-430a3d747acd",
+            "type": "paragraph",
+            "text": "પરંતુ યદ્ભવિષ્ય જાળમાં ફસાયેલી રહી અને માછીમારોએ તેને લાકડીથી મારી નાખી."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f805",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:three-fishes-scene-3-net-and-feigned-death",
+            "altText": "કાંઠા પરથી કૂદકો મારી નદીમાં નાસી છૂટતી ચતુર માછલી અને જાળમાં તરફડતી નસીબવાદી માછલી.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtmO6LGWVnAAD+8c3IUQ3HWsX7XHyVUT4+Jcp+xEupzXmWxWhiXAM4C0HGhmGRyIw80I2Pag2ATaxfxCAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp"
+          },
+          {
+            "id": "de80ab09-9e05-49d9-b9ce-e1952062caf8",
+            "type": "quote",
+            "text": "સમય પહેલાં ચેતનાર અને સંકટ સમયે બુદ્ધિ વાપરનાર તરી જાય છે, પણ માત્ર નસીબના ભરોસે બેસી રહેનારનો સર્વનાશ થાય છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  ]
 }

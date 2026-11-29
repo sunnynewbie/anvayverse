@@ -29,20 +29,29 @@ class KathaSegment extends Equatable {
   });
 
   String? getTitle(String lang) {
-    if (lang == 'gu') return titleGu ?? titleEn;
-    if (lang == 'hi') return titleHi ?? titleEn;
-    return titleEn;
+    if (lang == 'gu') return (titleGu != null && titleGu!.isNotEmpty) ? titleGu : titleEn;
+    if (lang == 'hi') return (titleHi != null && titleHi!.isNotEmpty) ? titleHi : titleEn;
+    return (titleEn != null && titleEn!.isNotEmpty) ? titleEn : (titleGu ?? titleHi);
   }
 
   List<KathaContentBlock> getBlocksForLanguage(String lang) {
-    if (localizedBlocks.containsKey(lang)) {
+    if (localizedBlocks.containsKey(lang) && localizedBlocks[lang]!.isNotEmpty) {
       return localizedBlocks[lang]!;
     }
-    // Fallback to English if available, else first available
-    if (localizedBlocks.containsKey('en')) {
+    // Fallback to Gujarati if available, else English, else Hindi, else first non-empty
+    if (localizedBlocks.containsKey('gu') && localizedBlocks['gu']!.isNotEmpty) {
+      return localizedBlocks['gu']!;
+    }
+    if (localizedBlocks.containsKey('en') && localizedBlocks['en']!.isNotEmpty) {
       return localizedBlocks['en']!;
     }
-    return localizedBlocks.values.isNotEmpty ? localizedBlocks.values.first : [];
+    if (localizedBlocks.containsKey('hi') && localizedBlocks['hi']!.isNotEmpty) {
+      return localizedBlocks['hi']!;
+    }
+    for (final list in localizedBlocks.values) {
+      if (list.isNotEmpty) return list;
+    }
+    return [];
   }
 
   factory KathaSegment.fromJson(Map<String, dynamic> json) {

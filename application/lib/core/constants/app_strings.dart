@@ -1,15 +1,17 @@
 abstract final class AppStrings {
   // App Identity
-  static const String appNameGu = 'અન્વય';
-  static const String appNameEng = 'ANVAY';
-  static const String appTagline = 'શાશ્વત મંત્રો, સ્તોત્ર અને આરતી ભંડાર';
+  static const String appNameGu = 'અન્વય કથા વિશ્વ';
+  static const String appNameEng = 'ANVAY Story World';
+  static const String appTagline = 'પવિત્ર ભારતીય કથા સાહિત્ય';
 
-  // Navigation Tray (Figma 1:1) — fallback constants (prefer AppLocalizations.of(context) in UI)
+  // Navigation Tray — fallback constants (prefer AppLocalizations.of(context) in UI)
   static const String tabHome = 'ગૃહ';
+  static const String tabWorlds = 'વિશ્વ';
   static const String tabDeities = 'દેવ દર્શન';
   static const String tabLibrary = 'સંગ્રહ';
   static const String tabNiyam = 'નિત્ય નિયમ';
   static const String tabSearch = 'શોધો';
+  static const String tabSaved = 'સાચવેલ';
 
   // Semantics & Accessibility Labels
   static const String semanticsTabHome = 'ગૃહ પૃષ્ઠ પર જાઓ, Navigate to Home screen';

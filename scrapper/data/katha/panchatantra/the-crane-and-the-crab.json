@@ -336,5 +336,293 @@
       "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
     ],
     "open_questions": []
-  }
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "scene_number": 1,
+      "canonical_segment_key": "panchatantra.mitrabheda.crane-eats-fish-choked-by-crab-claws.scene_1",
+      "title_en": "The Crafty Crane and the Crab — Scene 1",
+      "title_hi": "बगुला और केकड़ा — प्रसंग 1",
+      "title_gu": "બગલો અને કરચલો — પ્રસંગ 1",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "040418a4-2a1e-4694-ba11-d6aa35268f5b",
+            "type": "paragraph",
+            "text": "An aged crane lived beside a pleasant lake. Growing feeble with years, his joints stiffened and his eyes dimmed, leaving him unable to catch the swift minnows that darted through the shallows."
+          },
+          {
+            "id": "023281b8-c803-4c6b-a866-1bb7a15ef1b0",
+            "type": "paragraph",
+            "text": "Standing sorrowfully at the water's edge, he let tears trickle down his long beak. When the fish swam near to ask the cause of his lamentation, the crane falsely reported that he had heard astrologers predict a twelve-year drought that would dry the lake and destroy all living creatures within it."
+          },
+          {
+            "id": "32b22bf4-f41f-4ed9-b49c-7638581e55c8",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-1-lake-tears",
+            "altText": "A cunning crane pretending to weep at the lake shore as anxious fish gather around his spindly legs.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdEf/gPIKtk+q04rmegAD+8c3IUQ3HWsX7XjfMx6dfKTECJirE0ZGpzXmWuq1jSBj9c5lcX936iHT441m5dOn1l4AA"
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "6d01079c-3fa9-4f76-a447-ebcb7fd6c106",
+            "type": "paragraph",
+            "text": "एक पुराने सरोवर के किनारे एक बूढ़ा बगुला रहता था। वृद्धावस्था के कारण वह मछलियों का शिकार करने में असमर्थ हो गया था।"
+          },
+          {
+            "id": "4b24c002-1666-4933-b75e-8c95f09425d5",
+            "type": "paragraph",
+            "text": "उसने एक कपटपूर्ण चाल सोची। वह किनारे पर खड़ा होकर रोने लगा। मछलियों के पूछने पर उसने बताया कि उसने ज्योतिषियों को कहते सुना है कि बारह वर्षों का भयंकर सूखा पड़ने वाला है और यह ताल पूरी तरह सूख जाएगा।"
+          },
+          {
+            "id": "c8f9d896-df34-4beb-9bb4-3427484d7b8d",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-1-lake-tears",
+            "altText": "सरोवर किनारे एक टांग पर खड़े होकर घड़ियाली आंसू बहाता बगुला और भयभीत मछलियां।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdEf/gPIKtk+q04rmegAD+8c3IUQ3HWsX7XjfMx6dfKTECJirE0ZGpzXmWuq1jSBj9c5lcX936iHT441m5dOn1l4AA"
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "fed290c3-d991-4205-b7c3-23307c0a6ac6",
+            "type": "paragraph",
+            "text": "એક સરોવરના કાંઠે એક ઘરડો બગલો રહેતો હતો. ઉંમર થવાથી તેનામાં માછલીઓ પકડવાની શક્તિ રહી નહોતી."
+          },
+          {
+            "id": "42e41d56-fb80-4af9-9447-72ed7e85d1da",
+            "type": "paragraph",
+            "text": "તેણે એક કપટ રચ્યું. તે કાંઠે ઊભો રહીને આંસુ સારવા લાગ્યો. માછલીઓએ કારણ પૂછ્યું તો તેણે જણાવ્યું કે તેણે જ્યોતિષીઓની વાત સાંભળી છે કે બાર વર્ષનો કારમો દુકાળ પડશે અને આ સરોવર સુકાઈ જશે."
+          },
+          {
+            "id": "04b0f1df-3279-49aa-9ae6-849d25478ddd",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-1-lake-tears",
+            "altText": "સરોવર કાંઠે એક પગે ઊભો રહીને ખોટાં આંસુ વહાવતો બગલો અને ભેગી થયેલી માછલીઓ.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdEf/gPIKtk+q04rmegAD+8c3IUQ3HWsX7XjfMx6dfKTECJirE0ZGpzXmWuq1jSBj9c5lcX936iHT441m5dOn1l4AA"
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 2,
+      "canonical_segment_key": "panchatantra.mitrabheda.crane-eats-fish-choked-by-crab-claws.scene_2",
+      "title_en": "The Crafty Crane and the Crab — Scene 2",
+      "title_hi": "बगुला और केकड़ा — प्रसंग 2",
+      "title_gu": "બગલો અને કરચલો — પ્રસંગ 2",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "5921ce76-c476-46be-a2dd-853b3ce6f775",
+            "type": "paragraph",
+            "text": "Panicked by the tidings, the aquatic creatures begged the crane for salvation. The deceitful bird offered to carry them one by one in his beak to a deep, mountain-fed lake that never ran dry."
+          },
+          {
+            "id": "4df48df1-9a01-4f49-9c65-f2307667f507",
+            "type": "paragraph",
+            "text": "Every morning, the crane took a trusting fish into his bill, flew to a high black slab of rock in the hills, and devoured his passenger, leaving behind an expanding mound of bleached fish bones."
+          },
+          {
+            "id": "c51f45de-3732-47a0-b7e9-a86b8c4924ee",
+            "type": "paragraph",
+            "text": "In time, an elderly crab approached the crane, begging to be rescued as well. Eager for a new taste of tender meat, the crane hoisted the crab onto his neck and took wing across the hills."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f809",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-2-bone-mountain-flight",
+            "altText": "The crab riding the crane's neck in mid-air, looking down in horror at a high black rock strewn with heaps of bleached fish bones.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJQBOmUABpvf6JJsPckSvfigAA/vHJ3qEWaB+jqWSdjniNUVzTcRPKGxu539vh+SV04vCCji2AACdH8GfYPsqA+PzGALewWZjNHWsZFXFHgAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "b3c754e9-d2ba-4114-887d-6ad59d2749d0",
+            "type": "paragraph",
+            "text": "मछलियां भयभीत होकर गिड़गिड़ाने लगीं। बगुले ने दयालु बनने का नाटक करते हुए कहा कि वह एक-एक करके सबको दूर पहाड़ी के एक गहरे सरोवर में छोड़ आएगा।"
+          },
+          {
+            "id": "142e619f-b6bc-4098-bb4e-7aea1267d191",
+            "type": "paragraph",
+            "text": "बगुला रोज एक मछली को चोंच में दबाकर ले जाता और पहाड़ी की शिला पर बैठकर उसे खा जाता। वहां हड्डियों का बड़ा ढेर लग गया।"
+          },
+          {
+            "id": "fc5f2090-58b2-4995-a807-7cce346d2803",
+            "type": "paragraph",
+            "text": "एक दिन एक बड़े केकड़े ने भी बगुले से विनती की कि वह उसे भी उस गहरे सरोवर तक पहुंचा दे। बगुले ने नए भोजन के लोभ में केकड़े को अपनी पीठ पर बिठा लिया।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f810",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-2-bone-mountain-flight",
+            "altText": "आकाश में उड़ते बगुले की गर्दन पर सवार केकड़ा जो नीचे शिला पर हड्डियों का ढेर देखकर स्तब्ध है।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJQBOmUABpvf6JJsPckSvfigAA/vHJ3qEWaB+jqWSdjniNUVzTcRPKGxu539vh+SV04vCCji2AACdH8GfYPsqA+PzGALewWZjNHWsZFXFHgAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "36a74d5a-a234-4467-83cb-8cff1e4b4033",
+            "type": "paragraph",
+            "text": "માછલીઓ ગભરાઈને રક્ષા માટે વિનવવા લાગી. બગલાએ દયાવાન હોવાનો ઢોંગ કરીને એક પછી એક માછલીને દૂરના ઊંડા સરોવરે પહોંચાડવાનું વચન આપ્યું."
+          },
+          {
+            "id": "6a240dc9-1175-48b8-8abc-17bb44644a95",
+            "type": "paragraph",
+            "text": "તે રોજ એક માછલીને ચાંચમાં ઉપાડીને દૂરના કાળા પથ્થર પર લઈ જતો અને આરોગી જતો. ત્યાં હાડકાંનો મોટો ઢગલો થઈ ગયો."
+          },
+          {
+            "id": "e86a9712-d08a-4fda-ab92-71a419acc1ea",
+            "type": "paragraph",
+            "text": "એક દિવસ એક મોટા કરચલાએ પણ પોતાને ઊંડા સરોવરે લઈ જવા આજીજી કરી. નવા સ્વાદના લોભમાં બગલાએ તેને પોતાની ડોક પર બેસાડીને ઉડાન ભરી."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f811",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-2-bone-mountain-flight",
+            "altText": "હવામાં ઊડતા બગલાની ડોક પર બેઠેલો કરચલો જે નીચે પથ્થર પર માછલીઓનાં હાડકાંનો ઢગલો જુએ છે.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJQBOmUABpvf6JJsPckSvfigAA/vHJ3qEWaB+jqWSdjniNUVzTcRPKGxu539vh+SV04vCCji2AACdH8GfYPsqA+PzGALewWZjNHWsZFXFHgAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 3,
+      "canonical_segment_key": "panchatantra.mitrabheda.crane-eats-fish-choked-by-crab-claws.scene_3",
+      "title_en": "The Crafty Crane and the Crab — Scene 3",
+      "title_hi": "बगुला और केकड़ा — प्रसंग 3",
+      "title_gu": "બગલો અને કરચલો — પ્રસંગ 3",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "54d11124-3213-456b-bf65-2737f7db5f61",
+            "type": "paragraph",
+            "text": "Gazing down from high in the air, the crab looked for the promised lake, but saw only the jagged black rock heaped with fish skeletons. Understanding the crane's treacherous scheme, the crab acted before the bird could land."
+          },
+          {
+            "id": "b902402f-05a4-4c85-8f8c-9dff62f17966",
+            "type": "paragraph",
+            "text": "Opening his powerful pincer claws, the crab clamped them tight around the crane's slender neck and squeezed with all his strength, severing the traitor's throat in mid-air. The bird tumbled lifeless to the earth, and the crab crawled safely back to the lake to reveal the deceit."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f804",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-3-pincer-retribution",
+            "altText": "The crab's sharp pincers snapping the crane's neck in mid-air as the traitor bird buckles in terminal descent.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxQFlDNv39si1ZQAA/vHNyFEPLw7LlILN4h+9rloq1uInlDUkNlvye/zEKNVI2/ZKrQ8vi4LSOQv8fLunOx/Fmqdi022nbZkCKTawAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp"
+          },
+          {
+            "id": "80284f4f-de80-4a5e-99e8-2846c75e881b",
+            "type": "quote",
+            "text": "He who practices boundless deceit on the unsuspecting brings about his own ruin when he encounters a cunning adversary.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ],
+        "hi": [
+          {
+            "id": "193b6929-a3a3-4c79-9e5e-3f2edc6f9907",
+            "type": "paragraph",
+            "text": "आकाश से उड़ते हुए केकड़े ने नीचे देखा तो उसे कोई सरोवर नहीं, बल्कि शिला पर मछलियों की हड्डियों का विशाल ढेर दिखाई दिया। वह बगुले का छल तुरंत समझ गया।"
+          },
+          {
+            "id": "91c8ce9a-b7ee-493c-9d7b-3f8457a143a5",
+            "type": "paragraph",
+            "text": "इससे पहले कि बगुला शिला पर उतरता, केकड़े ने अपने तीखे पंजों से बगुले की पतली गर्दन को कसकर पकड़ लिया और उसे दो टुकड़ों में काट दिया। कपटी बगुला वहीं ढेर हो गया और केकड़ा सुरक्षित सरोवर लौट आया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f805",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-3-pincer-retribution",
+            "altText": "हवा में ही बगुले की गर्दन को अपने मजबूत चीमटों से काटता हुआ साहसी केकड़ा।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxQFlDNv39si1ZQAA/vHNyFEPLw7LlILN4h+9rloq1uInlDUkNlvye/zEKNVI2/ZKrQ8vi4LSOQv8fLunOx/Fmqdi022nbZkCKTawAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp"
+          },
+          {
+            "id": "c71154d8-45d4-4973-80be-81a904eb40f9",
+            "type": "quote",
+            "text": "धूर्तता से दूसरों का सर्वनाश करने वाला अंततः अपने से अधिक चतुर के हाथों स्वयं नष्ट हो जाता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ],
+        "gu": [
+          {
+            "id": "214cfc53-5b54-4cba-9a5f-a3a31c297d00",
+            "type": "paragraph",
+            "text": "આકાશમાંથી જોતાં કરચલાને કોઈ સરોવર ન દેખાયું પણ પથ્થર પર માછલીઓનાં હાડકાંનો ઢગલો દેખાયો. તે બગલાનું કાવતરું સમજી ગયો."
+          },
+          {
+            "id": "12dc2328-ce31-4fc0-851b-27426df4ad23",
+            "type": "paragraph",
+            "text": "નીચે ઊતરતાં પહેલાં જ કરચલાએ પોતાના મજબૂત ચીપિયા વડે બગલાની પાતળી ડોક દબાવીને તેના બે ટુકડા કરી નાખ્યા. કપટી બગલો ત્યાં જ ઢળી પડ્યો અને કરચલો પાછો સરોવરે આવી પહોંચ્યો."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f806",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:crane-crab-scene-3-pincer-retribution",
+            "altText": "હવામાં જ પોતાના તીક્ષ્ણ ચીપિયાથી બગલાની ડોક કાપી નાખતો બહાદુર કરચલો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxQFlDNv39si1ZQAA/vHNyFEPLw7LlILN4h+9rloq1uInlDUkNlvye/zEKNVI2/ZKrQ8vi4LSOQv8fLunOx/Fmqdi022nbZkCKTawAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp"
+          },
+          {
+            "id": "bfd38ae6-9b09-4d25-9488-c9b6657f2be0",
+            "type": "quote",
+            "text": "કપટથી નિર્દોષોનો નાશ કરનાર દુષ્ટ આખરે પોતાના કરતાં વધુ ચતુર જીવના હાથે વિનાશ પામે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  ]
 }

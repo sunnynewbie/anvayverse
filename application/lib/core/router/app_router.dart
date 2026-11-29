@@ -1,12 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../widgets/figma_scaffold.dart';
-import '../../features/deities/presentation/pages/deity_explorer_page.dart';
-import '../../features/home/presentation/pages/home_page.dart';
-import '../../features/library/presentation/pages/library_page.dart';
-import '../../features/nitya_niyam/presentation/pages/nitya_niyam_page.dart';
-import '../../features/reader/presentation/pages/sacred_pooja_reader_page.dart';
-import '../../features/search/presentation/pages/search_page.dart';
 import '../../features/settings/presentation/pages/language_settings_page.dart';
 import '../../features/settings/presentation/pages/privacy_policy_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
@@ -66,7 +60,7 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state) => const SplashPage(),
     ),
 
-    // ShellRoute wraps primary bottom-tab pages with FigmaScaffold
+    // ShellRoute wraps primary 5-tab Story World pages with FigmaScaffold
     ShellRoute(
       navigatorKey: shellNavigatorKey,
       builder: (context, state, child) {
@@ -77,42 +71,28 @@ final GoRouter appRouter = GoRouter(
           path: AppRoutes.home,
           name: 'home',
           pageBuilder: (context, state) => const NoTransitionPage(
-            child: HomePage(),
+            child: KathaHomePage(showAppBar: false),
           ),
         ),
         GoRoute(
-          path: AppRoutes.deities,
-          name: 'deities',
+          path: AppRoutes.kathaExplore,
+          name: 'katha_explore',
           pageBuilder: (context, state) => const NoTransitionPage(
-            child: DeityExplorerPage(),
+            child: KathaExplorePage(showAppBar: false),
           ),
         ),
         GoRoute(
-          path: AppRoutes.library,
-          name: 'library',
-          pageBuilder: (context, state) {
-            final category = state.uri.queryParameters['category'];
-            final deity = state.uri.queryParameters['deity'];
-            return NoTransitionPage(
-              child: LibraryPage(
-                initialCategory: category,
-                initialDeityId: deity,
-              ),
-            );
-          },
-        ),
-        GoRoute(
-          path: AppRoutes.niyam,
-          name: 'niyam',
+          path: AppRoutes.kathaSearch,
+          name: 'katha_search',
           pageBuilder: (context, state) => const NoTransitionPage(
-            child: NityaNiyamPage(),
+            child: KathaSearchPage(showAppBar: false),
           ),
         ),
         GoRoute(
-          path: AppRoutes.search,
-          name: 'search',
+          path: AppRoutes.kathaBookmarks,
+          name: 'katha_bookmarks',
           pageBuilder: (context, state) => const NoTransitionPage(
-            child: SearchPage(),
+            child: KathaBookmarksPage(showAppBar: false),
           ),
         ),
         GoRoute(
@@ -125,44 +105,21 @@ final GoRouter appRouter = GoRouter(
       ],
     ),
 
-    // Full-screen sacred reader overlaid above the bottom nav tray & mini player
-    GoRoute(
-      parentNavigatorKey: rootNavigatorKey,
-      path: AppRoutes.reader,
-      name: 'reader',
-      builder: (context, state) {
-        final slug = state.uri.queryParameters['slug'];
-        final stanza = state.uri.queryParameters['stanza'];
-        return SacredPoojaReaderPage(
-          initialWorkSlug: slug,
-          initialStanzaIndex: stanza != null ? int.tryParse(stanza) : null,
-        );
-      },
-    ),
-
-    // Deep Link routes: /r/:workSlug/:stanzaIndex and /r/:workSlug
+    // Deep Link routes: /r/:workSlug/:stanzaIndex and /r/:workSlug -> KATHA Story Reader
     GoRoute(
       parentNavigatorKey: rootNavigatorKey,
       path: '/r/:workSlug/:stanzaIndex',
       builder: (context, state) {
-        final workSlug = state.pathParameters['workSlug'];
-        final stanzaIndex = state.pathParameters['stanzaIndex'];
-        return SacredPoojaReaderPage(
-          initialWorkSlug: workSlug,
-          initialStanzaIndex: stanzaIndex != null ? int.tryParse(stanzaIndex) : null,
-        );
+        final workSlug = state.pathParameters['workSlug'] ?? 'story-ram-balakanda';
+        return KathaReaderPage(storyId: workSlug);
       },
     ),
     GoRoute(
       parentNavigatorKey: rootNavigatorKey,
       path: '/r/:workSlug',
       builder: (context, state) {
-        final workSlug = state.pathParameters['workSlug'];
-        final stanzaIndex = state.uri.queryParameters['stanza'];
-        return SacredPoojaReaderPage(
-          initialWorkSlug: workSlug,
-          initialStanzaIndex: stanzaIndex != null ? int.tryParse(stanzaIndex) : null,
-        );
+        final workSlug = state.pathParameters['workSlug'] ?? 'story-ram-balakanda';
+        return KathaReaderPage(storyId: workSlug);
       },
     ),
 
@@ -180,12 +137,6 @@ final GoRouter appRouter = GoRouter(
       path: AppRoutes.katha,
       name: 'katha',
       builder: (context, state) => const KathaHomePage(),
-    ),
-    GoRoute(
-      parentNavigatorKey: rootNavigatorKey,
-      path: AppRoutes.kathaExplore,
-      name: 'katha_explore',
-      builder: (context, state) => const KathaExplorePage(),
     ),
     GoRoute(
       parentNavigatorKey: rootNavigatorKey,
@@ -244,12 +195,6 @@ final GoRouter appRouter = GoRouter(
     ),
     GoRoute(
       parentNavigatorKey: rootNavigatorKey,
-      path: AppRoutes.kathaBookmarks,
-      name: 'katha_bookmarks',
-      builder: (context, state) => const KathaBookmarksPage(),
-    ),
-    GoRoute(
-      parentNavigatorKey: rootNavigatorKey,
       path: AppRoutes.kathaReport,
       name: 'katha_report',
       builder: (context, state) {
@@ -257,12 +202,6 @@ final GoRouter appRouter = GoRouter(
         final segmentId = state.uri.queryParameters['segmentId'];
         return KathaReportPage(storyId: storyId, segmentId: segmentId);
       },
-    ),
-    GoRoute(
-      parentNavigatorKey: rootNavigatorKey,
-      path: AppRoutes.kathaSearch,
-      name: 'katha_search',
-      builder: (context, state) => const KathaSearchPage(),
     ),
   ],
 );

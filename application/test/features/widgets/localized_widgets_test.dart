@@ -178,20 +178,20 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Home'), findsOneWidget);
-      expect(find.text('Deities'), findsOneWidget);
-      expect(find.text('Library'), findsOneWidget);
-      expect(find.text('Nitya Niyam'), findsOneWidget);
+      expect(find.text('Worlds'), findsOneWidget);
       expect(find.text('Search'), findsOneWidget);
+      expect(find.text('Saved'), findsOneWidget);
+      expect(find.text('Settings'), findsOneWidget);
 
-      await tester.tap(find.text('Library'));
-      expect(selectedTab, AppTab.library);
+      await tester.tap(find.text('Worlds'));
+      expect(selectedTab, AppTab.worlds);
 
       // Gujarati
       await tester.pumpWidget(
         createLocalizedTestWidget(
           locale: const Locale('gu'),
           child: FigmaBottomNavTray(
-            activeTab: AppTab.library,
+            activeTab: AppTab.worlds,
             onTabSelected: (_) {},
           ),
         ),
@@ -199,10 +199,10 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('ગૃહ'), findsOneWidget);
-      expect(find.text('દેવ દર્શન'), findsOneWidget);
-      expect(find.text('સંગ્રહ'), findsOneWidget);
-      expect(find.text('નિત્ય નિયમ'), findsOneWidget);
+      expect(find.text('વિશ્વ'), findsOneWidget);
       expect(find.text('શોધો'), findsOneWidget);
+      expect(find.text('સાચવેલ'), findsOneWidget);
+      expect(find.text('સેટિંગ્સ'), findsOneWidget);
     });
 
     testWidgets('AppTextField renders label, clear button, and accepts typing', (tester) async {
@@ -376,10 +376,10 @@ void main() {
       // Verify app icon image is displayed
       expect(find.byType(Image), findsOneWidget);
 
-      // Verify spiritual titles
+      // Verify Story World titles
       expect(find.text('અન્વય'), findsOneWidget);
       expect(find.text('A N V A Y'), findsOneWidget);
-      expect(find.text('॥ ॐ नमः शिवाय ॥'), findsOneWidget);
+      expect(find.text('પવિત્ર ભારતીય કથા સાહિત્ય'), findsOneWidget);
       expect(find.byType(CircularProgressIndicator), findsOneWidget);
     });
   });

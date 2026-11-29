@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
 
-enum AppTab { home, deities, library, niyam, search, settings }
+enum AppTab { home, worlds, search, bookmarks, settings, deities, library, niyam }
 
 abstract class NavigationEvent extends Equatable {
   const NavigationEvent();

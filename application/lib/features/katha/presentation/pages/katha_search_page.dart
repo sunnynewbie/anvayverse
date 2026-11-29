@@ -13,7 +13,9 @@ import '../widgets/katha_app_bar.dart';
 import '../widgets/katha_story_card.dart';
 
 class KathaSearchPage extends StatefulWidget {
-  const KathaSearchPage({super.key});
+  final bool showAppBar;
+
+  const KathaSearchPage({super.key, this.showAppBar = true});
 
   @override
   State<KathaSearchPage> createState() => _KathaSearchPageState();
@@ -87,18 +89,20 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
       },
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
-        appBar: KathaAppBar(
-          title: l10n.kathaSearchTitle,
-          subtitle: l10n.kathaSubtitle,
-          onBack: () => _handleBack(context),
-        ),
+        appBar: widget.showAppBar
+            ? KathaAppBar(
+                title: l10n.kathaSearchTitle,
+                subtitle: l10n.kathaSubtitle,
+                onBack: () => _handleBack(context),
+              )
+            : null,
         body: Column(
           children: [
             Padding(
               padding: const EdgeInsets.all(16),
               child: TextField(
                 controller: _searchController,
-                autofocus: true,
+                autofocus: widget.showAppBar,
                 decoration: InputDecoration(
                   hintText: l10n.kathaSearchHint,
                   prefixIcon: const Icon(Icons.search, color: AppColors.saffron),
@@ -146,7 +150,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
                     )
                   : ListView.builder(
                       physics: const AlwaysScrollableScrollPhysics(),
-                      padding: const EdgeInsets.symmetric(horizontal: 16),
+                      padding: EdgeInsets.fromLTRB(16, 0, 16, widget.showAppBar ? 16 : 96),
                       itemCount: _results.length,
                       itemBuilder: (context, index) {
                         final story = _results[index];

@@ -8,7 +8,6 @@ import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../../../../shared/widgets/shared_widgets.dart';
-import '../../../reader/presentation/bloc/reader_bloc.dart';
 import '../bloc/settings_bloc.dart';
 
 class LanguageSettingsPage extends StatefulWidget {
@@ -46,11 +45,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
       builder: (context, localeState) {
         final currentLocaleCode = localeState.locale.languageCode;
 
-        return BlocBuilder<ReaderBloc, ReaderState>(
-          builder: (context, readerState) {
-            final currentScript = readerState.scriptMode;
-
-            return RefreshIndicator(
+        return RefreshIndicator(
               onRefresh: () async =>
                   _settingsBloc.add(const LoadContentVersionEvent()),
               child: SingleChildScrollView(
@@ -134,44 +129,7 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
                     ),
                     const SizedBox(height: 14),
 
-                    // 2. Reader Script Style (Figma 1:1)
-                    AppContainer.card(
-                      padding: const EdgeInsets.all(14),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(l10n.scriptDisplay, style: AppTypography.cardTitle),
-                          const SizedBox(height: 10),
-                          _buildScriptOption(
-                            title: l10n.scriptOriginal,
-                            subtitle: 'જય આદ્યાશક્તિ મા જય આદ્યાશક્તિ',
-                            isSelected: currentScript == ScriptMode.gu,
-                            onTap: () {
-                              context.read<ReaderBloc>().add(const SetScriptModeEvent(ScriptMode.gu));
-                            },
-                          ),
-                          _buildScriptOption(
-                            title: 'બંને / દ્વિ-ભાષા (${l10n.dualScript})',
-                            subtitle: 'મૂળ લખાણ + ગૂજલિશ ઉચ્ચારણ (IAST Phonetic)',
-                            isSelected: currentScript == ScriptMode.dual,
-                            onTap: () {
-                              context.read<ReaderBloc>().add(const SetScriptModeEvent(ScriptMode.dual));
-                            },
-                          ),
-                          _buildScriptOption(
-                            title: 'English / Gujlish Phonetic',
-                            subtitle: 'Jay Adhyashakti Maa Jay Adhyashakti',
-                            isSelected: currentScript == ScriptMode.iast,
-                            onTap: () {
-                              context.read<ReaderBloc>().add(const SetScriptModeEvent(ScriptMode.iast));
-                            },
-                          ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(height: 14),
-
-                    // 3. Devotional Pooja Chanting Preferences & Dynamic Version
+                    // 2. Reading Preferences & Dynamic Version
                     BlocBuilder<SettingsBloc, SettingsState>(
                       bloc: widget.settingsBloc,
                       builder: (context, settingsState) {
@@ -287,8 +245,6 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
                 ),
               ),
             );
-          },
-        );
       },
     );
   }
@@ -369,45 +325,6 @@ class _LanguageSettingsPageState extends State<LanguageSettingsPage>
                 const Icon(Icons.check_circle, size: 16, color: AppColors.saffron),
             ],
           ),
-        ),
-      ),
-    );
-  }
-
-  Widget _buildScriptOption({
-    required String title,
-    required String subtitle,
-    bool isSelected = false,
-    VoidCallback? onTap,
-  }) {
-    return InkWell(
-      onTap: onTap,
-      borderRadius: BorderRadius.circular(12),
-      child: Container(
-        margin: const EdgeInsets.only(bottom: 8),
-        padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(
-          color: isSelected ? AppColors.saffronLight.withValues(alpha: 0.5) : AppColors.cardAlt,
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(
-            color: isSelected ? AppColors.saffron : AppColors.border,
-          ),
-        ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(title, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: AppColors.textPrimary)),
-                  Text(subtitle, style: const TextStyle(fontSize: 9, color: AppColors.textMuted)),
-                ],
-              ),
-            ),
-            if (isSelected)
-              const Icon(Icons.check_circle, size: 16, color: AppColors.saffron),
-          ],
         ),
       ),
     );

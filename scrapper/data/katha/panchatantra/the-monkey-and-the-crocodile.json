@@ -335,5 +335,293 @@
       "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
     ],
     "open_questions": []
-  }
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "scene_number": 1,
+      "canonical_segment_key": "panchatantra.labdhapranasam.monkey-outwits-crocodile-on-river-back.scene_1",
+      "title_en": "The Monkey and the Crocodile — Scene 1",
+      "title_hi": "बंदर और मगरमच्छ — प्रसंग 1",
+      "title_gu": "વાંદરો અને મગર — પ્રસંગ 1",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "6a99e39a-dad9-4a84-857d-d4bc95a01233",
+            "type": "paragraph",
+            "text": "Upon the banks of the sea-flowing river grew an immense rose-apple tree bearing sweet, juicy purple fruit. In its leafy boughs lived Raktamukha, an agile monkey, who spent his days enjoying the ripe fruit and cool breezes."
+          },
+          {
+            "id": "0511e13a-5dce-4de6-a460-d27892f03860",
+            "type": "paragraph",
+            "text": "A crocodile named Karalamukha crawled ashore to rest beneath the tree. The friendly monkey welcomed him and tossed down succulent rose-apples. A warm bond formed, and the crocodile returned daily to converse with the monkey, carrying sweet fruit home to his wife."
+          },
+          {
+            "id": "677df7f7-c279-4ae7-8892-663066764d4f",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-1-jamun-tree",
+            "altText": "A friendly monkey tossing purple rose-apples from an overhanging branch to a crocodile resting on the riverbank.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoADTpNB+s2Tc3PhgAD+8dQ83ZCoZP4usYxvDBsAWw1mLViavWJtv9iFAUuPjagOGFPkXmVCaMWosHD+roeT9FGDgAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "d6ea7e8b-2f1b-4af1-a42c-9c9d1cf25a26",
+            "type": "paragraph",
+            "text": "एक विशाल नदी के तट पर जामुन का एक बड़ा पेड़ था, जो मीठे और रसीले फलों से लदा रहता था। उस पेड़ पर रक्तमुख नाम का एक चतुर बंदर रहता था।"
+          },
+          {
+            "id": "660d6b70-b2b6-4593-9762-348fde6f6c11",
+            "type": "paragraph",
+            "text": "करालमुख नाम का एक मगरमच्छ नदी से निकलकर उस पेड़ की छांव में आराम करने आया। बंदर ने उसका स्वागत किया और उसे मीठे जामुन खाने को दिए। दोनों में गहरी मित्रता हो गई और मगरमच्छ रोज फल खाकर अपनी पत्नी के लिए भी ले जाने लगा।"
+          },
+          {
+            "id": "e215d69f-fc6f-4335-94e2-1097a618f6c8",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-1-jamun-tree",
+            "altText": "जामुन के पेड़ की डाल पर बैठा बंदर नदी किनारे आराम करते मगरमच्छ को रसीले फल फेंक रहा है।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoADTpNB+s2Tc3PhgAD+8dQ83ZCoZP4usYxvDBsAWw1mLViavWJtv9iFAUuPjagOGFPkXmVCaMWosHD+roeT9FGDgAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "93657e80-c241-4fe9-afcc-77765d6be793",
+            "type": "paragraph",
+            "text": "નદીના કાંઠે જાંબુનું એક વિશાળ વૃક્ષ હતું, જે મીઠાં અને રસદાર જાંબુઓથી લદાયેલું રહેતું હતું. તેના પર રક્તમુખ નામનો એક ચતુર વાંદરો રહેતો હતો."
+          },
+          {
+            "id": "066b500a-e421-48d7-a3ed-8c870aead30f",
+            "type": "paragraph",
+            "text": "કરાલમુખ નામનો મગર પાણીમાંથી બહાર આવીને વૃક્ષ નીચે વિસામો લેતો. વાંદરાએ તેને મીઠાં જાંબુ ખવડાવ્યાં, જેથી બંને વચ્ચે ગાઢ મૈત્રી બંધાઈ ગઈ. મગર રોજ જાંબુ ખાઈને પત્ની માટે પણ લઈ જતો."
+          },
+          {
+            "id": "318249d6-543e-4897-bcd7-0b244f641b8c",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-1-jamun-tree",
+            "altText": "જાંબુના વૃક્ષની ડાળી પરથી નદી કિનારે બેઠેલા મગરને મીઠાં ફળ ફેંકતો વાંદરો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoADTpNB+s2Tc3PhgAD+8dQ83ZCoZP4usYxvDBsAWw1mLViavWJtv9iFAUuPjagOGFPkXmVCaMWosHD+roeT9FGDgAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 2,
+      "canonical_segment_key": "panchatantra.labdhapranasam.monkey-outwits-crocodile-on-river-back.scene_2",
+      "title_en": "The Monkey and the Crocodile — Scene 2",
+      "title_hi": "बंदर और मगरमच्छ — प्रसंग 2",
+      "title_gu": "વાંદરો અને મગર — પ્રસંગ 2",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "fa82a74c-6e76-4c1f-9051-dda4abfed8ac",
+            "type": "paragraph",
+            "text": "When the crocodile's wife tasted the luscious fruit, she was overcome by dark covetousness. She demanded that her husband bring her the monkey's heart, arguing that a creature who ate such sweet nectar every day must have a heart full of sweetest ambrosia."
+          },
+          {
+            "id": "604ed13f-dfa3-4b8d-83fe-f237a3bc14fe",
+            "type": "paragraph",
+            "text": "Though torn by grief, the crocodile yielded to his wife's threats. He invited Raktamukha to visit his island home for a lavish feast, offering to carry him across the wide river upon his back."
+          },
+          {
+            "id": "c62c7648-443d-4c07-a5b3-9c64d4a4aa63",
+            "type": "paragraph",
+            "text": "Midway across the waters, where the current ran deep and swift, the guilt-ridden crocodile confessed his treachery, revealing that he was taking the monkey so his wife could devour his heart."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f801",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-2-river-confession",
+            "altText": "Midway across a wide deep river, the monkey rides the crocodile's back while the crocodile confesses his treachery.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4APtFYpEuoJSOhsAgBABoJYgCdMoMpAEmNF4aAAP7xzchLU8NebiSKPc/iId4Ct7Hv7VNbosZdFxOOhZqwb3F3stpxo8tZjMXgAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "55c88b95-ef59-4347-81c2-5f496231be0a",
+            "type": "paragraph",
+            "text": "मीठे जामुन खाकर मगरमच्छ की पत्नी के मन में लालच आ गया। उसने हठ किया कि रोज इतने मीठे फल खाने वाले बंदर का हृदय कितना मीठा होगा, इसलिए उसे बंदर का कलेजा ही खाना है।"
+          },
+          {
+            "id": "f54100dd-71c1-47f9-ba0b-a830432fa1ed",
+            "type": "paragraph",
+            "text": "पत्नी के दबाव में आकर मगरमच्छ ने बंदर को अपने घर दावत पर बुलाया और उसे नदी पार कराने के लिए अपनी पीठ पर बिठा लिया।"
+          },
+          {
+            "id": "0469a105-1489-40da-aff5-24ae793dcb49",
+            "type": "paragraph",
+            "text": "जब वे गहरे पानी के बीच पहुंचे, तो मगरमच्छ ने पछतावे के साथ सच बता दिया कि वह उसकी जान लेने और अपनी पत्नी को उसका कलेजा खिलाने ले जा रहा है।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f802",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-2-river-confession",
+            "altText": "नदी के अथाह गहरे पानी में मगरमच्छ की पीठ पर बैठा बंदर, जहां मगरमच्छ अपना कपट स्वीकार कर रहा है।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4APtFYpEuoJSOhsAgBABoJYgCdMoMpAEmNF4aAAP7xzchLU8NebiSKPc/iId4Ct7Hv7VNbosZdFxOOhZqwb3F3stpxo8tZjMXgAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "5337a557-2599-4c0b-aca5-5a6f0da4005a",
+            "type": "paragraph",
+            "text": "દરરોજ મીઠાં જાંબુ ખાનારી મગરીના મનમાં લોભ જાગ્યો. તેણે જીદ પકડી કે રોજ આવાં અમૃત જેવાં ફળ ખાનાર વાંદરાનું કાળજું કેટલું મીઠું હશે, તેથી તેને વાંદરાનું કાળજું જ ખાવું છે."
+          },
+          {
+            "id": "e0ddf4ba-efbc-48b1-9d8c-4c455de07cf9",
+            "type": "paragraph",
+            "text": "પત્નીના હઠ સામે લાચાર થઈને મગરે વાંદરાને પોતાના ઘરે ભોજનનું આમંત્રણ આપ્યું અને તેને નદી પાર કરાવવા પીઠ પર બેસાડી લીધો."
+          },
+          {
+            "id": "5547e53b-737d-4412-bb90-5cab4c059185",
+            "type": "paragraph",
+            "text": "નદીની મધ્યમાં પહોંચતાં મગરે પસ્તાવા સાથે સાચું રહસ્ય કહી દીધું કે તે તેની પત્ની માટે તેનું કાળજું લેવા જઈ રહ્યો છે."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f803",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-2-river-confession",
+            "altText": "નદીની અધવચ્ચે ઊંડા પાણીમાં મગરની પીઠ પર બેઠેલો વાંદરો અને પસ્તાવો કરતો મગર.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4APtFYpEuoJSOhsAgBABoJYgCdMoMpAEmNF4aAAP7xzchLU8NebiSKPc/iId4Ct7Hv7VNbosZdFxOOhZqwb3F3stpxo8tZjMXgAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 3,
+      "canonical_segment_key": "panchatantra.labdhapranasam.monkey-outwits-crocodile-on-river-back.scene_3",
+      "title_en": "The Monkey and the Crocodile — Scene 3",
+      "title_hi": "बंदर और मगरमच्छ — प्रसंग 3",
+      "title_gu": "વાંદરો અને મગર — પ્રસંગ 3",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "c0648c35-8f5a-4711-92af-499233df557e",
+            "type": "paragraph",
+            "text": "Keeping his composure, Raktamukha calmly replied that he would gladly sacrifice his life for a friend's happiness, but explained that monkeys keep their hearts hanging safely in the branches of the rose-apple tree. He urged the foolish crocodile to turn back so they could retrieve it."
+          },
+          {
+            "id": "5977c7ee-e824-47de-aebf-7f4165361967",
+            "type": "paragraph",
+            "text": "The credulous crocodile swam back to shore. The instant they touched the riverbank, the monkey leaped high into the safety of his boughs, laughing at the crocodile's folly and severing all ties with the traitor."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f998",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-3-tree-escape",
+            "altText": "The monkey safe in the high boughs of the rose-apple tree laughing down at the foolish crocodile stranded in the river shallows.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYgCdMoMxgEmf7u7D32PdQoAA/vHUPN9UycpYBZ1tXltvYPZ2+C5ic0og3rroClniqGIVI2kKapOzex8FIlL0iOsmDgAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp"
+          },
+          {
+            "id": "2d1941eb-cde2-45b3-9026-f72edb7d4bf5",
+            "type": "quote",
+            "text": "He who keeps his presence of mind in unexpected peril overcomes the treachery of false companions.",
+            "attribution": "Vishnu Sharma, Panchatantra (Labdhapranasam)"
+          }
+        ],
+        "hi": [
+          {
+            "id": "94b78236-823c-4a4b-808f-dc69d87cafb8",
+            "type": "paragraph",
+            "text": "बंदर ने घबराए बिना शांत भाव से कहा कि वह तो खुशी से अपना कलेजा भेंट कर देता, किंतु बंदर अपने कलेजे को जामुन के पेड़ की कोटर में सुरक्षित रखते हैं। उसने कहा कि कलेजा लाने के लिए तुरंत पेड़ की ओर लौटना पड़ेगा।"
+          },
+          {
+            "id": "efbf58b9-e68b-42dd-a501-a410ca07d59b",
+            "type": "paragraph",
+            "text": "मूर्ख मगरमच्छ बंदर की बात मानकर किनारे की ओर लौट आया। किनारा आते ही बंदर उछलकर पेड़ की डाल पर जा बैठा और मगरमच्छ की मूर्खता पर हंसते हुए उसने दुष्ट से संबंध तोड़ लिए।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f999",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-3-tree-escape",
+            "altText": "पेड़ की सुरक्षित ऊंची डाल से नीचे पानी में खड़े मूर्ख मगरमच्छ पर हंसता हुआ बंदर।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYgCdMoMxgEmf7u7D32PdQoAA/vHUPN9UycpYBZ1tXltvYPZ2+C5ic0og3rroClniqGIVI2kKapOzex8FIlL0iOsmDgAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp"
+          },
+          {
+            "id": "c88c6191-3b8e-447d-80bb-3a08e87ff6d2",
+            "type": "quote",
+            "text": "संकट के समय जो अपनी बुद्धि और धैर्य नहीं खोता, वह विश्वासघाती शत्रु के चंगुल से भी सुरक्षित निकल आता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (लब्धप्रणाशम्)"
+          }
+        ],
+        "gu": [
+          {
+            "id": "3b55dc20-c7f5-46e7-852d-3ee7abb2bcfb",
+            "type": "paragraph",
+            "text": "વાંદરાએ જરાય વિચલિત થયા વિના સ્વસ્થતાથી કહ્યું કે તે તો હોંશે હોંશે કાળજું આપી દેત, પણ વાંદરાઓ પોતાનું કાળજું ઝાડની બખોલમાં સાચવી રાખે છે. તેણે કહ્યું કે કાળજું લેવા પાછા કાંઠે જવું પડશે."
+          },
+          {
+            "id": "db16f1a0-00dd-440c-9022-e3aadddeaa65",
+            "type": "paragraph",
+            "text": "મૂર્ખ મગર પાછો કિનારા તરફ વળ્યો. કાંઠો આવતાં જ વાંદરો કૂદીને ઝાડની ઊંચી ડાળ પર ચડી ગયો અને વિશ્વાસઘાતી મગર સાથેનો સંબંધ હંમેશ માટે કાપી નાખ્યો."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f800",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:monkey-croc-scene-3-tree-escape",
+            "altText": "વૃક્ષની ઊંચી ડાળી પર સુરક્ષિત ચડીને નીચે લાચાર મગર પર હસતો ચતુર વાંદરો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYgCdMoMxgEmf7u7D32PdQoAA/vHUPN9UycpYBZ1tXltvYPZ2+C5ic0og3rroClniqGIVI2kKapOzex8FIlL0iOsmDgAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp"
+          },
+          {
+            "id": "16007a3f-c732-4eda-a53d-49ee35cea9b5",
+            "type": "quote",
+            "text": "મુશ્કેલ સંકટમાં પણ જે હાજરબુદ્ધિ જાળવી રાખે છે, તે કપટી મિત્રના ષડયંત્રમાંથી પોતાનો જીવ બચાવી લે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (લબ્ધપ્રણાશમ્)"
+          }
+        ]
+      }
+    }
+  ]
 }
