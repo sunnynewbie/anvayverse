@@ -46,21 +46,25 @@ class KathaStory extends Equatable {
   });
 
   String getTitle(String lang) {
-    if (lang == 'gu') return titleGu;
-    if (lang == 'hi') return titleHi;
-    return titleEn;
+    if (lang == 'gu') return titleGu.isNotEmpty ? titleGu : (titleEn.isNotEmpty ? titleEn : titleHi);
+    if (lang == 'hi') return titleHi.isNotEmpty ? titleHi : (titleEn.isNotEmpty ? titleEn : titleGu);
+    if (lang == 'en') return titleEn.isNotEmpty ? titleEn : (titleGu.isNotEmpty ? titleGu : titleHi);
+    // Regional script fallback (sa, mr, etc. prioritize Hindi/Devanagari, then Gujarati, then English)
+    return titleHi.isNotEmpty ? titleHi : (titleGu.isNotEmpty ? titleGu : titleEn);
   }
 
   String getIntroduction(String lang) {
-    if (lang == 'gu') return introductionGu;
-    if (lang == 'hi') return introductionHi;
-    return introductionEn;
+    if (lang == 'gu') return introductionGu.isNotEmpty ? introductionGu : (introductionEn.isNotEmpty ? introductionEn : introductionHi);
+    if (lang == 'hi') return introductionHi.isNotEmpty ? introductionHi : (introductionEn.isNotEmpty ? introductionEn : introductionGu);
+    if (lang == 'en') return introductionEn.isNotEmpty ? introductionEn : (introductionGu.isNotEmpty ? introductionGu : introductionHi);
+    return introductionHi.isNotEmpty ? introductionHi : (introductionGu.isNotEmpty ? introductionGu : introductionEn);
   }
 
   String getRetellingNote(String lang) {
-    if (lang == 'gu') return retellingNoteGu;
-    if (lang == 'hi') return retellingNoteHi;
-    return retellingNoteEn;
+    if (lang == 'gu') return retellingNoteGu.isNotEmpty ? retellingNoteGu : (retellingNoteEn.isNotEmpty ? retellingNoteEn : retellingNoteHi);
+    if (lang == 'hi') return retellingNoteHi.isNotEmpty ? retellingNoteHi : (retellingNoteEn.isNotEmpty ? retellingNoteEn : retellingNoteGu);
+    if (lang == 'en') return retellingNoteEn.isNotEmpty ? retellingNoteEn : (retellingNoteGu.isNotEmpty ? retellingNoteGu : retellingNoteHi);
+    return retellingNoteHi.isNotEmpty ? retellingNoteHi : (retellingNoteGu.isNotEmpty ? retellingNoteGu : retellingNoteEn);
   }
 
   factory KathaStory.fromJson(Map<String, dynamic> json) {

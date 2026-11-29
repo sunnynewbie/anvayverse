@@ -22,16 +22,18 @@ class AppLocalizations {
     'gu': {
       'appName': 'અન્વય',
       'appNameSub': 'ANVAY',
-      'appTagline': 'શાશ્વત મંત્રો, સ્તોત્ર અને આરતી ભંડાર',
+      'appTagline': 'સચિત્ર ભારતીય કથા વિશ્વ',
       'tabHome': 'ગૃહ',
+      'tabWorlds': 'વિશ્વ',
       'tabDeities': 'દેવ દર્શન',
       'tabLibrary': 'સંગ્રહ',
       'tabNiyam': 'નિત્ય નિયમ',
       'tabSearch': 'શોધો',
+      'tabSaved': 'સાચવેલ',
       'tabSettings': 'સેટિંગ્સ',
       'startChanting': 'પાઠ શરૂ કરો',
       'recite': 'વાંચો',
-      'offlineReady': '૪૫ રચનાઓ ઑફલાઇન',
+      'offlineReady': '૭૫+ કથાઓ ઑફલાઇન',
       'viewAll': 'બધા જુઓ',
       'categories': 'પ્રકાર અનુસાર સંગ્રહ',
       'allWorks': 'સંપૂર્ણ ગ્રંથાલય',
@@ -46,7 +48,7 @@ class AppLocalizations {
       'interfaceLanguage': 'એપ ઇન્ટરફેસ ભાષા (7 Indian + English)',
       'scriptDisplay': 'પૂજા વાચક લિપિ પ્રદર્શન',
       'keepAwake': 'સ્ક્રીન હંમેશા ચાલુ રાખો',
-      'keepAwakeDesc': 'પૂજા પાઠ દરમિયાન સ્ક્રીન બંધ ન થાય',
+      'keepAwakeDesc': 'કથા વાંચતી વખતે સ્ક્રીન ચાલુ રહેશે',
       'autoScroll': 'આપોઆપ સ્ક્રોલ (Auto-Scroll)',
       'autoScrollDesc': 'વાચક ખોલતાં જ શાંત ગતિએ સ્ક્રોલ શરૂ કરો',
       'autoSync': '૧૬ પવિત્ર પેક ઓટો-સિંક',
@@ -84,7 +86,7 @@ class AppLocalizations {
       'viewDeity': 'દર્શન કરો →',
       'sacredQuote': '॥ મન પવિત્ર રાખવું એ જ સર્વોત્તમ પૂજા છે ॥',
       'sacredQuoteSub': 'જ્યાં ભક્તિ ત્યાં પરમાત્માનો વાસ',
-      'sadhanaSections': 'સાધના અને વાચક સેટિંગ્સ',
+      'sadhanaSections': 'વાચક સેટિંગ્સ',
       'noPoojaSelected': 'કોઈ રચના પસંદ કરેલ નથી.',
       'wakeLock': 'વેક-લૉક: ',
       'wakeLockOn': 'ચાલુ ●',
@@ -93,7 +95,8 @@ class AppLocalizations {
       'scriptEnglish': 'English',
       'primaryLang': 'મૂળ',
       'langAvailable': 'ભાષાઓ ઉપલબ્ધ',
-      'langDesc': 'પસંદ કરેલ ભાષામાં સમગ્ર એપ અને સ્તોત્ર શીર્ષકો દર્શાવવામાં આવશે.',
+      'langDesc':
+          'પસંદ કરેલ ભાષામાં સમગ્ર એપ અને સ્તોત્ર શીર્ષકો દર્શાવવામાં આવશે.',
       'scriptOriginal': 'મૂળ લિપિ (પરંપરાગત)',
       'routinePaath': 'પાઠ સેટ',
       'minuteShort': 'મિ.',
@@ -131,27 +134,35 @@ class AppLocalizations {
       'privacyPolicySub': 'ગૂગલ પ્લે સ્ટોર ડેટા સેફ્ટી પ્રમાણિત',
       'playCertifiedBadge': 'Play પ્રમાણિત',
       'devoteePrivacyPledge': 'ભક્ત ગોપનીયતા સંકલ્પ',
-      'privacyPledgeDesc': 'ANVAY ગૂગલ પ્લે સ્ટોરની કડક સુરક્ષા માર્ગદર્શિકા અનુસાર સંપૂર્ણ પ્રમાણિત છે. તમારી કોઈ અંગત પૂજા કે સાધના માહિતી ક્યારેય એકત્રિત કે વેચવામાં આવતી નથી.',
+      'privacyPledgeDesc':
+          'ANVAY ગૂગલ પ્લે સ્ટોરની કડક સુરક્ષા માર્ગદર્શિકા અનુસાર સંપૂર્ણ પ્રમાણિત છે. તમારી કોઈ અંગત પૂજા કે સાધના માહિતી ક્યારેય એકત્રિત કે વેચવામાં આવતી નથી.',
       'zeroAds': 'ઝીરો જાહેરાતો (Zero Ads)',
       'offlineCapable': '૧૦૦% ઑફલાઇન સક્ષમ',
       'noTracking': 'કોઈ ટ્રેકિંગ કૂકીઝ નહિ',
       'secureStorage': 'સ્થાનિક સ્ટોરેજ સુરક્ષિત',
       'dataSafetyHeader': 'ગૂગલ પ્લે ડેટા સેફ્ટી (Data Safety)',
       'noAccountRequired': 'કોઈ વ્યક્તિગત એકાઉન્ટ જરૂરી નથી',
-      'noAccountDesc': 'તમે કોઈપણ ઈમેલ કે ફોન નંબર વિના તમામ સ્તોત્રો, મંત્રો અને આરતીઓ વાંચી શકો છો.',
+      'noAccountDesc':
+          'તમે કોઈપણ ઈમેલ કે ફોન નંબર વિના તમામ સ્તોત્રો, મંત્રો અને આરતીઓ વાંચી શકો છો.',
       'encryptedInTransit': 'ટ્રાન્ઝિટમાં એન્ક્રિપ્ટેડ (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'સર્વર સાથે થતી તમામ API વિનંતીઓ HTTPS / TLS સુરક્ષા કવચ દ્વારા સુરક્ષિત છે.',
+      'encryptedDesc':
+          'સર્વર સાથે થતી તમામ API વિનંતીઓ HTTPS / TLS સુરક્ષા કવચ દ્વારા સુરક્ષિત છે.',
       'dataDeletionRight': 'ડેટા ડિલીટ કરવાનો સંપૂર્ણ અધિકાર',
-      'dataDeletionDesc': 'તમારા સ્થાનિક નિત્ય નિયમ અને વાંચન પસંદગીઓ તમે ઇચ્છો ત્યારે સાફ કરી શકો છો.',
+      'dataDeletionDesc':
+          'તમારા સ્થાનિક નિત્ય નિયમ અને વાંચન પસંદગીઓ તમે ઇચ્છો ત્યારે સાફ કરી શકો છો.',
       'permissionsHeader': 'એન્ડ્રોઇડ પરમિશન નિયંત્રણ (Permissions)',
       'wakeLockPerm': 'સ્ક્રીન વેક-લૉક (WAKE_LOCK)',
-      'wakeLockPermDesc': 'પૂજા કે પાઠ વાંચન સમયે સ્ક્રીન બંધ ન થવા દેવા માટે વૈકલ્પિક રીતે વપરાય છે.',
-      'negativePermissionCard': 'સંપૂર્ણ સુરક્ષિત માળખું: આ એપ ક્યારેય તમારું લોકેશન, કેમેરા, માઇક્રોફોન કે કોન્ટેક્ટ્સ વાંચવાની મંજૂરી માંગતી નથી.',
+      'wakeLockPermDesc':
+          'પૂજા કે પાઠ વાંચન સમયે સ્ક્રીન બંધ ન થવા દેવા માટે વૈકલ્પિક રીતે વપરાય છે.',
+      'negativePermissionCard':
+          'સંપૂર્ણ સુરક્ષિત માળખું: આ એપ ક્યારેય તમારું લોકેશન, કેમેરા, માઇક્રોફોન કે કોન્ટેક્ટ્સ વાંચવાની મંજૂરી માંગતી નથી.',
       'legalHeader': 'કાનૂની દસ્તાવેજો અને સ્ત્રોતો',
       'canonicalAttribution': 'શાસ્ત્રોક્ત સ્ત્રોતો (Canonical Sources)',
-      'canonicalAttributionDesc': 'મહર્ષિ વેદવ્યાસ, આદિ શંકરાચાર્ય, ગોસ્વામી તુલસીદાસજી પ્રમાણિત પાઠ',
+      'canonicalAttributionDesc':
+          'મહર્ષિ વેદવ્યાસ, આદિ શંકરાચાર્ય, ગોસ્વામી તુલસીદાસજી પ્રમાણિત પાઠ',
       'contactHeader': 'સંપર્ક અને ફરિયાદ નિવારણ (Grievance Redressal)',
-      'contactOfficerDesc': 'જો તમને ગોપનીયતા અથવા શાસ્ત્ર શુદ્ધતા વિશે કોઈ પ્રશ્ન હોય, તો અમારા Data Protection Officer નો સંપર્ક કરો:',
+      'contactOfficerDesc':
+          'જો તમને ગોપનીયતા અથવા શાસ્ત્ર શુદ્ધતા વિશે કોઈ પ્રશ્ન હોય, તો અમારા Data Protection Officer નો સંપર્ક કરો:',
       'copyEmail': 'કોપી કરો',
       'copied': 'ઈમેલ કોપી થયો',
       'termsOfUse': 'વપરાશની શરતો (Terms of Use)',
@@ -165,7 +176,8 @@ class AppLocalizations {
       'clearDataBtn': 'ડેટા સાફ કરો',
       'clearDataSub': 'તમામ સ્થાનિક સેટિંગ્સ રિસેટ',
       'confirmClearTitle': 'શું તમે સ્થાનિક ડેટા સાફ કરવા માંગો છો?',
-      'confirmClearDesc': 'આનાથી તમારા સાચવેલા વાંચન સેટિંગ્સ અને નિત્ય નિયમ રિસેટ થશે.',
+      'confirmClearDesc':
+          'આનાથી તમારા સાચવેલા વાંચન સેટિંગ્સ અને નિત્ય નિયમ રિસેટ થશે.',
       'cancel': 'રદ કરો',
       'confirm': 'સાફ કરો',
       'dataClearedSuccess': 'તમામ સ્થાનિક ડેટા સફળતાપૂર્વક સાફ થયો.',
@@ -173,13 +185,16 @@ class AppLocalizations {
       'notificationPerm': 'સંધ્યા અને પ્રાતઃ રીમાઇન્ડર',
       'notificationPermDesc': 'નિત્ય નિયમ સમય અને તિથિ સૂચના માટે જરૂરી છે.',
       'foregroundAudioPerm': 'બેકગ્રાઉન્ડ શ્રવણ સેવા',
-      'foregroundAudioPermDesc': 'સ્તોત્ર શ્રવણ ચાલુ રાખવા માટે જ્યારે એપ બેકગ્રાઉન્ડમાં હોય.',
+      'foregroundAudioPermDesc':
+          'સ્તોત્ર શ્રવણ ચાલુ રાખવા માટે જ્યારે એપ બેકગ્રાઉન્ડમાં હોય.',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'ગૃહ પૃષ્ઠ',
+      'semanticsTabWorlds': 'કથા વિશ્વ',
       'semanticsTabDeities': 'સર્વ દેવ દર્શન',
       'semanticsTabLibrary': 'સંપૂર્ણ સંગ્રહ',
       'semanticsTabNiyam': 'દૈનિક નિત્ય નિયમ',
       'semanticsTabSearch': 'શોધ પૃષ્ઠ',
+      'semanticsTabSaved': 'સાચવેલી કથાઓ',
       'semanticsTabSettings': 'સેટિંગ્સ',
       'readWorkHint': 'સંપૂર્ણ પાઠ વાંચવા માટે',
       'openReaderHint': 'સંપૂર્ણ વાંચન મોડ ખોલવા માટે',
@@ -228,20 +243,44 @@ class AppLocalizations {
       'kathaSemanticsUniverseCard': 'આ સંગ્રહની કથાઓ જોવા માટે ટેપ કરો',
       'kathaSemanticsBanner': 'કથા વિભાગ ખોલવા માટે ટેપ કરો',
       'kathaSemanticsUnavailable': 'હાલમાં અનુપલબ્ધ',
+      // KATHA Reader Overhaul Keys
+      'kathaReaderSwipeToContinue': 'આગળ વાંચવા ઉપર સ્વાઇપ કરો',
+      'kathaReaderSwipeForNextStory': 'આગળની કથા માટે ઉપર સ્વાઇપ કરો',
+      'kathaReaderNextUp': 'આગળની કથા',
+      'kathaReaderReadNextStory': 'આગળની કથા વાંચો',
+      'kathaReaderWisdomUnlocked': 'ગાથા પરિપૂર્ણ!',
+      'kathaReaderCompleted': 'સંપૂર્ણ',
+      'kathaReaderScenesRead': 'દ્રશ્યો વાંચ્યા',
+      'kathaReaderReadAgain': 'ફરી વાંચો',
+      'kathaReaderAllStories': 'સમગ્ર સંગ્રહ',
+      'kathaReaderShareCard': 'સ્ટોરી કાર્ડ શેર કરો',
+      'kathaReaderSharing': 'કથા શેર કરી રહ્યાં છીએ...',
+      'kathaReaderShareReady': 'સ્ટોરી કાર્ડ શેર માટે તૈયાર છે!',
+      'kathaReaderSaveScene': 'સાચવો',
+      'kathaReaderBookmarkScene': 'બુકમાર્ક કરો',
+      'kathaReaderRemoveBookmark': 'બુકમાર્ક હટાવો',
+      'kathaReaderShare': 'શેર',
+      'kathaReaderAdjustFont': 'ફોન્ટ કદ બદલો',
+      'kathaReaderReport': 'ભૂલ',
+      'kathaReaderReportIssue': 'ભૂલ જણાવો',
+      'kathaReaderClose': 'વાચક બંધ કરો',
+      'kathaReaderCloseCompletion': 'બંધ કરો',
     },
     'hi': {
       'appName': 'अन्वय',
       'appNameSub': 'ANVAY',
-      'appTagline': 'शाश्वत मंत्र, स्तोत्र एवं आरती भंडार',
+      'appTagline': 'सचित्र भारतीय कथा विश्व',
       'tabHome': 'गृह',
+      'tabWorlds': 'कथा विश्व',
       'tabDeities': 'देव दर्शन',
       'tabLibrary': 'संग्रह',
       'tabNiyam': 'नित्य नियम',
       'tabSearch': 'खोजें',
+      'tabSaved': 'सहेजे गए',
       'tabSettings': 'सेटिंग्स',
       'startChanting': 'पाठ आरंभ करें',
       'recite': 'पढ़ें',
-      'offlineReady': '४५ रचनाएँ ऑफ़लाइन',
+      'offlineReady': '७५+ कथाएं ऑफ़लाइन',
       'viewAll': 'सभी देखें',
       'categories': 'प्रकार अनुसार संग्रह',
       'allWorks': 'संपूर्ण ग्रंथालय',
@@ -256,7 +295,7 @@ class AppLocalizations {
       'interfaceLanguage': 'ऐप इंटरफ़ेस भाषा (7 Indian + English)',
       'scriptDisplay': 'पूजा वाचक लिपि प्रदर्शन',
       'keepAwake': 'स्क्रीन सदैव चालू रखें',
-      'keepAwakeDesc': 'पूजा पाठ के समय स्क्रीन बंद न हो',
+      'keepAwakeDesc': 'कथा पढ़ते समय स्क्रीन चालू रहेगी',
       'autoScroll': 'स्वचालित स्क्रॉल (Auto-Scroll)',
       'autoScrollDesc': 'पाठ खोलते ही शांत गति से स्क्रॉल करें',
       'autoSync': '१६ पावन पैक ऑटो-सिंक',
@@ -293,7 +332,7 @@ class AppLocalizations {
       'viewDeity': 'दर्शन करें →',
       'sacredQuote': '॥ मन पवित्र रखना ही सर्वोत्तम पूजा है ॥',
       'sacredQuoteSub': 'जहाँ भक्ति वहाँ परमात्मा का वास',
-      'sadhanaSections': 'साधना एवं वाचक सेटिंग्स',
+      'sadhanaSections': 'पठन सेटिंग्स',
       'noPoojaSelected': 'कोई रचना नहीं चुनी।',
       'wakeLock': 'वेक-लॉक: ',
       'wakeLockOn': 'चालू ●',
@@ -340,55 +379,69 @@ class AppLocalizations {
       'privacyPolicySub': 'गूगल प्ले स्टोर डेटा सुरक्षा प्रमाणित',
       'playCertifiedBadge': 'Play प्रमाणित',
       'devoteePrivacyPledge': 'भक्त गोपनीयता संकल्प',
-      'privacyPledgeDesc': 'ANVAY गूगल प्ले स्टोर के सख्त सुरक्षा नियमों के अनुसार पूर्णतः प्रमाणित है। आपकी कोई भी निजी पूजा या साधना जानकारी कभी एकत्र या बेची नहीं जाती।',
+      'privacyPledgeDesc':
+          'ANVAY गूगल प्ले स्टोर के सख्त सुरक्षा नियमों के अनुसार पूर्णतः प्रमाणित है। आपकी कोई भी निजी पूजा या साधना जानकारी कभी एकत्र या बेची नहीं जाती।',
       'zeroAds': 'शून्य विज्ञापन (Zero Ads)',
       'offlineCapable': '१००% ऑफ़लाइन सक्षम',
       'noTracking': 'कोई ट्रैकिंग कुकीज़ नहीं',
       'secureStorage': 'स्थानीय स्टोरेज सुरक्षित',
       'dataSafetyHeader': 'गूगल प्ले डेटा सुरक्षा (Data Safety)',
       'noAccountRequired': 'किसी खाते की आवश्यकता नहीं',
-      'noAccountDesc': 'आप बिना किसी ईमेल या फ़ोन नंबर के सभी स्तोत्र, मंत्र और आरतियाँ पढ़ सकते हैं।',
+      'noAccountDesc':
+          'आप बिना किसी ईमेल या फ़ोन नंबर के सभी स्तोत्र, मंत्र और आरतियाँ पढ़ सकते हैं।',
       'encryptedInTransit': 'पारगमन में एन्क्रिप्टेड (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'सर्वर के साथ होने वाले सभी API अनुरोध HTTPS / TLS सुरक्षा द्वारा सुरक्षित हैं।',
+      'encryptedDesc':
+          'सर्वर के साथ होने वाले सभी API अनुरोध HTTPS / TLS सुरक्षा द्वारा सुरक्षित हैं।',
       'dataDeletionRight': 'डेटा हटाने का पूर्ण अधिकार',
-      'dataDeletionDesc': 'आपकी स्थानीय प्राथमिकताएं एवं नित्य नियम आप कभी भी साफ़ कर सकते हैं।',
+      'dataDeletionDesc':
+          'आपकी स्थानीय प्राथमिकताएं एवं नित्य नियम आप कभी भी साफ़ कर सकते हैं।',
       'permissionsHeader': 'एंड्रॉइड अनुमतियाँ (Permissions)',
       'wakeLockPerm': 'स्क्रीन वेक-लॉक (WAKE_LOCK)',
-      'wakeLockPermDesc': 'पूजा या पाठ के समय स्क्रीन बंद न होने देने के लिए प्रयुक्त होता है।',
-      'negativePermissionCard': 'पूर्णतः सुरक्षित ढाँचा: यह ऐप कभी भी आपका लोकेशन, कैमरा, माइक्रोफोन या कॉन्टैक्ट्स की अनुमति नहीं मांगता।',
+      'wakeLockPermDesc':
+          'पूजा या पाठ के समय स्क्रीन बंद न होने देने के लिए प्रयुक्त होता है।',
+      'negativePermissionCard':
+          'पूर्णतः सुरक्षित ढाँचा: यह ऐप कभी भी आपका लोकेशन, कैमरा, माइक्रोफोन या कॉन्टैक्ट्स की अनुमति नहीं मांगता।',
       'legalHeader': 'कानूनी दस्तावेज एवं स्रोत',
       'canonicalAttribution': 'शास्त्रोक्त स्रोत (Canonical Sources)',
-      'canonicalAttributionDesc': 'महर्षि वेदव्यास, आदि शंकराचार्य, गोस्वामी तुलसीदासजी प्रमाणित पाठ',
+      'canonicalAttributionDesc':
+          'महर्षि वेदव्यास, आदि शंकराचार्य, गोस्वामी तुलसीदासजी प्रमाणित पाठ',
       'contactHeader': 'संपर्क एवं शिकायत निवारण (Grievance Redressal)',
-      'contactOfficerDesc': 'यदि आपको गोपनीयता या शास्त्र शुद्धता के विषय में कोई प्रश्न हो, तो हमारे Data Protection Officer से संपर्क करें:',
+      'contactOfficerDesc':
+          'यदि आपको गोपनीयता या शास्त्र शुद्धता के विषय में कोई प्रश्न हो, तो हमारे Data Protection Officer से संपर्क करें:',
       'copyEmail': 'कॉपी करें',
       'copied': 'ईमेल कॉपी किया गया',
       'termsOfUse': 'उपयोग की शर्तें (Terms of Use)',
       'termsOfUseSub': 'गैर-व्यावसायिक धार्मिक सेवा लाइसेंस',
       'openSourceSoftware': 'ओपन सोर्स सॉफ्टवेयर (Open Source Software)',
       'openSourceSoftwareSub': 'Flutter, Noto Sans, MongoDB Atlas',
-      'dataManagementHeader': 'डेटा प्रबंधन और उपयोगकर्ता अधिकार (User Control)',
+      'dataManagementHeader':
+          'डेटा प्रबंधन और उपयोगकर्ता अधिकार (User Control)',
       'dataManagementSub': 'GDPR & Digital Personal Data Protection (DPDP)',
       'exportDataBtn': 'डेटा निर्यात करें',
       'exportDataSub': 'नित्य नियम JSON बैकअप',
       'clearDataBtn': 'डेटा साफ़ करें',
       'clearDataSub': 'सभी स्थानीय सेटिंग्स रीसेट करें',
       'confirmClearTitle': 'क्या आप स्थानीय डेटा साफ़ करना चाहते हैं?',
-      'confirmClearDesc': 'इससे आपकी सहेजी गई पठन सेटिंग्स और नित्य नियम रीसेट हो जाएंगे।',
+      'confirmClearDesc':
+          'इससे आपकी सहेजी गई पठन सेटिंग्स और नित्य नियम रीसेट हो जाएंगे।',
       'cancel': 'रद्द करें',
       'confirm': 'साफ़ करें',
       'dataClearedSuccess': 'सभी स्थानीय डेटा सफलतापूर्वक साफ़ कर दिया गया।',
       'dataExportSuccess': 'डेटा बैकअप JSON सफलतापूर्वक तैयार किया गया।',
       'notificationPerm': 'संध्या एवं प्रातः स्मरण (Notifications)',
-      'notificationPermDesc': 'नित्य नियम समय और पावन तिथि सूचना के लिए आवश्यक।',
+      'notificationPermDesc':
+          'नित्य नियम समय और पावन तिथि सूचना के लिए आवश्यक।',
       'foregroundAudioPerm': 'पृष्ठभूमि श्रवण सेवा (Foreground Audio)',
-      'foregroundAudioPermDesc': 'ऐप बंद होने पर भी स्तोत्र ऑडियो निरंतर सुनने के लिए।',
+      'foregroundAudioPermDesc':
+          'ऐप बंद होने पर भी स्तोत्र ऑडियो निरंतर सुनने के लिए।',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'गृह पृष्ठ',
+      'semanticsTabWorlds': 'कथा विश्व',
       'semanticsTabDeities': 'सर्व देव दर्शन',
       'semanticsTabLibrary': 'सम्पूर्ण संग्रह',
       'semanticsTabNiyam': 'दैनिक नित्य नियम',
       'semanticsTabSearch': 'खोज पृष्ठ',
+      'semanticsTabSaved': 'सहेजी गई कथाएं',
       'semanticsTabSettings': 'सेटिंग्स',
       'readWorkHint': 'सम्पूर्ण पाठ पढ़ने के लिए',
       'openReaderHint': 'पूर्ण पठन मोड खोलने के लिए',
@@ -437,6 +490,28 @@ class AppLocalizations {
       'kathaSemanticsUniverseCard': 'इस संग्रह की कथाएँ देखने के लिए टैप करें',
       'kathaSemanticsBanner': 'कथा अनुभाग खोलने के लिए टैप करें',
       'kathaSemanticsUnavailable': 'वर्तमान में अनुपलब्ध',
+      // KATHA Reader Overhaul Keys
+      'kathaReaderSwipeToContinue': 'आगे पढ़ने के लिए ऊपर स्वाइप करें',
+      'kathaReaderSwipeForNextStory': 'अगली कथा के लिए ऊपर स्वाइप करें',
+      'kathaReaderNextUp': 'अगली कथा',
+      'kathaReaderReadNextStory': 'अगली कथा पढ़ें',
+      'kathaReaderWisdomUnlocked': 'गाथा संपूर्ण!',
+      'kathaReaderCompleted': 'संपूर्ण',
+      'kathaReaderScenesRead': 'दृश्य पढ़े',
+      'kathaReaderReadAgain': 'फिर पढ़ें',
+      'kathaReaderAllStories': 'सभी कथाएं',
+      'kathaReaderShareCard': 'स्टोरी कार्ड शेयर करें',
+      'kathaReaderSharing': 'कथा शेयर की जा रही है...',
+      'kathaReaderShareReady': 'स्टोरी कार्ड शेयर के लिए तैयार है!',
+      'kathaReaderSaveScene': 'सहेजें',
+      'kathaReaderBookmarkScene': 'बुकमार्क करें',
+      'kathaReaderRemoveBookmark': 'बुकमार्क हटाएं',
+      'kathaReaderShare': 'शेयर',
+      'kathaReaderAdjustFont': 'फ़ॉन्ट आकार बदलें',
+      'kathaReaderReport': 'रिपोर्ट',
+      'kathaReaderReportIssue': 'समस्या रिपोर्ट करें',
+      'kathaReaderClose': 'रीडर बंद करें',
+      'kathaReaderCloseCompletion': 'बंद करें',
     },
     'sa': {
       'appName': 'अन्वय',
@@ -517,7 +592,8 @@ class AppLocalizations {
       'minuteShort': 'नि.',
       'worksCount': 'पाठः',
       'totalDeities': 'Deities',
-      'apiActive': 'API सम्पर्कः: सक्रियः (MongoDB Atlas Live Sync • 8 Locales)',
+      'apiActive':
+          'API सम्पर्कः: सक्रियः (MongoDB Atlas Live Sync • 8 Locales)',
       'offlineMode': 'ऑफ़लाइन विधिः: १६ सञ्चयाः',
       'serverError': 'सर्वर संयोजन दोषः',
       'cacheError': 'ऑफलाइन दत्तांशः अनुपलब्धः',
@@ -549,27 +625,34 @@ class AppLocalizations {
       'privacyPolicySub': 'गूगल प्ले डेटा सुरक्षा प्रमाणीकृतम्',
       'playCertifiedBadge': 'Play प्रमाणीकृतम्',
       'devoteePrivacyPledge': 'भक्त गोपनीयता संकल्पः',
-      'privacyPledgeDesc': 'ANVAY गूगल प्ले सुरक्षा नियमानुसारेण पूर्णतः प्रमाणीकृतम्। भवतः कोऽपि व्यक्तिगतः पूजा विवरणं नैव संगृह्यते वा विक्रीयते।',
+      'privacyPledgeDesc':
+          'ANVAY गूगल प्ले सुरक्षा नियमानुसारेण पूर्णतः प्रमाणीकृतम्। भवतः कोऽपि व्यक्तिगतः पूजा विवरणं नैव संगृह्यते वा विक्रीयते।',
       'zeroAds': 'विज्ञापनाविरहितम् (Zero Ads)',
       'offlineCapable': 'शतप्रतिशतं ऑफ़लाइन सक्षमम्',
       'noTracking': 'ट्रैकिंग रहितम्',
       'secureStorage': 'स्थानिक संग्रहः सुरक्षितः',
       'dataSafetyHeader': 'गूगल प्ले डेटा सुरक्षा (Data Safety)',
       'noAccountRequired': 'खाता नावश्यकम्',
-      'noAccountDesc': 'भवान् किमपि ईमेलं दूरभाषसंख्यां विना सर्वाणि स्तोत्राणि मन्त्राणि च पठितुं शक्नोति।',
+      'noAccountDesc':
+          'भवान् किमपि ईमेलं दूरभाषसंख्यां विना सर्वाणि स्तोत्राणि मन्त्राणि च पठितुं शक्नोति।',
       'encryptedInTransit': 'सुरक्षित संप्रेषणम् (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'सर्वर-सम्बन्धिताः सर्वे अनुरोधाः HTTPS / TLS सुरक्षिताः सन्ति।',
+      'encryptedDesc':
+          'सर्वर-सम्बन्धिताः सर्वे अनुरोधाः HTTPS / TLS सुरक्षिताः सन्ति।',
       'dataDeletionRight': 'डेटा विलोपनाधिकारः',
-      'dataDeletionDesc': 'भवतः नित्यनियमाः पठनविकल्पाः च यथेच्छं निष्कासयितुं शक्यन्ते।',
+      'dataDeletionDesc':
+          'भवतः नित्यनियमाः पठनविकल्पाः च यथेच्छं निष्कासयितुं शक्यन्ते।',
       'permissionsHeader': 'Android अनुमति नियन्त्रणम्',
       'wakeLockPerm': 'पटल प्रदीपनम् (WAKE_LOCK)',
       'wakeLockPermDesc': 'पूजाकाले पटलपिधाननिवारणाय प्रयुज्यते।',
-      'negativePermissionCard': 'सर्वथा सुरक्षितम्: एषः अनुप्रयोगः भवतः स्थानं, छायाचित्रकं, सम्पर्कसूचीं वा नैव याचते।',
+      'negativePermissionCard':
+          'सर्वथा सुरक्षितम्: एषः अनुप्रयोगः भवतः स्थानं, छायाचित्रकं, सम्पर्कसूचीं वा नैव याचते।',
       'legalHeader': 'विधि दस्तावेजाः स्रोतांसि च',
       'canonicalAttribution': 'शास्त्रोक्त स्रोतांसि (Canonical Sources)',
-      'canonicalAttributionDesc': 'महर्षि वेदव्यास, आदि शङ्कराचार्य, गोस्वामी तुलसीदास प्रमाणीकृतः पाठः',
+      'canonicalAttributionDesc':
+          'महर्षि वेदव्यास, आदि शङ्कराचार्य, गोस्वामी तुलसीदास प्रमाणीकृतः पाठः',
       'contactHeader': 'सम्पर्कः तक्रार निवारणं च',
-      'contactOfficerDesc': 'गोपनीयताविषये शङ्का अस्ति चेत् Data Protection Officer इत्यस्मै सम्पर्कं कुर्वन्तु:',
+      'contactOfficerDesc':
+          'गोपनीयताविषये शङ्का अस्ति चेत् Data Protection Officer इत्यस्मै सम्पर्कं कुर्वन्तु:',
       'copyEmail': 'प्रतिलिपिं कुरु',
       'copied': 'ईमेल प्रतिलिपि कृता',
       'termsOfUse': 'उपयोगनियमाः (Terms of Use)',
@@ -583,7 +666,8 @@ class AppLocalizations {
       'clearDataBtn': 'दत्तांशं मार्जयतु',
       'clearDataSub': 'सर्वाः स्थानीयसंस्थापनाः पुनः स्थापयतु',
       'confirmClearTitle': 'किं भवान् स्थानीयदत्तांशं मार्जयितुम् इच्छति?',
-      'confirmClearDesc': 'अनेन भवतः रक्षितपठनसंस्थापनानि नित्यनियमाश्च पुनः स्थापिताः भविष्यन्ति।',
+      'confirmClearDesc':
+          'अनेन भवतः रक्षितपठनसंस्थापनानि नित्यनियमाश्च पुनः स्थापिताः भविष्यन्ति।',
       'cancel': 'त्यजतु',
       'confirm': 'मार्जयतु',
       'dataClearedSuccess': 'सर्वः स्थानीयदत्तांशः सफलतापूर्वकं मार्जितः।',
@@ -591,7 +675,8 @@ class AppLocalizations {
       'notificationPerm': 'सन्ध्या-प्रातः-स्मरणम् (Notifications)',
       'notificationPermDesc': 'नित्यनियमसमयस्य पावनतिथिसूचनायै आवश्यकम्।',
       'foregroundAudioPerm': 'पृष्ठभूमि-श्रावणसेवा (Foreground Audio)',
-      'foregroundAudioPermDesc': 'यदा याचना पृष्ठभूमौ भवति तदापि स्तोत्रश्रवणं निरन्तरं कर्तुम्।',
+      'foregroundAudioPermDesc':
+          'यदा याचना पृष्ठभूमौ भवति तदापि स्तोत्रश्रवणं निरन्तरं कर्तुम्।',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'गृहपृष्ठम्',
       'semanticsTabDeities': 'सर्वदेवदर्शनम्',
@@ -661,7 +746,8 @@ class AppLocalizations {
       'searchTitle': 'शोधा (Search)',
       'searchSubtitle': 'गुजराती किंवा English उच्चाराने शोधा',
       'nityaNiyamTitle': 'दैनिक नित्य नियम आणि साधना',
-      'nityaNiyamSubtitle': 'आपला दैनिक सकाळ-संध्याकाळ पाठाचा क्रम आणि ऑफलाइन संग्रह',
+      'nityaNiyamSubtitle':
+          'आपला दैनिक सकाळ-संध्याकाळ पाठाचा क्रम आणि ऑफलाइन संग्रह',
       'morningRoutineSection': '🌅 सकाळचा नित्य नियम (Morning Routine)',
       'eveningRoutineSection': '🪔 संध्याकाळचा नित्य नियम (Evening Routine)',
       'offlinePackStatus': '💾 ऑफलाइन पॅक स्थिती',
@@ -687,7 +773,8 @@ class AppLocalizations {
       'scriptEnglish': 'English',
       'primaryLang': 'मूळ',
       'langAvailable': 'भाषा उपलब्ध',
-      'langDesc': 'निवडलेल्या भाषेत संपूर्ण अ‍ॅप आणि स्तोत्र शीर्षके दाखवली जातील.',
+      'langDesc':
+          'निवडलेल्या भाषेत संपूर्ण अ‍ॅप आणि स्तोत्र शीर्षके दाखवली जातील.',
       'scriptOriginal': 'मूळ लिपी (पारंपरिक)',
       'routinePaath': 'पाठ संच',
       'minuteShort': 'मि.',
@@ -725,27 +812,36 @@ class AppLocalizations {
       'privacyPolicySub': 'गुगल प्ले स्टोअर डेटा सुरक्षा प्रमाणित',
       'playCertifiedBadge': 'Play प्रमाणित',
       'devoteePrivacyPledge': 'भक्त गोपनीयता संकल्प',
-      'privacyPledgeDesc': 'ANVAY गुगल प्ले स्टोअरच्या कडक सुरक्षा नियमांनुसार पूर्णपणे प्रमाणित आहे. तुमची कोणतीही वैयक्तिक पूजा किंवा साधना माहिती कधीही गोळा किंवा विकली जात नाही.',
+      'privacyPledgeDesc':
+          'ANVAY गुगल प्ले स्टोअरच्या कडक सुरक्षा नियमांनुसार पूर्णपणे प्रमाणित आहे. तुमची कोणतीही वैयक्तिक पूजा किंवा साधना माहिती कधीही गोळा किंवा विकली जात नाही.',
       'zeroAds': 'शून्य जाहिराती (Zero Ads)',
       'offlineCapable': '१००% ऑफलाइन सक्षम',
       'noTracking': 'कोणत्याही ट्रॅकिंग कुकीज नाहीत',
       'secureStorage': 'स्थानिक स्टोरेज सुरक्षित',
       'dataSafetyHeader': 'गुगल प्ले डेटा सुरक्षा (Data Safety)',
       'noAccountRequired': 'कोणत्याही खात्याची आवश्यकता नाही',
-      'noAccountDesc': 'तुम्ही कोणताही ईमेल किंवा फोन नंबर न देता सर्व स्तोत्रे, मंत्र आणि आरत्या वाचू शकता.',
-      'encryptedInTransit': 'ट्रान्झिटमध्ये एन्क्रिप्ट केलेले (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'सर्व्हरसोबत होणाऱ्या सर्व API विनंत्या HTTPS / TLS सुरक्षेने संरक्षित आहेत.',
+      'noAccountDesc':
+          'तुम्ही कोणताही ईमेल किंवा फोन नंबर न देता सर्व स्तोत्रे, मंत्र आणि आरत्या वाचू शकता.',
+      'encryptedInTransit':
+          'ट्रान्झिटमध्ये एन्क्रिप्ट केलेले (TLS 1.3 / HTTPS)',
+      'encryptedDesc':
+          'सर्व्हरसोबत होणाऱ्या सर्व API विनंत्या HTTPS / TLS सुरक्षेने संरक्षित आहेत.',
       'dataDeletionRight': 'डेटा डिलीट करण्याचा पूर्ण अधिकार',
-      'dataDeletionDesc': 'तुमचे स्थानिक नित्य नियम आणि वाचन प्राधान्ये तुम्ही हवी तेव्हा साफ करू शकता.',
+      'dataDeletionDesc':
+          'तुमचे स्थानिक नित्य नियम आणि वाचन प्राधान्ये तुम्ही हवी तेव्हा साफ करू शकता.',
       'permissionsHeader': 'अँड्रॉइड परवानग्या (Permissions)',
       'wakeLockPerm': 'स्क्रीन वेक-लॉक (WAKE_LOCK)',
-      'wakeLockPermDesc': 'पूजा किंवा पठण करताना स्क्रीन बंद होऊ नये म्हणून वापरले जाते.',
-      'negativePermissionCard': 'पूर्णपणे सुरक्षित रचना: हे ॲप कधीही तुमचे स्थान, कॅमेरा, मायक्रोफोन किंवा संपर्क वाचण्याची परवानगी मागत नाही.',
+      'wakeLockPermDesc':
+          'पूजा किंवा पठण करताना स्क्रीन बंद होऊ नये म्हणून वापरले जाते.',
+      'negativePermissionCard':
+          'पूर्णपणे सुरक्षित रचना: हे ॲप कधीही तुमचे स्थान, कॅमेरा, मायक्रोफोन किंवा संपर्क वाचण्याची परवानगी मागत नाही.',
       'legalHeader': 'कायदेशीर दस्तऐवज आणि स्रोत',
       'canonicalAttribution': 'शास्त्रोक्त स्रोत (Canonical Sources)',
-      'canonicalAttributionDesc': 'महर्षी वेदव्यास, आदि शंकराचार्य, गोस्वामी तुलसीदासजी प्रमाणित पाठ',
+      'canonicalAttributionDesc':
+          'महर्षी वेदव्यास, आदि शंकराचार्य, गोस्वामी तुलसीदासजी प्रमाणित पाठ',
       'contactHeader': 'संपर्क आणि तक्रार निवारण (Grievance Redressal)',
-      'contactOfficerDesc': 'गोपनीयतेबाबत काही प्रश्न असल्यास आमच्या Data Protection Officer शी संपर्क साधा:',
+      'contactOfficerDesc':
+          'गोपनीयतेबाबत काही प्रश्न असल्यास आमच्या Data Protection Officer शी संपर्क साधा:',
       'copyEmail': 'कॉपी करा',
       'copied': 'ईमेल कॉपी केला',
       'termsOfUse': 'वापराच्या अटी (Terms of Use)',
@@ -759,7 +855,8 @@ class AppLocalizations {
       'clearDataBtn': 'डेटा साफ करा',
       'clearDataSub': 'सर्व स्थानिक सेटिंग्ज रीसेट करा',
       'confirmClearTitle': 'तुम्हाला स्थानिक डेटा साफ करायचा आहे का?',
-      'confirmClearDesc': 'यामुळे तुमची जतन केलेली वाचन सेटिंग्ज आणि नित्य नियम रीसेट होतील.',
+      'confirmClearDesc':
+          'यामुळे तुमची जतन केलेली वाचन सेटिंग्ज आणि नित्य नियम रीसेट होतील.',
       'cancel': 'रद्द करा',
       'confirm': 'साफ करा',
       'dataClearedSuccess': 'सर्व स्थानिक डेटा यशस्वीरित्या साफ केला गेला.',
@@ -767,7 +864,8 @@ class AppLocalizations {
       'notificationPerm': 'संध्या आणि सकाळ स्मरणपत्रे (Notifications)',
       'notificationPermDesc': 'नित्य नियम वेळ आणि तिथीच्या सूचनांसाठी आवश्यक.',
       'foregroundAudioPerm': 'पार्श्वभूमी ऑडिओ सेवा (Foreground Audio)',
-      'foregroundAudioPermDesc': 'अ‍ॅप बॅकग्राउंडमध्ये असतानाही स्तोत्र ऑडिओ ऐकण्यासाठी.',
+      'foregroundAudioPermDesc':
+          'अ‍ॅप बॅकग्राउंडमध्ये असतानाही स्तोत्र ऑडिओ ऐकण्यासाठी.',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'गृह पृष्ठ',
       'semanticsTabDeities': 'सर्व देव दर्शन',
@@ -837,7 +935,8 @@ class AppLocalizations {
       'searchTitle': 'অনুসন্ধান (Search)',
       'searchSubtitle': 'গুজরাটি বা English উচ্চারণে অনুসন্ধান করুন',
       'nityaNiyamTitle': 'দৈনিক নিত্য নিয়ম ও সাধনা',
-      'nityaNiyamSubtitle': 'আপনার দৈনিক সকাল-সন্ধ্যা পাঠের ক্রম ও অফলাইন সংগ্রহ',
+      'nityaNiyamSubtitle':
+          'আপনার দৈনিক সকাল-সন্ধ্যা পাঠের ক্রম ও অফলাইন সংগ্রহ',
       'morningRoutineSection': '🌅 প্রাতঃকালীন নিত্য নিয়ম (Morning Routine)',
       'eveningRoutineSection': '🪔 সান্ধ্য নিত্য নিয়ম (Evening Routine)',
       'offlinePackStatus': '💾 অফলাইন প্যাক স্থিতি',
@@ -863,7 +962,8 @@ class AppLocalizations {
       'scriptEnglish': 'English',
       'primaryLang': 'মূল',
       'langAvailable': 'ভাষা উপলব্ধ',
-      'langDesc': 'নির্বাচিত ভাষায় সম্পূর্ণ অ্যাপ ও স্তোত্র শিরোনাম প্রদর্শিত হবে।',
+      'langDesc':
+          'নির্বাচিত ভাষায় সম্পূর্ণ অ্যাপ ও স্তোত্র শিরোনাম প্রদর্শিত হবে।',
       'scriptOriginal': 'মূল লিপি (ঐতিহ্যবাহী)',
       'routinePaath': 'পাঠ সেট',
       'minuteShort': 'মি.',
@@ -901,27 +1001,35 @@ class AppLocalizations {
       'privacyPolicySub': 'গুগল প্লে স্টোর ডেটা নিরাপত্তা প্রত্যয়িত',
       'playCertifiedBadge': 'Play প্রত্যয়িত',
       'devoteePrivacyPledge': 'ভক্ত গোপনীয়তা সংকল্প',
-      'privacyPledgeDesc': 'ANVAY গুগল প্লে স্টোরের কঠোর নিরাপত্তা নির্দেশিকা অনুসারে সম্পূর্ণ প্রত্যয়িত। আপনার কোনো ব্যক্তিগত পূজা বা সাধনার তথ্য কখনো সংগ্রহ বা বিক্রি করা হয় না।',
+      'privacyPledgeDesc':
+          'ANVAY গুগল প্লে স্টোরের কঠোর নিরাপত্তা নির্দেশিকা অনুসারে সম্পূর্ণ প্রত্যয়িত। আপনার কোনো ব্যক্তিগত পূজা বা সাধনার তথ্য কখনো সংগ্রহ বা বিক্রি করা হয় না।',
       'zeroAds': 'শূন্য বিজ্ঞাপন (Zero Ads)',
       'offlineCapable': '১০০% অফলাইন সক্ষম',
       'noTracking': 'কোনো ট্র্যাকিং কুকিজ নেই',
       'secureStorage': 'স্থানীয় স্টোরেজ সুরক্ষিত',
       'dataSafetyHeader': 'গুগল প্লে ডেটা সুরক্ষা (Data Safety)',
       'noAccountRequired': 'কোনো অ্যাকাউন্টের প্রয়োজন নেই',
-      'noAccountDesc': 'আপনি কোনো ইমেল বা ফোন নম্বর ছাড়াই সমস্ত স্তোত্র, মন্ত্র এবং আরতি পড়তে পারেন।',
+      'noAccountDesc':
+          'আপনি কোনো ইমেল বা ফোন নম্বর ছাড়াই সমস্ত স্তোত্র, মন্ত্র এবং আরতি পড়তে পারেন।',
       'encryptedInTransit': 'ট্রানজিটে এনক্রিপ্ট করা (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'সার্ভারের সাথে সমস্ত API অনুরোধ HTTPS / TLS নিরাপত্তা দ্বারা সুরক্ষিত।',
+      'encryptedDesc':
+          'সার্ভারের সাথে সমস্ত API অনুরোধ HTTPS / TLS নিরাপত্তা দ্বারা সুরক্ষিত।',
       'dataDeletionRight': 'ডেটা মুছে ফেলার সম্পূর্ণ অধিকার',
-      'dataDeletionDesc': 'আপনার স্থানীয় পছন্দগুলি এবং সংরক্ষিত নিয়ম আপনি যেকোনো সময় মুছে ফেলতে পারেন।',
+      'dataDeletionDesc':
+          'আপনার স্থানীয় পছন্দগুলি এবং সংরক্ষিত নিয়ম আপনি যেকোনো সময় মুছে ফেলতে পারেন।',
       'permissionsHeader': 'অ্যান্ড্রয়েড অনুমতি নিয়ন্ত্রণ (Permissions)',
       'wakeLockPerm': 'স্ক্রিন ওয়েক-লক (WAKE_LOCK)',
-      'wakeLockPermDesc': 'পূজা বা পাঠের সময় স্ক্রিন বন্ধ হওয়া রোধ করতে ব্যবহৃত হয়।',
-      'negativePermissionCard': 'সম্পূর্ণ সুরক্ষিত কাঠামো: এই অ্যাপটি কখনোই আপনার অবস্থান, ক্যামেরা, মাইক্রোফোন বা পরিচিতি পড়ার অনুমতি চায় না।',
+      'wakeLockPermDesc':
+          'পূজা বা পাঠের সময় স্ক্রিন বন্ধ হওয়া রোধ করতে ব্যবহৃত হয়।',
+      'negativePermissionCard':
+          'সম্পূর্ণ সুরক্ষিত কাঠামো: এই অ্যাপটি কখনোই আপনার অবস্থান, ক্যামেরা, মাইক্রোফোন বা পরিচিতি পড়ার অনুমতি চায় না।',
       'legalHeader': 'আইনি নথি এবং উৎস',
       'canonicalAttribution': 'শাস্ত্রীয় উৎস (Canonical Sources)',
-      'canonicalAttributionDesc': 'মহর্ষি বেদব্যাস, আদি শঙ্করাচার্য, গোস্বামী তুলসীদাসজী অনুমোদিত পাঠ',
+      'canonicalAttributionDesc':
+          'মহর্ষি বেদব্যাস, আদি শঙ্করাচার্য, গোস্বামী তুলসীদাসজী অনুমোদিত পাঠ',
       'contactHeader': 'যোগাযোগ ও অভিযোগ নিষ্পত্তি (Grievance Redressal)',
-      'contactOfficerDesc': 'গোপনীয়তা সম্পর্কে কোনো প্রশ্ন থাকলে আমাদের Data Protection Officer এর সাথে যোগাযোগ করুন:',
+      'contactOfficerDesc':
+          'গোপনীয়তা সম্পর্কে কোনো প্রশ্ন থাকলে আমাদের Data Protection Officer এর সাথে যোগাযোগ করুন:',
       'copyEmail': 'কপি করুন',
       'copied': 'ইমেল কপি করা হয়েছে',
       'termsOfUse': 'ব্যবহারের শর্তাবলী (Terms of Use)',
@@ -935,15 +1043,18 @@ class AppLocalizations {
       'clearDataBtn': 'ডেটা মুছুন',
       'clearDataSub': 'সমস্ত স্থানীয় সেটিংস রিসেট করুন',
       'confirmClearTitle': 'আপনি কি স্থানীয় ডেটা মুছে ফেলতে চান?',
-      'confirmClearDesc': 'এটি আপনার সংরক্ষিত পড়ার সেটিংস এবং নিত্য নিয়ম রিসেট করবে।',
+      'confirmClearDesc':
+          'এটি আপনার সংরক্ষিত পড়ার সেটিংস এবং নিত্য নিয়ম রিসেট করবে।',
       'cancel': 'বাতিল করুন',
       'confirm': 'মুছুন',
       'dataClearedSuccess': 'সমস্ত স্থানীয় ডেটা সফলভাবে মুছে ফেলা হয়েছে।',
       'dataExportSuccess': 'ডেটা ব্যাকআপ JSON সফলভাবে তৈরি হয়েছে।',
       'notificationPerm': 'সন্ধ্যা ও প্রাতঃকালীন অনুস্মারক (Notifications)',
-      'notificationPermDesc': 'নিত্য নিয়ম সময় ও তিথির বিজ্ঞপ্তির জন্য প্রয়োজনীয়।',
+      'notificationPermDesc':
+          'নিত্য নিয়ম সময় ও তিথির বিজ্ঞপ্তির জন্য প্রয়োজনীয়।',
       'foregroundAudioPerm': 'ব্যাকগ্রাউন্ড অডিও সেবা (Foreground Audio)',
-      'foregroundAudioPermDesc': 'অ্যাপ ব্যাকগ্রাউন্ডে থাকলেও স্তোত্র অডিও নিরবচ্ছিন্ন শোনার জন্য।',
+      'foregroundAudioPermDesc':
+          'অ্যাপ ব্যাকগ্রাউন্ডে থাকলেও স্তোত্র অডিও নিরবচ্ছিন্ন শোনার জন্য।',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'হোম পেজ',
       'semanticsTabDeities': 'সর্ব দেব দর্শন',
@@ -969,7 +1080,8 @@ class AppLocalizations {
     'ta': {
       'appName': 'அன்வய',
       'appNameSub': 'ANVAY',
-      'appTagline': 'புனித மந்திரங்கள், ஸ்தோத்திரங்கள் மற்றும் ஆரத்தி களஞ்சியம்',
+      'appTagline':
+          'புனித மந்திரங்கள், ஸ்தோத்திரங்கள் மற்றும் ஆரத்தி களஞ்சியம்',
       'tabHome': 'முகப்பு',
       'tabDeities': 'தெய்வ தரிசனம்',
       'tabLibrary': 'தொகுப்பு',
@@ -1006,14 +1118,17 @@ class AppLocalizations {
       'deitySectionSubtitle': 'இஷ்டதேவனை தேர்வுசெய்து படைப்புகள் பெறுங்கள்',
       'deityDarshanHeader': '🌺 தெய்வ தரிசனம் (Deity Darshan)',
       'categoriesSectionHeader': 'வகை வாரியாக தொகுப்பு (Categories)',
-      'masterStotrasSectionHeader': 'பிரபலமான மகாஸ்தோத்திரங்கள் (Master Stotras)',
+      'masterStotrasSectionHeader':
+          'பிரபலமான மகாஸ்தோத்திரங்கள் (Master Stotras)',
       'dualScriptBadge': 'இரட்டை எழுத்துரு (Dual-Script)',
       'libraryTitle': 'தொகுப்பு களஞ்சியம் (Library)',
-      'libraryTagline': 'புனித மந்திரங்கள், ஸ்தோத்திரங்கள் மற்றும் ஆரத்தி களஞ்சியம்',
+      'libraryTagline':
+          'புனித மந்திரங்கள், ஸ்தோத்திரங்கள் மற்றும் ஆரத்தி களஞ்சியம்',
       'searchTitle': 'தேடுக (Search)',
       'searchSubtitle': 'குஜராத்தி அல்லது English உச்சரிப்பில் தேடுங்கள்',
       'nityaNiyamTitle': 'தினசரி நித்ய நியமம் மற்றும் சாதனை',
-      'nityaNiyamSubtitle': 'உங்கள் தினசரி காலை-மாலை பாராயண வரிசை மற்றும் ஆஃப்லைன் தொகுப்பு',
+      'nityaNiyamSubtitle':
+          'உங்கள் தினசரி காலை-மாலை பாராயண வரிசை மற்றும் ஆஃப்லைன் தொகுப்பு',
       'morningRoutineSection': '🌅 காலை நித்ய நியமம் (Morning Routine)',
       'eveningRoutineSection': '🪔 மாலை நித்ய நியமம் (Evening Routine)',
       'offlinePackStatus': '💾 ஆஃப்லைன் தொகுப்பு நிலை',
@@ -1039,7 +1154,8 @@ class AppLocalizations {
       'scriptEnglish': 'English',
       'primaryLang': 'மூல',
       'langAvailable': 'மொழிகள் கிடைக்கும்',
-      'langDesc': 'தேர்ந்தெடுத்த மொழியில் முழு ஆப்பும் ஸ்தோத்திர தலைப்புகளும் காட்டப்படும்.',
+      'langDesc':
+          'தேர்ந்தெடுத்த மொழியில் முழு ஆப்பும் ஸ்தோத்திர தலைப்புகளும் காட்டப்படும்.',
       'scriptOriginal': 'மூல எழுத்துரு (பாரம்பரியம்)',
       'routinePaath': 'பாராயண தொகுப்பு',
       'minuteShort': 'நி.',
@@ -1074,52 +1190,66 @@ class AppLocalizations {
       'categoryAshtakSub': '8-சுலோக பக்திப் பாடல்கள்',
       'categoryStotraSub': 'சாஸ்திர முதன்மை ஸ்தோத்திரங்கள்',
       'privacyPolicyTitle': 'தனியுரிமைக் கொள்கை & பாதுகாப்பு',
-      'privacyPolicySub': 'கூகிள் பிளே ஸ்டோர் தரவு பாதுகாப்பு சான்றளிக்கப்பட்டது',
+      'privacyPolicySub':
+          'கூகிள் பிளே ஸ்டோர் தரவு பாதுகாப்பு சான்றளிக்கப்பட்டது',
       'playCertifiedBadge': 'Play சான்றளிக்கப்பட்டது',
       'devoteePrivacyPledge': 'பக்தர் தனியுரிமை உறுதிமொழி',
-      'privacyPledgeDesc': 'ANVAY கூகிள் பிளே ஸ்டோரின் கடுமையான பாதுகாப்பு வழிகாட்டுதல்களின்படி முழுமையாக சான்றளிக்கப்பட்டது. உங்கள் தனிப்பட்ட பூஜை அல்லது ஆன்மீகத் தகவல்கள் சேகரிக்கப்படுவதோ விற்கப்படுவதோ இல்லை.',
+      'privacyPledgeDesc':
+          'ANVAY கூகிள் பிளே ஸ்டோரின் கடுமையான பாதுகாப்பு வழிகாட்டுதல்களின்படி முழுமையாக சான்றளிக்கப்பட்டது. உங்கள் தனிப்பட்ட பூஜை அல்லது ஆன்மீகத் தகவல்கள் சேகரிக்கப்படுவதோ விற்கப்படுவதோ இல்லை.',
       'zeroAds': 'விளம்பரங்கள் இல்லை (Zero Ads)',
       'offlineCapable': '100% ஆஃப்லைனில் செயல்படும்',
       'noTracking': 'கண்காணிப்பு குக்கீகள் இல்லை',
       'secureStorage': 'உள்ளூர் சேமிப்பகம் பாதுகாப்பானது',
       'dataSafetyHeader': 'கூகிள் பிளே தரவு பாதுகாப்பு (Data Safety)',
       'noAccountRequired': 'கணக்கு தேவையில்லை',
-      'noAccountDesc': 'எந்தவொரு மின்னஞ்சல் அல்லது தொலைபேசி எண்ணும் இன்றி அனைத்து ஸ்தோத்திரங்களையும் படிக்கலாம்.',
-      'encryptedInTransit': 'பரிமாற்றத்தில் குறியாக்கம் செய்யப்பட்டது (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'சேவையகத்துடனான அனைத்து API கோரிக்கைகளும் HTTPS / TLS மூலம் பாதுகாக்கப்படுகின்றன.',
+      'noAccountDesc':
+          'எந்தவொரு மின்னஞ்சல் அல்லது தொலைபேசி எண்ணும் இன்றி அனைத்து ஸ்தோத்திரங்களையும் படிக்கலாம்.',
+      'encryptedInTransit':
+          'பரிமாற்றத்தில் குறியாக்கம் செய்யப்பட்டது (TLS 1.3 / HTTPS)',
+      'encryptedDesc':
+          'சேவையகத்துடனான அனைத்து API கோரிக்கைகளும் HTTPS / TLS மூலம் பாதுகாக்கப்படுகின்றன.',
       'dataDeletionRight': 'தரவை நீக்கும் முழு உரிமை',
-      'dataDeletionDesc': 'உங்கள் விருப்பத்தேர்வுகளை எப்போது வேண்டுமானாலும் உங்கள் சாதனத்திலிருந்து அழிக்கலாம்.',
+      'dataDeletionDesc':
+          'உங்கள் விருப்பத்தேர்வுகளை எப்போது வேண்டுமானாலும் உங்கள் சாதனத்திலிருந்து அழிக்கலாம்.',
       'permissionsHeader': 'ஆண்ட்ராய்டு அனுமதிகள் (Permissions)',
       'wakeLockPerm': 'திரை விழிப்பு நிலை (WAKE_LOCK)',
-      'wakeLockPermDesc': 'பூஜை அல்லது வாசிப்பின் போது திரை அணையாமல் இருக்கப் பயன்படுகிறது.',
-      'negativePermissionCard': 'முழுமையான பாதுகாப்பு: இந்தச் செயலி இருப்பிடம், கேமரா, மைக்ரோஃபோன் அல்லது தொடர்புகளுக்கான அனுமதியை ஒருபோதும் கோருவதில்லை.',
+      'wakeLockPermDesc':
+          'பூஜை அல்லது வாசிப்பின் போது திரை அணையாமல் இருக்கப் பயன்படுகிறது.',
+      'negativePermissionCard':
+          'முழுமையான பாதுகாப்பு: இந்தச் செயலி இருப்பிடம், கேமரா, மைக்ரோஃபோன் அல்லது தொடர்புகளுக்கான அனுமதியை ஒருபோதும் கோருவதில்லை.',
       'legalHeader': 'சட்ட ஆவணங்கள் மற்றும் ஆதாரங்கள்',
       'canonicalAttribution': 'சாஸ்திர ஆதாரங்கள் (Canonical Sources)',
-      'canonicalAttributionDesc': 'வேதவியாசர், ஆதி சங்கராச்சாரியார், துளசிதாசர் அங்கீகரித்த புனித நூல்கள்',
+      'canonicalAttributionDesc':
+          'வேதவியாசர், ஆதி சங்கராச்சாரியார், துளசிதாசர் அங்கீகரித்த புனித நூல்கள்',
       'contactHeader': 'தொடர்பு மற்றும் குறைதீர்ப்பு (Grievance Redressal)',
-      'contactOfficerDesc': 'தனியுரிமை குறித்து ஏதேனும் கேள்விகள் இருந்தால், எங்களின் Data Protection Officer ஐத் தொடர்பு கொள்ளவும்:',
+      'contactOfficerDesc':
+          'தனியுரிமை குறித்து ஏதேனும் கேள்விகள் இருந்தால், எங்களின் Data Protection Officer ஐத் தொடர்பு கொள்ளவும்:',
       'copyEmail': 'நகலெடு',
       'copied': 'மின்னஞ்சல் நகலெடுக்கப்பட்டது',
       'termsOfUse': 'பயன்பாட்டு விதிமுறைகள் (Terms of Use)',
       'termsOfUseSub': 'வணிக நோக்கற்ற ஆன்மீக சேவை உரிமம்',
       'openSourceSoftware': 'திறந்த மூல மென்பொருள் (Open Source Software)',
       'openSourceSoftwareSub': 'Flutter, Noto Sans, MongoDB Atlas',
-      'dataManagementHeader': 'தரவு மேலாண்மை மற்றும் பயனர் கட்டுப்பாடு (User Control)',
+      'dataManagementHeader':
+          'தரவு மேலாண்மை மற்றும் பயனர் கட்டுப்பாடு (User Control)',
       'dataManagementSub': 'GDPR & Digital Personal Data Protection (DPDP)',
       'exportDataBtn': 'தரவை ஏற்றுமதி செய்',
       'exportDataSub': 'நித்ய நியம JSON காப்புநகல்',
       'clearDataBtn': 'தரவை நீக்கு',
       'clearDataSub': 'அனைத்து உள்ளமை அமைப்புகளையும் மீட்டமைக்கவும்',
       'confirmClearTitle': 'உள்ளமை தரவை அழிக்க விரும்புகிறீர்களா?',
-      'confirmClearDesc': 'இது உங்கள் சேமிக்கப்பட்ட வாசிப்பு அமைப்புகளையும் நித்ய நியமங்களையும் மீட்டமைக்கும்.',
+      'confirmClearDesc':
+          'இது உங்கள் சேமிக்கப்பட்ட வாசிப்பு அமைப்புகளையும் நித்ய நியமங்களையும் மீட்டமைக்கும்.',
       'cancel': 'ரத்துசெய்',
       'confirm': 'அழி',
       'dataClearedSuccess': 'அனைத்து உள்ளமை தரவும் வெற்றிகரமாக அழிக்கப்பட்டது.',
       'dataExportSuccess': 'தரவு காப்புநகல் JSON வெற்றிகரமாக உருவாக்கப்பட்டது.',
       'notificationPerm': 'காலை மற்றும் மாலை நினைவூட்டல்கள் (Notifications)',
-      'notificationPermDesc': 'நித்ய நியம நேரம் மற்றும் திதி அறிவிப்புகளுக்கு தேவைப்படுகிறது.',
+      'notificationPermDesc':
+          'நித்ய நியம நேரம் மற்றும் திதி அறிவிப்புகளுக்கு தேவைப்படுகிறது.',
       'foregroundAudioPerm': 'பின்னணி ஆடியோ சேவை (Foreground Audio)',
-      'foregroundAudioPermDesc': 'பயன்பாடு பின்னணியில் இருக்கும்போதும் ஸ்தோத்திர ஆடியோவைக் கேட்க.',
+      'foregroundAudioPermDesc':
+          'பயன்பாடு பின்னணியில் இருக்கும்போதும் ஸ்தோத்திர ஆடியோவைக் கேட்க.',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'முகப்புப் பக்கம்',
       'semanticsTabDeities': 'அனைத்து தெய்வ தரிசனம்',
@@ -1189,7 +1319,8 @@ class AppLocalizations {
       'searchTitle': 'వెతకండి (Search)',
       'searchSubtitle': 'గుజరాతీ లేదా English ఉచ్చారణతో వెతకండి',
       'nityaNiyamTitle': 'దైనిక నిత్య నియమం మరియు సాధన',
-      'nityaNiyamSubtitle': 'మీ దైనిక ఉదయం-సాయంత్రం పారాయణ క్రమం మరియు ఆఫ్‌లైన్ సేకరణ',
+      'nityaNiyamSubtitle':
+          'మీ దైనిక ఉదయం-సాయంత్రం పారాయణ క్రమం మరియు ఆఫ్‌లైన్ సేకరణ',
       'morningRoutineSection': '🌅 ఉదయ నిత్య నియమం (Morning Routine)',
       'eveningRoutineSection': '🪔 సాయంత్ర నిత్య నియమం (Evening Routine)',
       'offlinePackStatus': '💾 ఆఫ్‌లైన్ ప్యాక్ స్థితి',
@@ -1215,13 +1346,15 @@ class AppLocalizations {
       'scriptEnglish': 'English',
       'primaryLang': 'మూల',
       'langAvailable': 'భాషలు అందుబాటులో',
-      'langDesc': 'ఎంచుకున్న భాషలో మొత్తం యాప్ మరియు స్తోత్ర శీర్షికలు చూపబడతాయి.',
+      'langDesc':
+          'ఎంచుకున్న భాషలో మొత్తం యాప్ మరియు స్తోత్ర శీర్షికలు చూపబడతాయి.',
       'scriptOriginal': 'మూల లిపి (సాంప్రదాయ)',
       'routinePaath': 'పారాయణ సెట్',
       'minuteShort': 'నిమి.',
       'worksCount': 'పారాయణం',
       'totalDeities': 'Deities',
-      'apiActive': 'API కనెక్షన్: చురుకుగా (MongoDB Atlas Live Sync • 8 Locales)',
+      'apiActive':
+          'API కనెక్షన్: చురుకుగా (MongoDB Atlas Live Sync • 8 Locales)',
       'offlineMode': 'ఆఫ్‌లైన్ మోడ్: 16 ప్యాక్‌లు సంరక్షించబడ్డాయి',
       'serverError': 'సర్వర్ కనెక్షన్ లోపం',
       'cacheError': 'ఆఫ్‌లైన్ డేటా అందుబాటులో లేదు',
@@ -1253,27 +1386,36 @@ class AppLocalizations {
       'privacyPolicySub': 'గూగుల్ ప్లే స్టోర్ డేటా భద్రత ధృవీకరించబడింది',
       'playCertifiedBadge': 'Play సర్టిఫైడ్',
       'devoteePrivacyPledge': 'భక్త గోప్యతా ప్రతిజ్ఞ',
-      'privacyPledgeDesc': 'ANVAY గూగుల్ ప్లే స్టోర్ కఠినమైన భద్రతా మార్గదర్శకాల ప్రకారం పూర్తిగా ధృవీకరించబడింది. మీ వ్యక్తిగత పూజ లేదా ఆధ్యాత్మిక సమాచారం ఎప్పుడూ సేకరించబడదు లేదా విక్రయించబడదు.',
+      'privacyPledgeDesc':
+          'ANVAY గూగుల్ ప్లే స్టోర్ కఠినమైన భద్రతా మార్గదర్శకాల ప్రకారం పూర్తిగా ధృవీకరించబడింది. మీ వ్యక్తిగత పూజ లేదా ఆధ్యాత్మిక సమాచారం ఎప్పుడూ సేకరించబడదు లేదా విక్రయించబడదు.',
       'zeroAds': 'ప్రకటనలు లేవు (Zero Ads)',
       'offlineCapable': '100% ఆఫ్‌లైన్ సామర్థ్యం',
       'noTracking': 'ఎటువంటి ట్రాకింగ్ కుకీలు లేవు',
       'secureStorage': 'స్థానిక నిల్వ సురక్షితం',
       'dataSafetyHeader': 'గూగుల్ ప్లే డేటా భద్రత (Data Safety)',
       'noAccountRequired': 'ఖాతా అవసరం లేదు',
-      'noAccountDesc': 'ఎలాంటి ఇమెయిల్ లేదా ఫోన్ నంబర్ లేకుండానే అన్ని స్తోత్రాలు మరియు ఆర్తులను చదువుకోవచ్చు.',
-      'encryptedInTransit': 'ట్రాన్సిట్‌లో ఎన్‌క్రిప్ట్ చేయబడింది (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'సర్వర్‌తో జరిగే అన్ని API అభ్యర్థనలు HTTPS / TLS ద్వారా సురక్షితం.',
+      'noAccountDesc':
+          'ఎలాంటి ఇమెయిల్ లేదా ఫోన్ నంబర్ లేకుండానే అన్ని స్తోత్రాలు మరియు ఆర్తులను చదువుకోవచ్చు.',
+      'encryptedInTransit':
+          'ట్రాన్సిట్‌లో ఎన్‌క్రిప్ట్ చేయబడింది (TLS 1.3 / HTTPS)',
+      'encryptedDesc':
+          'సర్వర్‌తో జరిగే అన్ని API అభ్యర్థనలు HTTPS / TLS ద్వారా సురక్షితం.',
       'dataDeletionRight': 'డేటాను తొలగించే పూర్తి హక్కు',
-      'dataDeletionDesc': 'మీ స్థానిక ప్రాధాన్యతలు ఎప్పుడైనా మీ పరికరం నుండి తొలగించవచ్చు.',
+      'dataDeletionDesc':
+          'మీ స్థానిక ప్రాధాన్యతలు ఎప్పుడైనా మీ పరికరం నుండి తొలగించవచ్చు.',
       'permissionsHeader': 'ఆండ్రాయిడ్ అనుమతులు (Permissions)',
       'wakeLockPerm': 'స్క్రీన్ వేక్-లాక్ (WAKE_LOCK)',
-      'wakeLockPermDesc': 'పూజ లేదా పఠనం సమయంలో స్క్రీన్ ఆపివేయబడకుండా ఉంచడానికి ఉపయోగపడుతుంది.',
-      'negativePermissionCard': 'పూర్తిగా సురక్షితం: ఈ యాప్ మీ లొకేషన్, కెమెరా, మైక్రోఫోన్ లేదా కాంటాక్ట్‌ల అనుమతిని ఎప్పుడూ అడగదు.',
+      'wakeLockPermDesc':
+          'పూజ లేదా పఠనం సమయంలో స్క్రీన్ ఆపివేయబడకుండా ఉంచడానికి ఉపయోగపడుతుంది.',
+      'negativePermissionCard':
+          'పూర్తిగా సురక్షితం: ఈ యాప్ మీ లొకేషన్, కెమెరా, మైక్రోఫోన్ లేదా కాంటాక్ట్‌ల అనుమతిని ఎప్పుడూ అడగదు.',
       'legalHeader': 'చట్టపరమైన పత్రాలు & మూలాలు',
       'canonicalAttribution': 'శాస్త్రోక్త మూలాలు (Canonical Sources)',
-      'canonicalAttributionDesc': 'వేదవ్యాస, ఆది శంకరాచార్య, తులసీదాస్ ప్రామాణిక గ్రంథాలు',
+      'canonicalAttributionDesc':
+          'వేదవ్యాస, ఆది శంకరాచార్య, తులసీదాస్ ప్రామాణిక గ్రంథాలు',
       'contactHeader': 'సంప్రదింపు & ఫిర్యాదుల పరిష్కారం (Grievance Redressal)',
-      'contactOfficerDesc': 'గోప్యతకు సంబంధించి ఏవైనా సందేహాలుంటే మా Data Protection Officer ను సంప్రదించండి:',
+      'contactOfficerDesc':
+          'గోప్యతకు సంబంధించి ఏవైనా సందేహాలుంటే మా Data Protection Officer ను సంప్రదించండి:',
       'copyEmail': 'కాపీ చేయండి',
       'copied': 'ఇమెయిల్ కాపీ చేయబడింది',
       'termsOfUse': 'వినియోగ నిబంధనలు (Terms of Use)',
@@ -1287,15 +1429,18 @@ class AppLocalizations {
       'clearDataBtn': 'డేటాను తొలగించండి',
       'clearDataSub': 'అన్ని స్థానిక సెట్టింగ్‌లను రీసెట్ చేయండి',
       'confirmClearTitle': 'మీరు స్థానిక డేటాను తొలగించాలనుకుంటున్నారా?',
-      'confirmClearDesc': 'ఇది మీ సేవ్ చేసిన పఠన సెట్టింగ్‌లు మరియు నిత్య నియమాలను రీసెట్ చేస్తుంది.',
+      'confirmClearDesc':
+          'ఇది మీ సేవ్ చేసిన పఠన సెట్టింగ్‌లు మరియు నిత్య నియమాలను రీసెట్ చేస్తుంది.',
       'cancel': 'రద్దు చేయండి',
       'confirm': 'తొలగించండి',
       'dataClearedSuccess': 'స్థానిక డేటా అంతా విజయవంతంగా తొలగించబడింది.',
       'dataExportSuccess': 'డేటా బ్యాకప్ JSON విజయవంతంగా సిద్ధమైంది.',
       'notificationPerm': 'ఉదయం మరియు సాయంత్రం రిమైండర్‌లు (Notifications)',
-      'notificationPermDesc': 'నిత్య నియమ సమయం మరియు తిథి నోటిఫికేషన్‌ల కోసం అవసరం.',
+      'notificationPermDesc':
+          'నిత్య నియమ సమయం మరియు తిథి నోటిఫికేషన్‌ల కోసం అవసరం.',
       'foregroundAudioPerm': 'బ్యాక్‌గ్రౌండ్ ఆడియో సేవ (Foreground Audio)',
-      'foregroundAudioPermDesc': 'యాప్ బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పుడు కూడా స్తోత్ర ఆడియో వినడానికి.',
+      'foregroundAudioPermDesc':
+          'యాప్ బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పుడు కూడా స్తోత్ర ఆడియో వినడానికి.',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'హోమ్ పేజీ',
       'semanticsTabDeities': 'సర్వ దైవ దర్శనం',
@@ -1321,16 +1466,18 @@ class AppLocalizations {
     'en': {
       'appName': 'ANVAY',
       'appNameSub': 'अन्वय',
-      'appTagline': 'Eternal Mantras, Stotras and Aarti Treasury',
+      'appTagline': 'Illustrated Indian Story World',
       'tabHome': 'Home',
+      'tabWorlds': 'Worlds',
       'tabDeities': 'Deities',
       'tabLibrary': 'Library',
       'tabNiyam': 'Nitya Niyam',
       'tabSearch': 'Search',
+      'tabSaved': 'Saved',
       'tabSettings': 'Settings',
       'startChanting': 'Start Chanting',
       'recite': 'Recite',
-      'offlineReady': '45 Works Offline',
+      'offlineReady': '75+ Stories Offline',
       'viewAll': 'View All',
       'categories': 'Sacred Categories',
       'allWorks': 'Complete Library',
@@ -1345,7 +1492,7 @@ class AppLocalizations {
       'interfaceLanguage': 'App Interface Language (7 Indian + English)',
       'scriptDisplay': 'Sacred Reader Script Display',
       'keepAwake': 'Keep Screen Awake',
-      'keepAwakeDesc': 'Screen stays on during sacred chanting',
+      'keepAwakeDesc': 'Screen stays on while reading stories',
       'autoScroll': 'Auto-Scroll Chanting',
       'autoScrollDesc': 'Smooth hands-free scrolling when opening reader',
       'autoSync': 'Auto-Sync 16 Bundled Packs',
@@ -1365,7 +1512,8 @@ class AppLocalizations {
       'searchTitle': 'Search',
       'searchSubtitle': 'Search in Gujarati or English phonetics',
       'nityaNiyamTitle': 'Daily Nitya Niyam & Sadhana',
-      'nityaNiyamSubtitle': 'Your daily morning & evening prayer schedule and offline collection',
+      'nityaNiyamSubtitle':
+          'Your daily morning & evening prayer schedule and offline collection',
       'morningRoutineSection': '🌅 Morning Nitya Niyam (Morning Routine)',
       'eveningRoutineSection': '🪔 Evening Nitya Niyam (Evening Routine)',
       'offlinePackStatus': '💾 Offline Packs Status',
@@ -1382,7 +1530,7 @@ class AppLocalizations {
       'viewDeity': 'View →',
       'sacredQuote': '॥ A pure mind is the highest form of worship ॥',
       'sacredQuoteSub': 'Where there is devotion, the Divine dwells',
-      'sadhanaSections': 'Sadhana & Reader Settings',
+      'sadhanaSections': 'Reading Preferences',
       'noPoojaSelected': 'No work selected.',
       'wakeLock': 'Wake-Lock: ',
       'wakeLockOn': 'ON ●',
@@ -1391,13 +1539,15 @@ class AppLocalizations {
       'scriptEnglish': 'English',
       'primaryLang': 'Primary',
       'langAvailable': 'Languages Available',
-      'langDesc': 'The entire app and stotra titles will be shown in the selected language.',
+      'langDesc':
+          'The entire app and stotra titles will be shown in the selected language.',
       'scriptOriginal': 'Original Script (Traditional)',
       'routinePaath': 'Prayer Set',
       'minuteShort': 'min',
       'worksCount': 'Works',
       'totalDeities': 'Deities',
-      'apiActive': 'API Connection: Active (MongoDB Atlas Live Sync • 8 Locales)',
+      'apiActive':
+          'API Connection: Active (MongoDB Atlas Live Sync • 8 Locales)',
       'offlineMode': 'Offline Mode: 16 Packs Stored',
       'serverError': 'Server connection error',
       'cacheError': 'Offline cache unavailable',
@@ -1429,27 +1579,35 @@ class AppLocalizations {
       'privacyPolicySub': 'Google Play Store Data Safety Certified',
       'playCertifiedBadge': 'Play Certified',
       'devoteePrivacyPledge': 'Devotee Privacy Pledge',
-      'privacyPledgeDesc': 'ANVAY is fully certified under Google Play Store Data Safety guidelines (Target API 34+). Your sacred chanting and worship data is never collected or sold.',
+      'privacyPledgeDesc':
+          'ANVAY is fully certified under Google Play Store Data Safety guidelines (Target API 34+). Your sacred chanting and worship data is never collected or sold.',
       'zeroAds': 'Zero Advertisements (Zero Ads)',
       'offlineCapable': '100% Offline Capable',
       'noTracking': 'No Tracking Cookies',
       'secureStorage': 'Secure Local Storage',
       'dataSafetyHeader': 'Google Play Data Safety',
       'noAccountRequired': 'No Account Required',
-      'noAccountDesc': 'Recite all stotras, mantras, and aartis freely without providing any email, password, or phone number.',
+      'noAccountDesc':
+          'Recite all stotras, mantras, and aartis freely without providing any email, password, or phone number.',
       'encryptedInTransit': 'Encrypted in Transit (TLS 1.3 / HTTPS)',
-      'encryptedDesc': 'All requests to our verified endpoints are transmitted using strict HTTPS/TLS cryptographic protection.',
+      'encryptedDesc':
+          'All requests to our verified endpoints are transmitted using strict HTTPS/TLS cryptographic protection.',
       'dataDeletionRight': 'Complete Data Deletion Right',
-      'dataDeletionDesc': 'Your local preferences and daily niyam routines remain on your device and can be erased anytime.',
+      'dataDeletionDesc':
+          'Your local preferences and daily niyam routines remain on your device and can be erased anytime.',
       'permissionsHeader': 'Android Permissions Control',
       'wakeLockPerm': 'Screen Wake-Lock (WAKE_LOCK)',
-      'wakeLockPermDesc': 'Used optionally to keep the display illuminated during continuous stotra recitation.',
-      'negativePermissionCard': 'Guaranteed Safe: This app never requests Location, Camera, Microphone, or Contacts access.',
+      'wakeLockPermDesc':
+          'Used optionally to keep the display illuminated during continuous stotra recitation.',
+      'negativePermissionCard':
+          'Guaranteed Safe: This app never requests Location, Camera, Microphone, or Contacts access.',
       'legalHeader': 'Legal Documents & Attribution',
       'canonicalAttribution': 'Canonical Sources',
-      'canonicalAttributionDesc': 'Certified scriptures from Maharshi Ved Vyas, Adi Shankaracharya, and Goswami Tulsidas.',
+      'canonicalAttributionDesc':
+          'Certified scriptures from Maharshi Ved Vyas, Adi Shankaracharya, and Goswami Tulsidas.',
       'contactHeader': 'Contact & Grievance Redressal',
-      'contactOfficerDesc': 'For questions regarding data privacy or canonical scriptural authenticity, contact our Data Protection Officer:',
+      'contactOfficerDesc':
+          'For questions regarding data privacy or canonical scriptural authenticity, contact our Data Protection Officer:',
       'copyEmail': 'Copy Email',
       'copied': 'Email Copied',
       'termsOfUse': 'Terms of Use',
@@ -1463,21 +1621,26 @@ class AppLocalizations {
       'clearDataBtn': 'Clear Data',
       'clearDataSub': 'Reset all local preferences',
       'confirmClearTitle': 'Clear Local Data?',
-      'confirmClearDesc': 'This will reset your saved reading settings, bookmarks, and nitya niyam routines.',
+      'confirmClearDesc':
+          'This will reset your saved reading settings, bookmarks, and nitya niyam routines.',
       'cancel': 'Cancel',
       'confirm': 'Clear',
       'dataClearedSuccess': 'All local data cleared successfully.',
       'dataExportSuccess': 'Data backup JSON generated successfully.',
       'notificationPerm': 'Morning & Evening Reminders',
-      'notificationPermDesc': 'Used strictly for scheduled prayers and nitya niyam routine alerts.',
+      'notificationPermDesc':
+          'Used strictly for scheduled prayers and nitya niyam routine alerts.',
       'foregroundAudioPerm': 'Background Audio Service',
-      'foregroundAudioPermDesc': 'Keeps stotra playback alive when the app is minimized or the screen is off.',
+      'foregroundAudioPermDesc':
+          'Keeps stotra playback alive when the app is minimized or the screen is off.',
       // Semantics Labels & Action Hints
       'semanticsTabHome': 'Home screen',
+      'semanticsTabWorlds': 'Story Worlds',
       'semanticsTabDeities': 'Deity Explorer',
       'semanticsTabLibrary': 'Library and Works',
       'semanticsTabNiyam': 'Daily Prayer Routine',
       'semanticsTabSearch': 'Search',
+      'semanticsTabSaved': 'Saved stories',
       'semanticsTabSettings': 'Settings',
       'readWorkHint': 'To read full work',
       'openReaderHint': 'To open full reader',
@@ -1524,16 +1687,38 @@ class AppLocalizations {
       'kathaSearchHint': 'Search story title, character or theme...',
       'kathaSemanticsStoryCard': 'Tap to open this sacred story',
       'kathaSemanticsUniverseCard': 'Tap to view stories in this collection',
-      'kathaSemanticsBanner': 'Tap to explore sacred stories from Ramayana, Mahabharata and folklore',
+      'kathaSemanticsBanner':
+          'Tap to explore sacred stories from Ramayana, Mahabharata and folklore',
       'kathaSemanticsUnavailable': 'Currently unavailable',
+      // KATHA Reader Overhaul Keys
+      'kathaReaderSwipeToContinue': 'Swipe up to continue',
+      'kathaReaderSwipeForNextStory': 'Swipe up for next story',
+      'kathaReaderNextUp': 'NEXT UP',
+      'kathaReaderReadNextStory': 'Read Next Story',
+      'kathaReaderWisdomUnlocked': 'Wisdom Unlocked!',
+      'kathaReaderCompleted': 'Completed',
+      'kathaReaderScenesRead': 'Scenes Read',
+      'kathaReaderReadAgain': 'Read Again',
+      'kathaReaderAllStories': 'All Stories',
+      'kathaReaderShareCard': 'Share Story Card',
+      'kathaReaderSharing': 'Sharing story...',
+      'kathaReaderShareReady': 'Story card is ready to share!',
+      'kathaReaderSaveScene': 'Save',
+      'kathaReaderBookmarkScene': 'Bookmark scene',
+      'kathaReaderRemoveBookmark': 'Remove bookmark',
+      'kathaReaderShare': 'Share',
+      'kathaReaderAdjustFont': 'Adjust font size',
+      'kathaReaderReport': 'Report',
+      'kathaReaderReportIssue': 'Report issue',
+      'kathaReaderClose': 'Close reader',
+      'kathaReaderCloseCompletion': 'Close completion',
     },
   };
 
   static String getLocalizedString(String key, [String? languageCode]) {
     final code = languageCode ?? 'en';
-    final langMap = _bundledValues[code] ??
-        _bundledValues['en'] ??
-        _bundledValues['gu']!;
+    final langMap =
+        _bundledValues[code] ?? _bundledValues['en'] ?? _bundledValues['gu']!;
     return langMap[key] ??
         _bundledValues['en']?[key] ??
         _bundledValues['gu']?[key] ??
@@ -1544,7 +1729,8 @@ class AppLocalizations {
     if (_customOverrides.containsKey(key)) {
       return _customOverrides[key]!;
     }
-    final langMap = _bundledValues[locale.languageCode] ??
+    final langMap =
+        _bundledValues[locale.languageCode] ??
         _bundledValues['en'] ??
         _bundledValues['gu']!;
     return langMap[key] ??
@@ -1558,10 +1744,12 @@ class AppLocalizations {
   String get appNameSub => translate('appNameSub');
   String get appTagline => translate('appTagline');
   String get tabHome => translate('tabHome');
+  String get tabWorlds => translate('tabWorlds');
   String get tabDeities => translate('tabDeities');
   String get tabLibrary => translate('tabLibrary');
   String get tabNiyam => translate('tabNiyam');
   String get tabSearch => translate('tabSearch');
+  String get tabSaved => translate('tabSaved');
   String get tabSettings => translate('tabSettings');
   String get startChanting => translate('startChanting');
   String get recite => translate('recite');
@@ -1594,7 +1782,8 @@ class AppLocalizations {
   String get deitySectionSubtitle => translate('deitySectionSubtitle');
   String get deityDarshanHeader => translate('deityDarshanHeader');
   String get categoriesSectionHeader => translate('categoriesSectionHeader');
-  String get masterStotrasSectionHeader => translate('masterStotrasSectionHeader');
+  String get masterStotrasSectionHeader =>
+      translate('masterStotrasSectionHeader');
   String get dualScriptBadge => translate('dualScriptBadge');
   String get libraryTitle => translate('libraryTitle');
   String get libraryTagline => translate('libraryTagline');
@@ -1756,10 +1945,12 @@ class AppLocalizations {
 
   // Semantics & Accessibility
   String get semanticsTabHome => translate('semanticsTabHome');
+  String get semanticsTabWorlds => translate('semanticsTabWorlds');
   String get semanticsTabDeities => translate('semanticsTabDeities');
   String get semanticsTabLibrary => translate('semanticsTabLibrary');
   String get semanticsTabNiyam => translate('semanticsTabNiyam');
   String get semanticsTabSearch => translate('semanticsTabSearch');
+  String get semanticsTabSaved => translate('semanticsTabSaved');
   String get semanticsTabSettings => translate('semanticsTabSettings');
   String get readWorkHint => translate('readWorkHint');
   String get openReaderHint => translate('openReaderHint');
@@ -1806,19 +1997,50 @@ class AppLocalizations {
   String get kathaSearchTitle => translate('kathaSearchTitle');
   String get kathaSearchHint => translate('kathaSearchHint');
   String get kathaSemanticsStoryCard => translate('kathaSemanticsStoryCard');
-  String get kathaSemanticsUniverseCard => translate('kathaSemanticsUniverseCard');
+  String get kathaSemanticsUniverseCard =>
+      translate('kathaSemanticsUniverseCard');
   String get kathaSemanticsBanner => translate('kathaSemanticsBanner');
-  String get kathaSemanticsUnavailable => translate('kathaSemanticsUnavailable');
+  String get kathaSemanticsUnavailable =>
+      translate('kathaSemanticsUnavailable');
+
+  // KATHA Reader Overhaul Getters
+  String get kathaReaderSwipeToContinue =>
+      translate('kathaReaderSwipeToContinue');
+  String get kathaReaderSwipeForNextStory =>
+      translate('kathaReaderSwipeForNextStory');
+  String get kathaReaderNextUp => translate('kathaReaderNextUp');
+  String get kathaReaderReadNextStory => translate('kathaReaderReadNextStory');
+  String get kathaReaderWisdomUnlocked =>
+      translate('kathaReaderWisdomUnlocked');
+  String get kathaReaderCompleted => translate('kathaReaderCompleted');
+  String get kathaReaderScenesRead => translate('kathaReaderScenesRead');
+  String get kathaReaderReadAgain => translate('kathaReaderReadAgain');
+  String get kathaReaderAllStories => translate('kathaReaderAllStories');
+  String get kathaReaderShareCard => translate('kathaReaderShareCard');
+  String get kathaReaderSharing => translate('kathaReaderSharing');
+  String get kathaReaderShareReady => translate('kathaReaderShareReady');
+  String get kathaReaderSaveScene => translate('kathaReaderSaveScene');
+  String get kathaReaderSavedScene => translate('kathaReaderSavedScene');
+  String get kathaReaderBookmarkScene => translate('kathaReaderBookmarkScene');
+  String get kathaReaderRemoveBookmark =>
+      translate('kathaReaderRemoveBookmark');
+  String get kathaReaderShare => translate('kathaReaderShare');
+  String get kathaReaderAdjustFont => translate('kathaReaderAdjustFont');
+  String get kathaReaderReport => translate('kathaReaderReport');
+  String get kathaReaderReportIssue => translate('kathaReaderReportIssue');
+  String get kathaReaderClose => translate('kathaReaderClose');
+  String get kathaReaderCloseCompletion =>
+      translate('kathaReaderCloseCompletion');
 }
 
-class AppLocalizationsDelegate
-    extends LocalizationsDelegate<AppLocalizations> {
+class AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
   const AppLocalizationsDelegate();
 
   @override
   bool isSupported(Locale locale) {
-    return AppLocale.supportedLocales
-        .any((l) => l.languageCode == locale.languageCode);
+    return AppLocale.supportedLocales.any(
+      (l) => l.languageCode == locale.languageCode,
+    );
   }
 
   @override
@@ -1829,4 +2051,3 @@ class AppLocalizationsDelegate
   @override
   bool shouldReload(AppLocalizationsDelegate old) => false;
 }
-

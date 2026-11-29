@@ -6,7 +6,7 @@
   "apkFileName": "anvay-v0.10-arm64-v8a.apk",
   "apkSizeMb": 20.4,
   "sha256": "d02ed552876b343a71f2ca7a327f24c28df8e79d4e7c3ba830e9efe630132c43",
-  "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.10",
+  "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.10",
   "apks": {
     "arm64": {
       "fileName": "anvay-v0.10-arm64-v8a.apk",
@@ -15,7 +15,7 @@
       "sizeBytes": 21405173,
       "sizeMb": 20.4,
       "sha256": "d02ed552876b343a71f2ca7a327f24c28df8e79d4e7c3ba830e9efe630132c43",
-      "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-arm64-v8a.apk",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.10/anvay-v0.10-arm64-v8a.apk",
       "isRecommended": true
     },
     "armv7": {
@@ -25,7 +25,7 @@
       "sizeBytes": 19030793,
       "sizeMb": 18.1,
       "sha256": "b82bb2731c9a1895572b7e5ab953da9c7444b24bf4dc20e176fd6ab7017026d8",
-      "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-armeabi-v7a.apk",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.10/anvay-v0.10-armeabi-v7a.apk",
       "isRecommended": false
     },
     "x86_64": {
@@ -35,7 +35,7 @@
       "sizeBytes": 22862993,
       "sizeMb": 21.8,
       "sha256": "c3c094cbf6c4b2893ccdaa575a380794969c61cc91efb622152ab312f48a6381",
-      "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-x86_64.apk",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.10/anvay-v0.10-x86_64.apk",
       "isRecommended": false
     },
     "universal": {
@@ -45,7 +45,7 @@
       "sizeBytes": 59875067,
       "sizeMb": 57.1,
       "sha256": "761e944a15d8389f1cd87ab7dc4c22a968e4c76e77d887420ce1cbcea311cbd8",
-      "githubUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-universal.apk",
+      "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.10/anvay-v0.10-universal.apk",
       "isRecommended": false
     }
   }

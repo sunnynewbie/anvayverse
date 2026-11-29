@@ -6,10 +6,8 @@ import '../constants/app_typography.dart';
 import '../localization/app_localizations.dart';
 import '../router/app_router.dart';
 import '../../features/navigation/presentation/bloc/navigation_bloc.dart';
-import '../../features/reader/presentation/bloc/reader_bloc.dart';
 import '../../shared/widgets/accessible_icon_button.dart';
 import 'figma_bottom_nav_tray.dart';
-import 'persistent_mini_player.dart';
 
 /// Reusable Master Scaffold matching Figma 1:1
 class FigmaScaffold extends StatelessWidget {
@@ -62,44 +60,7 @@ class FigmaScaffold extends StatelessWidget {
                     ],
                   ),
 
-                // Floating Persistent Mini Player above Nav Tray
-                BlocBuilder<ReaderBloc, ReaderState>(
-                  builder: (context, readerState) {
-                    final activeWork = readerState.activeWork;
-                    if (activeWork == null) return const SizedBox.shrink();
-
-                    return Positioned(
-                      left: 0,
-                      right: 0,
-                      bottom: 64,
-                      child: PersistentMiniPlayer(
-                        titleGu: activeWork.title.forLocale(
-                          Localizations.localeOf(context).languageCode,
-                        ),
-                        titleEng: activeWork.title.gujlish,
-                        snippet: activeWork.stanzas.isNotEmpty
-                            ? activeWork.stanzas.first.text.replaceAll('\n', ' ')
-                            : 'જટાટવીગલજ્જલ પ્રવાહપાવિતસ્થલે...',
-                        isPlaying: readerState.isAutoScrolling,
-                        onTap: () {
-                          context.push(AppRoutes.reader);
-                        },
-                        onTogglePlay: () {
-                          context.read<ReaderBloc>().add(
-                                const ToggleAutoScrollEvent(),
-                              );
-                        },
-                        onClear: () {
-                          context.read<ReaderBloc>().add(
-                                const ClearActiveWorkEvent(),
-                              );
-                        },
-                      ),
-                    );
-                  },
-                ),
-
-                // Exact 5-Tab Figma Nav Tray
+                // 5-Tab Story World Nav Tray
                 Positioned(
                   left: 0,
                   right: 0,
@@ -108,26 +69,7 @@ class FigmaScaffold extends StatelessWidget {
                     activeTab: _currentTabFromPath(GoRouterState.of(context).uri.path),
                     onTabSelected: (tab) {
                       context.read<NavigationBloc>().add(ChangeTabEvent(tab));
-                      switch (tab) {
-                        case AppTab.home:
-                          context.go(AppRoutes.home);
-                          break;
-                        case AppTab.deities:
-                          context.go(AppRoutes.deities);
-                          break;
-                        case AppTab.library:
-                          context.go(AppRoutes.library);
-                          break;
-                        case AppTab.niyam:
-                          context.go(AppRoutes.niyam);
-                          break;
-                        case AppTab.search:
-                          context.go(AppRoutes.search);
-                          break;
-                        case AppTab.settings:
-                          context.go(AppRoutes.settings);
-                          break;
-                      }
+                      context.go(_routeForTab(tab));
                     },
                   ),
                 ),
@@ -225,7 +167,7 @@ class FigmaScaffold extends StatelessWidget {
                       ),
                     ),
                     alignment: Alignment.center,
-                    child: const Text('🪔', style: TextStyle(fontSize: 18)),
+                    child: const Text('📖', style: TextStyle(fontSize: 18)),
                   ),
                   const SizedBox(width: 10),
                   Expanded(
@@ -288,16 +230,16 @@ class FigmaScaffold extends StatelessWidget {
                 semanticLabel: l10n.semanticsTabSearch,
                 onTap: () {
                   context.read<NavigationBloc>().add(const ChangeTabEvent(AppTab.search));
-                  context.go(AppRoutes.search);
+                  context.go(AppRoutes.kathaSearch);
                 },
               ),
               const SizedBox(width: 6),
               AccessibleIconButton(
                 icon: const Icon(Icons.bookmarks_outlined, size: 18, color: AppColors.textSecondary),
-                semanticLabel: l10n.semanticsTabNiyam,
+                semanticLabel: l10n.semanticsTabSaved,
                 onTap: () {
-                  context.read<NavigationBloc>().add(const ChangeTabEvent(AppTab.niyam));
-                  context.go(AppRoutes.niyam);
+                  context.read<NavigationBloc>().add(const ChangeTabEvent(AppTab.bookmarks));
+                  context.go(AppRoutes.kathaBookmarks);
                 },
               ),
               const SizedBox(width: 6),
@@ -317,10 +259,9 @@ class FigmaScaffold extends StatelessWidget {
   }
 
   AppTab _currentTabFromPath(String path) {
-    if (path.startsWith(AppRoutes.deities)) return AppTab.deities;
-    if (path.startsWith(AppRoutes.library)) return AppTab.library;
-    if (path.startsWith(AppRoutes.niyam)) return AppTab.niyam;
-    if (path.startsWith(AppRoutes.search)) return AppTab.search;
+    if (path.startsWith(AppRoutes.kathaExplore)) return AppTab.worlds;
+    if (path.startsWith(AppRoutes.kathaSearch)) return AppTab.search;
+    if (path.startsWith(AppRoutes.kathaBookmarks)) return AppTab.bookmarks;
     if (path.startsWith(AppRoutes.settings)) return AppTab.settings;
     return AppTab.home;
   }
@@ -329,16 +270,18 @@ class FigmaScaffold extends StatelessWidget {
     switch (tab) {
       case AppTab.home:
         return AppRoutes.home;
-      case AppTab.deities:
-        return AppRoutes.deities;
-      case AppTab.library:
-        return AppRoutes.library;
-      case AppTab.niyam:
-        return AppRoutes.niyam;
+      case AppTab.worlds:
+        return AppRoutes.kathaExplore;
       case AppTab.search:
-        return AppRoutes.search;
+        return AppRoutes.kathaSearch;
+      case AppTab.bookmarks:
+        return AppRoutes.kathaBookmarks;
       case AppTab.settings:
         return AppRoutes.settings;
+      case AppTab.deities:
+      case AppTab.library:
+      case AppTab.niyam:
+        return AppRoutes.home;
     }
   }
 
@@ -358,21 +301,12 @@ class FigmaScaffold extends StatelessWidget {
     final dayList = days[lang] ?? days['en']!;
     final dayName = dayList[now.weekday - 1];
     final l10n = AppLocalizations.of(context);
-    return '🚩 ${l10n.appName} • $dayName';
+    return '✨ ${l10n.appName} • $dayName';
   }
 
   String _getTimeGreeting(BuildContext context) {
-    final hour = DateTime.now().hour;
     final l10n = AppLocalizations.of(context);
-    if (hour >= 4 && hour < 11) {
-      return '${l10n.morningRoutine} • ${l10n.tabNiyam}';
-    } else if (hour >= 11 && hour < 16) {
-      return '${l10n.appName} • ${l10n.appTagline}';
-    } else if (hour >= 16 && hour < 20) {
-      return '${l10n.eveningRoutine} • ${l10n.tabNiyam}';
-    } else {
-      return '${l10n.appName} • ${l10n.recite}';
-    }
+    return '${l10n.appName} • ${l10n.kathaSubtitle}';
   }
 }
 

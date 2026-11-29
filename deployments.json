@@ -259,6 +259,13 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/bhaktivani/releases/tag/v0.10",
       "githubDownloadUrl": "https://github.com/sunnynewbie/bhaktivani/releases/download/v0.10/anvay-v0.10-arm64-v8a.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.10",
+      "type": "Vercel API & Portal (Backend Only)",
+      "deployedAt": "2026-11-21T10:19:30.261Z",
+      "notes": "Backend/API and web portal update. Mobile app APK unchanged.",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }

@@ -4,8 +4,8 @@ import '../constants/app_typography.dart';
 import '../localization/app_localizations.dart';
 import '../../features/navigation/presentation/bloc/navigation_event.dart';
 
-/// Exact 1:1 Figma Bottom Navigation Tray (Frame 7:773)
-/// 5 Tabs: ગૃહ (Home), દેવ દર્શન (Deity), સંગ્રહ (Library), નિત્ય નિયમ (Niyam), શોધો (Search)
+/// Story World 5-Tab Bottom Navigation Tray
+/// 5 Tabs: Home, Worlds, Search, Saved, Settings
 class FigmaBottomNavTray extends StatelessWidget {
   final AppTab activeTab;
   final ValueChanged<AppTab> onTabSelected;
@@ -42,33 +42,33 @@ class FigmaBottomNavTray extends StatelessWidget {
           children: [
             _buildTabItem(
               tab: AppTab.home,
-              icon: '🪔',
+              icon: '🏠',
               label: l10n.tabHome,
               semanticLabel: l10n.semanticsTabHome,
             ),
             _buildTabItem(
-              tab: AppTab.deities,
-              icon: '🕉️',
-              label: l10n.tabDeities,
-              semanticLabel: l10n.semanticsTabDeities,
-            ),
-            _buildTabItem(
-              tab: AppTab.library,
-              icon: '📖',
-              label: l10n.tabLibrary,
-              semanticLabel: l10n.semanticsTabLibrary,
-            ),
-            _buildTabItem(
-              tab: AppTab.niyam,
-              icon: '📿',
-              label: l10n.tabNiyam,
-              semanticLabel: l10n.semanticsTabNiyam,
+              tab: AppTab.worlds,
+              icon: '🌌',
+              label: l10n.tabWorlds,
+              semanticLabel: l10n.semanticsTabWorlds,
             ),
             _buildTabItem(
               tab: AppTab.search,
               icon: '🔍',
               label: l10n.tabSearch,
               semanticLabel: l10n.semanticsTabSearch,
+            ),
+            _buildTabItem(
+              tab: AppTab.bookmarks,
+              icon: '🔖',
+              label: l10n.tabSaved,
+              semanticLabel: l10n.semanticsTabSaved,
+            ),
+            _buildTabItem(
+              tab: AppTab.settings,
+              icon: '⚙️',
+              label: l10n.tabSettings,
+              semanticLabel: l10n.semanticsTabSettings,
             ),
           ],
         ),

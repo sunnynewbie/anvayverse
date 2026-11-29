@@ -1,0 +1,17 @@
+{
+  "_id": "u-ancient-wisdom",
+  "slug": "ancient-wisdom",
+  "titleEn": "Ancient Wisdom & Folklore",
+  "titleGu": "પંચતંત્ર અને લોકકથાઓ",
+  "titleHi": "पंचतंत्र एवं लोककथाएं",
+  "shortDescriptionEn": "Timeless moral lessons, Panchatantra allegories, and Indian cultural folklore.",
+  "shortDescriptionGu": "પંચતંત્રની નીતિકથાઓ, વિદુર નીતિ અને પ્રાચીન ભારતીય સંસ્કાર કથાઓ.",
+  "shortDescriptionHi": "पंचतंत्र की नीतिकथाएं, विदुर नीति और प्राचीन प्रेरक गाथाएं।",
+  "longDescriptionEn": "Rooted in Vishnu Sharma's classical Panchatantra (1199 CE recension), these allegorical tales teach the supreme art of practical conduct (Niti Shastra), astute discernment, and steadfast wisdom.",
+  "longDescriptionGu": "વિષ્ણુ શર્મા રચિત પંચતંત્રની નીતિકથાઓ માનવ જીવનમાં વ્યવહારિક બુદ્ધિ, મિત્રતાની પરખ અને નીતિશાસ્ત્રના શાશ્વત નિયમોનું જીવંત માર્ગદર્શન પૂરું પાડે છે.",
+  "longDescriptionHi": "विष्णु शर्मा द्वारा रचित पंचतंत्र की अमर नीतिकथाएं जीवन में सूझबूझ, मैत्री की परख और व्यवहार कुशलता का शाश्वत पाठ पढ़ाती हैं।",
+  "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+  "displayOrder": 4,
+  "status": "published",
+  "storiesCount": 13
+}

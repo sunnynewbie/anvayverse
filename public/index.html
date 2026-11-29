@@ -1,993 +1,271 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="gu">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>ANVAY अन्वय — Your Daily Spiritual Companion</title>
-  
-  <meta name="description" content="ANVAY अन्वय – A sacred sanctuary of Bhajans, Aartis, Chalisas, Stotras, and Vedic Mantras on your mobile. Stay connected with timeless devotional heritage.">
-  <meta name="keywords" content="ANVAY, अन्वय, અન્વય, Gujarati Aarti, Bhajans, Chalisa, Stotras, Gujarati Bhakti, Offline Devotional App">
-  <meta name="theme-color" content="#FFF8F4">
-
-  <!-- Open Graph / Meta -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="ANVAY अन्वय — Your Daily Spiritual Companion">
-  <meta property="og:description" content="Sacred sanctuary of Bhajans, Aartis, Chalisas, Stotras, and Vedic Mantras. 100% ad-free and offline.">
-  <meta property="og:image" content="assets/images/branding/sacred_diya_logo.png">
-
-  <!-- Google Fonts: Noto Sans Gujarati + Plus Jakarta Sans + JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="icon" type="image/png" href="assets/images/branding/sacred_diya_logo.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANVAY Story World (અન્વય કથા વિશ્વ) — Illustrated Indian Tales</title>
+  <link rel="icon" type="image/png" href="/assets/images/branding/story_world_icon.png" />
+  <meta name="description" content="ANVAY Story World — Illustrated public-domain Indian stories from Panchatantra, Jataka Tales, Vikram & Betaal, and Hitopadesha in Gujarati, Hindi, and English." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ANVAY Story World (અન્વય કથા વિશ્વ)" />
+  <meta property="og:description" content="Explore 75+ illustrated public-domain Indian stories across Panchatantra, Jataka Tales, Vikram & Betaal, and Hitopadesha in Gujarati, Hindi, and English." />
+  <meta property="og:image" content="/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/story-world.css" />
 </head>
 <body>
-
-  <!-- ========================================================================
-       1. Top Navigation Bar
-       ======================================================================== -->
-  <header class="site-header" role="banner">
-    <div class="container nav-inner">
-      <!-- Brand Logo -->
-      <a href="#hero" class="brand-wrapper" aria-label="ANVAY अन्वय Home">
-        <div class="brand-logo-icon">
-          <img src="assets/images/branding/sacred_diya_logo.png" alt="Sacred Diya Logo" width="34" height="34">
-        </div>
-        <div class="brand-text-block">
-          <span class="brand-title" data-i18n="appName">ANVAY अन्वय</span>
-          <span class="brand-subtitle" data-i18n="appTagline">Your Daily Spiritual Companion</span>
+  <header class="sw-header">
+    <div class="container sw-header-inner">
+      <a href="#top" class="sw-brand">
+        <span class="sw-brand-badge" aria-hidden="true">📖</span>
+        <div>
+          <div class="sw-brand-title" data-i18n="brandTitle">ANVAY Story World</div>
+          <div class="sw-brand-sub" data-i18n="brandSub">અન્વય કથા વિશ્વ</div>
         </div>
       </a>
 
-      <!-- Desktop Nav Links -->
-      <nav class="nav-links" role="navigation" aria-label="Main Navigation">
-        <a href="#hero" class="nav-link active" data-i18n="navHome">Home</a>
-        <a href="#discover" class="nav-link" data-i18n="navFeatures">Features</a>
-        <a href="#screens" class="nav-link" data-i18n="navScreens">Screenshots</a>
-        <a href="#heritage" class="nav-link" data-i18n="navAbout">About Us</a>
-        <a href="#privacy" class="nav-link btn-open-privacy" data-i18n="navPrivacy">Privacy</a>
-        <a href="#download" class="btn-download-nav" data-i18n="navDownloadApp">Download App</a>
+      <nav class="sw-nav" aria-label="Primary Navigation">
+        <a href="#worlds" data-i18n="navWorlds">Story Worlds</a>
+        <a href="#screens" data-i18n="navScreens">App Preview</a>
+        <a href="#download" data-i18n="navDownload">Download App</a>
+        <a href="/legacy.html" data-i18n="navLegacy">Archive (v1)</a>
       </nav>
 
-      <!-- Language Selector & Mobile Toggle -->
-      <div class="nav-actions">
-        <button type="button" class="lang-selector-btn" id="btn-open-lang-modal" aria-label="Change Language">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-          </svg>
-          <span id="btn-primary-script">English</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="6 9 12 15 18 9"></polyline>
-          </svg>
-        </button>
-
-        <button type="button" class="btn-mobile-menu" id="btn-mobile-toggle" aria-label="Toggle Navigation Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+      <div class="sw-lang-pills" role="group" aria-label="Language Selector">
+        <button type="button" class="sw-lang-btn active" data-lang="gu">ગુજરાતી</button>
+        <button type="button" class="sw-lang-btn" data-lang="hi">हिन्दी</button>
+        <button type="button" class="sw-lang-btn" data-lang="en">English</button>
       </div>
     </div>
   </header>
 
-  <main id="main-content" role="main">
-
-    <!-- ======================================================================
-         2. Hero Section
-         ====================================================================== -->
-    <section id="hero" class="hero-section">
-      <div class="container hero-inner">
-        <!-- Center Content Column -->
-        <div class="hero-content">
-          <div class="announcement-pill">
-            <span class="pulse-indicator"></span>
-            <span data-i18n="heroTag">Devotion, Faith &amp; Sacred Culture</span>
-          </div>
-
-          <h1 class="hero-headline" data-i18n="heroTitle">
-            ANVAY अन्वय – Devotion, Faith &amp; Timeless Heritage
-          </h1>
-
-          <p class="hero-subtitle" data-i18n="heroSubtitle">
-            Make your daily worship, prayer, and devotion simpler and more joyful.
+  <main id="top">
+    <section class="sw-hero">
+      <div class="container sw-hero-grid">
+        <div>
+          <span class="sw-eyebrow" data-i18n="heroEyebrow">✨ Illustrated Indian Storytelling World</span>
+          <h1 data-i18n="heroTitle">Timeless Indian Stories, Reimagined in 16:9 Art.</h1>
+          <p class="sw-hero-desc" data-i18n="heroDesc">
+            Explore public-domain tales from Panchatantra, Jataka Tales, Vikram &amp; Betaal, and Hitopadesha — with scene-by-scene illustrations in Gujarati, Hindi, and English.
           </p>
-
-          <p class="hero-desc" data-i18n="heroDesc">
-            A beautiful sanctuary of bhajans, aartis, chalisas, stotras, and sacred mantras now on your mobile. A graceful way to stay connected with our timeless heritage and culture.
-          </p>
-
-          <!-- Action Buttons -->
-          <div class="hero-actions-cluster">
-            <a href="/downloads/anvay-v0.10-arm64-v8a.apk" download="anvay-v0.10-arm64-v8a.apk" class="btn-hero-action primary btn-apk-download" data-download-source="hero_apk">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              <span data-i18n="btnDownloadApk">Download APK (v0.10 • 20.4 MB)</span>
-            </a>
-
-            <a href="#discover" class="btn-hero-action secondary">
-              <span data-i18n="btnExplore">Explore ANVAY</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
+          <div class="sw-hero-actions">
+            <a href="#worlds" class="btn-primary" data-i18n="heroCtaExplore">Explore Story Worlds</a>
+            <a href="#download" class="btn-secondary" data-i18n="heroCtaDownload">Download Android APK (v0.10)</a>
           </div>
         </div>
 
-        <!-- 4 Highlights Grid -->
-        <div class="hero-metrics-grid">
-          <div class="stat-card">
-            <div class="stat-value" style="color: var(--color-saffron);" data-i18n="statWorksCount">45+</div>
-            <div class="stat-label" data-i18n="hlWorks">45+ Sacred Works</div>
+        <div class="sw-hero-showcase">
+          <div class="sw-hero-frame">
+            <img
+              src="/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp"
+              alt="ANVAY Story World 16:9 Scene Illustration"
+              loading="eager"
+            />
           </div>
-
-          <div class="stat-card">
-            <div class="stat-value" style="color: var(--color-temple-maroon);" data-i18n="statCollectionsCount">16</div>
-            <div class="stat-label" data-i18n="hlCollections">16 Collections</div>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-value" style="color: var(--color-gold-accent);" data-i18n="statOfflineCount">100%</div>
-            <div class="stat-label" data-i18n="hlOffline">Offline Reading</div>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-value" style="color: var(--color-online-success);" data-i18n="statAdFreeCount">0</div>
-            <div class="stat-label" data-i18n="hlAdFree">100% Ad-Free Experience</div>
+          <div class="sw-hero-caption">
+            <span><strong data-i18n="heroFeaturedLabel">Featured World:</strong> <span data-i18n="heroFeaturedTitle">Panchatantra • The Blue Jackal</span></span>
+            <span>16:9 Scene Art</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         3. Discover the World of Devotion
-         ====================================================================== -->
-    <section id="discover" class="section-wrapper alt-bg">
-      <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="discoverTag">DISCOVER THE WORLD OF DEVOTION</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="discoverTitle">A Beautiful Sanctuary for Your Devotion</h2>
-              <p class="section-subtitle" data-i18n="discoverDesc">
-                From your daily pooja routine to sacred auspicious festivals, access essential devotional literature in one sanctuary.
-              </p>
-            </div>
-            <div class="section-badge-pill">
-              <span data-i18n="discoverBadge">6 Sacred Categories</span>
-            </div>
-          </div>
+    <section class="sw-metrics" aria-label="Story World Highlights">
+      <div class="container sw-metrics-grid">
+        <div class="sw-metric-card">
+          <div class="sw-metric-value" id="metric-worlds">4</div>
+          <div class="sw-metric-label" data-i18n="metricWorlds">Story Worlds</div>
         </div>
-
-        <!-- 6 Category Cards -->
-        <div class="devotional-category-grid">
-          <!-- Card 1: Aarti -->
-          <article class="devotional-feature-card">
-            <div class="devotional-card-icon-wrap">🪔</div>
-            <h3 class="devotional-card-title" data-i18n="catAartiTitle">Aarti</h3>
-            <p class="devotional-card-desc" data-i18n="catAartiDesc">
-              Immerse in deep devotion with traditional aartis of beloved deities.
-            </p>
-          </article>
-
-          <!-- Card 2: Bhajan -->
-          <article class="devotional-feature-card">
-            <div class="devotional-card-icon-wrap">🎵</div>
-            <h3 class="devotional-card-title" data-i18n="catBhajanTitle">Bhajan</h3>
-            <p class="devotional-card-desc" data-i18n="catBhajanDesc">
-              Rejoice in devotional melody with timeless traditional bhajans.
-            </p>
-          </article>
-
-          <!-- Card 3: Chalisa -->
-          <article class="devotional-feature-card">
-            <div class="devotional-card-icon-wrap">📜</div>
-            <h3 class="devotional-card-title" data-i18n="catChalisaTitle">Chalisa</h3>
-            <p class="devotional-card-desc" data-i18n="catChalisaDesc">
-              Recite famous 40-verse prayers with high legibility and grace.
-            </p>
-          </article>
-
-          <!-- Card 4: Stotra -->
-          <article class="devotional-feature-card">
-            <div class="devotional-card-icon-wrap">🕉️</div>
-            <h3 class="devotional-card-title" data-i18n="catStotraTitle">Stotra</h3>
-            <p class="devotional-card-desc" data-i18n="catStotraDesc">
-              Connect spiritually with ancient Vedic Sanskrit hymns and sacred shlokas.
-            </p>
-          </article>
-
-          <!-- Card 5: Mantra -->
-          <article class="devotional-feature-card">
-            <div class="devotional-card-icon-wrap">🌸</div>
-            <h3 class="devotional-card-title" data-i18n="catMantraTitle">Mantra</h3>
-            <p class="devotional-card-desc" data-i18n="catMantraDesc">
-              Sacred Vedic chants for daily japa, meditation, and inner peace.
-            </p>
-          </article>
-
-          <!-- Card 6: Santvani -->
-          <article class="devotional-feature-card">
-            <div class="devotional-card-icon-wrap">📖</div>
-            <h3 class="devotional-card-title" data-i18n="catSantvaniTitle">Santvani</h3>
-            <p class="devotional-card-desc" data-i18n="catSantvaniDesc">
-              Discover priceless compositions of saint-poets and divine masters of Gujarat.
-            </p>
-          </article>
+        <div class="sw-metric-card">
+          <div class="sw-metric-value" id="metric-stories">75+</div>
+          <div class="sw-metric-label" data-i18n="metricStories">Illustrated Stories</div>
+        </div>
+        <div class="sw-metric-card">
+          <div class="sw-metric-value">276+</div>
+          <div class="sw-metric-label" data-i18n="metricScenes">16:9 Scene Artworks</div>
+        </div>
+        <div class="sw-metric-card">
+          <div class="sw-metric-value">GU · HI · EN</div>
+          <div class="sw-metric-label" data-i18n="metricLangs">3 Native Languages</div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         4. Your Daily Spiritual Companion
-         ====================================================================== -->
-    <section id="companion" class="section-wrapper">
+    <section id="worlds" class="sw-section alt">
       <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="companionTag">YOUR DAILY SPIRITUAL COMPANION</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="companionTitle">Begin Every Day in Sacred Harmony</h2>
-              <p class="section-subtitle" data-i18n="companionDesc">
-                Whether your morning prarthana or evening sandhya aarti, ANVAY is always beside you.
-              </p>
-            </div>
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="worldsTitle">Story Universes &amp; Tales</h2>
+            <p data-i18n="worldsSub">Browse live stories from the ANVAY Story World catalog. Click any tale to read its illustrated scenes.</p>
           </div>
         </div>
 
-        <!-- 4 Pillars -->
-        <div class="devotional-grid-4">
-          <div class="pillar-card">
-            <span class="pillar-number" data-i18n="compNum1">01</span>
-            <h3 class="devotional-card-title" data-i18n="compMorningTitle">Morning Prayer</h3>
-            <p class="devotional-card-desc" data-i18n="compMorningDesc">
-              Start your day auspiciously with morning Prabhatiya and divine mantras.
-            </p>
+        <div class="sw-controls">
+          <div class="sw-pills" id="universe-filters" role="tablist" aria-label="Filter by Story Universe">
+            <button type="button" class="sw-pill active" data-universe="all" data-i18n="filterAll">All Worlds</button>
           </div>
+          <input
+            type="search"
+            id="story-search"
+            class="sw-search-input"
+            placeholder="Search stories..."
+            aria-label="Search stories"
+          />
+        </div>
 
-          <div class="pillar-card">
-            <span class="pillar-number" data-i18n="compNum2">02</span>
-            <h3 class="devotional-card-title" data-i18n="compDailyTitle">Daily Pooja</h3>
-            <p class="devotional-card-desc" data-i18n="compDailyDesc">
-              Easily find and recite your regular daily path, chalisas, and prayers.
-            </p>
+        <div class="sw-grid" id="stories-grid">
+          <div class="sw-empty" data-i18n="loadingStories">Loading Story Worlds...</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promise" class="sw-section">
+      <div class="container">
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="promiseTitle">Why ANVAY Story World?</h2>
+            <p data-i18n="promiseSub">Crafted for families, young readers, and diaspora communities who want authentic Indian storytelling without clutter.</p>
           </div>
+        </div>
 
-          <div class="pillar-card">
-            <span class="pillar-number" data-i18n="compNum3">03</span>
-            <h3 class="devotional-card-title" data-i18n="compPeaceTitle">Faith &amp; Serenity</h3>
-            <p class="devotional-card-desc" data-i18n="compPeaceDesc">
-              Dedicate sacred quiet moments to prayer and nurture positive inner peace.
-            </p>
+        <div class="sw-spotlight-grid">
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">📜</span>
+            <h3 data-i18n="promise1Title">Source-Grounded Classics</h3>
+            <p data-i18n="promise1Desc">Public-domain tales from Panchatantra, Jataka, Vikram-Betaal, and Hitopadesha with clear provenance.</p>
           </div>
-
-          <div class="pillar-card">
-            <span class="pillar-number" data-i18n="compNum4">04</span>
-            <h3 class="devotional-card-title" data-i18n="compHeritageTitle">Preserving Heritage</h3>
-            <p class="devotional-card-desc" data-i18n="compHeritageDesc">
-              Pass on our sacred heritage and devotional wisdom to future generations.
-            </p>
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">🎨</span>
+            <h3 data-i18n="promise2Title">16:9 Scene Artwork</h3>
+            <p data-i18n="promise2Desc">Unified paper-cutout widescreen illustrations crafted for every story segment.</p>
+          </div>
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">🌐</span>
+            <h3 data-i18n="promise3Title">Gujarati, Hindi &amp; English</h3>
+            <p data-i18n="promise3Desc">Switch languages instantly so elders and younger generations can read together.</p>
+          </div>
+          <div class="sw-spotlight-card">
+            <span class="sw-spotlight-icon" aria-hidden="true">📴</span>
+            <h3 data-i18n="promise4Title">Offline &amp; Ad-Free</h3>
+            <p data-i18n="promise4Desc">Zero banner ads, zero pop-ups, and offline-ready reading anywhere.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         5. A Reading Experience Made for Everyone
-         ====================================================================== -->
-    <section id="experience" class="section-wrapper alt-bg">
+    <section id="screens" class="sw-section alt">
       <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="expTag">A READING EXPERIENCE MADE FOR EVERYONE</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="expTitle">Your Language, Your Devotion</h2>
-              <p class="section-subtitle" data-i18n="expDesc">
-                ANVAY is ergonomically designed for devotees of all generations.
-              </p>
-            </div>
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="screensTitle">Inside the Mobile App</h2>
+            <p data-i18n="screensSub">A distraction-free 5-tab Story World built with Flutter for smooth vertical reading.</p>
           </div>
         </div>
 
-        <!-- 4 Experience Features -->
-        <div class="devotional-grid-4">
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">✍️</div>
-            <h3 class="devotional-card-title" data-i18n="expLangTitle">Gujarati &amp; Sanskrit</h3>
-            <p class="devotional-card-desc" data-i18n="expLangDesc">
-              Read authentic sacred scriptures in authentic Gujarati and Sanskrit scripts.
-            </p>
+        <div class="sw-screens-grid">
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_02_worlds.png" alt="ANVAY Story Worlds" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen2Cap">Story Worlds</div>
           </div>
-
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">🗣️</div>
-            <h3 class="devotional-card-title" data-i18n="expPronounceTitle">Easy Pronunciation</h3>
-            <p class="devotional-card-desc" data-i18n="expPronounceDesc">
-              Clear diacritical and transliterated guidance for Sanskrit shloka recitation.
-            </p>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_03_universe.png" alt="Universe Stories List" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen1Cap">Story Catalog</div>
           </div>
-
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">💡</div>
-            <h3 class="devotional-card-title" data-i18n="expMeaningTitle">Meaningful Recitation</h3>
-            <p class="devotional-card-desc" data-i18n="expMeaningDesc">
-              Insightful contextual explanations to comprehend and internalize each stanza.
-            </p>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_04_cover.png" alt="Story Cover and Provenance" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen3Cap">Story Cover</div>
           </div>
-
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">⚙️</div>
-            <h3 class="devotional-card-title" data-i18n="expChoiceTitle">Personalized Comfort</h3>
-            <p class="devotional-card-desc" data-i18n="expChoiceDesc">
-              Adjust font sizing, script mode, and themes for effortless temple reading.
-            </p>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_05_reader.png" alt="Illustrated 16:9 Story Reader" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen4Cap">16:9 Reader</div>
+          </div>
+          <div class="sw-screen-card">
+            <img src="/assets/images/screens/sw_07_settings.png" alt="Language Settings" loading="lazy" />
+            <div class="sw-screen-caption" data-i18n="screen5Cap">GU / HI / EN</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         6. Production Mobile Screen Suite (Figma Verification)
-         ====================================================================== -->
-    <section id="screens" class="section-wrapper">
+    <section id="download" class="sw-section">
       <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="screensSectionTag">MOBILE INTERFACE ARCHITECTURE</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="screensSectionTitle">Production Mobile Screen Suit</h2>
-            </div>
-            <div class="section-badge-pill">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
-            </div>
+        <div class="sw-section-head">
+          <div>
+            <h2 data-i18n="downloadTitle">Download ANVAY Story World (v0.10)</h2>
+            <p data-i18n="downloadSub">Choose the Android APK build for your device architecture. Offline-ready and ad-free.</p>
           </div>
         </div>
 
-        <!-- 8 Screen Suite Grid -->
-        <div class="screen-suite-grid">
+        <div class="sw-apk-grid">
+          <div class="sw-apk-card recommended">
+            <span class="sw-apk-badge" data-i18n="apkRecommended">Recommended</span>
+            <div class="sw-apk-title">arm64-v8a</div>
+            <div class="sw-apk-sub" data-i18n="apkArm64Desc">Modern Android Phones (64-bit)</div>
+            <div class="sw-apk-size">20.4 MB</div>
+            <a href="/download?arch=arm64" class="btn-primary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
 
-          <!-- Screen 01: Adaptive Splash & Branding (Figma Node #14:437) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen1Title">Screen 01 • Splash &amp; Branding (પ્રારંભિક સ્ક્રીન)</span>
-              </span>
-            </div>
+          <div class="sw-apk-card">
+            <span class="sw-apk-badge">32-bit ARM</span>
+            <div class="sw-apk-title">armeabi-v7a</div>
+            <div class="sw-apk-sub" data-i18n="apkArmv7Desc">Older Android Devices</div>
+            <div class="sw-apk-size">18.1 MB</div>
+            <a href="/download?arch=armv7" class="btn-secondary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
 
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="ANVAY Adaptive Splash Screen Preview">
-                <img src="assets/images/screens/screen_01_splash.png" alt="ANVAY Adaptive Splash Screen" loading="lazy" width="780" height="1768">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
+          <div class="sw-apk-card">
+            <span class="sw-apk-badge">Emulator / PC</span>
+            <div class="sw-apk-title">x86_64</div>
+            <div class="sw-apk-sub" data-i18n="apkX86Desc">Android Emulators &amp; Chromebooks</div>
+            <div class="sw-apk-size">21.8 MB</div>
+            <a href="/download?arch=x86_64" class="btn-secondary" data-i18n="apkDownloadBtn">Download APK</a>
+          </div>
 
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen1CapTitle">Adaptive Splash &amp; Architecture</h3>
-              <p class="caption-desc" data-i18n="screen1CapDesc">Android 14 adaptive icon, auspicious diya halo glow, 100% offline indicator, and sacred Sanskrit branding.</p>
-            </div>
-          </article>
-
-          <!-- Screen 02: Deity Explorer (Figma Node #14:2) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen2Title">Screen 02 • Deity Explorer (દેવ દર્શન)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Deity Explorer Screen Preview">
-                <img src="assets/images/screens/screen_02_deities.png" alt="Deity Explorer Screen" loading="lazy" width="828" height="4461">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen2CapTitle">Deity Explorer</h3>
-              <p class="caption-desc" data-i18n="screen2CapDesc">Comprehensive darshan covering Shiva, Krishna, Devi, Rama, and sacred temple links.</p>
-            </div>
-          </article>
-
-          <!-- Screen 03: Library & Works (Figma Node #14:1520) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen3Title">Screen 03 • Library &amp; Works (સંગ્રહ)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Library & Works Screen Preview">
-                <img src="assets/images/screens/screen_03_library.png" alt="Library & Works Screen" loading="lazy" width="828" height="3059">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen3CapTitle">Library &amp; Works</h3>
-              <p class="caption-desc" data-i18n="screen3CapDesc">45+ sacred works, 16 categorized packs, sub-second search, and offline bookmarks.</p>
-            </div>
-          </article>
-
-          <!-- Screen 04: Sacred Pooja Reader (Figma Node #14:726) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen4Title">Screen 04 • Sacred Pooja Reader (વાંચન મોડ)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Sacred Pooja Reader Screen Preview">
-                <img src="assets/images/screens/screen_04_reader.png" alt="Sacred Pooja Reader Screen" loading="lazy" width="812" height="3853">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen4CapTitle">Sacred Pooja Reader</h3>
-              <p class="caption-desc" data-i18n="screen4CapDesc">Large high-legibility fonts, dual-script transliteration, auto-scroll, and screen wake-lock.</p>
-            </div>
-          </article>
-
-          <!-- Screen 05: Story Info & Lore (Figma Node #14:1946) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen5Title">Screen 05 • Story Synopsis &amp; Lore (કથા મહિમા)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Story Synopsis Screen Preview">
-                <img src="assets/images/screens/screen_05_story_info.png" alt="Story Synopsis & Lore Screen" loading="lazy" width="860" height="2259">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen5CapTitle">Story Lore &amp; Sources</h3>
-              <p class="caption-desc" data-i18n="screen5CapDesc">Ramayana and Mahabharata contextual synopsis, sacred chaupais, and authentic scriptural provenance.</p>
-            </div>
-          </article>
-
-          <!-- Screen 06: Katha Story Index (Figma Node #14:2196) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen6Title">Screen 06 • Katha Story Index (વાર્તા સૂચિ)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Katha Story Index Screen Preview">
-                <img src="assets/images/screens/screen_06_katha_stories.png" alt="Katha Story Index Screen" loading="lazy" width="836" height="2570">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen6CapTitle">KATHA Story Collection</h3>
-              <p class="caption-desc" data-i18n="screen6CapDesc">Illustrated devotional stories including Sundarkand, Bal Hanuman, Devoted Squirrel, and Panchatantra classics.</p>
-            </div>
-          </article>
-
-          <!-- Screen 07: Settings & Privacy (Figma Node #14:515) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen7Title">Screen 07 • Settings &amp; Privacy (ગોપનીયતા)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Settings & Privacy Screen Preview">
-                <img src="assets/images/screens/screen_07_privacy_settings.png" alt="Settings & Privacy Screen" loading="lazy" width="872" height="4440">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen7CapTitle">Privacy &amp; Compliance</h3>
-              <p class="caption-desc" data-i18n="screen7CapDesc">Zero telemetry, 100% offline local storage, Target API 34+ permissions disclosure, and privacy pledge.</p>
-            </div>
-          </article>
-
-          <!-- Screen 08: Seamless Story Reader (Figma Node #14:2036) -->
-          <article class="screen-card">
-            <div class="screen-card-header">
-              <span class="screen-number-title">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" color="var(--color-saffron)"><circle cx="12" cy="12" r="5"></circle></svg>
-                <span data-i18n="screen8Title">Screen 08 • Infinite Story Reader (અવિરત વાંચન)</span>
-              </span>
-            </div>
-
-            <div class="phone-screenshot-frame">
-              <div class="phone-notch-bar">
-                <div class="phone-speaker-pill"></div>
-              </div>
-              <div class="phone-screen-viewport" tabindex="0" role="region" aria-label="Infinite Story Reader Screen Preview">
-                <img src="assets/images/screens/screen_08_story_reader.png" alt="Infinite Story Reader Screen" loading="lazy" width="828" height="9039">
-              </div>
-              <div class="phone-home-indicator"></div>
-            </div>
-
-            <div class="screen-card-caption">
-              <h3 class="caption-title" data-i18n="screen8CapTitle">Seamless Story Stream</h3>
-              <p class="caption-desc" data-i18n="screen8CapDesc">Distraction-free continuous katha recitation, dynamic font scaling, Sanskrit shloka cards, and chapter navigation.</p>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ======================================================================
-         7. Our Promise to You
-         ====================================================================== -->
-    <section id="promise" class="section-wrapper alt-bg">
-      <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="promiseTag">OUR PROMISE TO YOU</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="promiseTitle">Your Devotion, Your Sanctity</h2>
-              <p class="section-subtitle">
-                Our sacred pledge to provide a distraction-free environment for your daily devotional practice.
-              </p>
-            </div>
-            <div class="section-badge-pill">
-              <span data-i18n="promiseBadge">100% Pure &amp; Secure</span>
-            </div>
+          <div class="sw-apk-card">
+            <span class="sw-apk-badge">All-in-One</span>
+            <div class="sw-apk-title">Universal</div>
+            <div class="sw-apk-sub" data-i18n="apkUnivDesc">Works on any Android architecture</div>
+            <div class="sw-apk-size">~58 MB</div>
+            <a href="/download?arch=universal" class="btn-secondary" data-i18n="apkDownloadBtn">Download APK</a>
           </div>
         </div>
 
-        <!-- 4 Promises -->
-        <div class="devotional-grid-4">
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap" style="color: var(--color-online-success); background: #ECFDF5; border-color: #A7F3D0;">🚫</div>
-            <h3 class="devotional-card-title" data-i18n="promiseAdFreeTitle">Zero Advertisements</h3>
-            <p class="devotional-card-desc" data-i18n="promiseAdFreeDesc">
-              No commercial ads, banners, or interruptions during prayer and study.
-            </p>
+        <div class="sw-checksum-bar">
+          <div>
+            <strong>arm64-v8a SHA-256:</strong>
+            <span class="sw-checksum-code" id="sha256-text">d02ed552876b343a71f2ca7a327f24c28df8e79d4e7c3ba830e9efe630132c43</span>
           </div>
-
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">✨</div>
-            <h3 class="devotional-card-title" data-i18n="promiseSimpleTitle">Clean &amp; Intuitive</h3>
-            <p class="devotional-card-desc" data-i18n="promiseSimpleDesc">
-              A serene, distraction-free reading experience crafted for deep contemplation.
-            </p>
-          </div>
-
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">📶</div>
-            <h3 class="devotional-card-title" data-i18n="promiseOfflineTitle">Offline &amp; Everywhere</h3>
-            <p class="devotional-card-desc" data-i18n="promiseOfflineDesc">
-              Access your sacred verses anytime, anywhere, with or without internet.
-            </p>
-          </div>
-
-          <div class="pillar-card">
-            <div class="devotional-card-icon-wrap">🛡️</div>
-            <h3 class="devotional-card-title" data-i18n="promisePrivacyTitle">Sacred &amp; Private</h3>
-            <p class="devotional-card-desc" data-i18n="promisePrivacyDesc">
-              Zero telemetry. No personal data collection, user tracking, or account requirements.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         8. Our Heritage
-         ====================================================================== -->
-    <section id="heritage" class="section-wrapper">
-      <div class="container">
-        <div class="heritage-container-box">
-          <div class="heritage-diya-badge">
-            <span>🪔</span>
-            <span data-i18n="heritageTag">OUR TIMELESS HERITAGE</span>
-          </div>
-
-          <h2 class="section-title" data-i18n="heritageTitle" style="margin-bottom: 0.5rem;">
-            Our Culture, Our Timeless Heritage
-          </h2>
-
-          <div class="heritage-paragraphs">
-            <p class="heritage-paragraph" data-i18n="heritageP1">
-              The Indian devotional tradition has guided seekers through faith, values, and righteous living for centuries.
-            </p>
-            <p class="heritage-paragraph" data-i18n="heritageP2">
-              Sacred hymns, santvani, holy stotras, and spiritual compositions are not mere words—they embody our living heritage.
-            </p>
-            <p class="heritage-paragraph" data-i18n="heritageP3">
-              ANVAY aims to preserve and deliver this sacred wisdom freely to everyone, connecting future generations.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         9. Explore Our Sacred Literature
-         ====================================================================== -->
-    <section id="literature" class="section-wrapper alt-bg">
-      <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="litTag">EXPLORE OUR SACRED LITERATURE</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="litTitle">Treasured Compositions of Saints, Bhaktas &amp; Scriptures</h2>
-              <p class="section-subtitle" data-i18n="litDesc">
-                From venerable acharyas to mystic poets, timeless wisdom passed down through generations.
-              </p>
-            </div>
-            <div class="section-badge-pill">
-              <span data-i18n="litBadge">Timeless Devotional Literature</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 5 Sacred Traditions -->
-        <div class="literature-grid-5">
-          <!-- Vallabhacharya -->
-          <article class="literature-card">
-            <div class="literature-icon-badge">🙏</div>
-            <h3 class="devotional-card-title" data-i18n="litVallabhTitle">Mahaprabhu Vallabhacharya</h3>
-            <p class="devotional-card-desc" data-i18n="litVallabhDesc">
-              Sacred devotional traditions and pushtimarg compositions.
-            </p>
-          </article>
-
-          <!-- Narsinh Mehta -->
-          <article class="literature-card">
-            <div class="literature-icon-badge">🪕</div>
-            <h3 class="devotional-card-title" data-i18n="litNarsinhTitle">Sant Narsinh Mehta</h3>
-            <p class="devotional-card-desc" data-i18n="litNarsinhDesc">
-              Immortal hymns and prabhatiyas from Gujarat's revered poet-saint.
-            </p>
-          </article>
-
-          <!-- Mirabai -->
-          <article class="literature-card">
-            <div class="literature-icon-badge">🦚</div>
-            <h3 class="devotional-card-title" data-i18n="litMirabaiTitle">Sant Mirabai</h3>
-            <p class="devotional-card-desc" data-i18n="litMirabaiDesc">
-              Soul-stirring pads and devotional songs of unyielding devotion to Krishna.
-            </p>
-          </article>
-
-          <!-- Bhagavad Gita -->
-          <article class="literature-card">
-            <div class="literature-icon-badge">📖</div>
-            <h3 class="devotional-card-title" data-i18n="litGitaTitle">Shrimad Bhagavad Gita</h3>
-            <p class="devotional-card-desc" data-i18n="litGitaDesc">
-              The eternal discourse on life, duty, selfless action, and divine wisdom.
-            </p>
-          </article>
-
-          <!-- Shared Tradition -->
-          <article class="literature-card">
-            <div class="literature-icon-badge">🏛️</div>
-            <h3 class="devotional-card-title" data-i18n="litTraditionTitle">Shared Heritage</h3>
-            <p class="devotional-card-desc" data-i18n="litTraditionDesc">
-              A sacred treasury preserving authentic works across saints and traditions.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         10. Download Section
-         ====================================================================== -->
-    <section id="download" class="section-wrapper">
-      <div class="container">
-        <div class="section-header-block">
-          <span class="section-category-tag" data-i18n="downloadTag">DOWNLOAD APP</span>
-          <div class="section-title-row">
-            <div>
-              <h2 class="section-title" data-i18n="downloadTitle">Your Devotional Companion – ANVAY</h2>
-              <p class="section-subtitle" data-i18n="downloadDesc">
-                Elevate your daily prayers and sacred readings. Carry cherished bhajans, aartis, chalisas, and stotras wherever you go.
-              </p>
-            </div>
-            <div class="section-badge-pill">
-              <span data-i18n="downloadBadge">Android Version 0.1 (Build 1)</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Showcase Direct APK Card -->
-        <div class="download-showcase-card">
-          <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
-            <div class="devotional-card-icon-wrap" style="background: #FFF3E0; color: #E65100; border-color: #FFCC80; width: 56px; height: 56px; font-size: 1.5rem; margin-bottom: 0;">
-              📱
-            </div>
-          </div>
-
-          <h3 class="devotional-card-title" style="font-size: 1.5rem;" data-i18n="dlApkTitle">
-            Direct APK Installation (Android 8.0+)
-          </h3>
-
-          <p class="devotional-card-desc" style="max-width: 600px; margin: 0 auto;" data-i18n="dlApkDesc">
-            Install directly on your Android phone, tablet, or home mandir smart display. 100% pure and completely free.
-          </p>
-
-          <div style="margin: 0.5rem auto 0; max-width: 380px; width: 100%;">
-            <a href="/downloads/anvay-v0.10-arm64-v8a.apk" download="anvay-v0.10-arm64-v8a.apk" class="btn-hero-action primary btn-apk-download" data-download-source="download_section_apk" style="width: 100%; justify-content: center; background: var(--color-saffron); font-size: 1rem; padding: 0.875rem 1.5rem;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              <span data-i18n="btnDownloadApkCard">Download APK (v0.10 • 20.4 MB)</span>
-            </a>
-            <div style="font-size: 0.75rem; color: #795548; margin-top: 6px; text-align: center; font-weight: 500;">
-              ⚡ Optimized for 95%+ Modern Phones (ARM64) • Saves 68% Data
-            </div>
-          </div>
-
-          <!-- Multi-Architecture APK Selector (Split-per-ABI) -->
-          <div class="multi-arch-container" style="margin-top: 1.5rem; text-align: left; background: #FFFDF9; border: 1px solid #FFE0B2; border-radius: 12px; padding: 1.25rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
-              <span style="font-weight: 700; font-size: 0.95rem; color: #C75200;">🎯 Choose Your Device Architecture (Multi-APK)</span>
-              <span style="font-size: 0.75rem; background: #E8F5E9; color: #2E7D32; padding: 2px 8px; border-radius: 12px; font-weight: 600;">Direct Edge CDN</span>
-            </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem;">
-              <!-- ARM64 -->
-              <div style="border: 1px solid #E0E0E0; border-radius: 8px; padding: 0.75rem; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                  <div style="font-weight: 600; font-size: 0.875rem; color: #212121;">📱 ARM64-v8a <span style="font-size: 0.7rem; background: #FFF3E0; color: #E65100; padding: 1px 6px; border-radius: 4px; margin-left: 4px; font-weight: 600;">Recommended</span></div>
-                  <div style="font-size: 0.75rem; color: #616161; margin-top: 2px;">Modern Smartphones (64-bit)</div>
-                  <div id="apk-size-arm64" style="font-size: 0.8rem; font-weight: 600; color: #2E7D32; margin-top: 4px;">20.4 MB</div>
-                </div>
-                <div style="display: flex; gap: 0.5rem; margin-top: 0.625rem;">
-                  <a href="/downloads/anvay-v0.10-arm64-v8a.apk" download="anvay-v0.10-arm64-v8a.apk" class="btn-tone-switch btn-apk-download" data-download-source="arch_arm64" style="flex: 1; text-align: center; text-decoration: none; font-size: 0.75rem; padding: 6px 8px;">Download ARM64</a>
-                </div>
-              </div>
-              <!-- ARMv7 -->
-              <div style="border: 1px solid #E0E0E0; border-radius: 8px; padding: 0.75rem; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                  <div style="font-weight: 600; font-size: 0.875rem; color: #212121;">📱 ARMeabi-v7a</div>
-                  <div style="font-size: 0.75rem; color: #616161; margin-top: 2px;">Older Phones (32-bit)</div>
-                  <div id="apk-size-armv7" style="font-size: 0.8rem; font-weight: 600; color: #2E7D32; margin-top: 4px;">18.1 MB</div>
-                </div>
-                <div style="display: flex; gap: 0.5rem; margin-top: 0.625rem;">
-                  <a href="/downloads/anvay-v0.10-armeabi-v7a.apk" download="anvay-v0.10-armeabi-v7a.apk" class="btn-tone-switch btn-apk-download" data-download-source="arch_armv7" style="flex: 1; text-align: center; text-decoration: none; font-size: 0.75rem; padding: 6px 8px;">Download ARMv7</a>
-                </div>
-              </div>
-              <!-- x86_64 -->
-              <div style="border: 1px solid #E0E0E0; border-radius: 8px; padding: 0.75rem; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                  <div style="font-weight: 600; font-size: 0.875rem; color: #212121;">💻 x86_64</div>
-                  <div style="font-size: 0.75rem; color: #616161; margin-top: 2px;">PC Emulators &amp; Chromebooks</div>
-                  <div id="apk-size-x86_64" style="font-size: 0.8rem; font-weight: 600; color: #2E7D32; margin-top: 4px;">21.8 MB</div>
-                </div>
-                <div style="display: flex; gap: 0.5rem; margin-top: 0.625rem;">
-                  <a href="/downloads/anvay-v0.10-x86_64.apk" download="anvay-v0.10-x86_64.apk" class="btn-tone-switch btn-apk-download" data-download-source="arch_x86_64" style="flex: 1; text-align: center; text-decoration: none; font-size: 0.75rem; padding: 6px 8px;">Download x86_64</a>
-                </div>
-              </div>
-              <!-- Universal -->
-              <div style="border: 1px solid #E0E0E0; border-radius: 8px; padding: 0.75rem; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                  <div style="font-weight: 600; font-size: 0.875rem; color: #212121;">🌐 Universal APK</div>
-                  <div style="font-size: 0.75rem; color: #616161; margin-top: 2px;">All-in-One Fallback (All Devices)</div>
-                  <div id="apk-size-universal" style="font-size: 0.8rem; font-weight: 600; color: #757575; margin-top: 4px;">57.1 MB</div>
-                </div>
-                <div style="display: flex; gap: 0.5rem; margin-top: 0.625rem;">
-                  <a href="/downloads/anvay-v0.10-universal.apk" download="anvay-v0.10-universal.apk" class="btn-tone-switch btn-apk-download" data-download-source="arch_universal" style="flex: 1; text-align: center; text-decoration: none; font-size: 0.75rem; padding: 6px 8px;">Download Universal</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 3 Steps Installation Guide -->
-          <div class="download-steps-grid">
-            <div class="download-step-item">
-              <span class="pillar-number" data-i18n="stepNum1">1</span>
-              <div class="download-step-title" data-i18n="step1Title">1. Download</div>
-              <div class="download-step-desc" data-i18n="step1Desc">Tap download above to get the verified APK file.</div>
-            </div>
-            <div class="download-step-item">
-              <span class="pillar-number" data-i18n="stepNum2">2</span>
-              <div class="download-step-title" data-i18n="step2Title">2. Install</div>
-              <div class="download-step-desc" data-i18n="step2Desc">Open the APK and select 'Install' on your device.</div>
-            </div>
-            <div class="download-step-item">
-              <span class="pillar-number" data-i18n="stepNum3">3</span>
-              <div class="download-step-title" data-i18n="step3Title">3. Begin Sadhana</div>
-              <div class="download-step-desc" data-i18n="step3Desc">Instant access to sacred literature without account setup.</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Checksum Verification Banner -->
-        <div class="checksum-banner">
-          <div class="checksum-info-block">
-            <strong>ARM64 Production APK SHA-256:</strong>
-            <span class="checksum-code" id="apk-sha256-code">D02ED552876B343A71F2CA7A327F24C28DF8E79D4E7C3BA830E9EFE630132C43</span>
-          </div>
-          <div class="checksum-action-block">
-            <button type="button" class="btn-tone-switch" id="btn-copy-checksum">Copy Checksum</button>
-            <span style="font-size: 0.6875rem; color: var(--color-text-muted);">Root Certificate Signed</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         11. Closing Message
-         ====================================================================== -->
-    <section id="closing" class="section-wrapper alt-bg" style="padding-top: 2rem; padding-bottom: 2rem;">
-      <div class="container">
-        <div class="closing-shloka-wrapper">
-          <div style="font-size: 2rem; margin-bottom: 0.75rem;">🪔</div>
-          <h2 class="closing-sanskrit-chant" data-i18n="closingSanskrit">
-            सर्वे भवन्तु सुखिनः । सर्वे सन्तु निरामयाः ॥
-          </h2>
-          <p class="closing-meaning-text" data-i18n="closingTranslation">
-            May all be happy, may all be peaceful, may all be free from suffering.
-          </p>
-          <div class="closing-salutation-text" data-i18n="closingSalutation">
-            With faith, devotion, and righteous goodwill.
-          </div>
+          <button type="button" class="btn-secondary" id="copy-sha-btn" style="padding: 6px 14px; font-size: 0.8rem;" data-i18n="copySha">Copy SHA-256</button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ========================================================================
-       12. Site Footer
-       ======================================================================== -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-top-grid">
-        <!-- Brand Column -->
+  <div class="sw-modal-backdrop" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="modal-story-title">
+    <div class="sw-modal">
+      <div class="sw-modal-head">
         <div>
-          <div class="footer-brand-title" data-i18n="appName">ANVAY अन्वय</div>
-          <p class="footer-brand-desc" data-i18n="footerBrandDesc">
-            A humble endeavor dedicated to devotion, culture, and timeless spiritual wisdom. Making sacred verses accessible to seekers everywhere.
-          </p>
+          <h3 id="modal-story-title">Story Title</h3>
+          <p id="modal-story-sub" style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 4px;"></p>
         </div>
-
-        <!-- Col 2: Explore -->
-        <div>
-          <div class="footer-col-title" data-i18n="footerColExplore">Explore</div>
-          <ul class="footer-links-list">
-            <li><a href="#discover" class="footer-link-item" data-i18n="footerAarti">Aarti</a></li>
-            <li><a href="#discover" class="footer-link-item" data-i18n="footerBhajan">Bhajan</a></li>
-            <li><a href="#discover" class="footer-link-item" data-i18n="footerChalisa">Chalisa</a></li>
-            <li><a href="#discover" class="footer-link-item" data-i18n="footerStotra">Stotra</a></li>
-            <li><a href="#discover" class="footer-link-item" data-i18n="footerMantra">Mantra</a></li>
-            <li><a href="#discover" class="footer-link-item" data-i18n="footerSantvani">Santvani</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Information -->
-        <div>
-          <div class="footer-col-title" data-i18n="footerColInfo">Information</div>
-          <ul class="footer-links-list">
-            <li><a href="#heritage" class="footer-link-item" data-i18n="footerAbout">About Us</a></li>
-            <li><a href="#privacy" class="footer-link-item btn-open-privacy" data-i18n="footerPrivacy">Privacy Policy</a></li>
-            <li><a href="mailto:contact@anvay.org" class="footer-link-item" data-i18n="footerContact">Contact Devotee Support</a></li>
-            <li><a href="#download" class="footer-link-item" data-i18n="footerDownload">Download Application</a></li>
-          </ul>
-        </div>
+        <button type="button" class="sw-modal-close" id="close-story-modal" aria-label="Close Story Reader">✕</button>
       </div>
+      <div id="modal-story-scenes"></div>
+    </div>
+  </div>
 
-      <div class="footer-bottom-bar">
-        <div data-i18n="footerRights">© ANVAY. All Rights Reserved.</div>
-        <div style="display: flex; align-items: center; gap: 0.5rem; color: var(--color-saffron); font-weight: 700;">
-          <span>🪔</span>
-          <span data-i18n="footerMotto">Faith • Devotion • Heritage</span>
-        </div>
+  <footer class="sw-footer">
+    <div class="container sw-footer-inner">
+      <div><strong>ANVAY Story World (અન્વય કથા વિશ્વ)</strong> — Public-Domain Indian Storytelling</div>
+      <div>
+        <a href="/legacy.html" style="text-decoration: underline;">Archived v1 Portal</a>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================
-       Language Selection Modal (Supports All 8 Indic Languages)
-       ======================================================================== -->
-  <div class="modal-overlay" id="lang-modal" role="dialog" aria-modal="true" aria-labelledby="lang-modal-title">
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <h3 class="modal-title" id="lang-modal-title" data-i18n="modalTitle">Select App Language (ભાષા પસંદ કરો)</h3>
-        <button type="button" class="btn-modal-close" id="btn-close-lang-modal" aria-label="Close Dialog">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div class="lang-grid-modal" id="lang-modal-grid">
-        <!-- Populated via LocalizationService in app.js -->
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================================
-       Privacy Policy & Devotee Data Safety Modal
-       ======================================================================== -->
-  <div class="modal-overlay" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
-    <div class="modal-dialog" style="max-width: 680px; max-height: 85vh; overflow-y: auto;">
-      <div class="modal-header">
-        <h3 class="modal-title" id="privacy-modal-title" data-i18n="modalPrivacyTitle">
-          Privacy Policy &amp; Devotee Trust Pledge
-        </h3>
-        <button type="button" class="btn-modal-close" id="btn-close-privacy-modal" aria-label="Close Dialog">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1.25rem; font-family: var(--font-english); line-height: 1.7; color: var(--color-text-primary);">
-        <div style="background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 8px; padding: 1rem; color: #065F46; font-size: 0.9375rem;" data-i18n="modalPledge">
-          <strong>🛡️ 100% Zero-Ad &amp; Zero-Tracker Pledge:</strong> ANVAY never collects personal data, phone numbers, email addresses, or location telemetry.
-        </div>
-        <div>
-          <h4 style="color: var(--color-saffron); font-size: 1.125rem; margin-bottom: 0.5rem;" data-i18n="modalSec1Title">1. Data Collection &amp; Usage</h4>
-          <p style="font-size: 0.9375rem; color: var(--color-text-secondary);" data-i18n="modalSec1Desc">
-            Our mobile application and web portal uphold complete devotee privacy. We do not use third-party ad networks (AdMob, Meta). All bookmarks and reading history remain strictly stored on your local device.
-          </p>
-        </div>
-        <div>
-          <h4 style="color: var(--color-saffron); font-size: 1.125rem; margin-bottom: 0.5rem;" data-i18n="modalSec2Title">2. Google Play Data Safety Compliant</h4>
-          <p style="font-size: 0.9375rem; color: var(--color-text-secondary);" data-i18n="modalSec2Desc">
-            Certified under Google Play Data Safety as 'No Data Collected or Shared'.
-          </p>
-        </div>
-        <div>
-          <h4 style="color: var(--color-saffron); font-size: 1.125rem; margin-bottom: 0.5rem;" data-i18n="modalSec3Title">3. Complete Offline Autonomy</h4>
-          <p style="font-size: 0.9375rem; color: var(--color-text-secondary);" data-i18n="modalSec3Desc">
-            Once installed, all stotras, aartis, and chalisas work completely offline without an active internet connection.
-          </p>
-        </div>
-        <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; font-size: 0.8125rem; color: var(--color-text-muted);" data-i18n="modalContact">
-          Contact: contact@anvay.org • Version: 0.1 (Build 1)
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="js/app.js"></script>
+  <script src="/js/story-world.js"></script>
 </body>
 </html>

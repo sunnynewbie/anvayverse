@@ -332,6 +332,12 @@ def sync_katha():
             }
             segment_ops.append(ReplaceOne({"_id": scene_segment_id}, scene_doc, upsert=True))
 
+        # Purge any legacy monolithic segment IDs
+        segments_col.delete_many({
+            "storyId": {"$regex": "^story-panchatantra-"},
+            "_id": {"$not": {"$regex": r"-[1-3]$"}}
+        })
+
     # 5. Execute Bulk Writes
     if story_ops:
         res_stories = stories_col.bulk_write(story_ops)

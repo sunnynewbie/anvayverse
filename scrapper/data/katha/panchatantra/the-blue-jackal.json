@@ -322,5 +322,278 @@
       "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
     ],
     "open_questions": []
-  }
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "scene_number": 1,
+      "canonical_segment_key": "panchatantra.mitrabheda.jackal-dyed-blue-unmasked-by-howl.scene_1",
+      "title_en": "The Blue Jackal — Scene 1",
+      "title_hi": "नीला सियार — प्रसंग 1",
+      "title_gu": "વાદળી શિયાળ — પ્રસંગ 1",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "55220cdb-5944-4232-9675-519ea8f4ccfc",
+            "type": "paragraph",
+            "text": "Driven by intense hunger, a scrawny jackal named Chandaraka prowled into a nearby human settlement under cover of night. The town dogs detected his scent and chased him relentlessly through the alleyways, biting at his flanks."
+          },
+          {
+            "id": "4ed1ae8f-8acf-4a81-ba3d-1fdcb76f4c07",
+            "type": "paragraph",
+            "text": "Fleeing for his life, the terrified jackal leaped through an open window into a dyer's courtyard and tumbled headlong into a large vat of liquid indigo dye. Submerged to his ears, he hid beneath the dark blue surface until the hounds lost the trail and dispersed."
+          },
+          {
+            "id": "ea9125e6-4321-4636-a726-7b4e477d475e",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-1-dyer-vat",
+            "altText": "A terrified jackal scrambling out of a large earthen vat of deep indigo blue dye in a moonlit courtyard.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwC7ACHXjHRjiR8yf9AA/vDEE4iHm8Nl+t2+lqpEyQ3mZj3/OWyvaYAoeKq86nxdJ5RIPEJ2t/9ih8lxmwp3+PGHmyaec7sgjkQxQu3WQrV7uGoqORoAAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "e07ed138-6ca5-47cf-9c95-c1a85384a07a",
+            "type": "paragraph",
+            "text": "चंदारक नाम का एक भूखा सियार भोजन की तलाश में रात के समय नगर में घुस गया। नगर के कुत्तों ने उसे देख लिया और भौंकते हुए उसके पीछे पड़ गए।"
+          },
+          {
+            "id": "f3287b6f-5bc1-40a6-9526-3de76dc30ad2",
+            "type": "paragraph",
+            "text": "प्राण बचाने के लिए वह भागता हुआ एक धोबी के घर में घुसा और वहां नीले रंग से भरे एक बड़े मटके में जा गिरा। वह शांत होकर मटके में छिपा रहा जब तक कि कुत्ते वहां से चले नहीं गए।"
+          },
+          {
+            "id": "23fd7769-baf9-4c08-aea5-d449a838779a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-1-dyer-vat",
+            "altText": "चांदनी रात में नीले रंग के मटके से बाहर निकलता हुआ भयभीत सियार।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwC7ACHXjHRjiR8yf9AA/vDEE4iHm8Nl+t2+lqpEyQ3mZj3/OWyvaYAoeKq86nxdJ5RIPEJ2t/9ih8lxmwp3+PGHmyaec7sgjkQxQu3WQrV7uGoqORoAAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "c1852aa3-422d-486e-90a2-7a0743371ab4",
+            "type": "paragraph",
+            "text": "ચંદારક નામનો એક ભૂખ્યો શિયાળ ખોરાકની શોધમાં રાતના અંધારામાં નગરમાં ભરાઈ ગયો. ગામના કૂતરાઓએ તેની ગંધ પારખીને તેની પાછળ દોટ મૂકી."
+          },
+          {
+            "id": "c3d087ed-fd9f-4998-b6af-28215edea18c",
+            "type": "paragraph",
+            "text": "જીવ બચાવવા માટે નાસતો શિયાળ એક રંગારાના ઘરના વાડામાં કૂદી પડ્યો અને ત્યાં રાખેલા ગળીના મોટા કૂંડામાં ડૂબી ગયો. કૂતરાઓ ચાલ્યા ગયા ત્યાં સુધી તે કૂંડામાં જ છુપાઈ રહ્યો."
+          },
+          {
+            "id": "f9eae029-daa7-4d51-acaa-70838ca80515",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-1-dyer-vat",
+            "altText": "ચાંદની રાતમાં રંગારાના વાડામાં ગળીના કૂંડામાંથી બહાર નીકળતો ભયભીત શિયાળ.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwC7ACHXjHRjiR8yf9AA/vDEE4iHm8Nl+t2+lqpEyQ3mZj3/OWyvaYAoeKq86nxdJ5RIPEJ2t/9ih8lxmwp3+PGHmyaec7sgjkQxQu3WQrV7uGoqORoAAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 2,
+      "canonical_segment_key": "panchatantra.mitrabheda.jackal-dyed-blue-unmasked-by-howl.scene_2",
+      "title_en": "The Blue Jackal — Scene 2",
+      "title_hi": "नीला सियार — प्रसंग 2",
+      "title_gu": "વાદળી શિયાળ — પ્રસંગ 2",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "7c195684-19a1-4f2d-bd95-fb8dd6c91882",
+            "type": "paragraph",
+            "text": "When Chandaraka crawled out of the vat and fled back into the wilderness, he discovered his fur had turned a brilliant, unnatural shade of azure. The forest animals, from timid hares to leopards and tigers, recoiled in awe, believing an unprecedented sovereign had been sent from heaven."
+          },
+          {
+            "id": "48723ca0-4c79-4259-a8c0-bb39d827e4b8",
+            "type": "paragraph",
+            "text": "Seizing the deception, Chandaraka declared that the creator Brahma had crowned him King Kakudruma to govern the animal kingdom. The fierce beasts became his ministers, serving him choicest game, while the blue monarch banished all other jackals from court lest they recognize his true kin."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f788",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-2-forest-throne",
+            "altText": "The brilliant azure blue jackal seated majestically on a mossy boulder throne with tigers and lions bowing.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqihFsoMRzhAA/vNxv6oh4G+6ukdkLCRRofiHHx7LWUU+n3Wsf29ITVttdAUrTRPEZjyxd/XWrbLPBLD2UD3j9O2o9MjMW6LAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "dc11b0d7-5d0b-47a4-82ad-5e118c399f98",
+            "type": "paragraph",
+            "text": "जब वह बाहर निकला तो उसका पूरा शरीर गहरे नीले रंग में रंग चुका था। जंगल लौटने पर सिंह, बाघ, हाथी और अन्य पशु उसके इस विचित्र रंग को देखकर भयभीत होकर दूर हटने लगे।"
+          },
+          {
+            "id": "723502a6-8db8-4a16-b84b-d53c80bdcf68",
+            "type": "paragraph",
+            "text": "सियार ने उनकी घबराहट देखकर घोषणा की कि ब्रह्मा ने उसे समस्त वन का राजा बनाकर भेजा है। सभी पशुओं ने उसे अपना स्वामी मान लिया। सियार ने अपने बंधु-बांधवों अर्थात अन्य सियारों को दरबार से निकाल बाहर किया ताकि कोई उसका भेद न जान सके।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f789",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-2-forest-throne",
+            "altText": "नीले रंग का सियार ऊंचे शिलाखंड पर राजा की भांति बैठा है और वन के पशु सिर झुकाए खड़े हैं।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqihFsoMRzhAA/vNxv6oh4G+6ukdkLCRRofiHHx7LWUU+n3Wsf29ITVttdAUrTRPEZjyxd/XWrbLPBLD2UD3j9O2o9MjMW6LAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "cbf951a2-93f8-4fac-8f6b-d811800509b5",
+            "type": "paragraph",
+            "text": "કૂંડામાંથી બહાર આવીને તે વનમાં પહોંચ્યો ત્યારે તેનો આખો વાન ઘેરા વાદળી રંગનો થઈ ગયો હતો. વનના વાઘ, સિંહ અને હાથી જેવાં શક્તિશાળી પ્રાણીઓ પણ તેના આ વિચિત્ર રંગને જોઈને ડરીને દૂર ખસવા લાગ્યાં."
+          },
+          {
+            "id": "4b47494c-8825-4b81-876e-c1fbb9438df3",
+            "type": "paragraph",
+            "text": "શિયાળે મોકો જોઈને વનવાસીઓને જણાવ્યું કે બ્રહ્માજીએ તેને વનનું રક્ષણ કરવા માટે રાજા બનાવીને મોકલ્યો છે. પ્રાણીઓએ તેને રાજા માની લીધો. ભેદ ન ખુલી જાય તે માટે તે વાદળી શિયાળે વનના તમામ શિયાળોને પોતાની સભામાંથી હાંકી કાઢ્યા."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f790",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-2-forest-throne",
+            "altText": "ગળીથી રંગાયેલો વાદળી શિયાળ ઊંચા પથ્થર પર રાજાની જેમ બેઠો છે અને વન્ય જીવો તેને આશ્ચર્યથી નમી રહ્યા છે.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqihFsoMRzhAA/vNxv6oh4G+6ukdkLCRRofiHHx7LWUU+n3Wsf29ITVttdAUrTRPEZjyxd/XWrbLPBLD2UD3j9O2o9MjMW6LAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 3,
+      "canonical_segment_key": "panchatantra.mitrabheda.jackal-dyed-blue-unmasked-by-howl.scene_3",
+      "title_en": "The Blue Jackal — Scene 3",
+      "title_hi": "नीला सियार — प्रसंग 3",
+      "title_gu": "વાદળી શિયાળ — પ્રસંગ 3",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "8850a03d-359f-4193-ab4a-6a16a9daf02f",
+            "type": "paragraph",
+            "text": "One quiet twilight, as the new king sat majestically upon his throne, a distant pack of common jackals began their evening chorus in the ravine. Hearing the ancestral call, Chandaraka's blood stirred, and powerless against instinct, he raised his snout and began to howl in answer."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f991",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-3-twilight-howl",
+            "altText": "The blue jackal throwing his head back to howl at twilight as nearby tigers stop in suspicion.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpeyATY96vRUI0AAP7wxBNNRpA6+oIrEveFUGQ2zidGuXn3cdYOIl8TWH8k3X/yJEMpsw5wJb6vuDsEVZgcwy9wkwAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp"
+          },
+          {
+            "id": "d14b312b-5727-4b0d-827d-4eebe0db2202",
+            "type": "paragraph",
+            "text": "The surrounding lions and tigers stopped in stunned realization, seeing that this celestial sovereign was merely a common jackal wearing blue dye. Before he could retreat into the undergrowth, the enraged predators tore him to pieces."
+          },
+          {
+            "id": "f4b08da6-1fb2-45d5-984c-faa2af7220ab",
+            "type": "quote",
+            "text": "No disguise can conceal one's true nature forever; when circumstance calls, nature asserts itself and exposes the pretender.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ],
+        "hi": [
+          {
+            "id": "0757da07-7806-4e6f-9c66-960a59b66af8",
+            "type": "paragraph",
+            "text": "एक शाम जब वह दरबार में बैठा था, तभी दूर जंगल से सियारों के एक झुंड के हुआं-हुआं करने की ध्वनि गूंजी। अपनी जाति की स्वाभाविक पुकार सुनकर वह स्वयं को रोक न सका और उसने भी अपना मुंह उठाकर हुआं-हुआं करना आरंभ कर दिया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f992",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-3-twilight-howl",
+            "altText": "संध्या समय मुंह उठाकर हुआं-हुआं करता नीला सियार और क्रोधित होते सिंह-बाघ।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpeyATY96vRUI0AAP7wxBNNRpA6+oIrEveFUGQ2zidGuXn3cdYOIl8TWH8k3X/yJEMpsw5wJb6vuDsEVZgcwy9wkwAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp"
+          },
+          {
+            "id": "00b75935-f0ea-4d78-b2bb-dee3736046f9",
+            "type": "paragraph",
+            "text": "उसकी आवाज़ सुनते ही सिंह और बाघ समझ गए कि यह कोई देवदूत नहीं बल्कि एक साधारण सियार है। भेद खुलते ही उन सबने उस पर आक्रमण कर उसे वहीं मार डाला।"
+          },
+          {
+            "id": "f290d648-a789-4f77-ae1e-b48d8b02ed6a",
+            "type": "quote",
+            "text": "कोई भी वेशभूषा या छल किसी के मूल स्वभाव को अधिक समय तक छिपा नहीं सकता; अवसर आने पर प्रकृति अपना रूप दिखा ही देती है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ],
+        "gu": [
+          {
+            "id": "0915b93b-0dd6-465b-a213-4bac61ca4d3b",
+            "type": "paragraph",
+            "text": "એક સંધ્યાકાળે તે સિંહાસન પર બિરાજમાન હતો, ત્યારે દૂરથી શિયાળોના એક ટોળાની લાળી સંભળાઈ. પોતાની જાતિનો સહજ સાદ સાંભળતાં જ શિયાળથી રહેવાયું નહીં અને તે પણ ઊંચું મોં કરીને લાળી કરવા લાગ્યો."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f993",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:blue-jackal-scene-3-twilight-howl",
+            "altText": "સાંજે મોં ઊંચું કરીને લાળી કરતો વાદળી શિયાળ અને તેનો ભેદ પામી ગયેલા હિંસક સિંહ-વાઘ.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpeyATY96vRUI0AAP7wxBNNRpA6+oIrEveFUGQ2zidGuXn3cdYOIl8TWH8k3X/yJEMpsw5wJb6vuDsEVZgcwy9wkwAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp"
+          },
+          {
+            "id": "2691b4f4-44da-4780-91bf-c2fa34e49e05",
+            "type": "paragraph",
+            "text": "આ સાંભળીને સિંહ અને વાઘ સમજી ગયા કે આ કોઈ દૈવી રાજા નથી પણ માત્ર એક શિયાળ છે. સત્ય સમજાતાં જ ક્રોધિત પ્રાણીઓએ તેને પકડીને યમસદન પહોંચાડી દીધો."
+          },
+          {
+            "id": "35a4c384-8816-481c-a1ef-a63bc3df1e26",
+            "type": "quote",
+            "text": "કોઈપણ કપટ કે નકલી રંગરૂપ સાચા સ્વભાવને કાયમ માટે છુપાવી શકતાં નથી; સમય આવતાં સહજ સ્વભાવ પ્રગટ થઈને પોલ ખોલી નાખે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  ]
 }

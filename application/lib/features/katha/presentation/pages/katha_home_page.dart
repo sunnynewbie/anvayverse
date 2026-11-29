@@ -15,7 +15,9 @@ import '../widgets/katha_continue_reading_card.dart';
 import '../widgets/katha_universe_card.dart';
 
 class KathaHomePage extends StatefulWidget {
-  const KathaHomePage({super.key});
+  final bool showAppBar;
+
+  const KathaHomePage({super.key, this.showAppBar = true});
 
   @override
   State<KathaHomePage> createState() => _KathaHomePageState();
@@ -49,24 +51,26 @@ class _KathaHomePageState extends State<KathaHomePage> {
       },
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
-        appBar: KathaAppBar(
-          title: '${l10n.kathaTitle} • KATHA',
-          subtitle: l10n.kathaSubtitle,
-          onBack: () => _handleBack(context),
-          actions: [
-            AccessibleIconButton(
-              icon: const Icon(Icons.search, color: AppColors.saffron, size: 20),
-              semanticLabel: l10n.kathaSearchTitle,
-              onTap: () => context.push('/katha/search'),
-            ),
-            const SizedBox(width: 4),
-            AccessibleIconButton(
-              icon: const Icon(Icons.bookmark_outline, color: AppColors.saffron, size: 20),
-              semanticLabel: l10n.kathaBookmarks,
-              onTap: () => context.push('/katha/bookmarks'),
-            ),
-          ],
-        ),
+        appBar: widget.showAppBar
+            ? KathaAppBar(
+                title: '${l10n.kathaTitle} • KATHA',
+                subtitle: l10n.kathaSubtitle,
+                onBack: () => _handleBack(context),
+                actions: [
+                  AccessibleIconButton(
+                    icon: const Icon(Icons.search, color: AppColors.saffron, size: 20),
+                    semanticLabel: l10n.kathaSearchTitle,
+                    onTap: () => context.push('/katha/search'),
+                  ),
+                  const SizedBox(width: 4),
+                  AccessibleIconButton(
+                    icon: const Icon(Icons.bookmark_outline, color: AppColors.saffron, size: 20),
+                    semanticLabel: l10n.kathaBookmarks,
+                    onTap: () => context.push('/katha/bookmarks'),
+                  ),
+                ],
+              )
+            : null,
         body: RefreshIndicator(
           color: AppColors.saffron,
           onRefresh: () async {
@@ -112,7 +116,7 @@ class _KathaHomePageState extends State<KathaHomePage> {
 
                 return ListView(
                   physics: const AlwaysScrollableScrollPhysics(),
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+                  padding: EdgeInsets.fromLTRB(16, 16, 16, widget.showAppBar ? 40 : 96),
                   children: [
                     // 1. CONTINUE READING (Shown ONLY when unfinished reading exists - Section 5.1)
                     if (continueReading.isNotEmpty) ...[

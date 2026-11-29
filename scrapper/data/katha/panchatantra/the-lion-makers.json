@@ -322,5 +322,278 @@
       "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
     ],
     "open_questions": []
-  }
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "scene_number": 1,
+      "canonical_segment_key": "panchatantra.apariksitakarakam.three-scholars-resurrect-hungry-lion.scene_1",
+      "title_en": "The Lion-Makers — Scene 1",
+      "title_hi": "सिंह को जीवित करने वाले तीन पंडित — प्रसंग 1",
+      "title_gu": "સિંહને સજીવન કરનારા ત્રણ પંડિતો — પ્રસંગ 1",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "a6003b76-024b-4a6a-8c55-4bbbefe516e0",
+            "type": "paragraph",
+            "text": "In a certain land lived four young friends who resolved to travel abroad to acquire wealth and fame. Three among them had devoted their youths to profound scholarly treatises, mastering complex theoretical sciences without gaining practical common sense. The fourth, named Subuddhi, possessed keen practical wisdom and worldly insight, though he had studied little philosophy."
+          },
+          {
+            "id": "eb2c82f3-9d0b-4e83-b586-cee570e4fd34",
+            "type": "paragraph",
+            "text": "As they traversed a dense jungle path, they stumbled upon a scattered heap of bleached bones half-hidden beneath rotting leaves. The scholars halted, seeing an opportunity to demonstrate the power of their acquired learning."
+          },
+          {
+            "id": "d32643ae-e1ee-4538-a3db-f0054c6a4b2c",
+            "type": "paragraph",
+            "text": "The first scholar stepped forward and recited an incantation, assembling the scattered bones into a complete, imposing skeleton. The second scholar chanted a formula that clothed the skeleton with flesh, sinews, organs, and a golden fur hide."
+          },
+          {
+            "id": "03975e5b-932a-443b-989f-1c962b200648",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-1-skeleton",
+            "altText": "Three scholarly youths chanting mantras over a heap of bones transforming into a lion skeleton and flesh.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDtKqN0Mw1QCQDAA/vHNyFEPJ3nK9NiHdH1F2mQbD74JObw5HViJPSTzap11gV3RWyJTrBacGhkL6j6VAvSHwzfMyr/0B8+FbDUs/EjteKpohxNuxhEwAAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "c4c3a5d2-f851-4791-b2d1-f5049bdced62",
+            "type": "paragraph",
+            "text": "किसी नगर में चार मित्र रहते थे जिन्होंने धन कमाने के लिए परदेश जाने का निश्चय किया। उनमें से तीन शास्त्रों के प्रकांड पंडित थे, किंतु उनमें व्यावहारिक बुद्धि का अभाव था। चौथे मित्र सुबुद्धि ने अधिक शास्त्र तो नहीं पढ़े थे, परंतु उसमें उत्तम व्यावहारिक समझ थी।"
+          },
+          {
+            "id": "ddfe9b83-6011-46cc-a2fe-7f95e12b8912",
+            "type": "paragraph",
+            "text": "जंगल से गुजरते हुए उन्हें एक स्थान पर किसी मृत पशु की बिखरी हुई हड्डियां दिखाई दीं। तीनों पंडितों ने अपने ज्ञान की परीक्षा लेने का निर्णय लिया।"
+          },
+          {
+            "id": "74df3470-6d57-4edc-b6c6-b7fcc12058c6",
+            "type": "paragraph",
+            "text": "पहले पंडित ने अपनी विद्या से सभी हड्डियों को जोड़कर एक संपूर्ण कंकाल तैयार कर दिया। दूसरे पंडित ने अपनी शक्ति से उस पर त्वचा, मांस और रक्त का संचार कर दिया।"
+          },
+          {
+            "id": "ef44d11d-39a4-46d1-bddc-f0fabcc43b02",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-1-skeleton",
+            "altText": "जंगल के मार्ग पर हड्डियों से सिंह का कंकाल और मांस तैयार करते पंडित।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDtKqN0Mw1QCQDAA/vHNyFEPJ3nK9NiHdH1F2mQbD74JObw5HViJPSTzap11gV3RWyJTrBacGhkL6j6VAvSHwzfMyr/0B8+FbDUs/EjteKpohxNuxhEwAAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "96c84300-50c0-4748-839b-c2022b85c376",
+            "type": "paragraph",
+            "text": "એક નગરમાં ચાર મિત્રો રહેતા હતા, જેમણે ધન કમાવા માટે પરદેશ જવાનો નિર્ણય કર્યો. તેમાંથી ત્રણ મિત્રો શાસ્ત્રોના મોટા પંડિત હતા પણ તેમનામાં વ્યવહારુ ડહાપણનો અભાવ હતો, જ્યારે ચોથો મિત્ર સુબુદ્ધિ ભણ્યો ઓછો હતો પણ વ્યવહારુ બુદ્ધિથી સંપન્ન હતો."
+          },
+          {
+            "id": "05de6445-35e7-4944-a7d3-a3bfca13c8fe",
+            "type": "paragraph",
+            "text": "જંગલમાંથી પસાર થતાં રસ્તામાં એક પ્રાણીનાં હાડકાં વેરવિખેર પડેલાં મળ્યાં. પંડિત મિત્રોએ પોતાની વિદ્યા અજમાવવાનું નક્કી કર્યું."
+          },
+          {
+            "id": "f9f8af09-826d-4b17-961a-50b996d5cf9d",
+            "type": "paragraph",
+            "text": "પ્રથમ પંડિતે મંત્રોચ્ચારથી હાડકાં ગોઠવીને સંપૂર્ણ હાડપિંજર તૈયાર કર્યું. બીજા પંડિતે તેના પર માંસ, ચામડી અને લોહીનું આવરણ ચડાવ્યું."
+          },
+          {
+            "id": "d55c6e14-5f9a-4118-ad5b-8cf80f42bc6d",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-1-skeleton",
+            "altText": "જંગલના માર્ગ પર હાડકાં જોડીને સિંહનું હાડપિંજર અને માંસ તૈયાર કરતા ત્રણ પંડિતો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDtKqN0Mw1QCQDAA/vHNyFEPJ3nK9NiHdH1F2mQbD74JObw5HViJPSTzap11gV3RWyJTrBacGhkL6j6VAvSHwzfMyr/0B8+FbDUs/EjteKpohxNuxhEwAAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 2,
+      "canonical_segment_key": "panchatantra.apariksitakarakam.three-scholars-resurrect-hungry-lion.scene_2",
+      "title_en": "The Lion-Makers — Scene 2",
+      "title_hi": "सिंह को जीवित करने वाले तीन पंडित — प्रसंग 2",
+      "title_gu": "સિંહને સજીવન કરનારા ત્રણ પંડિતો — પ્રસંગ 2",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "ec216079-d2a6-492b-9eed-701d3bd13f96",
+            "type": "paragraph",
+            "text": "As the third scholar raised his hands to breathe the vital breath of life into the creature, Subuddhi grasped his arm in urgent warning, pointing out that the beast before them was a fierce lion that would devour them the moment it woke."
+          },
+          {
+            "id": "227ec2ca-62c5-4932-af9e-50f1dffd8d6f",
+            "type": "paragraph",
+            "text": "Proud and disdainful, the scholar brushed him aside, refusing to leave his profound science uncompleted. Seeing their obstinacy, Subuddhi quickly scrambled up the branches of a tall banyan tree to safety."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f798",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-2-breath-of-life",
+            "altText": "Subuddhi looking down from a high banyan branch as the third scholar breathes life into the lion's nostrils.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APtFWo0uoJKMhsAgBABoJagCdMoR4GCm3ZmEEpP0cn5NygAD+3nTs5M8WmF/IY6kTLs1J8/kI1ARGEhXXEwgg5hsjwuiXB0UuDPJj++tyU8YLjtiz7bHmWZcx1fKsAhRMZDGOZ/Pe5BcFWe5RWUxhDXC28IAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "90a72a4c-4dc5-4e05-9f00-67095b1ffea9",
+            "type": "paragraph",
+            "text": "जब तीसरा पंडित उसमें प्राण फूंकने लगा, तो सुबुद्धि ने उसे रोकते हुए समझाया कि यह सिंह का शरीर है और जीवित होते ही यह हम सबको खा जाएगा।"
+          },
+          {
+            "id": "8b7fe9cf-c9f6-4d54-b97f-5c56a18be135",
+            "type": "paragraph",
+            "text": "विद्वान ने अहंकार में आकर कहा कि वह अपनी विद्या को व्यर्थ नहीं जाने देगा। यह देखकर सुबुद्धि तुरंत पास के एक ऊंचे पेड़ पर चढ़ गया।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f799",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-2-breath-of-life",
+            "altText": "पेड़ की डाल से देखता हुआ सुबुद्धि और सिंह में प्राण फूंकता घमंडी पंडित।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APtFWo0uoJKMhsAgBABoJagCdMoR4GCm3ZmEEpP0cn5NygAD+3nTs5M8WmF/IY6kTLs1J8/kI1ARGEhXXEwgg5hsjwuiXB0UuDPJj++tyU8YLjtiz7bHmWZcx1fKsAhRMZDGOZ/Pe5BcFWe5RWUxhDXC28IAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "b9a494a5-b690-4e41-a89f-621e0cb2d316",
+            "type": "paragraph",
+            "text": "ત્રીજો મિત્ર તેમાં પ્રાણ ફૂંકવા તૈયાર થયો ત્યારે સુબુદ્ધિએ તેને ચેતવ્યો કે આ સિંહનું શરીર છે અને જીવંત થતાં જ તે આપણને ફાડી ખાશે."
+          },
+          {
+            "id": "c91ae4b3-50c0-423f-88ca-f2bf90f7aa84",
+            "type": "paragraph",
+            "text": "પોતાની વિદ્યાના ઘમંડમાં ચકચૂર પંડિતે તેની વાત ન માની. આ જોઈને સુબુદ્ધિ તરત જ બાજુના ઊંચા વૃક્ષ પર ચડી ગયો."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f800",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-2-breath-of-life",
+            "altText": "વૃક્ષ પર ચડીને જોતો સુબુદ્ધિ અને સિંહમાં પ્રાણ પૂરવા મંત્ર ભણતો અભિમાની પંડિત.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APtFWo0uoJKMhsAgBABoJagCdMoR4GCm3ZmEEpP0cn5NygAD+3nTs5M8WmF/IY6kTLs1J8/kI1ARGEhXXEwgg5hsjwuiXB0UuDPJj++tyU8YLjtiz7bHmWZcx1fKsAhRMZDGOZ/Pe5BcFWe5RWUxhDXC28IAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 3,
+      "canonical_segment_key": "panchatantra.apariksitakarakam.three-scholars-resurrect-hungry-lion.scene_3",
+      "title_en": "The Lion-Makers — Scene 3",
+      "title_hi": "सिंह को जीवित करने वाले तीन पंडित — प्रसंग 3",
+      "title_gu": "સિંહને સજીવન કરનારા ત્રણ પંડિતો — પ્રસંગ 3",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "58054217-00af-4146-a696-95bb19b16a12",
+            "type": "paragraph",
+            "text": "The third scholar completed his chant. Life surged into the beast, and the resurrected lion instantly sprang upon the three helpless scholars, killing them on the spot. After the satisfied beast had departed, Subuddhi climbed down unharmed and returned home to his family."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f997",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-3-lion-awakens",
+            "altText": "The resurrected lion roaring in triumph as the scholars fall, while Subuddhi remains safe high in the banyan branches.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDs3CHEOJmk14AAA/vHNyFEPKIPMJhw3LdH1GNgBVd/uaZgbsZxvD/qAgsK1hQXlQ/k1ug/k9G4mfUwWc6x61Og81YK860wj/rJqo2NGGKS1VRXAAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp"
+          },
+          {
+            "id": "b3b139f7-8bab-4606-818c-d95b3c839b94",
+            "type": "quote",
+            "text": "Wisdom is superior to empty scholarship; those devoid of sense perish like the scholars who made the lion.",
+            "attribution": "Vishnu Sharma, Panchatantra (Apariksitakarakam)"
+          }
+        ],
+        "hi": [
+          {
+            "id": "8d76eb13-e0ed-499d-bc24-5d504cd3ca94",
+            "type": "paragraph",
+            "text": "जैसे ही तीसरे मित्र ने उसमें प्राण डाले, सिंह उठ खड़ा हुआ और उसने तुरंत तीनों पंडितों को मार डाला। सिंह के चले जाने पर सुबुद्धि सुरक्षित पेड़ से उतरा और अपने घर लौट आया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f998",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-3-lion-awakens",
+            "altText": "जीवित हुए भयानक सिंह की गर्जना और पेड़ पर सुरक्षित बैठा व्यावहारिक मित्र सुबुद्धि।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDs3CHEOJmk14AAA/vHNyFEPKIPMJhw3LdH1GNgBVd/uaZgbsZxvD/qAgsK1hQXlQ/k1ug/k9G4mfUwWc6x61Og81YK860wj/rJqo2NGGKS1VRXAAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp"
+          },
+          {
+            "id": "4dccb03d-dec1-4233-bd17-566928cb3ee1",
+            "type": "quote",
+            "text": "वरं बुद्धिर्न सा विद्या विद्याया बुद्धिरुत्तमा — बुद्धि विद्या से श्रेष्ठ है; व्यावहारिक समझ के बिना विद्या विनाश का कारण बन जाती है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (अपरीक्षितकारकम्)"
+          }
+        ],
+        "gu": [
+          {
+            "id": "021214d5-9825-40e7-afa5-2b36b5630306",
+            "type": "paragraph",
+            "text": "સિંહ સજીવન થતાં જ તેણે ત્રણેય પંડિતો પર હુમલો કરીને તેમને મારી નાખ્યા. સિંહ ચાલ્યો ગયા પછી સુબુદ્ધિ વૃક્ષ પરથી નીચે ઊતરીને હેમખેમ પોતાના ઘરે પાછો ફર્યો."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f999",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:lion-makers-scene-3-lion-awakens",
+            "altText": "સજીવન થયેલા વિકરાળ સિંહનો હુમલો અને વૃક્ષની ડાળી પર સુરક્ષિત બચેલો વ્યવહારુ મિત્ર સુબુદ્ધિ.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDs3CHEOJmk14AAA/vHNyFEPKIPMJhw3LdH1GNgBVd/uaZgbsZxvD/qAgsK1hQXlQ/k1ug/k9G4mfUwWc6x61Og81YK860wj/rJqo2NGGKS1VRXAAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp"
+          },
+          {
+            "id": "7517f019-ed9a-4f52-8a8c-3fdbb0f76f4e",
+            "type": "quote",
+            "text": "પુસ્તકીય જ્ઞાન કરતાં વ્યવહારુ બુદ્ધિ ચડિયાતી છે; ડહાપણ વગરનું જ્ઞાન મનુષ્યના વિનાશનું કારણ બને છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (અપરીક્ષિતકારકમ્)"
+          }
+        ]
+      }
+    }
+  ]
 }

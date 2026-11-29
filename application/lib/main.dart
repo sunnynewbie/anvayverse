@@ -11,14 +11,10 @@ import 'core/localization/app_localizations.dart';
 import 'core/localization/fallback_localizations_delegate.dart';
 import 'core/localization/bloc/locale_bloc.dart';
 import 'core/router/app_router.dart';
-import 'features/deities/presentation/bloc/deity_bloc.dart';
-import 'features/home/presentation/bloc/home_bloc.dart';
-import 'features/library/presentation/bloc/library_bloc.dart';
 import 'features/navigation/presentation/bloc/navigation_bloc.dart';
-import 'features/reader/presentation/bloc/reader_bloc.dart';
-import 'features/search/presentation/bloc/search_bloc.dart';
 import 'features/settings/presentation/bloc/settings_bloc.dart';
 import 'features/katha/presentation/bloc/home/katha_home_bloc.dart';
+import 'features/katha/presentation/bloc/home/katha_home_event.dart';
 import 'features/katha/presentation/bloc/universe/katha_universe_bloc.dart';
 import 'features/katha/presentation/bloc/reader/katha_reader_bloc.dart';
 import 'features/katha/presentation/bloc/bookmark/katha_bookmark_bloc.dart';
@@ -48,21 +44,6 @@ class AnvayApp extends StatelessWidget {
         BlocProvider<LocaleBloc>(
           create: (_) => sl<LocaleBloc>(),
         ),
-        BlocProvider<HomeBloc>(
-          create: (_) => sl<HomeBloc>(),
-        ),
-        BlocProvider<DeityBloc>(
-          create: (_) => sl<DeityBloc>(),
-        ),
-        BlocProvider<LibraryBloc>(
-          create: (_) => sl<LibraryBloc>(),
-        ),
-        BlocProvider<ReaderBloc>(
-          create: (_) => sl<ReaderBloc>(),
-        ),
-        BlocProvider<SearchBloc>(
-          create: (_) => sl<SearchBloc>(),
-        ),
         BlocProvider<SettingsBloc>(
           create: (_) => sl<SettingsBloc>(),
         ),
@@ -86,11 +67,7 @@ class AnvayApp extends StatelessWidget {
         listenWhen: (previous, current) =>
             previous.locale.languageCode != current.locale.languageCode,
         listener: (context, localeState) {
-          final lang = localeState.locale.languageCode;
-          context.read<HomeBloc>().add(LoadHomeFeedEvent(languageCode: lang));
-          context.read<DeityBloc>().add(LoadDeitiesEvent(languageCode: lang));
-          context.read<LibraryBloc>().add(LoadWorksEvent(languageCode: lang));
-          context.read<SearchBloc>().add(LoadSearchSuggestionsEvent(languageCode: lang));
+          context.read<KathaHomeBloc>().add(const LoadKathaHomeEvent());
         },
         child: BlocBuilder<LocaleBloc, LocaleState>(
           builder: (context, localeState) {

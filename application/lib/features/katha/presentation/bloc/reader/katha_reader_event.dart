@@ -1,4 +1,5 @@
 import 'package:equatable/equatable.dart';
+import '../../../domain/entities/story.dart';
 
 abstract class KathaReaderEvent extends Equatable {
   const KathaReaderEvent();
@@ -10,14 +11,16 @@ abstract class KathaReaderEvent extends Equatable {
 class StartStoryReaderEvent extends KathaReaderEvent {
   final String storyId;
   final String languageCode;
+  final KathaStory? initialStory;
 
   const StartStoryReaderEvent({
     required this.storyId,
     required this.languageCode,
+    this.initialStory,
   });
 
   @override
-  List<Object?> get props => [storyId, languageCode];
+  List<Object?> get props => [storyId, languageCode, initialStory];
 }
 
 class ChangeReaderLanguageEvent extends KathaReaderEvent {

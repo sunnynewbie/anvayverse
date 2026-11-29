@@ -1,0 +1,1269 @@
+[
+  {
+    "_id": "story-panchatantra-the-monkey-and-the-wedge",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-monkey-and-the-wedge",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-monkey-and-the-wedge",
+    "titleEn": "The Monkey and the Wedge",
+    "titleHi": "वानर और कील",
+    "titleGu": "વાંદરો અને ફાચર",
+    "introductionEn": "On the outskirts of an ancient city, a wealthy merchant had commissioned the building of a grand temple in a serene grove. Stonecutters, masons, and carpenters laboured daily amidst towering timber and fragrant heaps of fresh wood shavings.",
+    "introductionHi": "एक समृद्ध नगर के समीप स्थित उपवन में एक सेठ एक भव्य मंदिर का निर्माण करवा रहा था। कारीगर और बढ़ई दिनभर विशाल वृक्षों के लट्ठों को चीरने और गढ़ने में लगे रहते थे।",
+    "introductionGu": "એક નગરની બહાર આવેલા શાંત ઉપવનમાં એક ધનાઢ્ય શ્રેષ્ઠી વિશાળ મંદિરનું નિર્માણ કરાવી રહ્યા હતા. સુથારો અને કારીગરો લાકડાના મોટા થડ ચીરવામાં અને સ્તંભો ઘડવામાં વ્યસ્ત રહેતા હતા.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 1,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Wedge-pulling_Monkey",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Monkey and the Wedge",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Merchant builds temple; workers take midday lunch break leaving site quiet.",
+          "source_ref": "Mitrabheda, Story 1",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Troop of monkeys arrives and plays across the construction area.",
+          "source_ref": "Mitrabheda, Story 1",
+          "covered_in": [
+            "p3"
+          ]
+        },
+        {
+          "beat": "A monkey straddles an anjana log held open by an acacia wedge.",
+          "source_ref": "Mitrabheda, Story 1",
+          "covered_in": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "beat": "The monkey heaves and dislodges the wedge; the sprung wood snaps shut, killing him.",
+          "source_ref": "Mitrabheda, Story 1",
+          "covered_in": [
+            "p6"
+          ]
+        },
+        {
+          "beat": "Moral proverb on the peril of unbidden meddling.",
+          "source_ref": "Mitrabheda, Story 1",
+          "covered_in": [
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: opening site, monkey pulling wedge, and closing snap."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-jackal-and-the-war-drum",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-jackal-and-the-war-drum",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-jackal-and-the-war-drum",
+    "titleEn": "The Jackal and the War Drum",
+    "titleHi": "गीदड़ और रणभेरी नगाड़ा",
+    "titleGu": "શિયાળ અને રણઢોલ",
+    "introductionEn": "In a deep, sun-baked forest, a hungry jackal named Gomukha wandered endlessly in search of food. His ribs pressed tight against his parched skin, and the dry leaves crackled beneath his weary paws.",
+    "introductionHi": "एक घने जंगल में गोमुख नाम का एक गीदड़ भूख से व्याकुल होकर इधर-उधर भटक रहा था। कई दिनों से शिकार न मिलने के कारण उसका शरीर दुर्बल हो चुका था।",
+    "introductionGu": "એક ગાઢ જંગલમાં ગોમુખ નામનો એક શિયાળ ભૂખથી વ્યાકુળ થઈને ખોરાકની શોધમાં આમતેમ ભટકી રહ્યો હતો. ઘણા દિવસોથી શિકાર ન મળવાથી તેની કાયા સાવ અશક્ત થઈ ગઈ હતી.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/jackal_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/jackal_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/jackal_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/jackal_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 2,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Jackal_and_the_War-Drum",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Jackal and the War Drum",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Hungry jackal wanders into abandoned battlefield.",
+          "source_ref": "Mitrabheda, Story 2",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "A loud booming noise terrifies him; he considers fleeing.",
+          "source_ref": "Mitrabheda, Story 2",
+          "covered_in": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "beat": "Jackal resolves to investigate first rather than flee in blind panic.",
+          "source_ref": "Mitrabheda, Story 2",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Discovers a harmless war drum sounding in the wind; bites into it and finds it empty.",
+          "source_ref": "Mitrabheda, Story 2",
+          "covered_in": [
+            "p6",
+            "p7"
+          ]
+        },
+        {
+          "beat": "Proverb on how patient inquiry disarms hollow threats.",
+          "source_ref": "Mitrabheda, Story 2",
+          "covered_in": [
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: fear at sound, stealthy approach to drum, and discovery of hollow truth."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-cunning-hare-and-the-lion",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-cunning-hare-and-the-lion",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-cunning-hare-and-the-lion",
+    "titleEn": "The Cunning Hare and the Witless Lion",
+    "titleHi": "चतुर खरगोश और मूर्ख सिंह",
+    "titleGu": "ચતુર સસલો અને મૂર્ખ સિંહ",
+    "introductionEn": "In a lush mountain forest ruled Bhasuraka, a ferocious lion whose daily slaughter struck terror into the hearts of every woodland creature. He killed not merely to satisfy his hunger, but out of sheer cruelty.",
+    "introductionHi": "एक सघन वन में भासुरक नाम का एक अत्यंत क्रूर और बलवान सिंह रहता था। वह अपनी भूख मिटाने के अतिरिक्त व्यर्थ ही प्रतिदिन अनेक निर्दोष पशुओं का संहार करता रहता था।",
+    "introductionGu": "એક ગાઢ જંગલમાં ભાસુરક નામનો એક અત્યંત ઘાતકી અને બળવાન સિંહ રહેતો હતો. તે માત્ર ભૂખ સંતોષવા માટે જ નહીં, પરંતુ પોતાના મદમાં રોજ અસંખ્ય નિર્દોષ પશુઓનો સંહાર કરતો હતો.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/hare_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/hare_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/hare_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/hare_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 3,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Numskull_and_the_Rabbit",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Cunning Hare and the Witless Lion",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Bhasuraka slaughters indiscriminately; forest animals negotiate one prey per day.",
+          "source_ref": "Mitrabheda, Story 3",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Lot falls upon the clever hare; he delays deliberately to incite fury and devise a trap.",
+          "source_ref": "Mitrabheda, Story 3",
+          "covered_in": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "beat": "Hare fabricates story of rival lion who stole his companions.",
+          "source_ref": "Mitrabheda, Story 3",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Leads lion to deep well; lion mistakes reflection and roar echo for rival and leaps to his death.",
+          "source_ref": "Mitrabheda, Story 3",
+          "covered_in": [
+            "p6",
+            "p7"
+          ]
+        },
+        {
+          "beat": "Classical Sanskrit shloka: intellect surpasses brute strength.",
+          "source_ref": "Mitrabheda, Story 3",
+          "covered_in": [
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: forest peace assembly, sunset cave stratagem, and reflection at the well."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-blue-jackal",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-blue-jackal",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-blue-jackal",
+    "titleEn": "The Blue Jackal",
+    "titleHi": "नीला सियार",
+    "titleGu": "વાદળી શિયાળ",
+    "introductionEn": "Driven by intense hunger, a scrawny jackal named Chandaraka prowled into a nearby human settlement under cover of night. The town dogs detected his scent and chased him relentlessly through the alleyways, biting at his flanks.",
+    "introductionHi": "चंदारक नाम का एक भूखा सियार भोजन की तलाश में रात के समय नगर में घुस गया। नगर के कुत्तों ने उसे देख लिया और भौंकते हुए उसके पीछे पड़ गए।",
+    "introductionGu": "ચંદારક નામનો એક ભૂખ્યો શિયાળ ખોરાકની શોધમાં રાતના અંધારામાં નગરમાં ભરાઈ ગયો. ગામના કૂતરાઓએ તેની ગંધ પારખીને તેની પાછળ દોટ મૂકી.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 4,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Blue_Jackal",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Blue Jackal",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Jackal chased by village dogs tumbles into dyer's indigo vat.",
+          "source_ref": "Mitrabheda, Story 10",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Returns to forest dyed blue; animals mistake him for heaven-sent king.",
+          "source_ref": "Mitrabheda, Story 10",
+          "covered_in": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "beat": "Exiles other jackals to protect secret of his lineage.",
+          "source_ref": "Mitrabheda, Story 10",
+          "covered_in": [
+            "p4"
+          ]
+        },
+        {
+          "beat": "Hears distant jackal pack howling at twilight; instinct compels him to howl in response.",
+          "source_ref": "Mitrabheda, Story 10",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Identity revealed; predators kill him; moral on immutable nature.",
+          "source_ref": "Mitrabheda, Story 10",
+          "covered_in": [
+            "p6",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: indigo vat immersion, royal forest court, and the unmasking twilight howl.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-loyal-mongoose",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-loyal-mongoose",
+    "canonicalStoryKey": "panchatantra.apariksitakarakam.the-loyal-mongoose",
+    "titleEn": "The Loyal Mongoose",
+    "titleHi": "स्वामिभक्त नेवला",
+    "titleGu": "વફાદાર નોળિયો",
+    "introductionEn": "In a peaceful village lived a pious Brahmin named Devasarman and his devoted wife. Having remained childless for many years, the woman took in an orphaned baby mongoose, nursing it with milk and motherly affection as if it were her own offspring.",
+    "introductionHi": "एक गांव में देवशर्मा नाम का एक ब्राह्मण अपनी पत्नी के साथ रहता था। संतान न होने पर ब्राह्मणी ने एक अनाथ नेवले के बच्चे का अपने पुत्र की भांति पालन-पोषण किया।",
+    "introductionGu": "એક ગામમાં દેવશર્મા નામના બ્રાહ્મણ પોતાની પત્ની સાથે રહેતા હતા. કોઈ સંતાન ન હોવાથી બ્રાહ્મણીએ એક નોળિયાના બચ્ચાને પોતાના સગા દીકરાની જેમ લાડકોડથી ઉછેર્યું હતું.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/mongoose_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/mongoose_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/mongoose_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/mongoose_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 5,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Loyal_Mungoose",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Loyal Mongoose",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Brahmin couple raise baby mongoose like a son; later have a human boy.",
+          "source_ref": "Apariksitakarakam, Story 2",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Mother goes for water; Brahmin leaves child unattended.",
+          "source_ref": "Apariksitakarakam, Story 2",
+          "covered_in": [
+            "p3"
+          ]
+        },
+        {
+          "beat": "Black cobra approaches cradle; loyal mongoose fights and kills snake.",
+          "source_ref": "Apariksitakarakam, Story 2",
+          "covered_in": [
+            "p4"
+          ]
+        },
+        {
+          "beat": "Mongoose greets returning mother with bloody mouth.",
+          "source_ref": "Apariksitakarakam, Story 2",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Mother assumes child is killed and smashes mongoose with water jar.",
+          "source_ref": "Apariksitakarakam, Story 2",
+          "covered_in": [
+            "p6"
+          ]
+        },
+        {
+          "beat": "Finds baby unharmed and snake dead; grieves inconsolably over hasty action.",
+          "source_ref": "Apariksitakarakam, Story 2",
+          "covered_in": [
+            "p7",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: cradle cobra combat, threshold misunderstanding, and remorseful realization of the truth.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-lion-makers",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-lion-makers",
+    "canonicalStoryKey": "panchatantra.apariksitakarakam.the-lion-makers",
+    "titleEn": "The Lion-Makers",
+    "titleHi": "सिंह को जीवित करने वाले तीन पंडित",
+    "titleGu": "સિંહને સજીવન કરનારા ત્રણ પંડિતો",
+    "introductionEn": "In a certain land lived four young friends who resolved to travel abroad to acquire wealth and fame. Three among them had devoted their youths to profound scholarly treatises, mastering complex theoretical sciences without gaining practical common sense. The fourth, named Subuddhi, possessed keen practical wisdom and worldly insight, though he had studied little philosophy.",
+    "introductionHi": "किसी नगर में चार मित्र रहते थे जिन्होंने धन कमाने के लिए परदेश जाने का निश्चय किया। उनमें से तीन शास्त्रों के प्रकांड पंडित थे, किंतु उनमें व्यावहारिक बुद्धि का अभाव था। चौथे मित्र सुबुद्धि ने अधिक शास्त्र तो नहीं पढ़े थे, परंतु उसमें उत्तम व्यावहारिक समझ थी।",
+    "introductionGu": "એક નગરમાં ચાર મિત્રો રહેતા હતા, જેમણે ધન કમાવા માટે પરદેશ જવાનો નિર્ણય કર્યો. તેમાંથી ત્રણ મિત્રો શાસ્ત્રોના મોટા પંડિત હતા પણ તેમનામાં વ્યવહારુ ડહાપણનો અભાવ હતો, જ્યારે ચોથો મિત્ર સુબુદ્ધિ ભણ્યો ઓછો હતો પણ વ્યવહારુ બુદ્ધિથી સંપન્ન હતો.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/subuddhi_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 6,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Lion-Makers",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Lion-Makers",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Four friends travel; three possess scholarship without common sense, one has practical sense.",
+          "source_ref": "Apariksitakarakam, Story 4",
+          "covered_in": [
+            "p1"
+          ]
+        },
+        {
+          "beat": "Encounter lion bones; first assembles skeleton, second adds flesh and blood.",
+          "source_ref": "Apariksitakarakam, Story 4",
+          "covered_in": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "beat": "Third prepares to breathe life; sensible friend warns him and climbs tree.",
+          "source_ref": "Apariksitakarakam, Story 4",
+          "covered_in": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "beat": "Revived lion slays the three scholars; sensible youth survives.",
+          "source_ref": "Apariksitakarakam, Story 4",
+          "covered_in": [
+            "p6",
+            "p7"
+          ]
+        },
+        {
+          "beat": "Shloka on practical intellect being superior to theoretical scholarship.",
+          "source_ref": "Apariksitakarakam, Story 4",
+          "covered_in": [
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: bone assembly on trail, breath of life from banyan perch, and the roaring resurrected beast.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-monkey-and-the-crocodile",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-monkey-and-the-crocodile",
+    "canonicalStoryKey": "panchatantra.labdhapranasam.the-monkey-and-the-crocodile",
+    "titleEn": "The Monkey and the Crocodile",
+    "titleHi": "बंदर और मगरमच्छ",
+    "titleGu": "વાંદરો અને મગર",
+    "introductionEn": "Upon the banks of the sea-flowing river grew an immense rose-apple tree bearing sweet, juicy purple fruit. In its leafy boughs lived Raktamukha, an agile monkey, who spent his days enjoying the ripe fruit and cool breezes.",
+    "introductionHi": "एक विशाल नदी के तट पर जामुन का एक बड़ा पेड़ था, जो मीठे और रसीले फलों से लदा रहता था। उस पेड़ पर रक्तमुख नाम का एक चतुर बंदर रहता था।",
+    "introductionGu": "નદીના કાંઠે જાંબુનું એક વિશાળ વૃક્ષ હતું, જે મીઠાં અને રસદાર જાંબુઓથી લદાયેલું રહેતું હતું. તેના પર રક્તમુખ નામનો એક ચતુર વાંદરો રહેતો હતો.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 7,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_4/The_Monkey_and_the_Crocodile",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 4: Loss of Gains (Labdhapranasam), The Monkey and the Crocodile",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Monkey and crocodile form friendship over rose-apples by the river.",
+          "source_ref": "Labdhapranasam, Story 1",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Crocodile's wife covets monkey's heart; demands husband bring him home.",
+          "source_ref": "Labdhapranasam, Story 1",
+          "covered_in": [
+            "p3"
+          ]
+        },
+        {
+          "beat": "Crocodile lures monkey onto his back; confesses midway in deep water.",
+          "source_ref": "Labdhapranasam, Story 1",
+          "covered_in": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "beat": "Monkey pretends heart is stored on tree; tricks crocodile into returning to bank.",
+          "source_ref": "Labdhapranasam, Story 1",
+          "covered_in": [
+            "p6",
+            "p7"
+          ]
+        },
+        {
+          "beat": "Monkey escapes to branches; cuts ties with traitor.",
+          "source_ref": "Labdhapranasam, Story 1",
+          "covered_in": [
+            "p8",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: jamun tree hospitality, deep river confession, and high-branch triumphant escape.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-talkative-turtle",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-talkative-turtle",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-talkative-turtle",
+    "titleEn": "The Talkative Turtle",
+    "titleHi": "बातूनी कछुआ",
+    "titleGu": "વાતોડિયણ કાચબો",
+    "introductionEn": "In a crystal-clear lake named Padmakara lived a turtle named Kambugriva. Close by dwelt two wild geese, Sankata and Vikata, who shared a long and affectionate friendship with the gentle reptile, passing their days in pleasant conversation along the reed beds.",
+    "introductionHi": "पद्माकर नाम के एक निर्मल सरोवर में कंबुग्रीव नाम का एक कछुआ रहता था। उसी सरोवर के तट पर संकट और विकट नाम के दो हंस भी रहते थे, जिनसे कछुए की घनिष्ठ मित्रता थी।",
+    "introductionGu": "પદ્માકર નામના એક સુંદર સરોવરમાં કંબુગ્રીવ નામનો કાચબો રહેતો હતો. તે જ સરોવરમાં સંકટ અને વિકટ નામના બે હંસ પણ રહેતા હતા. ત્રણેય વચ્ચે અતૂટ મૈત્રી હતી.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 8,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Shell-Neck,_Slim,_and_Grim",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Talkative Turtle",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Turtle and two geese share friendship at lake; drought dries water.",
+          "source_ref": "Mitrabheda, Story 13",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Geese devise plan to carry turtle on a stick between their beaks.",
+          "source_ref": "Mitrabheda, Story 13",
+          "covered_in": [
+            "p3"
+          ]
+        },
+        {
+          "beat": "Geese instruct turtle not to open his mouth under any circumstances.",
+          "source_ref": "Mitrabheda, Story 13",
+          "covered_in": [
+            "p4"
+          ]
+        },
+        {
+          "beat": "Villagers shout in astonishment as they fly overhead.",
+          "source_ref": "Mitrabheda, Story 13",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Turtle opens mouth to speak; falls to death; moral on listening to friends.",
+          "source_ref": "Mitrabheda, Story 13",
+          "covered_in": [
+            "p6",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: parched lake pact, airborne flight above town, and the tragic mid-air fall.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-brahmans-dream",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-brahmans-dream",
+    "canonicalStoryKey": "panchatantra.apariksitakarakam.the-brahmans-dream",
+    "titleEn": "The Brahman's Dream",
+    "titleHi": "ब्राह्मण का सपना",
+    "titleGu": "બ્રાહ્મણનું સ્વપ્ન",
+    "introductionEn": "In a certain city lived a destitute Brahmin named Svabhavakripana who survived solely on the alms he gathered daily. Having received a generous portion of barley grits, he filled an earthen pot to the brim and suspended it from a peg driven into the wall directly above his sleeping cot.",
+    "introductionHi": "किसी नगर में स्वभावकृपण नाम का एक अत्यंत निर्धन ब्राह्मण भिक्षा मांगकर अपना जीवन यापन करता था। एक दिन उसे भिक्षा में काफी मात्रा में सत्तू मिला। उसने उस सत्तू को एक मिट्टी के घड़े में भर लिया और उसे अपनी खाट के ठीक ऊपर खूंटी पर टांग दिया।",
+    "introductionGu": "એક નગરમાં સ્વભાવકૃપણ નામનો એક ગરીબ બ્રાહ્મણ ભિક્ષા માંગીને ગુજરાન ચલાવતો હતો. એક દિવસ તેને ભિક્ષામાં ઘણો સાથવો મળ્યો. તેણે તે અનાજ એક માટીની ગોળીમાં ભરીને પોતાની ખાટલીની બરાબર ઉપર લટકાવી દીધી.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 9,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Brahman%27s_Dream",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Brahman's Dream",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Svabhavakripana hangs pot of barley meal above his cot.",
+          "source_ref": "Apariksitakarakam, Story 9",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Lies down and daydreams of selling it in famine, buying goats, cattle, horses.",
+          "source_ref": "Apariksitakarakam, Story 9",
+          "covered_in": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "beat": "Dreams of wealth, mansion, marriage, and childbirth.",
+          "source_ref": "Apariksitakarakam, Story 9",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Imagines kicking his negligent wife; kicks out in reality and smashes pot.",
+          "source_ref": "Apariksitakarakam, Story 9",
+          "covered_in": [
+            "p6",
+            "p7"
+          ]
+        },
+        {
+          "beat": "Covered in white flour; moral on vain castles in the air.",
+          "source_ref": "Apariksitakarakam, Story 9",
+          "covered_in": [
+            "p8",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: hanging pot reverie, opulent palace dream vision, and the slapstick shattering of the pot.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-three-fishes",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-three-fishes",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-three-fishes",
+    "titleEn": "The Tale of Three Fishes",
+    "titleHi": "तीन मछलियों की कथा",
+    "titleGu": "ત્રણ માછલીઓની વાર્તા",
+    "introductionEn": "In a secluded forest lake lived three large fish who had been constant companions since their youth. The first was named Anagatavidhata, the Forethoughtful, who always prepared against coming perils; the second was Pratyutpannamati, the Quick-Witted, who could devise instant escapes in crisis; and the third was Yadbhavishya, the Fatalist, who believed that whatever was destined to happen could never be altered.",
+    "introductionHi": "एक शांत जलाशय में तीन बड़ी मछलियां रहती थीं जो गहरी सहेलियां थीं। पहली का नाम अनागतविधाता था, जो भविष्य में आने वाले संकट का पहले ही उपाय कर लेती थी। दूसरी का नाम प्रत्युत्पन्नमति था, जो संकट आने पर तुरंत युक्ति निकाल लेती थी। तीसरी का नाम यद्भविष्य था, जो भाग्य के भरोसे बैठकर सब कुछ किस्मत पर छोड़ देती थी।",
+    "introductionGu": "એક સરોવરમાં ત્રણ મોટી માછલીઓ રહેતી હતી. પહેલીનું નામ અનાગતવિધાતા હતું, જે આવનારી આપત્તિનો પહેલેથી વિચાર કરતી. બીજીનું નામ પ્રત્યુત્પન્નમતિ હતું, જે મુસીબત વખતે ત્વરિત ઉપાય શોધી લેતી. ત્રીજીનું નામ યદ્ભવિષ્ય હતું, જે નસીબના ભરોસે બેસી રહેતી.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 10,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Forethought,_Readywit,_and_Fatalist",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Tale of Three Fishes",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Three fish of different temperaments live together: Forethought, Readywit, Fatalist.",
+          "source_ref": "Mitrabheda, Story 14",
+          "covered_in": [
+            "p1"
+          ]
+        },
+        {
+          "beat": "Fishermen plan to net the lake next morning.",
+          "source_ref": "Mitrabheda, Story 14",
+          "covered_in": [
+            "p2"
+          ]
+        },
+        {
+          "beat": "Forethought advises immediate departure; Readywit relies on future wit; Fatalist trusts fate.",
+          "source_ref": "Mitrabheda, Story 14",
+          "covered_in": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "beat": "Forethought escapes at night; net cast at dawn.",
+          "source_ref": "Mitrabheda, Story 14",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Readywit feigns death and escapes; Fatalist is caught and killed.",
+          "source_ref": "Mitrabheda, Story 14",
+          "covered_in": [
+            "p6",
+            "p7",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: sunset lotus council, solitary night channel escape, and the shoreline leap to freedom.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-crane-and-the-crab",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-crane-and-the-crab",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-crane-and-the-crab",
+    "titleEn": "The Crafty Crane and the Crab",
+    "titleHi": "बगुला और केकड़ा",
+    "titleGu": "બગલો અને કરચલો",
+    "introductionEn": "An aged crane lived beside a pleasant lake. Growing feeble with years, his joints stiffened and his eyes dimmed, leaving him unable to catch the swift minnows that darted through the shallows.",
+    "introductionHi": "एक पुराने सरोवर के किनारे एक बूढ़ा बगुला रहता था। वृद्धावस्था के कारण वह मछलियों का शिकार करने में असमर्थ हो गया था।",
+    "introductionGu": "એક સરોવરના કાંઠે એક ઘરડો બગલો રહેતો હતો. ઉંમર થવાથી તેનામાં માછલીઓ પકડવાની શક્તિ રહી નહોતી.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 11,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Heron_That_Liked_Crab-Meat",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Crafty Crane and the Crab",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Old crane feigns sorrow over impending drought.",
+          "source_ref": "Mitrabheda, Story 7",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Fish ask for rescue; crane flies them one by one to a rock and eats them.",
+          "source_ref": "Mitrabheda, Story 7",
+          "covered_in": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "beat": "Crab asks for ride; crane obliges intending to devour him.",
+          "source_ref": "Mitrabheda, Story 7",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Crab spots mountain of bones; grasps crane's neck with pincers and kills him.",
+          "source_ref": "Mitrabheda, Story 7",
+          "covered_in": [
+            "p6",
+            "p7"
+          ]
+        },
+        {
+          "beat": "Crab returns safely; moral on treacherous deceit meeting retribution.",
+          "source_ref": "Mitrabheda, Story 7",
+          "covered_in": [
+            "p8",
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Illustrated across 3 sequential narrative beats: crocodile tears at the lake, airborne flight over the bone mountain, and mid-air pincer retribution.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-musical-donkey",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-musical-donkey",
+    "canonicalStoryKey": "panchatantra.apariksitakarakam.the-musical-donkey",
+    "titleEn": "The Musical Donkey",
+    "titleHi": "संगीतप्रेमी गधा",
+    "titleGu": "સંગીતપ્રેમી ગધેડો",
+    "introductionEn": "A washerman in a riverside town owned an overworked donkey named Uddhata. During the day, the beast hauled mountainous bundles of wet clothes, but at night he was released to forage freely along the riverbanks.",
+    "introductionHi": "किसी नगर में एक धोबी का उद्घत नाम का गधा था। दिनभर वह कपड़ों का भारी बोझ ढोता था और रात में चरने के लिए नदी किनारे खुला छोड़ दिया जाता था।",
+    "introductionGu": "એક નગરમાં ધોબી પાસે ઉદ્ધત નામનો એક ગધેડો હતો. આખો દિવસ તે કપડાંનો ભારે બોજ ઉપાડતો અને રાત્રે તેને નદીકાંઠે ચરવા માટે છૂટો મૂકી દેવાતો.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 12,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Musical_Donkey",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 5: Ill-considered Action (Apariksitakarakam), The Musical Donkey",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Donkey and jackal feed on cucumbers in fields by night.",
+          "source_ref": "Apariksitakarakam, Story 8",
+          "covered_in": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "beat": "Donkey feels romantic in autumn moonlight; resolves to sing.",
+          "source_ref": "Apariksitakarakam, Story 8",
+          "covered_in": [
+            "p3"
+          ]
+        },
+        {
+          "beat": "Jackal warns him that his bray is harsh and will wake guards; retreats outside.",
+          "source_ref": "Apariksitakarakam, Story 8",
+          "covered_in": [
+            "p4"
+          ]
+        },
+        {
+          "beat": "Donkey brays; guards wake, beat him, and tie mortar to his neck.",
+          "source_ref": "Apariksitakarakam, Story 8",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Moral on singing in the wrong place and season.",
+          "source_ref": "Apariksitakarakam, Story 8",
+          "covered_in": [
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Expanded into 3 sequential narrative illustrations for consistent visual pacing.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  },
+  {
+    "_id": "story-panchatantra-the-cobra-and-the-crows",
+    "universeId": "u-ancient-wisdom",
+    "slug": "the-cobra-and-the-crows",
+    "canonicalStoryKey": "panchatantra.mitrabheda.the-cobra-and-the-crows",
+    "titleEn": "The Cobra and the Crows",
+    "titleHi": "कौआ और काला सांप",
+    "titleGu": "કાગડો અને કાળોતરો નાગ",
+    "introductionEn": "In a lofty banyan tree dwelt a devoted crow pair named Swift and Flutter. For seasons they nested in the high foliage, but in the hollow root of the same tree lived an enormous black cobra. Whenever the mother crow laid her eggs and hatched her brood, the venomous serpent climbed the trunk and devoured the unfledged nestlings.",
+    "introductionHi": "एक विशाल बरगद के पेड़ पर एक कौआ और उसकी पत्नी घोंसला बनाकर रहते थे। उसी पेड़ की जड़ के खोखल में एक दुष्ट काला नाग रहता था। जब भी कौवी अंडे देती और बच्चे निकलते, वह नाग ऊपर चढ़कर उन बच्चों को खा जाता था।",
+    "introductionGu": "એક ઘટાદાર વડના ઝાડ પર કાગડો અને કાગડી માળો બાંધીને રહેતાં હતાં. તે જ ઝાડના થડની બખોલમાં એક ઝેરી કાળોતરો નાગ રહેતો હતો. જ્યારે પણ કાગડી ઈંડાં મૂકતી અને બચ્ચાં થતાં, તે નાગ ઉપર ચડીને તેમને ખાઈ જતો.",
+    "retellingNoteEn": "Faithfully retold from Arthur W. Ryder's 1925 translation of Purnabhadra's 1199 CE Sanskrit recension, preserving all classical story beats and moral verses.",
+    "retellingNoteHi": "विष्णु शर्मा के मूल संस्कृत पंचतंत्र एवं आर्थर राइडर (1925) के प्रामाणिक अनुवाद पर आधारित।",
+    "retellingNoteGu": "વિષ્ણુ શર્માના મૂળ સંસ્કૃત પંચતંત્ર અને આર્થર રાઇડરના 1925ના અધિકૃત અનુવાદ આધારિત કથાનક.",
+    "coverAssetUrl": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+    "images": {
+      "fullWebp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
+      "thumbWebp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
+      "fullJpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
+      "lqip": null
+    },
+    "displayOrder": 13,
+    "totalSegments": 3,
+    "status": "published",
+    "contentVersion": 1,
+    "sources": [
+      {
+        "source": {
+          "work_title": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+          "tradition_or_version": "Sanskrit Classical Recension",
+          "edition": "University of Chicago Press, 1925",
+          "translator": "Arthur William Ryder (1877–1938)",
+          "publisher_or_repository": "Wikisource / Internet Archive",
+          "publication_year": 1925,
+          "licence_name": "Public Domain (US pre-1929; India Life+60)",
+          "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "public_domain_status": "PUBLIC_DOMAIN_VERIFIED",
+          "source_url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/How_the_Crow-Hen_Killed_the_Black_Snake",
+          "accessed_at": "2026-11-09T16:30:00Z",
+          "notes": "Verified public domain text. Retold for KATHA vertical reader with 100% fidelity to Vishnu Sharma's sequence and moral."
+        },
+        "passage_reference": "Book 1: Loss of Friends (Mitrabheda), The Cobra and the Crows",
+        "relevance_note": "Core fable narrative teaching practical wisdom (Niti Shastra)."
+      }
+    ],
+    "fidelityNotes": {
+      "beats": [
+        {
+          "beat": "Crow pair nested in banyan tree; black cobra in tree hollow eats nestlings.",
+          "source_ref": "Mitrabheda, Story 6",
+          "covered_in": [
+            "p1"
+          ]
+        },
+        {
+          "beat": "Crows consult wise jackal for aid against powerful snake.",
+          "source_ref": "Mitrabheda, Story 6",
+          "covered_in": [
+            "p2"
+          ]
+        },
+        {
+          "beat": "Jackal counsels stratagem: steal royal jewel and drop in snake hollow.",
+          "source_ref": "Mitrabheda, Story 6",
+          "covered_in": [
+            "p3"
+          ]
+        },
+        {
+          "beat": "Crow snatches prince's golden necklace; guards pursue.",
+          "source_ref": "Mitrabheda, Story 6",
+          "covered_in": [
+            "p4"
+          ]
+        },
+        {
+          "beat": "Crow drops necklace into cobra's hollow; guards slay cobra and recover treasure.",
+          "source_ref": "Mitrabheda, Story 6",
+          "covered_in": [
+            "p5"
+          ]
+        },
+        {
+          "beat": "Proverb on stratagem overcoming mere force.",
+          "source_ref": "Mitrabheda, Story 6",
+          "covered_in": [
+            "q1"
+          ]
+        }
+      ],
+      "tradition_notes": [
+        "Follows the Purnabhadra 1199 CE Sanskrit recension translated by Arthur W. Ryder (1925)."
+      ],
+      "design_choices": [
+        "Framed narrative stripped of excessive framing digressions to focus squarely on the core fable.",
+        "Expanded into 3 sequential narrative illustrations for consistent visual pacing.",
+        "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
+      ],
+      "open_questions": []
+    }
+  }
+]
