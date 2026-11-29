@@ -3,18 +3,7 @@ const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 const { connect, ping } = require('./db');
-const { authenticate } = require('./middleware/auth');
 
-const worksRouter = require('./routes/works');
-const deitiesRouter = require('./routes/deities');
-const occasionsRouter = require('./routes/occasions');
-const formsRouter = require('./routes/forms');
-const rightsRouter = require('./routes/rights');
-const versionsRouter = require('./routes/versions');
-const candidateWorksRouter = require('./routes/candidate_works');
-const rawSourcesRouter = require('./routes/raw_sources');
-const relationsRouter = require('./routes/relations');
-const mediaAssetsRouter = require('./routes/media_assets');
 const languagesRouter = require('./routes/languages');
 const eventsRouter = require('./routes/events');
 const kathaRouter = require('./routes/katha');
@@ -35,10 +24,17 @@ const shield = new ApiShield({
     /^\/api\/health/,
     /^\/api\/docs/,
     /^\/api\/events/,
+    /^\/api\/katha(\/.*)?$/,
     /^\/api\/share(\/.*)?$/,
     /^\/api\/shield\/handshake/,
+    /^\/download(\/.*)?$/,
+    /^\/api\/download(\/.*)?$/,
     /^\/r(\/.*)?$/,
     /^\/\.well-known(\/.*)?$/,
+    /^\/css(\/.*)?$/,
+    /^\/js(\/.*)?$/,
+    /^\/assets(\/.*)?$/,
+    /^\/legacy\.html$/,
     /^\/favicon\.ico/,
   ],
   maxSkewSeconds: 60,
@@ -76,6 +72,7 @@ app.use(rateLimit({
   legacyHeaders: false,
 }));
 
+const fs = require('fs');
 const path = require('path');
 const publicDir = path.resolve(__dirname, '../../public');
 
@@ -110,6 +107,39 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(publicDir, 'index.html'));
 });
 
+// Smart Multi-Architecture APK Download Router (Vercel Direct & GitHub Releases CDN)
+app.get(['/download', '/api/download'], (req, res) => {
+  let versionInfo = { version: '0.8' };
+  try {
+    const raw = fs.readFileSync(path.join(__dirname, '../../version.json'), 'utf8');
+    versionInfo = JSON.parse(raw);
+  } catch (_) {}
+
+  const currentVersion = versionInfo.version || '0.8';
+  const archMap = {
+    arm64: `anvay-v${currentVersion}-arm64-v8a.apk`,
+    'arm64-v8a': `anvay-v${currentVersion}-arm64-v8a.apk`,
+    armv7: `anvay-v${currentVersion}-armeabi-v7a.apk`,
+    'armeabi-v7a': `anvay-v${currentVersion}-armeabi-v7a.apk`,
+    x86_64: `anvay-v${currentVersion}-x86_64.apk`,
+    x86: `anvay-v${currentVersion}-x86_64.apk`,
+    universal: `anvay-v${currentVersion}-universal.apk`,
+  };
+
+  const requestedArch = (req.query.arch || 'arm64').toLowerCase();
+  const targetApk = archMap[requestedArch] || archMap.arm64;
+  const mirror = (req.query.mirror || 'vercel').toLowerCase();
+
+  // Optional GitHub mirror only if explicitly requested (note: requires public releases repo)
+  if (mirror === 'github') {
+    const githubUrl = `https://github.com/sunnynewbie/anvayverse/releases/download/v${currentVersion}/${targetApk}`;
+    return res.redirect(302, githubUrl);
+  }
+
+  // Default: serve directly from Vercel Edge CDN static downloads
+  return res.redirect(302, `/downloads/${targetApk}`);
+});
+
 // Universal Link & Social Share Web Fallback (Sacred Reader Web Preview)
 app.get('/r/:slug/:stanzaIndex?', shareRouter.renderWebFallback);
 
@@ -124,10 +154,8 @@ app.get('/api', (req, res) => {
       share: '/api/share/:slug/:stanzaIndex?',
       languages: '/api/languages',
       katha: '/api/katha',
-      works: '/api/works',
-      deities: '/api/deities',
-      occasions: '/api/occasions',
-      forms: '/api/forms'
+      events: '/api/events',
+      download: '/download'
     }
   });
 });
@@ -192,75 +220,8 @@ async function ensureDb(req, res, next) {
 app.post('/api/events', ensureDb, eventsRouter.recordEvent);
 app.get('/api/events/stats', ensureDb, eventsRouter.getEventStats);
 
-// All other API routes require HTTP Basic Auth + DB
-app.use('/api', authenticate, ensureDb);
-
-// --- Works CRUD ---
-app.get('/api/works', worksRouter.listWorks);
-app.post('/api/works', worksRouter.createWork);
-app.get('/api/works/:slug', worksRouter.getWork);
-app.put('/api/works/:slug', worksRouter.updateWork);
-app.patch('/api/works/:slug', worksRouter.updateWork);
-app.delete('/api/works/:slug', worksRouter.deleteWork);
-
-// --- Deities CRUD ---
-app.get('/api/deities', deitiesRouter.listDeities);
-app.post('/api/deities', deitiesRouter.createDeity);
-app.get('/api/deities/:id', deitiesRouter.getDeity);
-app.put('/api/deities/:id', deitiesRouter.updateDeity);
-app.delete('/api/deities/:id', deitiesRouter.deleteDeity);
-
-// --- Forms CRUD ---
-app.get('/api/forms', formsRouter.listForms);
-app.post('/api/forms', formsRouter.createForm);
-app.get('/api/forms/:id', formsRouter.getForm);
-app.put('/api/forms/:id', formsRouter.updateForm);
-app.delete('/api/forms/:id', formsRouter.deleteForm);
-
-// --- Occasions CRUD ---
-app.get('/api/occasions', occasionsRouter.listOccasions);
-app.post('/api/occasions', occasionsRouter.createOccasion);
-app.get('/api/occasions/:id', occasionsRouter.getOccasion);
-app.put('/api/occasions/:id', occasionsRouter.updateOccasion);
-app.delete('/api/occasions/:id', occasionsRouter.deleteOccasion);
-
-// --- Rights Register CRUD ---
-app.get('/api/rightsRegister', rightsRouter.listRights);
-app.post('/api/rightsRegister', rightsRouter.createRights);
-app.get('/api/rightsRegister/:slug', rightsRouter.getRights);
-app.put('/api/rightsRegister/:slug', rightsRouter.updateRights);
-app.delete('/api/rightsRegister/:slug', rightsRouter.deleteRights);
-
-// --- Candidate Works CRUD ---
-app.get('/api/candidate_works', candidateWorksRouter.listCandidateWorks);
-app.post('/api/candidate_works', candidateWorksRouter.createCandidateWork);
-app.get('/api/candidate_works/:slug', candidateWorksRouter.getCandidateWork);
-app.put('/api/candidate_works/:slug', candidateWorksRouter.updateCandidateWork);
-app.delete('/api/candidate_works/:slug', candidateWorksRouter.deleteCandidateWork);
-
-// --- Raw Sources CRUD & Relations ---
-app.get('/api/raw_sources', rawSourcesRouter.listRawSources);
-app.post('/api/raw_sources', rawSourcesRouter.createRawSource);
-app.get('/api/raw_sources/:id', rawSourcesRouter.getRawSource);
-app.put('/api/raw_sources/:id', rawSourcesRouter.updateRawSource);
-app.delete('/api/raw_sources/:id', rawSourcesRouter.deleteRawSource);
-
-app.get('/api/raw_sources/:id/deities', relationsRouter.deitiesForRawSource);
-app.get('/api/raw_sources/:id/forms', relationsRouter.formsForRawSource);
-app.get('/api/deities/:id/raw_sources', relationsRouter.rawSourcesForDeity);
-app.get('/api/forms/:id/raw_sources', relationsRouter.rawSourcesForForm);
-
-// --- Content Versions ---
-app.get('/api/contentVersions', versionsRouter.listVersions);
-app.get('/api/contentVersions/latest', versionsRouter.getLatestVersion);
-app.post('/api/contentVersions', versionsRouter.createVersion);
-
-// --- Media Assets (Figma Extracted Assets & Category Mappings) ---
-app.get('/api/media_assets', mediaAssetsRouter.listMediaAssets);
-app.get('/api/media_assets/:id', mediaAssetsRouter.getMediaAsset);
-
-// --- KATHA Epic Storytelling & Panchatantra ---
-app.use('/api/katha', kathaRouter);
+// Public KATHA Story World Read Endpoints (Mobile App & Web Portal)
+app.use('/api/katha', ensureDb, kathaRouter);
 
 // 404 for undefined API routes
 app.use('/api', (req, res) => {

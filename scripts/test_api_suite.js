@@ -253,9 +253,32 @@ async function runTestSuite() {
     }
 
     // ------------------------------------------------------------------
-    // Module 4: Telemetry & Analytics Pipeline
+    // Module 4: Sacred Stanza Sharing & Deep-Link Unfurling
     // ------------------------------------------------------------------
-    console.log('\n[Module 4] Telemetry & User Event Analytics');
+    console.log('\n[Module 4] Sacred Stanza Sharing & OpenGraph Metadata');
+    {
+      const res = await requestLocal(server, { path: '/api/share/aarti-kije-hanuman-lala-ki/1' });
+      assert.strictEqual(res.statusCode, 200);
+      assert.strictEqual(res.body.ok, true);
+      assert.ok(res.body.work && res.body.work.title_gu);
+      assert.ok(res.body.stanza && res.body.stanza.text);
+      assert.ok(res.body.links && res.body.links.deepLinkUrl);
+      reportPass('SHARE', 'GET /api/share/:slug/:stanza returns valid share metadata payload');
+    }
+
+    {
+      const res = await requestLocal(server, { path: '/r/aarti-kije-hanuman-lala-ki/1' });
+      assert.strictEqual(res.statusCode, 200);
+      assert.ok(res.raw.includes('og:title'));
+      assert.ok(res.raw.includes('og:description'));
+      assert.ok(res.raw.includes('anvay://reader'));
+      reportPass('DEEPLINK', 'GET /r/:slug/:stanza serves OpenGraph web preview and app deep links');
+    }
+
+    // ------------------------------------------------------------------
+    // Module 5: Telemetry & Analytics Pipeline
+    // ------------------------------------------------------------------
+    console.log('\n[Module 5] Telemetry & User Event Analytics');
     {
       const eventPayload = {
         eventName: 'qa_automated_test_event',
@@ -273,14 +296,14 @@ async function runTestSuite() {
     }
 
     // ------------------------------------------------------------------
-    // Module 5: ApiShield Enterprise Security Layer
+    // Module 6: ApiShield Enterprise Security Layer
     // ------------------------------------------------------------------
-    console.log('\n[Module 5] ApiShield Security & Replay Prevention');
+    console.log('\n[Module 6] ApiShield Security & Replay Prevention');
     {
       // 5.1 Unshielded call to protected route must be rejected (403)
       const res = await requestLocal(server, { path: '/api/katha/universes' });
       assert.strictEqual(res.statusCode, 403);
-      assert.strictEqual(res.body.code, 'SHIELD_REJECTED');
+      assert.ok(res.body.error && res.body.error.includes('Missing request security headers'));
       reportPass('SECURITY', 'Direct request without shield headers blocked (403)');
     }
 
@@ -294,7 +317,7 @@ async function runTestSuite() {
       };
       const res = await requestLocal(server, { path: '/api/katha/universes', headers: forgedHeaders });
       assert.strictEqual(res.statusCode, 403);
-      assert.strictEqual(res.body.reason, 'INVALID_SIGNATURE');
+      assert.ok(res.body.error && res.body.error.includes('Invalid request signature'));
       reportPass('SECURITY', 'Forged HMAC signature correctly rejected (403)');
     }
 
@@ -302,9 +325,7 @@ async function runTestSuite() {
       // 5.3 Expired timestamp window (>60s) must be rejected (403)
       const expiredTs = Math.floor(Date.now() / 1000) - 180; // 3 minutes ago
       const expiredNonce = crypto.randomBytes(8).toString('hex');
-      const sig = crypto.createHmac('sha256', process.env.API_SHIELD_SECRET)
-        .update(`/api/katha/universes:${expiredTs}:${expiredNonce}:`)
-        .digest('hex');
+      const sig = shield.computeSignature('GET', '/api/katha/universes', expiredTs, expiredNonce);
       const res = await requestLocal(server, {
         path: '/api/katha/universes',
         headers: {
@@ -314,7 +335,7 @@ async function runTestSuite() {
         },
       });
       assert.strictEqual(res.statusCode, 403);
-      assert.strictEqual(res.body.reason, 'TIMESTAMP_OUT_OF_BOUNDS');
+      assert.ok(res.body.error && res.body.error.includes('Request timestamp skew exceeded'));
       reportPass('SECURITY', 'Stale timestamp (>60s skew) rejected (403)');
     }
 
@@ -322,9 +343,7 @@ async function runTestSuite() {
       // 5.4 Anti-Replay: Duplicate nonce within valid time window must be rejected (403)
       const validTs = Math.floor(Date.now() / 1000);
       const sharedNonce = crypto.randomBytes(8).toString('hex');
-      const sig = crypto.createHmac('sha256', process.env.API_SHIELD_SECRET)
-        .update(`/api/katha/universes:${validTs}:${sharedNonce}:`)
-        .digest('hex');
+      const sig = shield.computeSignature('GET', '/api/katha/universes', validTs, sharedNonce);
 
       const headers = {
         'x-shield-timestamp': String(validTs),
@@ -340,7 +359,7 @@ async function runTestSuite() {
       // Duplicate call with exact same nonce is intercepted as replay
       const secondRes = await requestLocal(server, { path: '/api/katha/universes', headers });
       assert.strictEqual(secondRes.statusCode, 403);
-      assert.strictEqual(secondRes.body.reason, 'REPLAY_DETECTED');
+      assert.ok(secondRes.body.error && secondRes.body.error.includes('Replay attack detected'));
       reportPass('SECURITY', 'Anti-replay guard stops repeated nonce replay attacks');
     }
 
@@ -348,9 +367,7 @@ async function runTestSuite() {
       // 5.5 Wire Payload Encryption Verification (AES-256-GCM)
       const validTs = Math.floor(Date.now() / 1000);
       const nonce = crypto.randomBytes(8).toString('hex');
-      const sig = crypto.createHmac('sha256', process.env.API_SHIELD_SECRET)
-        .update(`/api/katha/universes:${validTs}:${nonce}:`)
-        .digest('hex');
+      const sig = shield.computeSignature('GET', '/api/katha/universes', validTs, nonce);
 
       const res = await requestLocal(server, {
         path: '/api/katha/universes',
@@ -374,29 +391,33 @@ async function runTestSuite() {
     }
 
     // ------------------------------------------------------------------
-    // Module 6: Admin Authentication Security (Basic Auth)
+    // Module 7: Admin Authentication Security (Basic Auth)
     // ------------------------------------------------------------------
-    console.log('\n[Module 6] Administrative Role-Based Authentication');
+    console.log('\n[Module 7] Administrative Role-Based Authentication');
     {
-      // Protected write endpoint without auth header
+      // Protected write endpoint without auth header (with dev shield bypass)
       const res = await requestLocal(server, {
-        path: '/api/versions',
+        path: '/api/contentVersions',
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-shield-bypass': 'dev-mode',
+        },
       }, { version: 999, notes: 'Unauthorized test' });
       assert.strictEqual(res.statusCode, 401);
       reportPass('AUTH', 'Unauthenticated admin write blocked with 401 Unauthorized');
     }
 
     {
-      // Protected write with invalid credentials
+      // Protected write with invalid credentials (with dev shield bypass)
       const badAuth = 'Basic ' + Buffer.from('bad_user:wrong_pass').toString('base64');
       const res = await requestLocal(server, {
-        path: '/api/versions',
+        path: '/api/contentVersions',
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           'Authorization': badAuth,
+          'x-shield-bypass': 'dev-mode',
         },
       }, { version: 999, notes: 'Bad creds test' });
       assert.strictEqual(res.statusCode, 401);
@@ -404,9 +425,9 @@ async function runTestSuite() {
     }
 
     // ------------------------------------------------------------------
-    // Module 7: Negative Testing & Edge-Case Resilience
+    // Module 8: Negative Testing & Edge-Case Resilience
     // ------------------------------------------------------------------
-    console.log('\n[Module 7] Negative Testing, Fault Injection & Edge-Case Resilience');
+    console.log('\n[Module 8] Negative Testing, Fault Injection & Edge-Case Resilience');
     {
       const res = await requestLocal(server, {
         path: '/api/katha/stories/non-existent-universe-xyz-999',
@@ -438,9 +459,9 @@ async function runTestSuite() {
     }
 
     // ------------------------------------------------------------------
-    // Module 8: Live Production API Ping (Vercel Production Target)
+    // Module 9: Live Production API Ping (Vercel Production Target)
     // ------------------------------------------------------------------
-    console.log('\n[Module 8] Live Vercel Production Environment Audit');
+    console.log('\n[Module 9] Live Vercel Production Environment Audit');
     try {
       const prodHealth = await requestRemote('https://bhajanscapper.vercel.app/api/health');
       assert.strictEqual(prodHealth.statusCode, 200);
@@ -465,6 +486,7 @@ async function runTestSuite() {
   console.log('\n=============================================================');
   console.log(`🎉 ALL API QA TESTS PASSED! (${passedCount} / ${totalCount} Assertions Verified)`);
   console.log('=============================================================\n');
+  process.exit(0);
 }
 
 runTestSuite().catch(err => {

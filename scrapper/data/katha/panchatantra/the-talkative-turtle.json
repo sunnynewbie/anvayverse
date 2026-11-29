@@ -318,5 +318,278 @@
       "Language refreshed to vivid, modern sensory prose while retaining all classical story beats and original moral proverbs."
     ],
     "open_questions": []
-  }
+  },
+  "total_segments": 3,
+  "segments": [
+    {
+      "scene_number": 1,
+      "canonical_segment_key": "panchatantra.mitrabheda.turtle-falls-from-stick-over-crowd.scene_1",
+      "title_en": "The Talkative Turtle — Scene 1",
+      "title_hi": "बातूनी कछुआ — प्रसंग 1",
+      "title_gu": "વાતોડિયણ કાચબો — પ્રસંગ 1",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "0f92b465-f81a-406d-ba32-0b3c0f91e46d",
+            "type": "paragraph",
+            "text": "In a crystal-clear lake named Padmakara lived a turtle named Kambugriva. Close by dwelt two wild geese, Sankata and Vikata, who shared a long and affectionate friendship with the gentle reptile, passing their days in pleasant conversation along the reed beds."
+          },
+          {
+            "id": "46e89d7b-d448-4d6e-9245-9bc74230bc2d",
+            "type": "paragraph",
+            "text": "A severe drought gripped the land. As the blazing sun beat down month after month, the mountain streams withered and the lake receded into cracked, parched mud. Seeing the fish perish, the geese realized they must fly to a deep lake in the distant mountains to survive."
+          },
+          {
+            "id": "8e31c558-3649-4eb6-ad70-e9631ccf3b71",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-1-parched-lake",
+            "altText": "A sad turtle in a drying mud puddle beside two white geese conferring over a wooden stick on the cracked lake bed.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtjTMVbUs8wgAA/vHNyFENx1rF+0+DfWwXuIgOHc0+qpJ7zBjWcT7/azUVamp3iT4ZzK77ViHlK4UtRrLwAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "edefc8b3-e158-4800-a1d0-3a19e37d509c",
+            "type": "paragraph",
+            "text": "पद्माकर नाम के एक निर्मल सरोवर में कंबुग्रीव नाम का एक कछुआ रहता था। उसी सरोवर के तट पर संकट और विकट नाम के दो हंस भी रहते थे, जिनसे कछुए की घनिष्ठ मित्रता थी।"
+          },
+          {
+            "id": "140883a8-5e13-429a-bf2d-6ca1277f7020",
+            "type": "paragraph",
+            "text": "एक बार उस क्षेत्र में भीषण अकाल पड़ा। कई महीनों तक वर्षा न होने से सरोवर का जल सूखने लगा और कीचड़ दरकने लगा। हंसों ने जीवन रक्षा के लिए किसी दूसरे जलपूर्ण सरोवर की ओर जाने का निश्चय किया।"
+          },
+          {
+            "id": "c1349e33-d00a-4272-83ed-8a31723fff44",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-1-parched-lake",
+            "altText": "सूखते सरोवर के दरकते कीचड़ में उदास बैठा कछुआ और लकड़ी के पास खड़े दो सफेद हंस।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtjTMVbUs8wgAA/vHNyFENx1rF+0+DfWwXuIgOHc0+qpJ7zBjWcT7/azUVamp3iT4ZzK77ViHlK4UtRrLwAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "5fbe50c5-8428-4550-82c9-9f42e16dc693",
+            "type": "paragraph",
+            "text": "પદ્માકર નામના એક સુંદર સરોવરમાં કંબુગ્રીવ નામનો કાચબો રહેતો હતો. તે જ સરોવરમાં સંકટ અને વિકટ નામના બે હંસ પણ રહેતા હતા. ત્રણેય વચ્ચે અતૂટ મૈત્રી હતી."
+          },
+          {
+            "id": "f6a1c2f8-3250-421d-9a5e-e1e81640e712",
+            "type": "paragraph",
+            "text": "એક વર્ષે તે પ્રદેશમાં ભારે દુકાળ પડ્યો. સૂર્યના પ્રચંડ તાપથી સરોવરનું પાણી સુકાઈ ગયું અને તળિયે કાદવની તિરાડો પડવા લાગી. હંસોએ પોતાના રક્ષણ માટે હિમાલય તરફના કોઈ ઊંડા સરોવરે જવાનું નક્કી કર્યું."
+          },
+          {
+            "id": "94974eb9-b04e-453d-9cf7-9285ca56af3a",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-1-parched-lake",
+            "altText": "સુકાતા સરોવરના તિરાડોવાળા કાદવમાં ઉદાસ બેઠેલો કાચબો અને લાકડી પાસે ઊભેલા બે હંસ.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtjTMVbUs8wgAA/vHNyFENx1rF+0+DfWwXuIgOHc0+qpJ7zBjWcT7/azUVamp3iT4ZzK77ViHlK4UtRrLwAAA="
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 2,
+      "canonical_segment_key": "panchatantra.mitrabheda.turtle-falls-from-stick-over-crowd.scene_2",
+      "title_en": "The Talkative Turtle — Scene 2",
+      "title_hi": "बातूनी कछुआ — प्रसंग 2",
+      "title_gu": "વાતોડિયણ કાચબો — પ્રસંગ 2",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "321a045f-4062-4d0e-95a7-5bb0f7270d66",
+            "type": "paragraph",
+            "text": "Kambugriva pleaded with his feathered companions not to abandon him to a slow death in the drying mud. Pitying their friend, the geese devised a clever plan: they would carry a strong stick between their beaks, and the turtle would clamp his jaws firmly onto the middle, allowing them to carry him through the air."
+          },
+          {
+            "id": "269fefbb-c86e-4013-bae5-22735c5ba768",
+            "type": "paragraph",
+            "text": "Before taking flight, the geese gave a stern warning that the turtle must keep his jaws sealed and utter not a single word, for speaking would mean falling to certain death. The turtle vowed complete silence."
+          },
+          {
+            "id": "22f2cf38-4e32-4951-b60e-1d771b3a4351",
+            "type": "paragraph",
+            "text": "Soaring high above towns and pastures, the strange sight of two birds flying with a turtle suspended between them attracted the attention of villagers below. Crowds pointed, shouting in astonishment at the floating wonder."
+          },
+          {
+            "id": "2b81045a-37e4-4fa9-a039-38294a28f804",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-2-airborne-flight",
+            "altText": "Two geese soaring high across blue skies carrying a stick in their beaks with the turtle clamped in the middle above a pointing crowd.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpfgQ9iS6lI6CAAP7xyd6hFWr9TeojNQTV/arN7qoYU00f+AlAxJ2WoSqCXDbEtHfofh+Z7l2SXXlW1HMUcAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp"
+          }
+        ],
+        "hi": [
+          {
+            "id": "995447ba-233d-41b5-9ced-70d8052a4816",
+            "type": "paragraph",
+            "text": "कछुए ने विलाप करते हुए हंसों से प्रार्थना की कि वे उसे वहीं मरने के लिए न छोड़ें। हंसों ने एक उपाय निकाला कि वे दोनों एक लकड़ी के दोनों सिरों को अपनी चोंच में पकड़ेंगे और कछुआ बीच में अपने मुंह से लकड़ी को मजबूती से थाम लेगा।"
+          },
+          {
+            "id": "e42ea88f-fc9d-4f37-b68d-b1beae863e56",
+            "type": "paragraph",
+            "text": "उड़ान भरने से पहले हंसों ने कछुए को कठोर चेतावनी दी कि यात्रा के दौरान वह अपना मुंह बंद रखे और एक शब्द भी न बोले, क्योंकि मुंह खोलते ही वह नीचे गिर पड़ेगा।"
+          },
+          {
+            "id": "ba572a03-fd75-4387-ac01-7ef6c74c6781",
+            "type": "paragraph",
+            "text": "जब वे आकाश मार्ग से एक नगर के ऊपर से गुजरे, तो नीचे खड़े लोगों ने हवा में उड़ते कछुए को देखकर आश्चर्य से शोर मचाना शुरू कर दिया।"
+          },
+          {
+            "id": "3b81045a-37e4-4fa9-a039-38294a28f805",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-2-airborne-flight",
+            "altText": "आकाश में उड़ते दो हंसों के बीच लकड़ी पकड़े उड़ता कछुआ और नीचे देखते विस्मित नगरवासी।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpfgQ9iS6lI6CAAP7xyd6hFWr9TeojNQTV/arN7qoYU00f+AlAxJ2WoSqCXDbEtHfofh+Z7l2SXXlW1HMUcAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp"
+          }
+        ],
+        "gu": [
+          {
+            "id": "f886eec8-1b65-4af4-b05a-335eca3f9e28",
+            "type": "paragraph",
+            "text": "કાચબાએ આજીજી કરી કે તેને સુકાઈને મરવા માટે એકલો ન છોડી જાય. હંસોએ યુક્તિ શોધી કે તેઓ એક લાકડીના બંને છેડા ચાંચમાં પકડશે અને કાચબો વચ્ચેથી લાકડીને દાંત વડે મજબૂત રીતે પકડી રાખશે."
+          },
+          {
+            "id": "3d6093a4-7ce8-40fc-8338-e9a429855a31",
+            "type": "paragraph",
+            "text": "ઊડતાં પહેલાં હંસોએ કાચબાને ચેતવણી આપી કે આકાશમાં ઊડતી વખતે તેણે મોં બંધ રાખવું અને બોલવાની ભૂલ ન કરવી, કેમ કે મોં ખુલતાં જ નીચે પટકાઈ જશે."
+          },
+          {
+            "id": "7cba2d7d-ac6c-480b-a88d-ce5559436754",
+            "type": "paragraph",
+            "text": "તેઓ ઊડતા ઊડતા એક નગર ઉપરથી પસાર થયા ત્યારે લોકોએ આકાશમાં ઊડતો કાચબો જોઈને અચરજથી બૂમાબૂમ કરી મૂકી."
+          },
+          {
+            "id": "4b81045a-37e4-4fa9-a039-38294a28f806",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-2-airborne-flight",
+            "altText": "આકાશમાં ઊડતા બે હંસો વચ્ચે લાકડી પકડીને ઊડતો કાચબો અને નીચેથી જોતા આશ્ચર્યચકિત નગરજનો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpfgQ9iS6lI6CAAP7xyd6hFWr9TeojNQTV/arN7qoYU00f+AlAxJ2WoSqCXDbEtHfofh+Z7l2SXXlW1HMUcAAA"
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp"
+          }
+        ]
+      }
+    },
+    {
+      "scene_number": 3,
+      "canonical_segment_key": "panchatantra.mitrabheda.turtle-falls-from-stick-over-crowd.scene_3",
+      "title_en": "The Talkative Turtle — Scene 3",
+      "title_hi": "बातूनी कछुआ — प्रसंग 3",
+      "title_gu": "વાતોડિયણ કાચબો — પ્રસંગ 3",
+      "localized_blocks": {
+        "en": [
+          {
+            "id": "1ecb46ec-afbc-42d0-81a8-810335b531c8",
+            "type": "paragraph",
+            "text": "Unable to contain his irritation at the shouting crowd, Kambugriva opened his mouth to retort. The moment his jaws parted, he lost his grip on the stick and plunged down to the earth, perishing on the stones."
+          },
+          {
+            "id": "4b91045a-88e4-4fa9-a039-88194a28f801",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-3-fatal-fall",
+            "altText": "The turtle plunging down through the open air with flailing limbs as the two geese look back in grief.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpmRt7SSO3LCJkAAD+8cneoRXfwaU81bapeS1NO58fWFIpE57afySLJc/slnyzXAbmMjvgp5xUiKko+8b6Q5xVJIAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp"
+          },
+          {
+            "id": "50bce6ee-4af2-419b-a206-0caef38d5659",
+            "type": "quote",
+            "text": "He who disregards the counsel of well-wishing friends meets destruction, like the foolish turtle who fell from the stick.",
+            "attribution": "Vishnu Sharma, Panchatantra (Mitrabheda)"
+          }
+        ],
+        "hi": [
+          {
+            "id": "5cd4c986-be6a-4c4c-a9dd-58293c5a6f7a",
+            "type": "paragraph",
+            "text": "लोगों का शोर सुनकर कछुए से चुप न रहा गया। जैसे ही उसने जवाब देने के लिए अपना मुंह खोला, लकड़ी से उसकी पकड़ छूट गई और वह पत्थरों पर गिरकर नष्ट हो गया।"
+          },
+          {
+            "id": "5b91045a-88e4-4fa9-a039-88194a28f802",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-3-fatal-fall",
+            "altText": "हवा में मुंह खोलते ही लकड़ी छूटने पर नीचे चट्टानों की ओर गिरता हुआ अभागा कछुआ।",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpmRt7SSO3LCJkAAD+8cneoRXfwaU81bapeS1NO58fWFIpE57afySLJc/slnyzXAbmMjvgp5xUiKko+8b6Q5xVJIAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp"
+          },
+          {
+            "id": "9d6433ee-916c-4262-976b-4961e098059b",
+            "type": "quote",
+            "text": "जो व्यक्ति हितैषी मित्रों के कल्याणकारी वचनों की अवहेलना करता है, वह उस नासमझ कछुए की भांति विनाश को प्राप्त होता है।",
+            "attribution": "विष्णु शर्मा, पंचतंत्र (मित्रभेद)"
+          }
+        ],
+        "gu": [
+          {
+            "id": "e1ff24e7-3728-4881-9c52-c6cf37e581a7",
+            "type": "paragraph",
+            "text": "લોકોનો ઘોંઘાટ સાંભળીને કાચબાથી રહેવાયું નહીં. ઉત્તર આપવા જેવું તેણે મોં ખોલ્યું કે તરત જ લાકડી પરથી પકડ છૂટી ગઈ અને તે પથ્થર પર પટકાઈને મૃત્યુ પામ્યો."
+          },
+          {
+            "id": "6b91045a-88e4-4fa9-a039-88194a28f803",
+            "type": "illustration",
+            "assetId": "ASSET_TODO:turtle-geese-scene-3-fatal-fall",
+            "altText": "હવામાં મોં ખોલતાં જ લાકડી છૂટી જવાથી નીચે પથ્થરો પર પટકાતો કમનસીબ કાચબો.",
+            "images": {
+              "fullWebp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp",
+              "thumbWebp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_thumb.webp",
+              "fullJpg": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.jpg",
+              "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpmRt7SSO3LCJkAAD+8cneoRXfwaU81bapeS1NO58fWFIpE57afySLJc/slnyzXAbmMjvgp5xUiKko+8b6Q5xVJIAAAA=="
+            },
+            "assetUrl": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp"
+          },
+          {
+            "id": "6de8b49c-6549-40f9-afc6-14e23d3e3413",
+            "type": "quote",
+            "text": "જે મનુષ્ય પોતાના હિતેચ્છુ મિત્રોની શિખામણ માનતો નથી, તે લાકડી પરથી પડી ગયેલા અવિચારી કાચબાની જેમ વિનાશ વહોરે છે.",
+            "attribution": "વિષ્ણુ શર્મા, પંચતંત્ર (મિત્રભેદ)"
+          }
+        ]
+      }
+    }
+  ]
 }

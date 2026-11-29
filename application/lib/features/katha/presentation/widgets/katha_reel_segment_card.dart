@@ -1,6 +1,6 @@
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../domain/entities/content_block.dart';
 import '../../domain/entities/segment.dart';
 import '../../domain/entities/story.dart';
@@ -44,6 +44,7 @@ class KathaReelSegmentCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final blocks = segment.getBlocksForLanguage(activeLanguage);
 
     // Resolve best visual asset for this segment: scene illustration or story cover
@@ -55,45 +56,62 @@ class KathaReelSegmentCard extends StatelessWidget {
       }
     }
 
+    // Fallback: search across all localized blocks in the segment if illustration block is omitted in active language
+    if (illustrationBlock == null) {
+      for (final list in segment.localizedBlocks.values) {
+        for (final b in list) {
+          if (b.type == ContentBlockType.illustration) {
+            illustrationBlock = b;
+            break;
+          }
+        }
+        if (illustrationBlock != null) break;
+      }
+    }
+
     final bgAssetUrl = illustrationBlock?.fullWebp ??
         illustrationBlock?.assetUrl ??
         story.images?['fullWebp'] as String? ??
         story.coverAssetUrl;
     final bgImages = illustrationBlock?.images ?? story.images;
 
-    final segmentTitle = segment.getTitle(activeLanguage) ?? story.getTitle(activeLanguage);
+    final storyTitle = story.getTitle(activeLanguage);
+    final rawSegmentTitle = segment.getTitle(activeLanguage);
+    final segmentTitle = (rawSegmentTitle != null && rawSegmentTitle.trim().isNotEmpty)
+        ? rawSegmentTitle.trim()
+        : storyTitle;
 
     return Container(
       color: const Color(0xFF0C0907),
       child: Stack(
         fit: StackFit.expand,
         children: [
-          // 1. ATMOSPHERIC AMBIENT BLURRED BACKDROP (Adapts to scene colors)
+          // 1. LIGHTWEIGHT ATMOSPHERIC SCRIM (Smooth 120fps swiping)
           Positioned.fill(
-            child: KathaProgressiveImage(
-              assetUrl: bgAssetUrl,
-              images: bgImages,
-              version: story.contentVersion,
-              altText: segmentTitle,
-              aspectRatio: null,
-              fit: BoxFit.cover,
+            child: Opacity(
+              opacity: 0.24,
+              child: KathaProgressiveImage(
+                assetUrl: bgAssetUrl,
+                images: bgImages,
+                version: story.contentVersion,
+                altText: segmentTitle,
+                aspectRatio: null,
+                fit: BoxFit.cover,
+              ),
             ),
           ),
           Positioned.fill(
-            child: BackdropFilter(
-              filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
-              child: Container(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      Colors.black.withValues(alpha: 0.28),
-                      Colors.black.withValues(alpha: 0.45),
-                      const Color(0xD90C0907),
-                    ],
-                    stops: const [0.0, 0.45, 1.0],
-                  ),
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    const Color(0xCC0C0907),
+                    const Color(0x99120D0A),
+                    const Color(0xF50C0907),
+                  ],
+                  stops: const [0.0, 0.42, 1.0],
                 ),
               ),
             ),
@@ -105,45 +123,69 @@ class KathaReelSegmentCard extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 12),
               child: Column(
                 children: [
+                  // Top Reels-style Segmented Progress Bar
+                  if (totalSegments > 0)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 6, bottom: 6),
+                      child: Row(
+                        children: List.generate(totalSegments, (i) {
+                          final isCompleted = i <= segmentIndex;
+                          return Expanded(
+                            child: Container(
+                              height: 3,
+                              margin: EdgeInsets.only(right: i == totalSegments - 1 ? 0 : 4),
+                              decoration: BoxDecoration(
+                                color: isCompleted
+                                    ? AppColors.saffron
+                                    : Colors.white.withValues(alpha: 0.22),
+                                borderRadius: BorderRadius.circular(2),
+                              ),
+                            ),
+                          );
+                        }),
+                      ),
+                    ),
+
                   // Top Status & Navigation Bar
                   Padding(
-                    padding: const EdgeInsets.only(top: 4, bottom: 8),
+                    padding: const EdgeInsets.only(top: 2, bottom: 8),
                     child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         // Close / Back button
                         _buildGlassCircleButton(
                           icon: Icons.close_rounded,
-                          semanticLabel: 'બંધ કરો, Close reader',
+                          semanticLabel: l10n.kathaReaderClose,
                           onTap: onClose,
                         ),
 
-                        // Center Story Title Pill (Stories / Reels Style)
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-                          decoration: BoxDecoration(
-                            color: Colors.black.withValues(alpha: 0.6),
-                            borderRadius: BorderRadius.circular(20),
-                            border: Border.all(
-                              color: AppColors.saffron.withValues(alpha: 0.4),
-                              width: 1,
-                            ),
-                            boxShadow: [
-                              BoxShadow(
-                                color: AppColors.saffron.withValues(alpha: 0.2),
-                                blurRadius: 10,
+                        // Center Story Title Pill (Expanded to prevent RenderFlex overflow)
+                        Expanded(
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 10),
+                            child: Center(
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+                                decoration: BoxDecoration(
+                                  color: Colors.black.withValues(alpha: 0.6),
+                                  borderRadius: BorderRadius.circular(20),
+                                  border: Border.all(
+                                    color: AppColors.saffron.withValues(alpha: 0.4),
+                                    width: 1,
+                                  ),
+                                ),
+                                child: Text(
+                                  storyTitle,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                    color: Color(0xFFFDE68A),
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w700,
+                                    letterSpacing: 0.3,
+                                  ),
+                                ),
                               ),
-                            ],
-                          ),
-                          child: Text(
-                            story.getTitle(activeLanguage),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(
-                              color: Color(0xFFFDE68A),
-                              fontSize: 12,
-                              fontWeight: FontWeight.w700,
-                              letterSpacing: 0.3,
                             ),
                           ),
                         ),
@@ -151,7 +193,7 @@ class KathaReelSegmentCard extends StatelessWidget {
                         // Sources Info Button
                         _buildGlassCircleButton(
                           icon: Icons.info_outline_rounded,
-                          semanticLabel: 'સ્રોત માહિતી, Sources',
+                          semanticLabel: l10n.kathaSourcesAndFidelity,
                           onTap: onOpenSources,
                         ),
                       ],
@@ -198,132 +240,158 @@ class KathaReelSegmentCard extends StatelessWidget {
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
-                        // Frosted Glass Narrative Card
+                        // Clean Translucent Narrative Card
                         Expanded(
-                          child: ClipRRect(
-                            borderRadius: BorderRadius.circular(24),
-                            child: BackdropFilter(
-                              filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
-                              child: Container(
-                                padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
-                                decoration: BoxDecoration(
-                                  color: const Color(0xE618120E),
-                                  borderRadius: BorderRadius.circular(24),
-                                  border: Border.all(
-                                    color: AppColors.saffron.withValues(alpha: 0.25),
-                                    width: 1,
-                                  ),
-                                  boxShadow: const [
-                                    BoxShadow(
-                                      color: Color(0x66000000),
-                                      blurRadius: 20,
-                                      offset: Offset(0, 8),
-                                    ),
-                                  ],
+                          child: Container(
+                            padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+                            decoration: BoxDecoration(
+                              color: const Color(0xEB18120E),
+                              borderRadius: BorderRadius.circular(24),
+                              border: Border.all(
+                                color: AppColors.saffron.withValues(alpha: 0.25),
+                                width: 1,
+                              ),
+                              boxShadow: const [
+                                BoxShadow(
+                                  color: Color(0x66000000),
+                                  blurRadius: 20,
+                                  offset: Offset(0, 8),
                                 ),
-                                child: Column(
-                                  mainAxisSize: MainAxisSize.min,
-                                  crossAxisAlignment: CrossAxisAlignment.start,
+                              ],
+                            ),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                // Scene Eyebrow + Segment Title
+                                Row(
                                   children: [
-                                    // Scrollable Narrative & Dialogue Content
-                                    Flexible(
-                                      child: SingleChildScrollView(
-                                        physics: const ClampingScrollPhysics(),
-                                        child: Column(
-                                          crossAxisAlignment: CrossAxisAlignment.start,
-                                          children: [
-                                            ...blocks
-                                                .where((b) => b.type != ContentBlockType.illustration)
-                                                .map((b) {
-                                              if (b.type == ContentBlockType.quote) {
-                                                // Sanskrit Verse / Moral Quote Highlight
-                                                return Container(
-                                                  margin: const EdgeInsets.symmetric(vertical: 6),
-                                                  padding: const EdgeInsets.all(10),
-                                                  decoration: BoxDecoration(
-                                                    color: const Color(0x4D451A03),
-                                                    borderRadius: BorderRadius.circular(12),
-                                                    border: Border.all(color: const Color(0x66F59E0B)),
-                                                  ),
-                                                  child: Column(
-                                                    crossAxisAlignment: CrossAxisAlignment.start,
-                                                    children: [
-                                                      Text(
-                                                        b.text ?? '',
-                                                        style: TextStyle(
-                                                          color: const Color(0xFFFEF3C7),
-                                                          fontSize: fontSize - 1,
-                                                          fontStyle: FontStyle.italic,
-                                                          fontWeight: FontWeight.w600,
-                                                          height: 1.45,
-                                                        ),
-                                                      ),
-                                                      if (b.attribution != null) ...[
-                                                        const SizedBox(height: 4),
-                                                        Text(
-                                                          '— ${b.attribution}',
-                                                          style: const TextStyle(
-                                                            color: Color(0xFFFDE68A),
-                                                            fontSize: 10,
-                                                            fontWeight: FontWeight.w700,
-                                                          ),
-                                                        ),
-                                                      ],
-                                                    ],
-                                                  ),
-                                                );
-                                              }
-
-                                              return Padding(
-                                                padding: const EdgeInsets.only(bottom: 6),
-                                                child: Text(
-                                                  b.text ?? '',
-                                                  style: TextStyle(
-                                                    color: const Color(0xFFE5E7EB),
-                                                    fontSize: fontSize,
-                                                    height: 1.55,
-                                                    fontWeight: FontWeight.w400,
-                                                  ),
-                                                ),
-                                              );
-                                            }),
-                                          ],
+                                    Container(
+                                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                                      decoration: BoxDecoration(
+                                        color: AppColors.saffron.withValues(alpha: 0.18),
+                                        borderRadius: BorderRadius.circular(8),
+                                      ),
+                                      child: Text(
+                                        '${segmentIndex + 1}/$totalSegments',
+                                        style: const TextStyle(
+                                          color: AppColors.saffron,
+                                          fontSize: 10,
+                                          fontWeight: FontWeight.w800,
                                         ),
                                       ),
                                     ),
-
-                                    // Swipe Hint for Next Scene
-                                    if (onNextSegment != null) ...[
-                                      const SizedBox(height: 8),
-                                      GestureDetector(
-                                        onTap: onNextSegment,
-                                        child: Row(
-                                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                                          children: [
-                                            Text(
-                                              activeLanguage == 'gu'
-                                                  ? 'આગળ વાંચવા ઉપર સ્વાઇપ કરો'
-                                                  : activeLanguage == 'hi'
-                                                      ? 'आगे पढ़ने के लिए ऊपर स्वाइप करें'
-                                                      : 'Swipe up to continue',
-                                              style: TextStyle(
-                                                color: AppColors.saffron.withValues(alpha: 0.9),
-                                                fontSize: 11,
-                                                fontWeight: FontWeight.w600,
-                                              ),
-                                            ),
-                                            const Icon(
-                                              Icons.keyboard_arrow_down_rounded,
-                                              color: AppColors.saffron,
-                                              size: 18,
-                                            ),
-                                          ],
+                                    if (segmentTitle != storyTitle) ...[
+                                      const SizedBox(width: 8),
+                                      Expanded(
+                                        child: Text(
+                                          segmentTitle,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                          style: const TextStyle(
+                                            color: Color(0xFFFDE68A),
+                                            fontSize: 12,
+                                            fontWeight: FontWeight.w700,
+                                          ),
                                         ),
                                       ),
                                     ],
                                   ],
                                 ),
-                              ),
+                                const SizedBox(height: 10),
+
+                                // Scrollable Narrative & Dialogue Content
+                                Flexible(
+                                  child: SingleChildScrollView(
+                                    physics: const ClampingScrollPhysics(),
+                                    child: Column(
+                                      crossAxisAlignment: CrossAxisAlignment.start,
+                                      children: [
+                                        ...blocks
+                                            .where((b) => b.type != ContentBlockType.illustration)
+                                            .map((b) {
+                                          if (b.type == ContentBlockType.quote) {
+                                            return Container(
+                                              margin: const EdgeInsets.symmetric(vertical: 6),
+                                              padding: const EdgeInsets.all(10),
+                                              decoration: BoxDecoration(
+                                                color: const Color(0x4D451A03),
+                                                borderRadius: BorderRadius.circular(12),
+                                                border: Border.all(color: const Color(0x66F59E0B)),
+                                              ),
+                                              child: Column(
+                                                crossAxisAlignment: CrossAxisAlignment.start,
+                                                children: [
+                                                  Text(
+                                                    b.text ?? '',
+                                                    style: TextStyle(
+                                                      color: const Color(0xFFFEF3C7),
+                                                      fontSize: fontSize - 1,
+                                                      fontStyle: FontStyle.italic,
+                                                      fontWeight: FontWeight.w600,
+                                                      height: 1.45,
+                                                    ),
+                                                  ),
+                                                  if (b.attribution != null) ...[
+                                                    const SizedBox(height: 4),
+                                                    Text(
+                                                      '— ${b.attribution}',
+                                                      style: const TextStyle(
+                                                        color: Color(0xFFFDE68A),
+                                                        fontSize: 10,
+                                                        fontWeight: FontWeight.w700,
+                                                      ),
+                                                    ),
+                                                  ],
+                                                ],
+                                              ),
+                                            );
+                                          }
+
+                                          return Padding(
+                                            padding: const EdgeInsets.only(bottom: 6),
+                                            child: Text(
+                                              b.text ?? '',
+                                              style: TextStyle(
+                                                color: const Color(0xFFE5E7EB),
+                                                fontSize: fontSize,
+                                                height: 1.55,
+                                                fontWeight: FontWeight.w400,
+                                              ),
+                                            ),
+                                          );
+                                        }),
+                                      ],
+                                    ),
+                                  ),
+                                ),
+
+                                // Swipe Hint for Next Scene
+                                if (onNextSegment != null) ...[
+                                  const SizedBox(height: 8),
+                                  GestureDetector(
+                                    onTap: onNextSegment,
+                                    child: Row(
+                                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                      children: [
+                                        Text(
+                                          l10n.kathaReaderSwipeToContinue,
+                                          style: TextStyle(
+                                            color: AppColors.saffron.withValues(alpha: 0.9),
+                                            fontSize: 11,
+                                            fontWeight: FontWeight.w600,
+                                          ),
+                                        ),
+                                        const Icon(
+                                          Icons.keyboard_arrow_up_rounded,
+                                          color: AppColors.saffron,
+                                          size: 18,
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ],
+                              ],
                             ),
                           ),
                         ),
@@ -339,10 +407,12 @@ class KathaReelSegmentCard extends StatelessWidget {
                               // Bookmark Button
                               _buildRailAction(
                                 icon: isBookmarked ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
-                                label: activeLanguage == 'gu' ? 'સાચવો' : 'Save',
+                                label: isBookmarked ? l10n.kathaReaderSavedScene : l10n.kathaReaderSaveScene,
                                 isActive: isBookmarked,
                                 activeColor: AppColors.saffron,
-                                semanticLabel: isBookmarked ? 'બુકમાર્ક હટાવો' : 'બુકમાર્ક કરો',
+                                semanticLabel: isBookmarked
+                                    ? l10n.kathaReaderRemoveBookmark
+                                    : l10n.kathaReaderBookmarkScene,
                                 onTap: onToggleBookmark,
                               ),
                               const SizedBox(height: 12),
@@ -350,8 +420,8 @@ class KathaReelSegmentCard extends StatelessWidget {
                               // Share Button
                               _buildRailAction(
                                 icon: Icons.send_rounded,
-                                label: activeLanguage == 'gu' ? 'શેર' : 'Share',
-                                semanticLabel: 'કથા શેર કરો, Share story',
+                                label: l10n.kathaReaderShare,
+                                semanticLabel: l10n.kathaReaderShare,
                                 onTap: onShareStory,
                               ),
                               const SizedBox(height: 12),
@@ -360,7 +430,7 @@ class KathaReelSegmentCard extends StatelessWidget {
                               _buildRailAction(
                                 icon: Icons.text_fields_rounded,
                                 label: '${fontSize.toInt()}pt',
-                                semanticLabel: 'ફોન્ટ કદ બદલો, Adjust font size',
+                                semanticLabel: l10n.kathaReaderAdjustFont,
                                 onTap: () {
                                   final nextDelta = fontSize >= 24 ? -6.0 : 2.0;
                                   onStepFontSize(nextDelta);
@@ -409,9 +479,9 @@ class KathaReelSegmentCard extends StatelessWidget {
                               // Report Issue Button
                               _buildRailAction(
                                 icon: Icons.flag_outlined,
-                                label: activeLanguage == 'gu' ? 'ભૂલ' : 'Report',
+                                label: l10n.kathaReaderReport,
                                 iconSize: 17,
-                                semanticLabel: 'ભૂલ જણાવો, Report issue',
+                                semanticLabel: l10n.kathaReaderReportIssue,
                                 onTap: onOpenReport,
                               ),
                             ],
@@ -521,7 +591,7 @@ class KathaReelSegmentCard extends StatelessWidget {
       case 'gu':
         return 'ગુજ';
       case 'hi':
-        return 'हिં';
+        return 'હિં';
       default:
         return 'EN';
     }

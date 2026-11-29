@@ -288,30 +288,91 @@ pubspec = pubspec.replace(/^version:\s*.*$/m, `version: ${semver3Parts}+${nextBu
 fs.writeFileSync(pubspecPath, pubspec, 'utf8');
 console.log(`  Updated pubspec.yaml -> version: ${semver3Parts}+${nextBuildNumber}`);
 
-// 2. Build Release APK
-console.log(`\n[2/5] Building Release APK with Flutter...`);
-const buildCmd = 'flutter build apk --release';
-console.log(`  Running: "${buildCmd}" in ${appDir}`);
+// 2. Build Release APKs (Split-per-ABI + Universal)
+console.log(`\n[2/5] Building Release APKs with Flutter (Multi-APK Split-per-ABI + Universal)...`);
+
+// First build split-per-ABI for small download size
+const splitBuildCmd = 'flutter build apk --split-per-abi';
+console.log(`  Running ABI Split: "${splitBuildCmd}" in ${appDir}`);
 try {
-  execSync(buildCmd, { cwd: appDir, stdio: 'inherit' });
+  execSync(splitBuildCmd, { cwd: appDir, stdio: 'inherit' });
 } catch (err) {
-  console.error('\nERROR: Flutter APK build failed!');
+  console.error('\nERROR: Flutter ABI-split APK build failed!');
   process.exit(1);
 }
 
-const builtApkPath = path.join(appDir, 'build', 'app', 'outputs', 'flutter-apk', 'app-release.apk');
-if (!fs.existsSync(builtApkPath)) {
-  console.error(`\nERROR: Expected APK not found at: ${builtApkPath}`);
+// Next build universal release APK
+const universalBuildCmd = 'flutter build apk --release';
+console.log(`  Running Universal: "${universalBuildCmd}" in ${appDir}`);
+try {
+  execSync(universalBuildCmd, { cwd: appDir, stdio: 'inherit' });
+} catch (err) {
+  console.warn('  Warning: Universal APK build failed or skipped; continuing with ABI-split APKs.');
+}
+
+const flutterApkDir = path.join(appDir, 'build', 'app', 'outputs', 'flutter-apk');
+
+const variantsConfig = [
+  {
+    arch: 'arm64',
+    sourceFile: 'app-arm64-v8a-release.apk',
+    targetSuffix: 'arm64-v8a',
+    title: 'Modern Smartphones (64-bit ARM)',
+    isDefault: true,
+  },
+  {
+    arch: 'armv7',
+    sourceFile: 'app-armeabi-v7a-release.apk',
+    targetSuffix: 'armeabi-v7a',
+    title: 'Older Phones (32-bit ARM)',
+    isDefault: false,
+  },
+  {
+    arch: 'x86_64',
+    sourceFile: 'app-x86_64-release.apk',
+    targetSuffix: 'x86_64',
+    title: 'Emulators & PC (x86_64)',
+    isDefault: false,
+  },
+  {
+    arch: 'universal',
+    sourceFile: 'app-release.apk',
+    targetSuffix: 'universal',
+    title: 'Universal All-in-One (All Devices)',
+    isDefault: false,
+  },
+];
+
+const builtVariants = [];
+for (const v of variantsConfig) {
+  const srcPath = path.join(flutterApkDir, v.sourceFile);
+  if (fs.existsSync(srcPath)) {
+    const stats = fs.statSync(srcPath);
+    const sizeMb = (stats.size / (1024 * 1024)).toFixed(1);
+    const buffer = fs.readFileSync(srcPath);
+    const sha256 = crypto.createHash('sha256').update(buffer).digest('hex');
+    const targetApkName = `anvay-v${nextVersion}-${v.targetSuffix}.apk`;
+    builtVariants.push({
+      ...v,
+      srcPath,
+      targetApkName,
+      sizeBytes: stats.size,
+      sizeMb: parseFloat(sizeMb),
+      sha256,
+    });
+    console.log(`  ✓ Built ${v.targetSuffix}: ${sizeMb} MB (${stats.size} bytes) - SHA: ${sha256.substring(0, 16)}...`);
+  }
+}
+
+if (builtVariants.length === 0) {
+  console.error('\nERROR: Expected APKs not found in outputs directory!');
   process.exit(1);
 }
 
-const apkStats = fs.statSync(builtApkPath);
-const sizeMb = (apkStats.size / (1024 * 1024)).toFixed(1);
-const apkBuffer = fs.readFileSync(builtApkPath);
-const sha256Hash = crypto.createHash('sha256').update(apkBuffer).digest('hex');
-
-console.log(`  APK Built Successfully: ${sizeMb} MB (${apkStats.size} bytes)`);
-console.log(`  APK SHA-256 Checksum:   ${sha256Hash}`);
+const defaultVariant = builtVariants.find(v => v.isDefault) || builtVariants[0];
+const targetApkName = `anvay-v${nextVersion}.apk`;
+const sizeMb = defaultVariant.sizeMb;
+const sha256Hash = defaultVariant.sha256;
 
 // 3. Update Web Assets & Vercel Config & Archive
 console.log(`\n[3/5] Updating Web Portal Assets, Archive, and Vercel Config...`);
@@ -327,30 +388,43 @@ for (const file of existingFiles) {
   }
 }
 
-// Copy new APK to public/downloads
-const targetApkName = `anvay-v${nextVersion}.apk`;
-const destApkPath = path.join(downloadsDir, targetApkName);
-fs.copyFileSync(builtApkPath, destApkPath);
-console.log(`  Copied APK -> public/downloads/${targetApkName}`);
+// Copy all variants to archive and public/downloads
+const archivedApkPaths = [];
+for (const v of builtVariants) {
+  const archiveApkPath = path.join(archiveDir, v.targetApkName);
+  fs.copyFileSync(v.srcPath, archiveApkPath);
+  archivedApkPaths.push(archiveApkPath);
+  console.log(`  Archived APK -> archive/apks/${v.targetApkName}`);
 
-// Archive new APK into archive/apks/
-const archiveApkPath = path.join(archiveDir, targetApkName);
-fs.copyFileSync(builtApkPath, archiveApkPath);
-console.log(`  Archived APK -> archive/apks/${targetApkName}`);
+  const destApkPath = path.join(downloadsDir, v.targetApkName);
+  fs.copyFileSync(v.srcPath, destApkPath);
+  console.log(`  Copied APK   -> public/downloads/${v.targetApkName}`);
+}
 
-// Update vercel.json
+// Also create default legacy alias (points to optimized ARM64 variant)
+const defaultDestPath = path.join(downloadsDir, targetApkName);
+fs.copyFileSync(defaultVariant.srcPath, defaultDestPath);
+console.log(`  Created default alias -> public/downloads/${targetApkName} (${defaultVariant.sizeMb} MB)`);
+
+// Update vercel.json download filename if present
 let vercelJson = fs.readFileSync(vercelJsonPath, 'utf8');
-vercelJson = vercelJson.replace(/filename=\\"anvay-v.*?\.apk\\"/g, `filename=\\"${targetApkName}\\"`);
+vercelJson = vercelJson.replace(/filename=\\"anvay-v.*?\.apk\\"/g, `filename=\\"${defaultVariant.targetApkName}\\"`);
 fs.writeFileSync(vercelJsonPath, vercelJson, 'utf8');
-console.log(`  Updated vercel.json download filename -> ${targetApkName}`);
+console.log(`  Updated vercel.json download headers`);
 
-// Update public/index.html
+// Update public/index.html (preserve per-architecture links, update versions, sizes, and SHA-256)
 let indexHtml = fs.readFileSync(indexHtmlPath, 'utf8');
-indexHtml = indexHtml.replace(/\/downloads\/anvay-v.*?\.apk/g, `/downloads/${targetApkName}`);
-indexHtml = indexHtml.replace(/download="anvay-v.*?\.apk"/g, `download="${targetApkName}"`);
+for (const v of builtVariants) {
+  const archHrefRegex = new RegExp(`/downloads/anvay-v[\\d\\.]+-${v.targetSuffix}\\.apk`, 'g');
+  const archDlRegex = new RegExp(`download="anvay-v[\\d\\.]+-${v.targetSuffix}\\.apk"`, 'g');
+  const archSizeRegex = new RegExp(`(<div id="apk-size-${v.arch}"[^>]*>).*?(<\\/div>)`, 'g');
+  indexHtml = indexHtml.replace(archHrefRegex, `/downloads/${v.targetApkName}`);
+  indexHtml = indexHtml.replace(archDlRegex, `download="${v.targetApkName}"`);
+  indexHtml = indexHtml.replace(archSizeRegex, `$1${v.sizeMb} MB$2`);
+}
 indexHtml = indexHtml.replace(
   /<span data-i18n="btnDownloadApk">Download APK \(v.*?\)<\/span>/g,
-  `<span data-i18n="btnDownloadApk">Download APK (v${nextVersion})</span>`
+  `<span data-i18n="btnDownloadApk">Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)</span>`
 );
 indexHtml = indexHtml.replace(
   /<span>Android Version .*? \(Build .*?\)<\/span>/g,
@@ -358,58 +432,55 @@ indexHtml = indexHtml.replace(
 );
 indexHtml = indexHtml.replace(
   /<span data-i18n="btnDownloadApkCard">Download APK \(v.*? • .*? MB\)<\/span>/g,
-  `<span data-i18n="btnDownloadApkCard">Download APK (v${nextVersion} • ${sizeMb} MB)</span>`
+  `<span data-i18n="btnDownloadApkCard">Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)</span>`
+);
+indexHtml = indexHtml.replace(
+  /(<span class="checksum-code" id="apk-sha256-code">).*?(<\/span>)/g,
+  `$1${defaultVariant.sha256.toUpperCase()}$2`
 );
 fs.writeFileSync(indexHtmlPath, indexHtml, 'utf8');
-console.log(`  Updated public/index.html download links and labels`);
+console.log(`  Updated public/index.html download links, per-arch sizes, and SHA-256`);
 
 // Update public/js/app.js
 let appJs = fs.readFileSync(appJsPath, 'utf8');
-appJs = appJs.replace(/btnDownloadApk:\s*'Download APK \(v.*?\)'/g, `btnDownloadApk: 'Download APK (v${nextVersion})'`);
-appJs = appJs.replace(/btnDownloadApkCard:\s*'Download APK \(v.*? • .*? MB\)'/g, `btnDownloadApkCard: 'Download APK (v${nextVersion} • ${sizeMb} MB)'`);
-appJs = appJs.replace(/filename:\s*'anvay-v.*?\.apk'/g, `filename: '${targetApkName}'`);
+appJs = appJs.replace(/btnDownloadApk:\s*'Download APK \(v.*?\)'/g, `btnDownloadApk: 'Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)'`);
+appJs = appJs.replace(/btnDownloadApkCard:\s*'Download APK \(v.*? • .*? MB\)'/g, `btnDownloadApkCard: 'Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)'`);
+appJs = appJs.replace(/filename:\s*'anvay-v.*?\.apk'/g, `filename: '${defaultVariant.targetApkName}'`);
 appJs = appJs.replace(/version:\s*'[\d\.]+'/g, `version: '${nextVersion}'`);
 fs.writeFileSync(appJsPath, appJs, 'utf8');
 console.log(`  Updated public/js/app.js translation dictionaries`);
 
-// 4. Git Commit & Push + GitHub Release
-console.log(`\n[4/5] Publishing Release to GitHub...`);
+// 4. Record deployment & update version.json (before git commit so metadata is included)
 let githubReleaseUrl = `${gitRepoUrl}/releases/tag/v${nextVersion}`;
-let githubDownloadUrl = `${gitRepoUrl}/releases/download/v${nextVersion}/${targetApkName}`;
+let githubDownloadUrl = `${gitRepoUrl}/releases/download/v${nextVersion}/${defaultVariant.targetApkName}`;
 
-try {
-  const currentBranch = execSync('git branch --show-current', { cwd: rootDir, encoding: 'utf8' }).trim() || 'main';
-  execSync('git add .', { cwd: rootDir, stdio: 'inherit' });
-  const commitMsg = `chore(release): bump mobile version to v${nextVersion} (build ${nextBuildNumber})`;
-  try {
-    execSync(`git commit -m "${commitMsg}"`, { cwd: rootDir, stdio: 'inherit' });
-  } catch (_) {}
-  execSync(`git push origin ${currentBranch}`, { cwd: rootDir, stdio: 'inherit' });
-  console.log(`  Pushed version update to branch: ${currentBranch}`);
-
-  // Create GitHub Release with changelog
-  const formattedChangelog = changelog.replace(/"/g, '\\"');
-  const ghReleaseCmd = `gh release create v${nextVersion} "${archiveApkPath}" --title "ANVAY v${nextVersion} (Build ${nextBuildNumber})" --notes "${formattedChangelog}"`;
-  console.log(`  Publishing GitHub Release v${nextVersion}...`);
-  execSync(ghReleaseCmd, { cwd: rootDir, stdio: 'inherit' });
-  console.log(`  GitHub Release Published: ${githubReleaseUrl}`);
-} catch (ghErr) {
-  console.warn(`  Warning: GitHub Release step encountered an issue: ${ghErr.message}`);
+const apksMetadata = {};
+for (const v of builtVariants) {
+  apksMetadata[v.arch] = {
+    fileName: v.targetApkName,
+    architecture: v.targetSuffix,
+    title: v.title,
+    sizeBytes: v.sizeBytes,
+    sizeMb: v.sizeMb,
+    sha256: v.sha256,
+    githubUrl: `${gitRepoUrl}/releases/download/v${nextVersion}/${v.targetApkName}`,
+    isRecommended: v.isDefault,
+  };
 }
 
-// 5. Record deployment & update version.json
 let historyData = readJson(deploymentsFilePath, { deployments: [] });
 const deploymentRecord = {
   version: nextVersion,
   buildNumber: nextBuildNumber,
-  type: 'Mobile APK + Vercel Portal',
+  type: 'Multi-APK (Split ABI) + Vercel Portal',
   deployedAt: new Date().toISOString(),
-  apkFileName: targetApkName,
-  apkSizeBytes: apkStats.size,
-  apkSizeMb: parseFloat(sizeMb),
-  sha256: sha256Hash,
+  apkFileName: defaultVariant.targetApkName,
+  apkSizeBytes: defaultVariant.sizeBytes,
+  apkSizeMb: defaultVariant.sizeMb,
+  sha256: defaultVariant.sha256,
+  apks: apksMetadata,
   notes: changelog,
-  archivePath: `archive/apks/${targetApkName}`,
+  archivePath: `archive/apks/${defaultVariant.targetApkName}`,
   githubReleaseUrl: githubReleaseUrl,
   githubDownloadUrl: githubDownloadUrl,
   vercelProductionUrl: 'https://bhajanscapper.vercel.app',
@@ -424,12 +495,37 @@ const updatedVersionData = {
   buildNumber: nextBuildNumber,
   isFirstDeployment: false,
   lastDeployedAt: deploymentRecord.deployedAt,
-  apkFileName: targetApkName,
-  apkSizeMb: parseFloat(sizeMb),
-  sha256: sha256Hash,
+  apkFileName: defaultVariant.targetApkName,
+  apkSizeMb: defaultVariant.sizeMb,
+  sha256: defaultVariant.sha256,
   githubReleaseUrl: githubReleaseUrl,
+  apks: apksMetadata,
 };
 fs.writeFileSync(versionFilePath, JSON.stringify(updatedVersionData, null, 2), 'utf8');
+
+// 5. Git Commit & Push + GitHub Release
+console.log(`\n[4/5] Publishing Release to GitHub...`);
+
+try {
+  const currentBranch = execSync('git branch --show-current', { cwd: rootDir, encoding: 'utf8' }).trim() || 'main';
+  execSync('git add .', { cwd: rootDir, stdio: 'inherit' });
+  const commitMsg = `chore(release): bump mobile version to v${nextVersion} (build ${nextBuildNumber})`;
+  try {
+    execSync(`git commit -m "${commitMsg}"`, { cwd: rootDir, stdio: 'inherit' });
+  } catch (_) {}
+  execSync(`git push origin ${currentBranch}`, { cwd: rootDir, stdio: 'inherit' });
+  console.log(`  Pushed version update to branch: ${currentBranch}`);
+
+  // Create GitHub Release with changelog and ALL APK variants attached
+  const formattedChangelog = changelog.replace(/"/g, '\\"');
+  const releaseAssetArgs = archivedApkPaths.map(p => `"${p}"`).join(' ');
+  const ghReleaseCmd = `gh release create v${nextVersion} ${releaseAssetArgs} --title "ANVAY v${nextVersion} (Build ${nextBuildNumber})" --notes "${formattedChangelog}"`;
+  console.log(`  Publishing GitHub Release v${nextVersion} with ${archivedApkPaths.length} multi-APK assets...`);
+  execSync(ghReleaseCmd, { cwd: rootDir, stdio: 'inherit' });
+  console.log(`  GitHub Release Published: ${githubReleaseUrl}`);
+} catch (ghErr) {
+  console.warn(`  Warning: GitHub Release step encountered an issue: ${ghErr.message}`);
+}
 
 // 6. Deploy to Vercel
 console.log(`\n[5/5] Deploying to Vercel Production...`);

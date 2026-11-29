@@ -1,0 +1,20 @@
+{
+  "_id": "u-hitopadesha",
+  "slug": "hitopadesha",
+  "titleEn": "Hitopadesha (Book of Good Counsels)",
+  "titleHi": "हितोपदेश (नारायण नीति-कथाएँ)",
+  "titleGu": "હિતોપદેશ (નારાયણ નીતિ-કથાઓ)",
+  "shortDescriptionEn": "Classical Sanskrit fables of friendship, diplomacy, and practical wisdom composed by Narayana.",
+  "shortDescriptionHi": "आचार्य नारायण द्वारा रचित मित्रलाभ, सुहृद्भेद, विग्रह और संधि की अमर संस्कृत नीति-कथाएँ।",
+  "shortDescriptionGu": "આચાર્ય નારાયણ રચિત મિત્રલાભ, સુહૃદભેદ, વિગ્રહ અને સંધિની અમર સંસ્કૃત નીતિ-કથાઓ.",
+  "longDescriptionEn": "Drawn from Narayana's Hitopadesha (9th-12th century CE) and Sir Edwin Arnold's 1861 Public Domain translation 'The Book of Good Counsels', organized across four timeless books: Mitralabha, Suhridbheda, Vigraha, and Sandhi.",
+  "longDescriptionHi": "आचार्य नारायण के हितोपदेश के चार खंडों — मित्रलाभ, सुहृद्भेद, विग्रह और संधि — से संकलित प्रामाणिक नीति-कथाएँ।",
+  "longDescriptionGu": "આચાર્ય નારાયણના હિતોપદેશના ચાર ખંડો — મિત્રલાભ, સુહૃદભેદ, વિગ્રહ અને સંધિ — માંથી સંકલિત અધિકૃત નીતિ-કથાઓ.",
+  "coverAssetUrl": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_full.webp",
+  "displayOrder": 7,
+  "status": "published",
+  "storiesCount": 16,
+  "primarySourceWork": "Hitopadesha (Book of Good Counsels)",
+  "traditionVersion": "Narayana (c. 9th-12th Century CE, Sanskrit Niti Shastra)",
+  "importBatch": "hitopadesha-edwin-arnold-1861"
+}

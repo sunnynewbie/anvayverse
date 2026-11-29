@@ -7,6 +7,7 @@ import 'package:bhaktivaani/features/katha/presentation/widgets/katha_progressiv
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_card.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_reel_segment_card.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_completion_card.dart';
+import '../../helpers/test_helper.dart';
 import 'package:bhaktivaani/core/router/app_router.dart';
 import 'package:go_router/go_router.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
@@ -254,9 +255,9 @@ void main() {
       final enBlocks = segment.getBlocksForLanguage('en');
       expect(enBlocks.first.text, equals('English text'));
 
-      // Fallback for missing language
+      // Fallback for missing language (Gujarati-first fallback)
       final hiBlocks = segment.getBlocksForLanguage('hi');
-      expect(hiBlocks.first.text, equals('English text'));
+      expect(hiBlocks.first.text, equals('ગુજરાતી લખાણ'));
     });
 
     test('KathaContentBlock supports responsive image variants and LQIP', () {
@@ -674,8 +675,9 @@ void main() {
       );
 
       await tester.pumpWidget(
-        MaterialApp(
-          home: Scaffold(
+        createLocalizedTestWidget(
+          locale: const Locale('gu'),
+          child: Scaffold(
             body: KathaStoryCompletionCard(
               story: story,
               activeLanguage: 'gu',
@@ -692,7 +694,7 @@ void main() {
       expect(tester.takeException(), isNull);
       expect(find.text('ગાથા પરિપૂર્ણ!'), findsOneWidget);
       expect(find.text('ટેસ્ટ સિંહ કથા'), findsOneWidget);
-      expect(find.text('ઇન્સ્ટા / વોટ્સએપ પર શેર કરો'), findsOneWidget);
+      expect(find.text('સ્ટોરી કાર્ડ શેર કરો'), findsOneWidget);
       expect(find.text('ફરી વાંચો'), findsOneWidget);
       expect(find.text('સમગ્ર સંગ્રહ'), findsOneWidget);
     });

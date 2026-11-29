@@ -40,21 +40,27 @@ class KathaUniverse extends Equatable {
   });
 
   String getTitle(String lang) {
-    if (lang == 'gu') return titleGu;
-    if (lang == 'hi') return titleHi;
-    return titleEn;
+    if (lang == 'gu') return titleGu.isNotEmpty ? titleGu : (titleEn.isNotEmpty ? titleEn : titleHi);
+    if (lang == 'hi') return titleHi.isNotEmpty ? titleHi : (titleEn.isNotEmpty ? titleEn : titleGu);
+    if (lang == 'en') return titleEn.isNotEmpty ? titleEn : (titleGu.isNotEmpty ? titleGu : titleHi);
+    return titleHi.isNotEmpty ? titleHi : (titleGu.isNotEmpty ? titleGu : titleEn);
   }
 
   String getShortDescription(String lang) {
-    if (lang == 'gu') return shortDescriptionGu;
-    if (lang == 'hi') return shortDescriptionHi;
-    return shortDescriptionEn;
+    if (lang == 'gu') return shortDescriptionGu.isNotEmpty ? shortDescriptionGu : (shortDescriptionEn.isNotEmpty ? shortDescriptionEn : shortDescriptionHi);
+    if (lang == 'hi') return shortDescriptionHi.isNotEmpty ? shortDescriptionHi : (shortDescriptionEn.isNotEmpty ? shortDescriptionEn : shortDescriptionGu);
+    if (lang == 'en') return shortDescriptionEn.isNotEmpty ? shortDescriptionEn : (shortDescriptionGu.isNotEmpty ? shortDescriptionGu : shortDescriptionHi);
+    return shortDescriptionHi.isNotEmpty ? shortDescriptionHi : (shortDescriptionGu.isNotEmpty ? shortDescriptionGu : shortDescriptionEn);
   }
 
   String getLongDescription(String lang) {
-    if (lang == 'gu') return longDescriptionGu ?? shortDescriptionGu;
-    if (lang == 'hi') return longDescriptionHi ?? shortDescriptionHi;
-    return longDescriptionEn ?? shortDescriptionEn;
+    final gu = longDescriptionGu ?? shortDescriptionGu;
+    final hi = longDescriptionHi ?? shortDescriptionHi;
+    final en = longDescriptionEn ?? shortDescriptionEn;
+    if (lang == 'gu') return gu.isNotEmpty ? gu : (en.isNotEmpty ? en : hi);
+    if (lang == 'hi') return hi.isNotEmpty ? hi : (en.isNotEmpty ? en : gu);
+    if (lang == 'en') return en.isNotEmpty ? en : (gu.isNotEmpty ? gu : hi);
+    return hi.isNotEmpty ? hi : (gu.isNotEmpty ? gu : en);
   }
 
   factory KathaUniverse.fromJson(Map<String, dynamic> json) {

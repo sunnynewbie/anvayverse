@@ -11,7 +11,9 @@ import '../bloc/bookmark/katha_bookmark_state.dart';
 import '../widgets/katha_app_bar.dart';
 
 class KathaBookmarksPage extends StatefulWidget {
-  const KathaBookmarksPage({super.key});
+  final bool showAppBar;
+
+  const KathaBookmarksPage({super.key, this.showAppBar = true});
 
   @override
   State<KathaBookmarksPage> createState() => _KathaBookmarksPageState();
@@ -54,11 +56,13 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage>
       },
       child: Scaffold(
         backgroundColor: AppColors.pearlSurface,
-        appBar: KathaAppBar(
-          title: l10n.kathaBookmarks,
-          subtitle: l10n.kathaBookmarksSubtitle,
-          onBack: () => _handleBack(context),
-        ),
+        appBar: widget.showAppBar
+            ? KathaAppBar(
+                title: l10n.kathaBookmarks,
+                subtitle: l10n.kathaBookmarksSubtitle,
+                onBack: () => _handleBack(context),
+              )
+            : null,
         body: Column(
           children: [
             Container(

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../domain/entities/story.dart';
 import 'katha_progressive_image.dart';
 
@@ -8,6 +9,8 @@ class KathaStoryCompletionCard extends StatelessWidget {
   final KathaStory story;
   final String activeLanguage;
   final int totalSegments;
+  final KathaStory? nextStory;
+  final VoidCallback? onNextStory;
   final VoidCallback onReadAgain;
   final VoidCallback onReturnToUniverse;
   final VoidCallback onShareStory;
@@ -18,6 +21,8 @@ class KathaStoryCompletionCard extends StatelessWidget {
     required this.story,
     required this.activeLanguage,
     required this.totalSegments,
+    this.nextStory,
+    this.onNextStory,
     required this.onReadAgain,
     required this.onReturnToUniverse,
     required this.onShareStory,
@@ -26,8 +31,10 @@ class KathaStoryCompletionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final title = story.getTitle(activeLanguage);
     final note = story.getRetellingNote(activeLanguage);
+    final hasNext = nextStory != null && onNextStory != null;
 
     return Container(
       decoration: const BoxDecoration(
@@ -49,7 +56,7 @@ class KathaStoryCompletionCard extends StatelessWidget {
               top: 8,
               right: 14,
               child: Semantics(
-                label: 'બંધ કરો, Close completion',
+                label: l10n.kathaReaderCloseCompletion,
                 button: true,
                 child: GestureDetector(
                   onTap: onClose,
@@ -71,7 +78,7 @@ class KathaStoryCompletionCard extends StatelessWidget {
             Center(
               child: SingleChildScrollView(
                 physics: const ClampingScrollPhysics(),
-                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
+                padding: const EdgeInsets.fromLTRB(24, 24, 24, 20),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -79,31 +86,29 @@ class KathaStoryCompletionCard extends StatelessWidget {
                     Stack(
                       alignment: Alignment.center,
                       children: [
-                        // Ambient radial glow
                         Container(
-                          width: 140,
-                          height: 140,
+                          width: 124,
+                          height: 124,
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
                             boxShadow: [
                               BoxShadow(
                                 color: AppColors.saffron.withValues(alpha: 0.35),
-                                blurRadius: 40,
-                                spreadRadius: 10,
+                                blurRadius: 36,
+                                spreadRadius: 8,
                               ),
                             ],
                           ),
                         ),
-                        // Golden ring
                         Container(
-                          width: 120,
-                          height: 120,
-                          padding: const EdgeInsets.all(4),
+                          width: 108,
+                          height: 108,
+                          padding: const EdgeInsets.all(3.5),
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
                             border: Border.all(
                               color: const Color(0xFFFBBF24),
-                              width: 3,
+                              width: 2.5,
                             ),
                             gradient: const LinearGradient(
                               colors: [Color(0xFFF59E0B), Color(0xFFEA580C)],
@@ -119,7 +124,6 @@ class KathaStoryCompletionCard extends StatelessWidget {
                             ),
                           ),
                         ),
-                        // Achievement Badge Pin
                         Positioned(
                           bottom: 0,
                           child: Container(
@@ -138,37 +142,27 @@ class KathaStoryCompletionCard extends StatelessWidget {
                                 ),
                               ],
                             ),
-                            child: const Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Text('✨ ', style: TextStyle(fontSize: 10)),
-                                Text(
-                                  'સંપૂર્ણ • Completed',
-                                  style: TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 10,
-                                    fontWeight: FontWeight.w900,
-                                    letterSpacing: 0.4,
-                                  ),
-                                ),
-                              ],
+                            child: Text(
+                              '✨ ${l10n.kathaReaderCompleted}',
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 10,
+                                fontWeight: FontWeight.w900,
+                                letterSpacing: 0.4,
+                              ),
                             ),
                           ),
                         ),
                       ],
                     ),
-                    const SizedBox(height: 22),
+                    const SizedBox(height: 18),
 
                     // 2. Celebratory Headline & Title
                     Text(
-                      activeLanguage == 'gu'
-                          ? 'ગાથા પરિપૂર્ણ!'
-                          : activeLanguage == 'hi'
-                              ? 'गाथा संपूर्ण!'
-                              : 'Wisdom Unlocked!',
+                      l10n.kathaReaderWisdomUnlocked,
                       style: AppTypography.heroTitle.copyWith(
                         color: const Color(0xFFFDE68A),
-                        fontSize: 26,
+                        fontSize: 24,
                         fontWeight: FontWeight.w900,
                         letterSpacing: -0.5,
                       ),
@@ -179,13 +173,13 @@ class KathaStoryCompletionCard extends StatelessWidget {
                       title,
                       style: AppTypography.cardTitle.copyWith(
                         color: Colors.white,
-                        fontSize: 18,
+                        fontSize: 17,
                         fontWeight: FontWeight.w700,
                       ),
                       textAlign: TextAlign.center,
                     ),
                     if (note.isNotEmpty) ...[
-                      const SizedBox(height: 10),
+                      const SizedBox(height: 8),
                       Text(
                         note,
                         style: const TextStyle(
@@ -198,7 +192,7 @@ class KathaStoryCompletionCard extends StatelessWidget {
                         overflow: TextOverflow.ellipsis,
                       ),
                     ],
-                    const SizedBox(height: 20),
+                    const SizedBox(height: 16),
 
                     // 3. Accomplishment Metric Chips
                     Wrap(
@@ -208,80 +202,184 @@ class KathaStoryCompletionCard extends StatelessWidget {
                       children: [
                         _buildMetricChip(
                           icon: Icons.auto_stories_rounded,
-                          label: activeLanguage == 'gu'
-                              ? 'કથા પરિપૂર્ણ'
-                              : activeLanguage == 'hi'
-                                  ? 'गाथा संपूर्ण'
-                                  : 'Story Completed',
+                          label: '$totalSegments ${l10n.kathaReaderScenesRead}',
                           color: const Color(0xFFF59E0B),
                         ),
                         _buildMetricChip(
                           icon: Icons.verified_rounded,
-                          label: activeLanguage == 'gu' ? 'પ્રમાણિત સ્રોત' : 'Verified Lore',
+                          label: l10n.kathaVerifiedSource,
                           color: const Color(0xFF10B981),
-                        ),
-                        _buildMetricChip(
-                          icon: Icons.workspace_premium_rounded,
-                          label: activeLanguage == 'gu' ? 'જ્ઞાન પ્રાપ્ત' : 'Lore Unlocked',
-                          color: const Color(0xFFEC4899),
                         ),
                       ],
                     ),
-                    const SizedBox(height: 28),
+                    const SizedBox(height: 22),
 
-                    // 4. Action Suite
-                    // Primary: Share on Instagram / WhatsApp Story
-                    SizedBox(
-                      width: double.infinity,
-                      child: ElevatedButton.icon(
-                        style: ElevatedButton.styleFrom(
-                          backgroundColor: AppColors.saffron,
-                          foregroundColor: Colors.white,
-                          padding: const EdgeInsets.symmetric(vertical: 14),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(16),
+                    // 4. Next Up Preview Banner (when another story exists in this world)
+                    if (hasNext) ...[
+                      GestureDetector(
+                        onTap: onNextStory,
+                        child: Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: const Color(0xFF1E140E),
+                            borderRadius: BorderRadius.circular(18),
+                            border: Border.all(
+                              color: AppColors.saffron.withValues(alpha: 0.45),
+                              width: 1.2,
+                            ),
                           ),
-                          elevation: 6,
-                          shadowColor: AppColors.saffron.withValues(alpha: 0.5),
-                        ),
-                        icon: const Icon(Icons.share_rounded, size: 20),
-                        label: Text(
-                          activeLanguage == 'gu'
-                              ? 'ઇન્સ્ટા / વોટ્સએપ પર શેર કરો'
-                              : 'Share Story Card',
-                          style: const TextStyle(
-                            fontSize: 14,
-                            fontWeight: FontWeight.bold,
-                            letterSpacing: 0.3,
+                          child: Row(
+                            children: [
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(12),
+                                child: SizedBox(
+                                  width: 68,
+                                  height: 48,
+                                  child: KathaProgressiveImage(
+                                    assetUrl: nextStory!.coverAssetUrl,
+                                    images: nextStory!.images,
+                                    altText: nextStory!.getTitle(activeLanguage),
+                                    aspectRatio: 16 / 9,
+                                    fit: BoxFit.cover,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      l10n.kathaReaderNextUp,
+                                      style: const TextStyle(
+                                        color: AppColors.saffron,
+                                        fontSize: 10,
+                                        fontWeight: FontWeight.w800,
+                                        letterSpacing: 0.8,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 3),
+                                    Text(
+                                      nextStory!.getTitle(activeLanguage),
+                                      maxLines: 2,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 14,
+                                        fontWeight: FontWeight.w700,
+                                        height: 1.25,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              const Icon(
+                                Icons.arrow_forward_ios_rounded,
+                                color: AppColors.saffron,
+                                size: 16,
+                              ),
+                            ],
                           ),
                         ),
-                        onPressed: onShareStory,
                       ),
-                    ),
-                    const SizedBox(height: 12),
+                      const SizedBox(height: 14),
 
-                    // Secondary Grid: Read Again & Return to Universe
+                      // Primary CTA: Read Next Story
+                      SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: AppColors.saffron,
+                            foregroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(vertical: 14),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(16),
+                            ),
+                            elevation: 6,
+                            shadowColor: AppColors.saffron.withValues(alpha: 0.5),
+                          ),
+                          icon: const Icon(Icons.play_arrow_rounded, size: 22),
+                          label: Text(
+                            l10n.kathaReaderReadNextStory,
+                            style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.bold,
+                              letterSpacing: 0.3,
+                            ),
+                          ),
+                          onPressed: onNextStory,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                    ] else ...[
+                      // Primary CTA when this is the last story in the world
+                      SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: AppColors.saffron,
+                            foregroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(vertical: 14),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(16),
+                            ),
+                            elevation: 6,
+                            shadowColor: AppColors.saffron.withValues(alpha: 0.5),
+                          ),
+                          icon: const Icon(Icons.share_rounded, size: 20),
+                          label: Text(
+                            l10n.kathaReaderShareCard,
+                            style: const TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.bold,
+                              letterSpacing: 0.3,
+                            ),
+                          ),
+                          onPressed: onShareStory,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                    ],
+
+                    // Secondary Row: Read Again, Share (if next exists), All Stories
                     Row(
                       children: [
                         Expanded(
                           child: OutlinedButton.icon(
                             style: OutlinedButton.styleFrom(
                               foregroundColor: Colors.white,
-                              side: BorderSide(color: Colors.white.withValues(alpha: 0.3)),
+                              side: BorderSide(color: Colors.white.withValues(alpha: 0.28)),
                               padding: const EdgeInsets.symmetric(vertical: 12),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(14),
                               ),
                             ),
-                            icon: const Icon(Icons.replay_rounded, size: 18),
+                            icon: const Icon(Icons.replay_rounded, size: 17),
                             label: Text(
-                              activeLanguage == 'gu' ? 'ફરી વાંચો' : 'Read Again',
-                              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13),
+                              l10n.kathaReaderReadAgain,
+                              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 12),
                             ),
                             onPressed: onReadAgain,
                           ),
                         ),
-                        const SizedBox(width: 10),
+                        const SizedBox(width: 8),
+                        if (hasNext) ...[
+                          OutlinedButton(
+                            style: OutlinedButton.styleFrom(
+                              foregroundColor: Colors.white,
+                              side: BorderSide(color: Colors.white.withValues(alpha: 0.28)),
+                              padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 14),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(14),
+                              ),
+                            ),
+                            onPressed: onShareStory,
+                            child: const Icon(Icons.share_rounded, size: 18),
+                          ),
+                          const SizedBox(width: 8),
+                        ],
                         Expanded(
                           child: OutlinedButton.icon(
                             style: OutlinedButton.styleFrom(
@@ -292,16 +390,42 @@ class KathaStoryCompletionCard extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(14),
                               ),
                             ),
-                            icon: const Icon(Icons.temple_hindu_rounded, size: 18),
+                            icon: const Icon(Icons.temple_hindu_rounded, size: 17),
                             label: Text(
-                              activeLanguage == 'gu' ? 'સમગ્ર સંગ્રહ' : 'All Stories',
-                              style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13),
+                              l10n.kathaReaderAllStories,
+                              style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12),
                             ),
                             onPressed: onReturnToUniverse,
                           ),
                         ),
                       ],
                     ),
+
+                    if (hasNext) ...[
+                      const SizedBox(height: 22),
+                      GestureDetector(
+                        onTap: onNextStory,
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            const Icon(
+                              Icons.keyboard_arrow_up_rounded,
+                              color: AppColors.saffron,
+                              size: 18,
+                            ),
+                            const SizedBox(width: 4),
+                            Text(
+                              l10n.kathaReaderSwipeForNextStory,
+                              style: TextStyle(
+                                color: AppColors.saffron.withValues(alpha: 0.9),
+                                fontSize: 12,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
                   ],
                 ),
               ),

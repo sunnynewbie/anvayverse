@@ -1,7 +1,7 @@
 {
   "collection": "Panchatantra Katha Story Illustrations",
-  "total_images": 45,
-  "generated_at": "2026-11-10T07:50:14.142759+00:00",
+  "total_images": 39,
+  "generated_at": "2026-11-21T09:48:02.108718+00:00",
   "target_directory": "/assets/images/katha/variants/",
   "stats": {
     "total_original_mb": 15.76,
@@ -12,26 +12,13 @@
     "thumb_savings_percentage": 96.5
   },
   "by_image_name": {
-    "blue_jackal_anchor_sprite": {
-      "asset_id": "ASSET_TODO:blue-jackal-anchor-sprite",
-      "original_filename": "blue_jackal_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASoYABgAPxFusVCsJiSisBgMAYAiCWwAvVmLzG+sijgPPpjf7fgjX+QMS5UEtBoAAP7qcFZJya4hJipxhcrovhzOd57/iPoZCIzDfQE4Cjcw3sUa0kP2pY/29sj/19tRlMBlFxlE5caNsPBXny7dU62L68GRuxvKX1XjbzyoP47wKb05ymr/1pU+yYweYnbfMKRzYgXvK9WtIZecL0rO3pGTf3lb436a6I1bqN0j9H4PZQ3flfizc95Wrfsdf0wmyDhfhpCm/KxEeQAA",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
-      }
-    },
     "blue_jackal_scene_1_dyer_vat": {
       "asset_id": "ASSET_TODO:blue-jackal-scene-1-dyer-vat",
       "original_filename": "blue_jackal_scene_1_dyer_vat.jpg",
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAwCdASoYAA4APzmGulOvKSWisAgB4CcJYwAAW97H4ACsltgAAP6MOy+tpNYn9yfpeibc35HTwwvagAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwC7ACHXjHRjiR8yf9AA/vDEE4iHm8Nl+t2+lqpEyQ3mZj3/OWyvaYAoeKq86nxdJ5RIPEJ2t/9ih8lxmwp3+PGHmyaec7sgjkQxQu3WQrV7uGoqORoAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -44,7 +31,7 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAABQAwCdASoYAA4APzmGulOvKSWisAgB4CcJZwDCgCHfJtHoAAD+uMh2XIuJ7vwVH5sqkWR0AAA=",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqihFsoMRzhAA/vNxv6oh4G+6ukdkLCRRofiHHx7LWUU+n3Wsf29ITVttdAUrTRPEZjyxd/XWrbLPBLD2UD3j9O2o9MjMW6LAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -57,24 +44,11 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAwCdASoYAA4APzmGu1QvKSYjMAgB4CcJYwAAesElPlAA/unbXz4ctqV7k/S9E25vmkTgCNMOgAAA",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpeyATY96vRUI0AAP7wxBNNRpA6+oIrEveFUGQ2zidGuXn3cdYOIl8TWH8k3X/yJEMpsw5wJb6vuDsEVZgcwy9wkwAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "hare_anchor_sprite": {
-      "asset_id": "ASSET_TODO:hare-anchor-sprite",
-      "original_filename": "hare_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/hare_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/hare_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/hare_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoYABgAPxF2slGsJySiqA1RgCIJQBdgAhwoAq3eXyL24se/jYV7TgAA/up7RQ1bCeyBeWxA/QECps5leOrJRV7FIZzwS64Kagl27RB03QQGCN+suD/dgG7MzzO4J7njEg1sZpp3jLDzpkL8BbC7PKd8aL5p8J5Gaw+IAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "hare_lion_scene_1_forest_assembly": {
@@ -83,7 +57,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APzmIulQvKSWjMAgB4CcJQBdmUABfmljFN41/RAAA/lRyK9x3Ug0a/vER0+ZaDU7j5f6lM1oupoTipbFG+rYHSXETrks0oYAA",
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpxC/pyrATgwgMAAD+8c3IUQ8vELcEEA4ibnUk/L9Phxnx5bml+v6VNgV38G4SIaJ9BYJpoML04IAt6AA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -96,7 +70,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA4APzmGu1QvKSYjMAgB4CcJQBdmRuAVzqHSqyltpUAA/lRyJxsdH9Sn4zzSj7f7VsfBrGDIyH1+hPx62gyA8avsYhpZTzHOw6xuJfsblPoAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoMljEmV38IqvbK1zKkAAP7edOzk9JgmXTviVpiE3fgpjEWXJZxuigdupWdwe9IBawrbv90reCY64a4FFJhzRmL8AwKPs8U+tkQAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -109,24 +83,11 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJQBdmUABfkGUmEsvyW2AA/lRyQBSoskFe3sUz13yYMM4Oo47QcU8fxrB5+LINnyQdQAKnQF7u+1yWaUMAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxES1hqPJJLz6AAD+8c3IUQ8vDtVjXU2gKqmzFRmmWusbHSKh21B/vgNVb7wGuwU23zAV8387bMdha/xAggAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "jackal_anchor_sprite": {
-      "asset_id": "ASSET_TODO:jackal-anchor-sprite",
-      "original_filename": "jackal_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/jackal_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/jackal_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/jackal_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBQCdASoYABgAPv1sqlArJiQit/qoAWAfiWIAuwHdFYLG4ANnFBjerWSDZ6f6F3UImTK2wAAA/u1CanD8vaaaKSxlWcx6FGO/f9JucVpogVKjvTXS5WAkD2ToaDv0F/HifBdLuxxa8kucIp+yOOrHMZDf/pGpY8AOj/oc+H48lkR2tg1CSswefhQo2Fx6kjSJCbsJie2UuH26yhCTT4lv6aS7um2q20J8eAAA",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "jackal_drum_scene_1_fear_in_forest": {
@@ -135,7 +96,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJQBOgA9Cq6ZSvAAD+VHIrhZR67Y6ra0iC1n+QV4/E1U7nsjroJ/DmkEAAAA==",
+      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYAA4APtFWpEuoJKOhsAgBABoJZgCdMoMljEmTiWlSvhSDKG3X1cAA/t507OT03vclMKMYBIoMXiCeCemo+64Ia/VW9EGytZiFfkxtJ987QWHD5S/Sx0rfChQm+XQM3GdH+VB+YBRkaOimpKxjpmgQL+KyR+DA4AA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -148,7 +109,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJQBOgA9Ch7NfVkAAA/lRyIeY2hjwmiCog+LN1q+h5A6B2/wyzcJe+Hx710MYP+1TqAAAA",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAA4APtFYpkwoJSOiMAgBABoJQBOgBDtKmRPP+3JY/T2YwAD+8c3IUQ8vDtKSzPSSFeRRpViErpb3BjqKrJQNqwCyUDYiAO91OCFwpjGU8u+HozFF1bop23lsCFFUceqNv3xiQAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -161,7 +122,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJQBOgA9Ch4f0oAAD+VHIh5jaGPeGjVSaiEhU7edx5P0dUTk5HQpLp2rqlzBCzo3YtGkEAAAA=",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYAA4APtFWpEwoJKOiMAgBABoJQBOmUABpuhLyHgBWQAAA/vHNyFEPLw69TyadJpE7Q0+KzbQpLievySvLIaAY7KLnEp5+0nbq2CDQhSGINgAj2oCGAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -174,7 +135,7 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAwAwCdASoYAA4APzmIuVQvKSWjMAgB4CcJYwAAetGMRqEAAP7p23hsbzrz6D4uWxFEXEAAAAA=",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDtKqN0Mw1QCQDAA/vHNyFEPJ3nK9NiHdH1F2mQbD74JObw5HViJPSTzap11gV3RWyJTrBacGhkL6j6VAvSHwzfMyr/0B8+FbDUs/EjteKpohxNuxhEwAAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -187,24 +148,11 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAwCdASoYAA4APzmIulQvKSWjMAgB4CcJYwC06B6Wc1nQ5jnDgAD+VHIFgzhfMORB8Wuaxtaz3X2NSsMAAA==",
+      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APtFWo0uoJKMhsAgBABoJagCdMoR4GCm3ZmEEpP0cn5NygAD+3nTs5M8WmF/IY6kTLs1J8/kI1ARGEhXXEwgg5hsjwuiXB0UuDPJj++tyU8YLjtiz7bHmWZcx1fKsAhRMZDGOZ/Pe5BcFWe5RWUxhDXC28IAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "mongoose_anchor_sprite": {
-      "asset_id": "ASSET_TODO:mongoose-anchor-sprite",
-      "original_filename": "mongoose_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/mongoose_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/mongoose_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/mongoose_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABgAPxF+tlWsJ6SjKAgBgCIJaQDJTYv+cFYL1U7wKLPnbQGUAnYAAP7nEzuH7pBTuPAyR0YVw5Hu7JKmM+8RTTmig8g56OjXFwl6K+JY/M/+OOa8G9g42IedRS7YE9an4br2PA1D6tr19F5WkE2zye5iKsrOQfbgAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "mongoose_scene_1_cobra_fight": {
@@ -213,7 +161,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoYAA4APzmIuVOvKSWisAgB4CcJYwCsABuBwl1L6Xb7IAD+VGZ1CZ3r80KXjFpDwZZtUBs4HOGpqFWwX5PcXPAA",
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdACHfr5VZ19gA/uerMdbdImm6hlQ13bQfRt8an52UnQXc+WUwE1rph0s5FIz3sdLZrig8pQAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -226,7 +174,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJYwAAW+nkJQqWAgAA/t5Z/o1szeahhxZIAQZpHh7dMdx39+PMXC7uS43VrEoSrMm3SYIiQAA=",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpq8C1uz6Q0EwAAP7xzchRDyEjvnDOy+kpZl05KS2YRuhESGTH6oPKUEEpGkgYlebtNVg0wkJfQ6x1ATmCfmMYZDp3AAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -239,24 +187,11 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAA4APzmGvFQvKSYjMAgB4CcJYwC06CHfqevNiSQAAP7eUwedOMSTSaBvxaR7N0aDX1KLEAEhzsgVRg189NVT/h/SkcjQAAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJZACdMoADTUDnMmgsdcS4AP7edOzlSAEm2w6FYBx28CAjH2kwMXvV62/Suq7m0sIY6gdupfJnWxov5oCW1hHiaZacfwSJhKEieNTkf8fgHBWuAeEm64FlAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "monkey_anchor_sprite": {
-      "asset_id": "ASSET_TODO:monkey-anchor-sprite",
-      "original_filename": "monkey_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBQCdASoYABgAPxF6sVKsJ6QiqA1RgCIJaADJEYwF8ADhbHKKXoGmpGz/X17luirIbwAA/upmKpNqPM5nq/Q/QjMJJ8IfRh1mLO3GoymWOUBF7RgG+Zzyq11tiru0P8W95u0Br9F5oox+6eiXXh213dwy6tfp7+fyyZx07yB8AdYbWLfQSplSoGgal+Zy8hfEreTcYpQVK4ClCCcAAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "monkey_and_wedge_scene": {
@@ -265,7 +200,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_and_wedge_scene_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_and_wedge_scene_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_and_wedge_scene_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACQAwCdASoYAA4APzmKulQvKaWjMAgB4CcJQBWABDqje1GRQpAAAP5S1jNy886QwIAcJj2fX1nj9HqiAQhz4CwpL8lsLtotRahV/5od12zUFOFh0ntEM3TIYExa9Vc3129QAA==",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuhL1hd1XM179AAD+8c3IUQ8vDr2B5u+lt178vo/93kfCVvt3lQsSP4tAJIQ6agZXvbDR79PqPpUGReTGfyo8yzADr8YPljCsMFqeaNg7GUAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -278,7 +213,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoYAA4APzmMu1SvKaYjMAgB4CcJQBOgBDqjjbJdxHIAAP5S9BG5tItqUeuH6cHpkZRtUSL/VWOOpoDHNnRD/1Bh3/W8jWGV7xKgA6FOGLglJqu7XFqh9CwSdAA=",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOgBDpKBLwp3v51tUCAAP7xzchRDyiDyIXdZ8ZKXdBEyoBlWWl+5aW3v4KCWKt0S3ZYVLKzXj2cqqB8sDl1omhgEIQRsoYfJuy3iIsN/t+fpAU7ZWGNUqY9BXwAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -291,24 +226,11 @@
       "full_webp": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoYAA4APzmIulOvKSWisAgB4CcJQBOgBDrfU5hD83sAAAD+UvQQZDpyqE6neI47TE7OuXv3pEZAxx61rG0SRSkCGLcBLdn7G3mOtZDm3yLKimST1qvCSTg6CPVFG4uAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuhL1hd1XM179AAD+8c3IUQ8vDr2B5u+lt178vo/93kfCVvt3lQsSP4tAJIQ6agZXvbDR79PqPpUGReTGfyo8yzADr8YPljCsMFqeaNg7GUAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "subuddhi_anchor_sprite": {
-      "asset_id": "ASSET_TODO:subuddhi-anchor-sprite",
-      "original_filename": "subuddhi_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/subuddhi_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoYABgAPxFyslMsJiSisBgIAYAiCUAZdIIXkbNxWWGNgtvhcx4/V+cAAP7qdi9+ojd1ZlRB7CzUmT4HjRaXFpdJlpJSj3qpkZFqP4TyxRlZ3wbg0JwWsefxGtgFr3NG9ZgYa//VLYasgumkcNMhuGpK4JGWYH9GtGxGE1JB07g4vKVQyMAAAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "lion_makers_scene_3_lion_awakens": {
@@ -317,7 +239,7 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAA4APzmGuVOvKKWisAgB4CcJYwC7AB6JagWCJNxyboAA/ducn5IA4Cdd3XwwYI9ASYcVVmJ9rxnBH9G7QyiD1OGb34PAAAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDs3CHEOJmk14AAA/vHNyFEPKIPMJhw3LdH1GNgBVd/uaZgbsZxvD/qAgsK1hQXlQ/k1ug/k9G4mfUwWc6x61Og81YK860wj/rJqo2NGGKS1VRXAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -330,7 +252,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBACdASoYAA4APzmGuVOvKSWisAgB4CcJZgC2+n+vBR/wHB8ryjo3/TXoAP6eyzJIaRpQTQafAVBoWSaDRNiVXLKXqJX37LLt81VY9M73YiLeUgQElA8GhFDXeCyoYlmhc4xbjZRiWOkOgAA=",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoADTpNB+s2Tc3PhgAD+8dQ83ZCoZP4usYxvDBsAWw1mLViavWJtv9iFAUuPjagOGFPkXmVCaMWosHD+roeT9FGDgAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -343,7 +265,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APzmMu1SvKaYjMAgB4CcJYgCdIBmJ/gPIRhgGS79h44AA/ow8mrBPR/zh1ARJfrTUWD/Zh6O9x2L/QD7rYH81TcMLUVnRODzmQChPsopmL/GBW5A+Z3QY+WT3COL5H3DYAAA=",
+      "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4APtFYpEuoJSOhsAgBABoJYgCdMoMpAEmNF4aAAP7xzchLU8NebiSKPc/iId4Ct7Hv7VNbosZdFxOOhZqwb3F3stpxo8tZjMXgAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -356,7 +278,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYAA4APzmGuVQvKSWjMAgB4CcJZgCxDDfJ/gKNqdVDI8E90GAA/p7LGd6xe5sBe0ErbQ52/pR1TQdHu/GYhm31F14RugbXf0xRqAJg3UrKc5DTEnpclr6Fv5CnNfjO60DaKcIiwiWhZRR4aOAAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYgCdMoMxgEmf7u7D32PdQoAA/vHUPN9UycpYBZ1tXltvYPZ2+C5ic0og3rroClniqGIVI2kKapOzex8FIlL0iOsmDgAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -369,7 +291,7 @@
       "full_webp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp",
       "thumb_webp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJZQAAUo7MDnygJaLaAAD+VGYc6TPpmC6jAxfZTWsRrSvq0cSBr7Ry0WFdzGwzWZ1I37oYAAA=",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtjTMVbUs8wgAA/vHNyFENx1rF+0+DfWwXuIgOHc0+qpJ7zBjWcT7/azUVamp3iT4ZzK77ViHlK4UtRrLwAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -382,7 +304,7 @@
       "full_webp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYwDCgBtrQimJCCOgAP5aVrwEV6vEn6R/ywxKxq50L3vbclBFuHNDYXgUzI+7nz+nchwqoz2/8OIILkUg0qqrsozhDOAA",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpfgQ9iS6lI6CAAP7xyd6hFWr9TeojNQTV/arN7qoYU00f+AlAxJ2WoSqCXDbEtHfofh+Z7l2SXXlW1HMUcAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -395,7 +317,7 @@
       "full_webp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp",
       "thumb_webp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYwAAV/wwPEYaeQvQIAD+Wla7/lnSHP2b/IZHD4zO+3t6lYoBv5giXHA70EGRn66UtFzm/34LRZKs72FfEruYQXAAAA==",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpmRt7SSO3LCJkAAD+8cneoRXfwaU81bapeS1NO58fWFIpE57afySLJc/slnyzXAbmMjvgp5xUiKko+8b6Q5xVJIAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -408,7 +330,7 @@
       "full_webp": "/assets/images/katha/variants/brahman_dream_scene_1_hanging_pot_full.webp",
       "thumb_webp": "/assets/images/katha/variants/brahman_dream_scene_1_hanging_pot_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/brahman_dream_scene_1_hanging_pot_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYwCdACHfgSoBaB/AAAD+wuQpIqZCrhToZPhxhaQ7HW3KzxXVmgAA",
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHfghTz7aaZUwAA/uerNGhIqm9vqq55ii+iRsIxRNqC1RiyfSjEwInPOuScZyKs3pxFgAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -421,7 +343,7 @@
       "full_webp": "/assets/images/katha/variants/brahman_dream_scene_2_vision_of_wealth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/brahman_dream_scene_2_vision_of_wealth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/brahman_dream_scene_2_vision_of_wealth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoYAA4APzmGuVQvKSWjMAgB4CcJQAAKVS7GYhvnNYOAAP6oqCwk18kjuyW0X+3HIF2QRedhCtUq2F9Gqcrzm8FHjAQGilR0xW3IyRAA",
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDv1rlbMcXR8IYAA/uerMdbdTZql0xjKos5DZ+KTlrB9G3xqfLEcwVRa+XS/HAA+qIr4FUQoHa0AAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -434,7 +356,7 @@
       "full_webp": "/assets/images/katha/variants/brahman_dream_scene_3_shattered_pot_full.webp",
       "thumb_webp": "/assets/images/katha/variants/brahman_dream_scene_3_shattered_pot_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/brahman_dream_scene_3_shattered_pot_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJYwCdACHfrDV3QAD+wtmVXdA9Cm3/yfjU94oft8xKNHLeAk68AAAA",
+      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHfgR1D5ZudwAD+56s0SPpiup9cRhC2yD6NvjU+WI5gqi18ul+MfJp6oq564KwAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -447,7 +369,7 @@
       "full_webp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp",
       "thumb_webp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APzmEuVOvKKWisAgB4CcJYgCdAB6JBOeASkfORGAA/lRyQBwp/UJgYVsKFBWWiJmEPV1OiC3YaaBrCCBSyd4dnhsuua4bVdUOD3gbIgByOZabUgAA",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdEf/gPIKtjLHLAwZvgAD+8c3IUQ3HWsX7XcuqrlJiBExViGrQBgzBPQqfotxVOWWjAkTEgjY9qDYcUVUcxCAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -460,7 +382,7 @@
       "full_webp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp",
       "thumb_webp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYgCdAB6GLk6V7Jb0AAD+VHIoIxzbUr+7VKMluyLKvxfgizus0GcZC5td/Vy7RQJwgYpVUFl0zEY1GUlNB9QAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYAA4ALplotFoiqCgoCACYSgC7Ef/geiDfQlRvQluBSblAAP72hWtLWTiDU0gcVckd2MCkTfDPfTG+jfF5aKAMWea1bCewh5VRxsCumQ80I/ho/u0FRGxJS8D/9PRIoY9pAAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -473,7 +395,7 @@
       "full_webp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp",
       "thumb_webp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoYAA4APzmGulOvKSWisAgB4CcJYgCw7B6GLMexiRMcgAD+VHIoIxzbUr5ylM67OHnCNq0DreyBtui+J6bzheZaEXFAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtmO6LGWVnAAD+8c3IUQ3HWsX7XHyVUT4+Jcp+xEupzXmWxWhiXAM4C0HGhmGRyIw80I2Pag2ATaxfxCAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -486,7 +408,7 @@
       "full_webp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA4APzmKu1SvKaYjMAgB4CcJYgCw/f/gNlGkmyG/CIhwAP5UciuFj21595cwYHAMIhi3r4QHGSQe1HmHcdT3iR6khDTGHj6ru4QIMQgOsAAA",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdEf/gPIKtk+q04rmegAD+8c3IUQ3HWsX7XjfMx6dfKTECJirE0ZGpzXmWuq1jSBj9c5lcX936iHT441m5dOn1l4AA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -499,7 +421,7 @@
       "full_webp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APzmEuVOvKKWisAgB4CcJQBdgtQAub/65ktpJmgAA/lRyHmbBjOTy4LcrdCpSTlAKAPPNtXnoS212wl7OxZMEmE4ptZG2hkPwaQAAAA==",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJQBOmUABpvf6JJsPckSvfigAA/vHJ3qEWaB+jqWSdjniNUVzTcRPKGxu539vh+SV04vCCji2AACdH8GfYPsqA+PzGALewWZjNHWsZFXFHgAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -512,7 +434,7 @@
       "full_webp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoYAA4APzmIu1QvKSYjMAgB4CcJQBdgA9GTMLPhYfcvgAD+VHIhh4SC0Gg9hL0+EHHpIbsaAInnm1l4Xh5Zd3j6gm61KwpG4RcwQ9zdxfAAAA==",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxQFlDNv39si1ZQAA/vHNyFEPLw7LlILN4h+9rloq1uInlDUkNlvye/zEKNVI2/ZKrQ8vi4LSOQv8fLunOx/Fmqdi022nbZkCKTawAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -525,7 +447,7 @@
       "full_webp": "/assets/images/katha/variants/donkey_scene_1_cucumber_feasting_full.webp",
       "thumb_webp": "/assets/images/katha/variants/donkey_scene_1_cucumber_feasting_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/donkey_scene_1_cucumber_feasting_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAgCdASoYAA4ALvmczmclLy8vDwD4SxgFYAKtW8gA/uv147P4J9jEEYqiP9s4aKOgVWbC7PcgZSG5rvdfxM3sqpcc4AAA",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpe2gnYwh/FzQ4AAP7wxBNNRlm4XjzDviAbnJd5jTYZF7hi1l0PvdAvyC3+/IkQymzDnAlw00ujZhV0cCPxF71gAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -538,7 +460,7 @@
       "full_webp": "/assets/images/katha/variants/donkey_scene_2_moonlit_braying_full.webp",
       "thumb_webp": "/assets/images/katha/variants/donkey_scene_2_moonlit_braying_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/donkey_scene_2_moonlit_braying_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYAA4APzmOvlOvKqcisAgB4CcJYwABHuq885qtAAD+8Mgcv7yXkR4HPtDBoC/cmU/A0M/MOH/1GVZP9xxXUnzlCRLmMngAAAA=",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAA4ALplotFoiqCgoCACYSygFtkIeBAE044/j8mh2UAD+9oVrBCBO/euVA7Skot0z3FMuDOvQw0Pt6gGbwkG8qZ3Pbt5RbTNkQYMSVbk10BmuXwbbPV4VEwQAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -551,7 +473,7 @@
       "full_webp": "/assets/images/katha/variants/donkey_scene_3_mortar_punishment_full.webp",
       "thumb_webp": "/assets/images/katha/variants/donkey_scene_3_mortar_punishment_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/donkey_scene_3_mortar_punishment_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAgCdASoYAA4ALvmczmclLy8vDwD4SxgFYAKtW8gA/uv14HnN+IKmneia1GhB7bRv/3/mN9xbBLJfwBMX8JMAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJYgCdMoADTiD/HWNlbPrMgAD+3nTs5EwZ0TSSq7Z2UKD+bDRtBi1qKDYa3pC6P5hx1A7dSUU3UmkuFGqa3att1r9qsKeDSTn/JaLfXk/2eRBQnU4AAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -564,7 +486,7 @@
       "full_webp": "/assets/images/katha/variants/crows_scene_1_hollow_banyan_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crows_scene_1_hollow_banyan_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crows_scene_1_hollow_banyan_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJQBYdg8rI3XSW7BQAAP5URJEY/riPBrjcTGjKZOfCO7mo5TAzTGdI8pN13Xa+Hfit7PW4MGGtHJgzsjY9GB9mlwAAAA==",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpqHluTdlO7AUgAP7xzchRDy8O6fiPfh0nt/pSRCVknhoe7c5z30O0unMqc+OY5QNqY7UQkHASjAk/KaXgRD+4bJQosLoMq18bQr4AAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -577,7 +499,7 @@
       "full_webp": "/assets/images/katha/variants/crows_scene_2_royal_necklace_drop_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crows_scene_2_royal_necklace_drop_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crows_scene_2_royal_necklace_drop_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoYAA4APzmIulQvKSWjMAgB4CcJQBfnA2YV2m6H6IAA/lRElGo9W1CWE4/Lz7ekQGXb4nhZD2ueqMq+3XHl3xFxiWsidYHSUD9vOAu9kMy/2YYj5gcwAA==",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJZACdMoADSd7LDSfapL4p4AD+8czTwxYimMbE7yBt/wvNbgfkuI/G6ynoE+Syg8ldFvv7UKyAiYaHsTvwvdAlKXn87fAAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -590,7 +512,7 @@
       "full_webp": "/assets/images/katha/variants/crows_scene_3_guards_slay_cobra_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crows_scene_3_guards_slay_cobra_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crows_scene_3_guards_slay_cobra_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYAA4APzmGulOvKSWisAgB4CcJQBYdg3FLfYFy5kgAAP5URJRqPVsmxw6wYwEYw/bU7ualUokrjS9Gu0a4dE2uWWp529pwMiN6PQIPMPCVcPQoZ2iUsAAA",
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABprbtZuWezlufywAD+8c1936D/uWr6CLLe92QwTQ2ZQRaP28MPYpzZ3s5FdDATrs2KT2iW7Lg32ESSY4uaF1PmAsxJVq0VYbM/zyPxsjtdoE7oA3GuHGkQvAAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -599,26 +521,13 @@
     }
   },
   "by_asset_id": {
-    "ASSET_TODO:blue-jackal-anchor-sprite": {
-      "asset_id": "ASSET_TODO:blue-jackal-anchor-sprite",
-      "original_filename": "blue_jackal_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASoYABgAPxFusVCsJiSisBgMAYAiCWwAvVmLzG+sijgPPpjf7fgjX+QMS5UEtBoAAP7qcFZJya4hJipxhcrovhzOd57/iPoZCIzDfQE4Cjcw3sUa0kP2pY/29sj/19tRlMBlFxlE5caNsPBXny7dU62L68GRuxvKX1XjbzyoP47wKb05ymr/1pU+yYweYnbfMKRzYgXvK9WtIZecL0rO3pGTf3lb436a6I1bqN0j9H4PZQ3flfizc95Wrfsdf0wmyDhfhpCm/KxEeQAA",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
-      }
-    },
     "ASSET_TODO:blue-jackal-scene-1-dyer-vat": {
       "asset_id": "ASSET_TODO:blue-jackal-scene-1-dyer-vat",
       "original_filename": "blue_jackal_scene_1_dyer_vat.jpg",
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAwCdASoYAA4APzmGulOvKSWisAgB4CcJYwAAW97H4ACsltgAAP6MOy+tpNYn9yfpeibc35HTwwvagAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwC7ACHXjHRjiR8yf9AA/vDEE4iHm8Nl+t2+lqpEyQ3mZj3/OWyvaYAoeKq86nxdJ5RIPEJ2t/9ih8lxmwp3+PGHmyaec7sgjkQxQu3WQrV7uGoqORoAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -631,7 +540,7 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAABQAwCdASoYAA4APzmGulOvKSWisAgB4CcJZwDCgCHfJtHoAAD+uMh2XIuJ7vwVH5sqkWR0AAA=",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqihFsoMRzhAA/vNxv6oh4G+6ukdkLCRRofiHHx7LWUU+n3Wsf29ITVttdAUrTRPEZjyxd/XWrbLPBLD2UD3j9O2o9MjMW6LAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -644,24 +553,11 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAwCdASoYAA4APzmGu1QvKSYjMAgB4CcJYwAAesElPlAA/unbXz4ctqV7k/S9E25vmkTgCNMOgAAA",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpeyATY96vRUI0AAP7wxBNNRpA6+oIrEveFUGQ2zidGuXn3cdYOIl8TWH8k3X/yJEMpsw5wJb6vuDsEVZgcwy9wkwAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "ASSET_TODO:hare-anchor-sprite": {
-      "asset_id": "ASSET_TODO:hare-anchor-sprite",
-      "original_filename": "hare_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/hare_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/hare_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/hare_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoYABgAPxF2slGsJySiqA1RgCIJQBdgAhwoAq3eXyL24se/jYV7TgAA/up7RQ1bCeyBeWxA/QECps5leOrJRV7FIZzwS64Kagl27RB03QQGCN+suD/dgG7MzzO4J7njEg1sZpp3jLDzpkL8BbC7PKd8aL5p8J5Gaw+IAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "ASSET_TODO:hare-lion-scene-1-forest-assembly": {
@@ -670,7 +566,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APzmIulQvKSWjMAgB4CcJQBdmUABfmljFN41/RAAA/lRyK9x3Ug0a/vER0+ZaDU7j5f6lM1oupoTipbFG+rYHSXETrks0oYAA",
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpxC/pyrATgwgMAAD+8c3IUQ8vELcEEA4ibnUk/L9Phxnx5bml+v6VNgV38G4SIaJ9BYJpoML04IAt6AA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -683,7 +579,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA4APzmGu1QvKSYjMAgB4CcJQBdmRuAVzqHSqyltpUAA/lRyJxsdH9Sn4zzSj7f7VsfBrGDIyH1+hPx62gyA8avsYhpZTzHOw6xuJfsblPoAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoMljEmV38IqvbK1zKkAAP7edOzk9JgmXTviVpiE3fgpjEWXJZxuigdupWdwe9IBawrbv90reCY64a4FFJhzRmL8AwKPs8U+tkQAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -696,24 +592,11 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJQBdmUABfkGUmEsvyW2AA/lRyQBSoskFe3sUz13yYMM4Oo47QcU8fxrB5+LINnyQdQAKnQF7u+1yWaUMAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxES1hqPJJLz6AAD+8c3IUQ8vDtVjXU2gKqmzFRmmWusbHSKh21B/vgNVb7wGuwU23zAV8387bMdha/xAggAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "ASSET_TODO:jackal-anchor-sprite": {
-      "asset_id": "ASSET_TODO:jackal-anchor-sprite",
-      "original_filename": "jackal_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/jackal_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/jackal_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/jackal_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBQCdASoYABgAPv1sqlArJiQit/qoAWAfiWIAuwHdFYLG4ANnFBjerWSDZ6f6F3UImTK2wAAA/u1CanD8vaaaKSxlWcx6FGO/f9JucVpogVKjvTXS5WAkD2ToaDv0F/HifBdLuxxa8kucIp+yOOrHMZDf/pGpY8AOj/oc+H48lkR2tg1CSswefhQo2Fx6kjSJCbsJie2UuH26yhCTT4lv6aS7um2q20J8eAAA",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "ASSET_TODO:jackal-drum-scene-1-fear-in-forest": {
@@ -722,7 +605,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJQBOgA9Cq6ZSvAAD+VHIrhZR67Y6ra0iC1n+QV4/E1U7nsjroJ/DmkEAAAA==",
+      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYAA4APtFWpEuoJKOhsAgBABoJZgCdMoMljEmTiWlSvhSDKG3X1cAA/t507OT03vclMKMYBIoMXiCeCemo+64Ia/VW9EGytZiFfkxtJ987QWHD5S/Sx0rfChQm+XQM3GdH+VB+YBRkaOimpKxjpmgQL+KyR+DA4AA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -735,7 +618,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJQBOgA9Ch7NfVkAAA/lRyIeY2hjwmiCog+LN1q+h5A6B2/wyzcJe+Hx710MYP+1TqAAAA",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAA4APtFYpkwoJSOiMAgBABoJQBOgBDtKmRPP+3JY/T2YwAD+8c3IUQ8vDtKSzPSSFeRRpViErpb3BjqKrJQNqwCyUDYiAO91OCFwpjGU8u+HozFF1bop23lsCFFUceqNv3xiQAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -748,7 +631,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJQBOgA9Ch4f0oAAD+VHIh5jaGPeGjVSaiEhU7edx5P0dUTk5HQpLp2rqlzBCzo3YtGkEAAAA=",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYAA4APtFWpEwoJKOiMAgBABoJQBOmUABpuhLyHgBWQAAA/vHNyFEPLw69TyadJpE7Q0+KzbQpLievySvLIaAY7KLnEp5+0nbq2CDQhSGINgAj2oCGAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -761,7 +644,7 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAwAwCdASoYAA4APzmIuVQvKSWjMAgB4CcJYwAAetGMRqEAAP7p23hsbzrz6D4uWxFEXEAAAAA=",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDtKqN0Mw1QCQDAA/vHNyFEPJ3nK9NiHdH1F2mQbD74JObw5HViJPSTzap11gV3RWyJTrBacGhkL6j6VAvSHwzfMyr/0B8+FbDUs/EjteKpohxNuxhEwAAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -774,24 +657,11 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAwCdASoYAA4APzmIulQvKSWjMAgB4CcJYwC06B6Wc1nQ5jnDgAD+VHIFgzhfMORB8Wuaxtaz3X2NSsMAAA==",
+      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APtFWo0uoJKMhsAgBABoJagCdMoR4GCm3ZmEEpP0cn5NygAD+3nTs5M8WmF/IY6kTLs1J8/kI1ARGEhXXEwgg5hsjwuiXB0UuDPJj++tyU8YLjtiz7bHmWZcx1fKsAhRMZDGOZ/Pe5BcFWe5RWUxhDXC28IAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "ASSET_TODO:mongoose-anchor-sprite": {
-      "asset_id": "ASSET_TODO:mongoose-anchor-sprite",
-      "original_filename": "mongoose_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/mongoose_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/mongoose_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/mongoose_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABgAPxF+tlWsJ6SjKAgBgCIJaQDJTYv+cFYL1U7wKLPnbQGUAnYAAP7nEzuH7pBTuPAyR0YVw5Hu7JKmM+8RTTmig8g56OjXFwl6K+JY/M/+OOa8G9g42IedRS7YE9an4br2PA1D6tr19F5WkE2zye5iKsrOQfbgAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "ASSET_TODO:mongoose-scene-1-cobra-fight": {
@@ -800,7 +670,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoYAA4APzmIuVOvKSWisAgB4CcJYwCsABuBwl1L6Xb7IAD+VGZ1CZ3r80KXjFpDwZZtUBs4HOGpqFWwX5PcXPAA",
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdACHfr5VZ19gA/uerMdbdImm6hlQ13bQfRt8an52UnQXc+WUwE1rph0s5FIz3sdLZrig8pQAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -813,7 +683,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJYwAAW+nkJQqWAgAA/t5Z/o1szeahhxZIAQZpHh7dMdx39+PMXC7uS43VrEoSrMm3SYIiQAA=",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpq8C1uz6Q0EwAAP7xzchRDyEjvnDOy+kpZl05KS2YRuhESGTH6oPKUEEpGkgYlebtNVg0wkJfQ6x1ATmCfmMYZDp3AAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -826,24 +696,11 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAA4APzmGvFQvKSYjMAgB4CcJYwC06CHfqevNiSQAAP7eUwedOMSTSaBvxaR7N0aDX1KLEAEhzsgVRg189NVT/h/SkcjQAAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJZACdMoADTUDnMmgsdcS4AP7edOzlSAEm2w6FYBx28CAjH2kwMXvV62/Suq7m0sIY6gdupfJnWxov5oCW1hHiaZacfwSJhKEieNTkf8fgHBWuAeEm64FlAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "ASSET_TODO:monkey-anchor-sprite": {
-      "asset_id": "ASSET_TODO:monkey-anchor-sprite",
-      "original_filename": "monkey_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBQCdASoYABgAPxF6sVKsJ6QiqA1RgCIJaADJEYwF8ADhbHKKXoGmpGz/X17luirIbwAA/upmKpNqPM5nq/Q/QjMJJ8IfRh1mLO3GoymWOUBF7RgG+Zzyq11tiru0P8W95u0Br9F5oox+6eiXXh213dwy6tfp7+fyyZx07yB8AdYbWLfQSplSoGgal+Zy8hfEreTcYpQVK4ClCCcAAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "ASSET_TODO:monkey-and-wedge-scene": {
@@ -852,7 +709,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_and_wedge_scene_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_and_wedge_scene_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_and_wedge_scene_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACQAwCdASoYAA4APzmKulQvKaWjMAgB4CcJQBWABDqje1GRQpAAAP5S1jNy886QwIAcJj2fX1nj9HqiAQhz4CwpL8lsLtotRahV/5od12zUFOFh0ntEM3TIYExa9Vc3129QAA==",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuhL1hd1XM179AAD+8c3IUQ8vDr2B5u+lt178vo/93kfCVvt3lQsSP4tAJIQ6agZXvbDR79PqPpUGReTGfyo8yzADr8YPljCsMFqeaNg7GUAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -865,7 +722,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoYAA4APzmMu1SvKaYjMAgB4CcJQBOgBDqjjbJdxHIAAP5S9BG5tItqUeuH6cHpkZRtUSL/VWOOpoDHNnRD/1Bh3/W8jWGV7xKgA6FOGLglJqu7XFqh9CwSdAA=",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOgBDpKBLwp3v51tUCAAP7xzchRDyiDyIXdZ8ZKXdBEyoBlWWl+5aW3v4KCWKt0S3ZYVLKzXj2cqqB8sDl1omhgEIQRsoYfJuy3iIsN/t+fpAU7ZWGNUqY9BXwAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -878,24 +735,11 @@
       "full_webp": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoYAA4APzmIulOvKSWisAgB4CcJQBOgBDrfU5hD83sAAAD+UvQQZDpyqE6neI47TE7OuXv3pEZAxx61rG0SRSkCGLcBLdn7G3mOtZDm3yLKimST1qvCSTg6CPVFG4uAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuhL1hd1XM179AAD+8c3IUQ8vDr2B5u+lt178vo/93kfCVvt3lQsSP4tAJIQ6agZXvbDR79PqPpUGReTGfyo8yzADr8YPljCsMFqeaNg7GUAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
         "height": 1080
-      }
-    },
-    "ASSET_TODO:subuddhi-anchor-sprite": {
-      "asset_id": "ASSET_TODO:subuddhi-anchor-sprite",
-      "original_filename": "subuddhi_anchor_sprite.jpg",
-      "full_webp": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/subuddhi_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoYABgAPxFyslMsJiSisBgIAYAiCUAZdIIXkbNxWWGNgtvhcx4/V+cAAP7qdi9+ojd1ZlRB7CzUmT4HjRaXFpdJlpJSj3qpkZFqP4TyxRlZ3wbg0JwWsefxGtgFr3NG9ZgYa//VLYasgumkcNMhuGpK4JGWYH9GtGxGE1JB07g4vKVQyMAAAA==",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024
       }
     },
     "ASSET_TODO:lion-makers-scene-3-lion-awakens": {
@@ -904,7 +748,7 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_3_lion_awakens_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAA4APzmGuVOvKKWisAgB4CcJYwC7AB6JagWCJNxyboAA/ducn5IA4Cdd3XwwYI9ASYcVVmJ9rxnBH9G7QyiD1OGb34PAAAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDs3CHEOJmk14AAA/vHNyFEPKIPMJhw3LdH1GNgBVd/uaZgbsZxvD/qAgsK1hQXlQ/k1ug/k9G4mfUwWc6x61Og81YK860wj/rJqo2NGGKS1VRXAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -917,7 +761,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_croc_scene_1_jamun_tree_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBACdASoYAA4APzmGuVOvKSWisAgB4CcJZgC2+n+vBR/wHB8ryjo3/TXoAP6eyzJIaRpQTQafAVBoWSaDRNiVXLKXqJX37LLt81VY9M73YiLeUgQElA8GhFDXeCyoYlmhc4xbjZRiWOkOgAA=",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoADTpNB+s2Tc3PhgAD+8dQ83ZCoZP4usYxvDBsAWw1mLViavWJtv9iFAUuPjagOGFPkXmVCaMWosHD+roeT9FGDgAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -930,7 +774,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_croc_scene_2_river_confession_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APzmMu1SvKaYjMAgB4CcJYgCdIBmJ/gPIRhgGS79h44AA/ow8mrBPR/zh1ARJfrTUWD/Zh6O9x2L/QD7rYH81TcMLUVnRODzmQChPsopmL/GBW5A+Z3QY+WT3COL5H3DYAAA=",
+      "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4APtFYpEuoJSOhsAgBABoJYgCdMoMpAEmNF4aAAP7xzchLU8NebiSKPc/iId4Ct7Hv7VNbosZdFxOOhZqwb3F3stpxo8tZjMXgAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -943,7 +787,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_croc_scene_3_tree_escape_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYAA4APzmGuVQvKSWjMAgB4CcJZgCxDDfJ/gKNqdVDI8E90GAA/p7LGd6xe5sBe0ErbQ52/pR1TQdHu/GYhm31F14RugbXf0xRqAJg3UrKc5DTEnpclr6Fv5CnNfjO60DaKcIiwiWhZRR4aOAAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYgCdMoMxgEmf7u7D32PdQoAA/vHUPN9UycpYBZ1tXltvYPZ2+C5ic0og3rroClniqGIVI2kKapOzex8FIlL0iOsmDgAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -956,7 +800,7 @@
       "full_webp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.webp",
       "thumb_webp": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/turtle_geese_scene_1_parched_lake_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJZQAAUo7MDnygJaLaAAD+VGYc6TPpmC6jAxfZTWsRrSvq0cSBr7Ry0WFdzGwzWZ1I37oYAAA=",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtjTMVbUs8wgAA/vHNyFENx1rF+0+DfWwXuIgOHc0+qpJ7zBjWcT7/azUVamp3iT4ZzK77ViHlK4UtRrLwAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -969,7 +813,7 @@
       "full_webp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/turtle_geese_scene_2_airborne_flight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYwDCgBtrQimJCCOgAP5aVrwEV6vEn6R/ywxKxq50L3vbclBFuHNDYXgUzI+7nz+nchwqoz2/8OIILkUg0qqrsozhDOAA",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpfgQ9iS6lI6CAAP7xyd6hFWr9TeojNQTV/arN7qoYU00f+AlAxJ2WoSqCXDbEtHfofh+Z7l2SXXlW1HMUcAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -982,7 +826,7 @@
       "full_webp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.webp",
       "thumb_webp": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/turtle_geese_scene_3_fatal_fall_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYwAAV/wwPEYaeQvQIAD+Wla7/lnSHP2b/IZHD4zO+3t6lYoBv5giXHA70EGRn66UtFzm/34LRZKs72FfEruYQXAAAA==",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpmRt7SSO3LCJkAAD+8cneoRXfwaU81bapeS1NO58fWFIpE57afySLJc/slnyzXAbmMjvgp5xUiKko+8b6Q5xVJIAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -995,7 +839,7 @@
       "full_webp": "/assets/images/katha/variants/brahman_dream_scene_1_hanging_pot_full.webp",
       "thumb_webp": "/assets/images/katha/variants/brahman_dream_scene_1_hanging_pot_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/brahman_dream_scene_1_hanging_pot_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYwCdACHfgSoBaB/AAAD+wuQpIqZCrhToZPhxhaQ7HW3KzxXVmgAA",
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHfghTz7aaZUwAA/uerNGhIqm9vqq55ii+iRsIxRNqC1RiyfSjEwInPOuScZyKs3pxFgAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1008,7 +852,7 @@
       "full_webp": "/assets/images/katha/variants/brahman_dream_scene_2_vision_of_wealth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/brahman_dream_scene_2_vision_of_wealth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/brahman_dream_scene_2_vision_of_wealth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoYAA4APzmGuVQvKSWjMAgB4CcJQAAKVS7GYhvnNYOAAP6oqCwk18kjuyW0X+3HIF2QRedhCtUq2F9Gqcrzm8FHjAQGilR0xW3IyRAA",
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDv1rlbMcXR8IYAA/uerMdbdTZql0xjKos5DZ+KTlrB9G3xqfLEcwVRa+XS/HAA+qIr4FUQoHa0AAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1021,7 +865,7 @@
       "full_webp": "/assets/images/katha/variants/brahman_dream_scene_3_shattered_pot_full.webp",
       "thumb_webp": "/assets/images/katha/variants/brahman_dream_scene_3_shattered_pot_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/brahman_dream_scene_3_shattered_pot_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJYwCdACHfrDV3QAD+wtmVXdA9Cm3/yfjU94oft8xKNHLeAk68AAAA",
+      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHfgR1D5ZudwAD+56s0SPpiup9cRhC2yD6NvjU+WI5gqi18ul+MfJp6oq564KwAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1034,7 +878,7 @@
       "full_webp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.webp",
       "thumb_webp": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/three_fishes_scene_1_lotus_council_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APzmEuVOvKKWisAgB4CcJYgCdAB6JBOeASkfORGAA/lRyQBwp/UJgYVsKFBWWiJmEPV1OiC3YaaBrCCBSyd4dnhsuua4bVdUOD3gbIgByOZabUgAA",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdEf/gPIKtjLHLAwZvgAD+8c3IUQ3HWsX7XcuqrlJiBExViGrQBgzBPQqfotxVOWWjAkTEgjY9qDYcUVUcxCAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1047,7 +891,7 @@
       "full_webp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.webp",
       "thumb_webp": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/three_fishes_scene_2_night_channel_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJYgCdAB6GLk6V7Jb0AAD+VHIoIxzbUr+7VKMluyLKvxfgizus0GcZC5td/Vy7RQJwgYpVUFl0zEY1GUlNB9QAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYAA4ALplotFoiqCgoCACYSgC7Ef/geiDfQlRvQluBSblAAP72hWtLWTiDU0gcVckd2MCkTfDPfTG+jfF5aKAMWea1bCewh5VRxsCumQ80I/ho/u0FRGxJS8D/9PRIoY9pAAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1060,7 +904,7 @@
       "full_webp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.webp",
       "thumb_webp": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/three_fishes_scene_3_net_and_feigned_death_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoYAA4APzmGulOvKSWisAgB4CcJYgCw7B6GLMexiRMcgAD+VHIoIxzbUr5ylM67OHnCNq0DreyBtui+J6bzheZaEXFAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdEf/gPIKtmO6LGWVnAAD+8c3IUQ3HWsX7XHyVUT4+Jcp+xEupzXmWxWhiXAM4C0HGhmGRyIw80I2Pag2ATaxfxCAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1073,7 +917,7 @@
       "full_webp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crane_crab_scene_1_lake_tears_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA4APzmKu1SvKaYjMAgB4CcJYgCw/f/gNlGkmyG/CIhwAP5UciuFj21595cwYHAMIhi3r4QHGSQe1HmHcdT3iR6khDTGHj6ru4QIMQgOsAAA",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdEf/gPIKtk+q04rmegAD+8c3IUQ3HWsX7XjfMx6dfKTECJirE0ZGpzXmWuq1jSBj9c5lcX936iHT441m5dOn1l4AA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1086,7 +930,7 @@
       "full_webp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crane_crab_scene_2_bone_mountain_flight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APzmEuVOvKKWisAgB4CcJQBdgtQAub/65ktpJmgAA/lRyHmbBjOTy4LcrdCpSTlAKAPPNtXnoS212wl7OxZMEmE4ptZG2hkPwaQAAAA==",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJQBOmUABpvf6JJsPckSvfigAA/vHJ3qEWaB+jqWSdjniNUVzTcRPKGxu539vh+SV04vCCji2AACdH8GfYPsqA+PzGALewWZjNHWsZFXFHgAAA",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1099,7 +943,7 @@
       "full_webp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crane_crab_scene_3_pincer_retribution_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoYAA4APzmIu1QvKSYjMAgB4CcJQBdgA9GTMLPhYfcvgAD+VHIhh4SC0Gg9hL0+EHHpIbsaAInnm1l4Xh5Zd3j6gm61KwpG4RcwQ9zdxfAAAA==",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxQFlDNv39si1ZQAA/vHNyFEPLw7LlILN4h+9rloq1uInlDUkNlvye/zEKNVI2/ZKrQ8vi4LSOQv8fLunOx/Fmqdi022nbZkCKTawAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1112,7 +956,7 @@
       "full_webp": "/assets/images/katha/variants/donkey_scene_1_cucumber_feasting_full.webp",
       "thumb_webp": "/assets/images/katha/variants/donkey_scene_1_cucumber_feasting_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/donkey_scene_1_cucumber_feasting_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAgCdASoYAA4ALvmczmclLy8vDwD4SxgFYAKtW8gA/uv147P4J9jEEYqiP9s4aKOgVWbC7PcgZSG5rvdfxM3sqpcc4AAA",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpe2gnYwh/FzQ4AAP7wxBNNRlm4XjzDviAbnJd5jTYZF7hi1l0PvdAvyC3+/IkQymzDnAlw00ujZhV0cCPxF71gAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1125,7 +969,7 @@
       "full_webp": "/assets/images/katha/variants/donkey_scene_2_moonlit_braying_full.webp",
       "thumb_webp": "/assets/images/katha/variants/donkey_scene_2_moonlit_braying_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/donkey_scene_2_moonlit_braying_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYAA4APzmOvlOvKqcisAgB4CcJYwABHuq885qtAAD+8Mgcv7yXkR4HPtDBoC/cmU/A0M/MOH/1GVZP9xxXUnzlCRLmMngAAAA=",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAA4ALplotFoiqCgoCACYSygFtkIeBAE044/j8mh2UAD+9oVrBCBO/euVA7Skot0z3FMuDOvQw0Pt6gGbwkG8qZ3Pbt5RbTNkQYMSVbk10BmuXwbbPV4VEwQAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1138,7 +982,7 @@
       "full_webp": "/assets/images/katha/variants/donkey_scene_3_mortar_punishment_full.webp",
       "thumb_webp": "/assets/images/katha/variants/donkey_scene_3_mortar_punishment_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/donkey_scene_3_mortar_punishment_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAgCdASoYAA4ALvmczmclLy8vDwD4SxgFYAKtW8gA/uv14HnN+IKmneia1GhB7bRv/3/mN9xbBLJfwBMX8JMAAAA=",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJYgCdMoADTiD/HWNlbPrMgAD+3nTs5EwZ0TSSq7Z2UKD+bDRtBi1qKDYa3pC6P5hx1A7dSUU3UmkuFGqa3att1r9qsKeDSTn/JaLfXk/2eRBQnU4AAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1151,7 +995,7 @@
       "full_webp": "/assets/images/katha/variants/crows_scene_1_hollow_banyan_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crows_scene_1_hollow_banyan_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crows_scene_1_hollow_banyan_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJQBYdg8rI3XSW7BQAAP5URJEY/riPBrjcTGjKZOfCO7mo5TAzTGdI8pN13Xa+Hfit7PW4MGGtHJgzsjY9GB9mlwAAAA==",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpqHluTdlO7AUgAP7xzchRDy8O6fiPfh0nt/pSRCVknhoe7c5z30O0unMqc+OY5QNqY7UQkHASjAk/KaXgRD+4bJQosLoMq18bQr4AAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1164,7 +1008,7 @@
       "full_webp": "/assets/images/katha/variants/crows_scene_2_royal_necklace_drop_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crows_scene_2_royal_necklace_drop_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crows_scene_2_royal_necklace_drop_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoYAA4APzmIulQvKSWjMAgB4CcJQBfnA2YV2m6H6IAA/lRElGo9W1CWE4/Lz7ekQGXb4nhZD2ueqMq+3XHl3xFxiWsidYHSUD9vOAu9kMy/2YYj5gcwAA==",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJZACdMoADSd7LDSfapL4p4AD+8czTwxYimMbE7yBt/wvNbgfkuI/G6ynoE+Syg8ldFvv7UKyAiYaHsTvwvdAlKXn87fAAAAA=",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1177,7 +1021,7 @@
       "full_webp": "/assets/images/katha/variants/crows_scene_3_guards_slay_cobra_full.webp",
       "thumb_webp": "/assets/images/katha/variants/crows_scene_3_guards_slay_cobra_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/crows_scene_3_guards_slay_cobra_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYAA4APzmGulOvKSWisAgB4CcJQBYdg3FLfYFy5kgAAP5URJRqPVsmxw6wYwEYw/bU7ualUokrjS9Gu0a4dE2uWWp529pwMiN6PQIPMPCVcPQoZ2iUsAAA",
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABprbtZuWezlufywAD+8c1936D/uWr6CLLe92QwTQ2ZQRaP28MPYpzZ3s5FdDATrs2KT2iW7Lg32ESSY4uaF1PmAsxJVq0VYbM/zyPxsjtdoE7oA3GuHGkQvAAAAA==",
       "aspect_ratio": "16:9",
       "dimensions": {
         "width": 1920,
@@ -1187,51 +1031,13 @@
   },
   "images": [
     {
-      "asset_id": "ASSET_TODO:blue-jackal-anchor-sprite",
-      "image_name": "blue_jackal_anchor_sprite",
-      "original_filename": "blue_jackal_anchor_sprite.jpg",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024,
-        "original": {
-          "width": 1024,
-          "height": 1024
-        },
-        "full": {
-          "width": 1024,
-          "height": 1024
-        },
-        "thumb": {
-          "width": 200,
-          "height": 200
-        },
-        "lqip": {
-          "width": 24,
-          "height": 24
-        }
-      },
-      "full_webp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/blue_jackal_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/blue_jackal_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASoYABgAPxFusVCsJiSisBgMAYAiCWwAvVmLzG+sijgPPpjf7fgjX+QMS5UEtBoAAP7qcFZJya4hJipxhcrovhzOd57/iPoZCIzDfQE4Cjcw3sUa0kP2pY/29sj/19tRlMBlFxlE5caNsPBXny7dU62L68GRuxvKX1XjbzyoP47wKb05ymr/1pU+yYweYnbfMKRzYgXvK9WtIZecL0rO3pGTf3lb436a6I1bqN0j9H4PZQ3flfizc95Wrfsdf0wmyDhfhpCm/KxEeQAA",
-      "file_sizes": {
-        "original_kb": 429.46,
-        "full_webp_kb": 34.13,
-        "thumb_webp_kb": 4.63,
-        "full_jpg_kb": 83.66
-      },
-      "story_title": "Character Anchor Sprite",
-      "moment": "Anchor character sprite for blue-jackal-anchor-sprite"
-    },
-    {
       "asset_id": "ASSET_TODO:blue-jackal-scene-1-dyer-vat",
       "image_name": "blue_jackal_scene_1_dyer_vat",
       "original_filename": "blue_jackal_scene_1_dyer_vat.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1252,7 +1058,7 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoYAA4APxFysFCsJqSisAgBgCIJaACdAC0Lcp1OqLKgAP7t2Jot1QK20F5vefVcGHHvA0ziXbUUgRgFZDjRy3ZYmDmiuj+y/d/NizQDysgAAA==",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwC7ACHXjHRjiR8yf9AA/vDEE4iHm8Nl+t2+lqpEyQ3mZj3/OWyvaYAoeKq86nxdJ5RIPEJ2t/9ih8lxmwp3+PGHmyaec7sgjkQxQu3WQrV7uGoqORoAAAA=",
       "file_sizes": {
         "original_kb": 627.3,
         "full_webp_kb": 86.03,
@@ -1268,8 +1074,8 @@
       "original_filename": "blue_jackal_scene_2_forest_throne.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1290,7 +1096,7 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_2_forest_throne_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAA4APxFysFAsJqSisAgBgCIJbACsAB9qzeAEwTGCHvdkrKAA/sFMy2OSFqqxiUCycZcEGoxFcSneZSabOKMREW9aoXUTo/28C4Z17htHUZ/rk3fM2VKbwsAcdCMr0OR2kforSG17grcoQd92rf8xZQHeZt0CojekSJ9GT2ajsZ4AAAA=",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDxCqihFsoMRzhAA/vNxv6oh4G+6ukdkLCRRofiHHx7LWUU+n3Wsf29ITVttdAUrTRPEZjyxd/XWrbLPBLD2UD3j9O2o9MjMW6LAAA==",
       "file_sizes": {
         "original_kb": 880.18,
         "full_webp_kb": 175.32,
@@ -1306,8 +1112,8 @@
       "original_filename": "blue_jackal_scene_3_twilight_howl.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1328,7 +1134,7 @@
       "full_webp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.webp",
       "thumb_webp": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/blue_jackal_scene_3_twilight_howl_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA4APxFysFAsJqSisAgBgCIJbAC7ACDPJSKGVCO33GOAAAD+6doUUyjsshj4QNcuFmBq4BQKO0vw4+tsGczhUPD06E4eKXye5/BvxOnHkmlAMFH+Ze5ZPcAAAA==",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtE4sFMoIiWjmAEAGgllAJ0AIdpeyATY96vRUI0AAP7wxBNNRpA6+oIrEveFUGQ2zidGuXn3cdYOIl8TWH8k3X/yJEMpsw5wJb6vuDsEVZgcwy9wkwAAAA==",
       "file_sizes": {
         "original_kb": 790.72,
         "full_webp_kb": 123.46,
@@ -1339,51 +1145,13 @@
       "moment": "The blue jackal perched on his stone throne at purple twilight, lifting his muzzle toward the crescent moon in an instinctive howl, while surrounding lions and tigers stare with sudden fierce recognition."
     },
     {
-      "asset_id": "ASSET_TODO:hare-anchor-sprite",
-      "image_name": "hare_anchor_sprite",
-      "original_filename": "hare_anchor_sprite.jpg",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024,
-        "original": {
-          "width": 1024,
-          "height": 1024
-        },
-        "full": {
-          "width": 1024,
-          "height": 1024
-        },
-        "thumb": {
-          "width": 200,
-          "height": 200
-        },
-        "lqip": {
-          "width": 24,
-          "height": 24
-        }
-      },
-      "full_webp": "/assets/images/katha/variants/hare_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/hare_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/hare_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoYABgAPxF2slGsJySiqA1RgCIJQBdgAhwoAq3eXyL24se/jYV7TgAA/up7RQ1bCeyBeWxA/QECps5leOrJRV7FIZzwS64Kagl27RB03QQGCN+suD/dgG7MzzO4J7njEg1sZpp3jLDzpkL8BbC7PKd8aL5p8J5Gaw+IAA==",
-      "file_sizes": {
-        "original_kb": 317.21,
-        "full_webp_kb": 22.31,
-        "thumb_webp_kb": 3.53,
-        "full_jpg_kb": 66.69
-      },
-      "story_title": "Character Anchor Sprite",
-      "moment": "Anchor character sprite for hare-anchor-sprite"
-    },
-    {
       "asset_id": "ASSET_TODO:hare-lion-scene-1-forest-assembly",
       "image_name": "hare_lion_scene_1_forest_assembly",
       "original_filename": "hare_lion_scene_1_forest_assembly.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1404,7 +1172,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_1_forest_assembly_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoYAA4APxFysFAsJqSisAgBgCIJQBadA410PK+tx1d9ogdAAP7jW0kiZjkhZKINaxXnLKhygioypVP3V/fx6EYGJdrfjw2fclqZoVpxgitHZ9ExViSW1bhJtY8/Z1omHLHqyErTLDLcHnRbpg2p9bGfUDmuAA==",
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpxC/pyrATgwgMAAD+8c3IUQ8vELcEEA4ibnUk/L9Phxnx5bml+v6VNgV38G4SIaJ9BYJpoML04IAt6AA=",
       "file_sizes": {
         "original_kb": 855.54,
         "full_webp_kb": 160.03,
@@ -1420,8 +1188,8 @@
       "original_filename": "hare_lion_scene_2_cave_sunset.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1442,7 +1210,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_2_cave_sunset_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA4APxFysFAsJqSisAgBgCIJagCdABuoOydR6j2hIMuLYAD+6O4Q5fjMvWZWTGSAYN+J+G4zk2BSWj54wjxN/TBcr/lrnlyKmNtDro7PUK92B6AAAA==",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoMljEmV38IqvbK1zKkAAP7edOzk9JgmXTviVpiE3fgpjEWXJZxuigdupWdwe9IBawrbv90reCY64a4FFJhzRmL8AwKPs8U+tkQAAA==",
       "file_sizes": {
         "original_kb": 789.83,
         "full_webp_kb": 125.6,
@@ -1458,8 +1226,8 @@
       "original_filename": "hare_lion_scene_3_well_reflection.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1480,7 +1248,7 @@
       "full_webp": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_full.webp",
       "thumb_webp": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/hare_lion_scene_3_well_reflection_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoYAA4APxFysFAsJqSisAgBgCIJQAAIZI5zEdDpGKUgrUgA/txuYLc1ghhnTj3xElVcvIwnM6NBXg7+jjtlcqiMLZwWh+yAddcgwolGT+X50HEpNfWfhVF8rfBFeRemHySGUWH1mJt7jJIzZGFAAA==",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUABpxES1hqPJJLz6AAD+8c3IUQ8vDtVjXU2gKqmzFRmmWusbHSKh21B/vgNVb7wGuwU23zAV8387bMdha/xAggAA",
       "file_sizes": {
         "original_kb": 857.78,
         "full_webp_kb": 147.1,
@@ -1491,51 +1259,13 @@
       "moment": "The enraged lion perched on the stone rim of an ancient circular well, glaring down at his own mirrored reflection in the dark water right before his fatal plunge, while the tiny hare watches safely."
     },
     {
-      "asset_id": "ASSET_TODO:jackal-anchor-sprite",
-      "image_name": "jackal_anchor_sprite",
-      "original_filename": "jackal_anchor_sprite.jpg",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024,
-        "original": {
-          "width": 1024,
-          "height": 1024
-        },
-        "full": {
-          "width": 1024,
-          "height": 1024
-        },
-        "thumb": {
-          "width": 200,
-          "height": 200
-        },
-        "lqip": {
-          "width": 24,
-          "height": 24
-        }
-      },
-      "full_webp": "/assets/images/katha/variants/jackal_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/jackal_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/jackal_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBQCdASoYABgAPv1sqlArJiQit/qoAWAfiWIAuwHdFYLG4ANnFBjerWSDZ6f6F3UImTK2wAAA/u1CanD8vaaaKSxlWcx6FGO/f9JucVpogVKjvTXS5WAkD2ToaDv0F/HifBdLuxxa8kucIp+yOOrHMZDf/pGpY8AOj/oc+H48lkR2tg1CSswefhQo2Fx6kjSJCbsJie2UuH26yhCTT4lv6aS7um2q20J8eAAA",
-      "file_sizes": {
-        "original_kb": 376.85,
-        "full_webp_kb": 28.21,
-        "thumb_webp_kb": 4.42,
-        "full_jpg_kb": 81.88
-      },
-      "story_title": "Character Anchor Sprite",
-      "moment": "Anchor character sprite for jackal-anchor-sprite"
-    },
-    {
       "asset_id": "ASSET_TODO:jackal-drum-scene-1-fear-in-forest",
       "image_name": "jackal_drum_scene_1_fear_in_forest",
       "original_filename": "jackal_drum_scene_1_fear_in_forest.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1556,7 +1286,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_1_fear_in_forest_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACQBACdASoYAA4APxFysFAsJqSisAgBgCIJbACdMoRwACabZx6ZiXWnjJxkLwAA3hR4XaxmCgsJiLudCD4wQYtRvGifN1Hidqm1vMMu3Wa07uS6MvyN5Ky9cdm7Ll17UNz9VCj88oLmJMCG3Oxkqt0/Ulb8feaWjS/q+jZMqKxHSWCWnVyxZvIKiW3Btc1WhGxdx8yQrvM+4I4Pdfx5E7u7IzMdx3yLpW0AAA==",
+      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYAA4APtFWpEuoJKOhsAgBABoJZgCdMoMljEmTiWlSvhSDKG3X1cAA/t507OT03vclMKMYBIoMXiCeCemo+64Ia/VW9EGytZiFfkxtJ987QWHD5S/Sx0rfChQm+XQM3GdH+VB+YBRkaOimpKxjpmgQL+KyR+DA4AA=",
       "file_sizes": {
         "original_kb": 929.58,
         "full_webp_kb": 195.37,
@@ -1572,8 +1302,8 @@
       "original_filename": "jackal_drum_scene_2_creeping_approach.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1594,7 +1324,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_2_creeping_approach_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoYAA4APxFysFCsJqSisAgBgCIJZACdMoADT4vT08elmrucdgAA/ujGNeyWtmPWQfLKATMYhIsMfM2VIOSQ1rpi2IOBUkPyv67wKVNuXUV1tGvV0fzksho50jUaHwAA",
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAA4APtFYpkwoJSOiMAgBABoJQBOgBDtKmRPP+3JY/T2YwAD+8c3IUQ8vDtKSzPSSFeRRpViErpb3BjqKrJQNqwCyUDYiAO91OCFwpjGU8u+HozFF1bop23lsCFFUceqNv3xiQAA=",
       "file_sizes": {
         "original_kb": 860.66,
         "full_webp_kb": 170.02,
@@ -1610,8 +1340,8 @@
       "original_filename": "jackal_drum_scene_3_hollow_truth.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1632,7 +1362,7 @@
       "full_webp": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/jackal_drum_scene_3_hollow_truth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBACdASoYAA4APxFysFAsJqSisAgBgCIJbACsMoCGABpj37ZJkg+sAFOIAAD+3Nt4XLMesfloWjKTpN0JibfYwGFQQ/GfSEuZh7+Y+QZHorXe95x2u6ZxtKsh1hVMu7NF3P6VKhPcKHxmfdR87e7Ebmbvs/SQ1HwGoIGGHgDW6oAA",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYAA4APtFWpEwoJKOiMAgBABoJQBOmUABpuhLyHgBWQAAA/vHNyFEPLw69TyadJpE7Q0+KzbQpLievySvLIaAY7KLnEp5+0nbq2CDQhSGINgAj2oCGAA==",
       "file_sizes": {
         "original_kb": 845.07,
         "full_webp_kb": 157.93,
@@ -1648,8 +1378,8 @@
       "original_filename": "lion_makers_scene_1_skeleton.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1670,7 +1400,7 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_1_skeleton_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoYAA4APxFysFAsJqSisAgBgCIJbACsABk/qhv+qSYmiuebMlFrAAD+TlJkpvOc6Nkp99Rq15lX+F6hW1GA2SW5FcuIkYZbe7ZSI8oY9cn9RYFFq7DFMudYjhZVeQIwXv8fJvf8v4iuOALSwZwbfxFwDgE16IWVpK0yIRiLgAA=",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDtKqN0Mw1QCQDAA/vHNyFEPJ3nK9NiHdH1F2mQbD74JObw5HViJPSTzap11gV3RWyJTrBacGhkL6j6VAvSHwzfMyr/0B8+FbDUs/EjteKpohxNuxhEwAAAA",
       "file_sizes": {
         "original_kb": 938.51,
         "full_webp_kb": 203.56,
@@ -1686,8 +1416,8 @@
       "original_filename": "lion_makers_scene_2_breath_of_life.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1708,7 +1438,7 @@
       "full_webp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.webp",
       "thumb_webp": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/lion_makers_scene_2_breath_of_life_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA4APxFysFAsJqSisAgBgCIJagC/OBu06b0m8e6ypsDyIAD+6demSpnGiD2oi4+BjxvvT75KSN2tvrYgE/wvrl5M1LvxMSUARIT5FinKTHif1/qLIqoMD1zZzM/U1eXH+VDKM2AAAA==",
+      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APtFWo0uoJKMhsAgBABoJagCdMoR4GCm3ZmEEpP0cn5NygAD+3nTs5M8WmF/IY6kTLs1J8/kI1ARGEhXXEwgg5hsjwuiXB0UuDPJj++tyU8YLjtiz7bHmWZcx1fKsAhRMZDGOZ/Pe5BcFWe5RWUxhDXC28IAAAA==",
       "file_sizes": {
         "original_kb": 830.65,
         "full_webp_kb": 148.86,
@@ -1719,51 +1449,13 @@
       "moment": "Subuddhi clinging safely to a thick banyan branch high above, looking down with sharp urgency as the third scholar breathes vital sparks into the lion's nostrils."
     },
     {
-      "asset_id": "ASSET_TODO:mongoose-anchor-sprite",
-      "image_name": "mongoose_anchor_sprite",
-      "original_filename": "mongoose_anchor_sprite.jpg",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024,
-        "original": {
-          "width": 1024,
-          "height": 1024
-        },
-        "full": {
-          "width": 1024,
-          "height": 1024
-        },
-        "thumb": {
-          "width": 200,
-          "height": 200
-        },
-        "lqip": {
-          "width": 24,
-          "height": 24
-        }
-      },
-      "full_webp": "/assets/images/katha/variants/mongoose_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/mongoose_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/mongoose_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABgAPxF+tlWsJ6SjKAgBgCIJaQDJTYv+cFYL1U7wKLPnbQGUAnYAAP7nEzuH7pBTuPAyR0YVw5Hu7JKmM+8RTTmig8g56OjXFwl6K+JY/M/+OOa8G9g42IedRS7YE9an4br2PA1D6tr19F5WkE2zye5iKsrOQfbgAA==",
-      "file_sizes": {
-        "original_kb": 380.36,
-        "full_webp_kb": 23.62,
-        "thumb_webp_kb": 3.0,
-        "full_jpg_kb": 66.02
-      },
-      "story_title": "Character Anchor Sprite",
-      "moment": "Anchor character sprite for mongoose-anchor-sprite"
-    },
-    {
       "asset_id": "ASSET_TODO:mongoose-scene-1-cobra-fight",
       "image_name": "mongoose_scene_1_cobra_fight",
       "original_filename": "mongoose_scene_1_cobra_fight.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1784,7 +1476,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_1_cobra_fight_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoYAA4APxFysFAsJqSisAgBgCIJZgCdMoR4PoACqyyWPF78zcPQAP7SRWWkM1+Roj08/1dn62LKeDwMlxcMiVf0O6qTzMhp+51JzA5qTKz9eaSGB5qvG0YV6dvswe80w/CC7cIbBVMURQSeAAA=",
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdACHfr5VZ19gA/uerMdbdImm6hlQ13bQfRt8an52UnQXc+WUwE1rph0s5FIz3sdLZrig8pQAA",
       "file_sizes": {
         "original_kb": 673.45,
         "full_webp_kb": 106.69,
@@ -1800,8 +1492,8 @@
       "original_filename": "mongoose_scene_2_bloody_threshold.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1822,7 +1514,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_2_bloody_threshold_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoYAA4APxFysFAsJqSisAgBgCIJbACdMoBOABz4Je02bfmC4gynaAD5ALua9PJ+J25q2/HL9uffmSNzxSrlCWehCpETyEsc0Dbk3OyOmhKHc6jZIgBxUYr30mtNyOVfuA09slhr1fiChW287b+kjOby32fCJQcjxnDGFZJ703Dah5vU+zTDLECkaHUxn2LFprXB8nI+u+UAAA==",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOmUABpq8C1uz6Q0EwAAP7xzchRDyEjvnDOy+kpZl05KS2YRuhESGTH6oPKUEEpGkgYlebtNVg0wkJfQ6x1ATmCfmMYZDp3AAAA",
       "file_sizes": {
         "original_kb": 656.28,
         "full_webp_kb": 98.57,
@@ -1838,8 +1530,8 @@
       "original_filename": "mongoose_scene_3_grief_and_truth.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1860,7 +1552,7 @@
       "full_webp": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_full.webp",
       "thumb_webp": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/mongoose_scene_3_grief_and_truth_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APxFysFAsJqSisAgBgCIJaACdMoACZfMwzteDUpxx9AAA/tJFZaQzX5GiPTz/V2ekQs8xYFnZ18mQeGQ2S15S3HeEnLsybMn6wvWMJjRlGBSHLTvIP+g23h0Nj6AuAC8AAAA=",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJZACdMoADTUDnMmgsdcS4AP7edOzlSAEm2w6FYBx28CAjH2kwMXvV62/Suq7m0sIY6gdupfJnWxov5oCW1hHiaZacfwSJhKEieNTkf8fgHBWuAeEm64FlAAA=",
       "file_sizes": {
         "original_kb": 738.32,
         "full_webp_kb": 98.65,
@@ -1871,51 +1563,13 @@
       "moment": "The grief-stricken mother collapsed on the floor beside the cradle, weeping in bitter remorse beside the broken water jar shards, smiling unharmed baby, and dead severed cobra."
     },
     {
-      "asset_id": "ASSET_TODO:monkey-anchor-sprite",
-      "image_name": "monkey_anchor_sprite",
-      "original_filename": "monkey_anchor_sprite.jpg",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024,
-        "original": {
-          "width": 1024,
-          "height": 1024
-        },
-        "full": {
-          "width": 1024,
-          "height": 1024
-        },
-        "thumb": {
-          "width": 200,
-          "height": 200
-        },
-        "lqip": {
-          "width": 24,
-          "height": 24
-        }
-      },
-      "full_webp": "/assets/images/katha/variants/monkey_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/monkey_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/monkey_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBQCdASoYABgAPxF6sVKsJ6QiqA1RgCIJaADJEYwF8ADhbHKKXoGmpGz/X17luirIbwAA/upmKpNqPM5nq/Q/QjMJJ8IfRh1mLO3GoymWOUBF7RgG+Zzyq11tiru0P8W95u0Br9F5oox+6eiXXh213dwy6tfp7+fyyZx07yB8AdYbWLfQSplSoGgal+Zy8hfEreTcYpQVK4ClCCcAAA==",
-      "file_sizes": {
-        "original_kb": 405.74,
-        "full_webp_kb": 27.43,
-        "thumb_webp_kb": 4.12,
-        "full_jpg_kb": 74.26
-      },
-      "story_title": "Character Anchor Sprite",
-      "moment": "Anchor character sprite for monkey-anchor-sprite"
-    },
-    {
       "asset_id": "ASSET_TODO:monkey-and-wedge-scene",
       "image_name": "monkey_and_wedge_scene",
       "original_filename": "monkey_and_wedge_scene.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1936,7 +1590,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_and_wedge_scene_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_and_wedge_scene_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_and_wedge_scene_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoYAA4APxFysFAsJqSisAgBgCIJbACdACIbzyyDlLY12jqNzLIAAP7R3f+Qod4XS05ZXw2j8FX13vMHR09KNhUhbcet0fOkH8XgO/gLBJIx5yYic2U/Y9webciI0ppqu1IqbKTH7LG1MlNxqBdQhiRFeqL9AeMZHt9ZkJRF3t5MEHniaYO10w+/HOEKKRLEgMLk8AAA",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuhL1hd1XM179AAD+8c3IUQ8vDr2B5u+lt178vo/93kfCVvt3lQsSP4tAJIQ6agZXvbDR79PqPpUGReTGfyo8yzADr8YPljCsMFqeaNg7GUAA",
       "file_sizes": {
         "original_kb": 800.59,
         "full_webp_kb": 137.54,
@@ -1952,8 +1606,8 @@
       "original_filename": "monkey_wedge_scene_1_noon_break.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -1974,7 +1628,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_wedge_scene_1_noon_break_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoYAA4APxFysFAsJqSisAgBgCIJYgCsABufajqKFffQX7gccAD+0FPkZkYQ/q75qT0kK6uihF6rD/PboWvww1IKB31mkwNtKfk+YF8mMQMXHYlhwToB2BBpSq6Mx4JLgXttVmeSc6N4wzPkqhsa3MIUCTc7h2j09AAAAA==",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOgBDpKBLwp3v51tUCAAP7xzchRDyiDyIXdZ8ZKXdBEyoBlWWl+5aW3v4KCWKt0S3ZYVLKzXj2cqqB8sDl1omhgEIQRsoYfJuy3iIsN/t+fpAU7ZWGNUqY9BXwAAAA=",
       "file_sizes": {
         "original_kb": 853.18,
         "full_webp_kb": 139.97,
@@ -1990,8 +1644,8 @@
       "original_filename": "monkey_wedge_scene_3_log_snaps.jpg",
       "aspect_ratio": "16:9",
       "dimensions": {
-        "width": 1280,
-        "height": 720,
+        "width": 1920,
+        "height": 1080,
         "original": {
           "width": 1376,
           "height": 768
@@ -2012,7 +1666,7 @@
       "full_webp": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_full.webp",
       "thumb_webp": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_thumb.webp",
       "full_jpg": "/assets/images/katha/variants/monkey_wedge_scene_3_log_snaps_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA4APxFysFAsJqSisAgBgCIJZgC7ACG+560ZldCVpiHk+IAA/qL1PqCkogOOabFGACu0ufO1Si9uzbxDQtznlMBjhZOLm0OR9VggbkY5QEDnUF7203vAHaBr9hoHOPbGMbxDUJFBFPtnYaLBQSBdHx8AaHd3Ureo1CHC/R+a4pYsacAAAA==",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuhL1hd1XM179AAD+8c3IUQ8vDr2B5u+lt178vo/93kfCVvt3lQsSP4tAJIQ6agZXvbDR79PqPpUGReTGfyo8yzADr8YPljCsMFqeaNg7GUAA",
       "file_sizes": {
         "original_kb": 929.07,
         "full_webp_kb": 172.24,
@@ -2021,44 +1675,6 @@
       },
       "story_title": "",
       "moment": "The acacia wooden wedge popping free with flying splinters as the massive timber trunk slams shut, while the monkey troop scatters in alarm."
-    },
-    {
-      "asset_id": "ASSET_TODO:subuddhi-anchor-sprite",
-      "image_name": "subuddhi_anchor_sprite",
-      "original_filename": "subuddhi_anchor_sprite.jpg",
-      "aspect_ratio": "1:1",
-      "dimensions": {
-        "width": 1024,
-        "height": 1024,
-        "original": {
-          "width": 1024,
-          "height": 1024
-        },
-        "full": {
-          "width": 1024,
-          "height": 1024
-        },
-        "thumb": {
-          "width": 200,
-          "height": 200
-        },
-        "lqip": {
-          "width": 24,
-          "height": 24
-        }
-      },
-      "full_webp": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.webp",
-      "thumb_webp": "/assets/images/katha/variants/subuddhi_anchor_sprite_thumb.webp",
-      "full_jpg": "/assets/images/katha/variants/subuddhi_anchor_sprite_full.jpg",
-      "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoYABgAPxFyslMsJiSisBgIAYAiCUAZdIIXkbNxWWGNgtvhcx4/V+cAAP7qdi9+ojd1ZlRB7CzUmT4HjRaXFpdJlpJSj3qpkZFqP4TyxRlZ3wbg0JwWsefxGtgFr3NG9ZgYa//VLYasgumkcNMhuGpK4JGWYH9GtGxGE1JB07g4vKVQyMAAAA==",
-      "file_sizes": {
-        "original_kb": 370.43,
-        "full_webp_kb": 30.91,
-        "thumb_webp_kb": 3.79,
-        "full_jpg_kb": 72.99
-      },
-      "story_title": "Character Anchor Sprite",
-      "moment": "Anchor character sprite for subuddhi-anchor-sprite"
     }
   ]
 }

@@ -1,16 +1,15 @@
-# Project Scope & Overview: ANVAY (અન્વય)
+# Project Scope & Overview: ANVAY Story World (અન્વય કથા વિશ્વ)
 
 ---
 
 ## 1. Executive Summary & Vision
 
-**ANVAY (અન્વય)** is a devotional digital platform dedicated to preserving, structuring, and delivering authentic Indian devotional literature (Bhajans, Aartis, Stotras, Chalisas, Thaals, Mantras, etc.). 
+**ANVAY Story World (અન્વય કથા વિશ્વ)** is a dedicated Indian storytelling platform preserving and delivering illustrated, public-domain classical tales (**Panchatantra**, **Jataka Tales**, **Vikram & Betaal**, and **Hitopadesha**) in **Gujarati, Hindi, and English**.
 
-While existing lyrics platforms often suffer from poor text quality, aggressive advertising, and copyright uncertainties, **ANVAY** is designed as a **sacred-text-first platform** prioritizing:
-* **Accuracy and Authenticity** over sheer volume.
-* **Rigorous Copyright and Provenance Gates** (only verified public-domain or openly licensed works).
-* **Bilingual/Multi-script Accessibility** (native Gujarati script alongside standardized Gujlish transliteration, and multi-language support).
-* **Modern, Distraction-Free User Experience** on mobile devices.
+* **Source-Grounded Authenticity:** Public-domain retellings with documented provenance.
+* **Unified 16:9 Visual Storytelling:** Paper-cutout widescreen scene illustrations for every story segment.
+* **Multilingual Accessibility:** Instant switching across Gujarati, Hindi, and English.
+* **Distraction-Free & Ad-Free:** Clean vertical reader on mobile and interactive Story World portal on web.
 
 ---
 

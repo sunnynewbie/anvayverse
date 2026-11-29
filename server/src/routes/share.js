@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { getDb, getCollectionName } = require('../db');
+const { connect, getDb, getCollectionName } = require('../db');
 const { buildLocalizedLabel, transliterate } = require('../services/transliterator');
 
 // In-memory cache for local pack works (instant fallback if MongoDB is cold/offline)
@@ -34,13 +34,70 @@ function loadLocalPacks() {
 }
 
 /**
- * Find work by slug with robust fallback: DB -> Local JSON Packs
+ * Maps a Katha story + its segments into the shape expected by share metadata / web fallback.
+ */
+async function findKathaStoryAsWork(db, slug) {
+  const story = await db.collection('katha_stories').findOne({
+    $or: [{ slug }, { _id: slug }],
+  });
+  if (!story) return null;
+
+  const segments = await db.collection('katha_segments')
+    .find({ storyId: story._id })
+    .sort({ sequenceNumber: 1 })
+    .toArray();
+
+  const extractLangText = (locBlocks, lang) => {
+    const blocks = Array.isArray(locBlocks?.[lang]) ? locBlocks[lang] : [];
+    return blocks.map(b => b && b.text).filter(Boolean).join('\n');
+  };
+
+  const stanzas = segments.map((seg, i) => {
+    const loc = seg.localizedBlocks || {};
+    const gu = extractLangText(loc, 'gu') || extractLangText(loc, 'en');
+    const hi = extractLangText(loc, 'hi');
+    const en = extractLangText(loc, 'en');
+    return {
+      order: typeof seg.sequenceNumber === 'number' ? seg.sequenceNumber : i + 1,
+      label: {
+        gu: seg.titleGu || `ભાગ ${i + 1}`,
+        en: seg.titleEn || `Scene ${i + 1}`,
+      },
+      text: gu,
+      textDeva: hi,
+      iast: en,
+    };
+  });
+
+  return {
+    slug: story.slug || story._id,
+    title: {
+      gu: story.titleGu || story.titleEn || '',
+      en: story.titleEn || story.titleGu || '',
+      gujlish: story.titleEn || '',
+    },
+    title_en: story.titleEn || '',
+    deityId: story.universeId || 'katha',
+    formId: 'katha',
+    stanzas,
+  };
+}
+
+/**
+ * Find story/work by slug with robust fallback: KATHA DB -> Works DB -> Local JSON Packs
  */
 async function findWorkBySlug(slug) {
-  // 1. Try DB first
+  // 1. Try DB first (KATHA stories, then legacy works)
   try {
-    const db = getDb();
+    let db = getDb();
+    if (!db) {
+      await connect();
+      db = getDb();
+    }
     if (db) {
+      const kathaWork = await findKathaStoryAsWork(db, slug);
+      if (kathaWork) return kathaWork;
+
       const collName = getCollectionName('works');
       const work = await db.collection(collName).findOne({ slug });
       if (work) return work;
@@ -133,7 +190,7 @@ async function renderWebFallback(req, res) {
 <body>
   <div class="card">
     <h1>કૃતિ મળી નથી (Content Not Found)</h1>
-    <p>The sacred work you are looking for is unavailable or has moved.</p>
+    <p>The story you are looking for is unavailable or has moved.</p>
     <p><a href="/">Go to ANVAY Home</a></p>
   </div>
 </body>
@@ -422,7 +479,7 @@ async function renderWebFallback(req, res) {
     </div>
 
     <footer>
-      <span>અન્વય (ANVAY)</span> &bull; Sacred Devotional Gujarati Wisdom &bull; anvay.app
+      <span>અન્વય કથા વિશ્વ (ANVAY Story World)</span> &bull; Illustrated Indian Classics &bull; anvay.app
     </footer>
   </div>
 </body>
@@ -502,7 +559,7 @@ async function getShareMetadata(req, res) {
       links: {
         webUrl,
         deepLinkUrl,
-        downloadApkUrl: `${baseUrl}/downloads/anvay-v0.6.apk`,
+        downloadApkUrl: `${baseUrl}/download?arch=arm64`,
       },
       shareCaption,
     });
