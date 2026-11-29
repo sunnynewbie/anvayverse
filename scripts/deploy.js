@@ -22,7 +22,7 @@ const vercelJsonPath = path.join(rootDir, 'vercel.json');
 const indexHtmlPath = path.join(rootDir, 'public', 'index.html');
 const appJsPath = path.join(rootDir, 'public', 'js', 'app.js');
 const downloadsDir = path.join(rootDir, 'public', 'downloads');
-const gitRepoUrl = 'https://github.com/sunnynewbie/bhaktivani';
+const gitRepoUrl = 'https://github.com/sunnynewbie/anvayverse';
 
 function readJson(filePath, defaultValue = null) {
   if (!fs.existsSync(filePath)) return defaultValue;
@@ -292,7 +292,7 @@ console.log(`  Updated pubspec.yaml -> version: ${semver3Parts}+${nextBuildNumbe
 console.log(`\n[2/5] Building Release APKs with Flutter (Multi-APK Split-per-ABI + Universal)...`);
 
 // First build split-per-ABI for small download size
-const splitBuildCmd = 'flutter build apk --split-per-abi';
+const splitBuildCmd = 'flutter build apk --split-per-abi --android-skip-build-dependency-validation';
 console.log(`  Running ABI Split: "${splitBuildCmd}" in ${appDir}`);
 try {
   execSync(splitBuildCmd, { cwd: appDir, stdio: 'inherit' });
@@ -302,7 +302,7 @@ try {
 }
 
 // Next build universal release APK
-const universalBuildCmd = 'flutter build apk --release';
+const universalBuildCmd = 'flutter build apk --release --android-skip-build-dependency-validation';
 console.log(`  Running Universal: "${universalBuildCmd}" in ${appDir}`);
 try {
   execSync(universalBuildCmd, { cwd: appDir, stdio: 'inherit' });
