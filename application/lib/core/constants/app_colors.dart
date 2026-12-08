@@ -72,4 +72,26 @@ enum ReaderTheme {
   final Color background;
   final Color text;
   final Color accent;
+
+  /// Cards and buttons on this page colour.
+  Color get surface => switch (this) {
+        paper => AppColors.card,
+        sepia => const Color(0xFFF5EAD3),
+        night => AppColors.nightCard,
+      };
+
+  Color get line => switch (this) {
+        paper => AppColors.line,
+        sepia => AppColors.lineStrong,
+        night => AppColors.nightLine,
+      };
+
+  Color get muted => switch (this) {
+        paper => AppColors.muted,
+        sepia => const Color(0xFF5E4A35),
+        night => const Color(0xFFBFAE97),
+      };
+
+  /// Forest, lightened where the page is dark.
+  Color get success => this == night ? AppColors.forestOnDark : AppColors.forest;
 }

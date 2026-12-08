@@ -58,9 +58,11 @@ class PrimaryPillButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.icon,
+    this.trailingIcon,
     this.height = 48,
   });
 
+  final Widget? trailingIcon;
   final String label;
   final VoidCallback? onPressed;
   final Widget? icon;
@@ -80,7 +82,7 @@ class PrimaryPillButton extends StatelessWidget {
         shape: const StadiumBorder(),
         textStyle: AppTypography.body(16, weight: FontWeight.w700, height: 1.2),
       ),
-      child: _PillContent(label: label, icon: icon),
+      child: _PillContent(label: label, icon: icon, trailingIcon: trailingIcon),
     );
   }
 }
@@ -120,7 +122,9 @@ class OutlinePillButton extends StatelessWidget {
 }
 
 class _PillContent extends StatelessWidget {
-  const _PillContent({required this.label, this.icon});
+  const _PillContent({required this.label, this.icon, this.trailingIcon});
+
+  final Widget? trailingIcon;
 
   final String label;
   final Widget? icon;
@@ -133,6 +137,7 @@ class _PillContent extends StatelessWidget {
       children: [
         if (icon != null) ...[icon!, const SizedBox(width: 8)],
         Flexible(child: Text(label, textAlign: TextAlign.center)),
+        if (trailingIcon != null) ...[const SizedBox(width: 6), trailingIcon!],
       ],
     );
   }

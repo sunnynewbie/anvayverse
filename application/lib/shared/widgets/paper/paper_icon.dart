@@ -12,14 +12,29 @@ abstract final class PaperIcons {
       'M4 7h10M18 7h2M4 17h4M12 17h8M14 4v6M8 14v6';
   static const String chevronRight = 'M9 6l6 6-6 6';
   static const String play = 'M7 4l13 8-13 8z';
+  static const String pause = 'M5 4h5v16H5zM14 4h5v16h-5z';
+  static const String close = 'M6 6l12 12M18 6L6 18';
+  static const String share =
+      'M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5';
+  static const String expand = 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5';
+  static const String chevronLeft = 'M15 6l-6 6 6 6';
+  static const String arrowRight = 'M5 12h14M13 6l6 6-6 6';
+  static const String checkCircle =
+      'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.5l2.5 2.5L16 9.5';
+  static const String question =
+      'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3L12 12.8v1.2M12 17v.01';
+  static const String headphones =
+      'M4 15v-3a8 8 0 0 1 16 0v3M3 15.5a1.5 1.5 0 0 1 1.5-1.5H7v6H4.5A1.5 1.5 0 0 1 3 18.5z'
+      'M21 15.5a1.5 1.5 0 0 0-1.5-1.5H17v6h2.5a1.5 1.5 0 0 0 1.5-1.5z';
 }
 
 /// Draws one [PaperIcons] path with a weight-2 stroke. Size and colour come
 /// from the surrounding [IconTheme] unless given.
 class PaperIcon extends StatelessWidget {
-  const PaperIcon(this.data, {super.key, this.size, this.color});
+  const PaperIcon(this.data, {super.key, this.size, this.color, this.filled = false});
 
   final String data;
+  final bool filled;
   final double? size;
   final Color? color;
 
@@ -30,23 +45,26 @@ class PaperIcon extends StatelessWidget {
     return SizedBox.square(
       dimension: side,
       child: CustomPaint(
-        painter: _PaperIconPainter(data, color ?? theme.color ?? Colors.black),
+        painter: _PaperIconPainter(data, color ?? theme.color ?? Colors.black, filled),
       ),
     );
   }
 }
 
 class _PaperIconPainter extends CustomPainter {
-  _PaperIconPainter(this.data, this.color);
+  _PaperIconPainter(this.data, this.color, this.filled);
 
   final String data;
   final Color color;
+  final bool filled;
 
   @override
   void paint(Canvas canvas, Size size) {
     canvas.scale(size.width / 24, size.height / 24);
+    final path = parsePaperPath(data);
+    if (filled) canvas.drawPath(path, Paint()..color = color);
     canvas.drawPath(
-      parsePaperPath(data),
+      path,
       Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = 2
@@ -58,7 +76,7 @@ class _PaperIconPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_PaperIconPainter old) =>
-      old.data != data || old.color != color;
+      old.data != data || old.color != color || old.filled != filled;
 }
 
 /// Parses the SVG path commands the icons use: M, L, H, V, A and Z, in

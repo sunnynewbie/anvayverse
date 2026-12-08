@@ -119,6 +119,15 @@ void main() {
       PaperIcons.settings,
       PaperIcons.chevronRight,
       PaperIcons.play,
+      PaperIcons.pause,
+      PaperIcons.close,
+      PaperIcons.share,
+      PaperIcons.expand,
+      PaperIcons.chevronLeft,
+      PaperIcons.arrowRight,
+      PaperIcons.checkCircle,
+      PaperIcons.question,
+      PaperIcons.headphones,
     ]) {
       final bounds = parsePaperPath(data).getBounds();
       expect(bounds.left, greaterThanOrEqualTo(0), reason: data);
