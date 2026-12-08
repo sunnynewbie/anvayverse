@@ -20,15 +20,6 @@ class ApiEndpoints {
   }
 
   // Endpoints
-  static const String health = '/api/health';
-  static const String works = '/api/works';
-  static const String deities = '/api/deities';
-  static const String forms = '/api/forms';
-  static const String occasions = '/api/occasions';
-  static const String rightsRegister = '/api/rightsRegister';
-  static const String contentVersions = '/api/contentVersions';
-  static const String mediaAssets = '/api/media_assets';
-  static const String languages = '/api/languages';
   static const String events = '/api/events';
   static const String shieldHandshake = '/api/shield/handshake';
 
@@ -46,16 +37,6 @@ class ApiEndpoints {
     return Uri.encodeComponent(sanitized);
   }
 
-  static String workBySlug(String slug) => '/api/works/${sanitizePathSegment(slug)}';
-  static String deityById(String id) => '/api/deities/${sanitizePathSegment(id)}';
-  static String formById(String id) => '/api/forms/${sanitizePathSegment(id)}';
-  static String occasionById(String id) => '/api/occasions/${sanitizePathSegment(id)}';
-  static String rightsBySlug(String slug) => '/api/rightsRegister/${sanitizePathSegment(slug)}';
-  static String mediaAssetById(String id) => '/api/media_assets/${sanitizePathSegment(id)}';
-  static String deityRawSources(String id) => '/api/deities/${sanitizePathSegment(id)}/raw_sources';
-  static String formRawSources(String id) => '/api/forms/${sanitizePathSegment(id)}/raw_sources';
-  static String languageByCode(String code) => '/api/languages/${sanitizePathSegment(code)}';
-  static String languageTranslations(String code) => '/api/languages/${sanitizePathSegment(code)}/translations';
 
   // KATHA Dynamic Parameterized Routes
   static String kathaUniverseById(String id) => '/api/katha/universes/${sanitizePathSegment(id)}';

@@ -11,7 +11,7 @@ import 'package:bhaktivaani/features/katha/domain/entities/bookmark.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/report.dart';
 import 'package:bhaktivaani/features/katha/data/datasources/katha_local_datasource.dart';
-import 'package:bhaktivaani/features/katha/data/datasources/katha_mock_data.dart';
+import '../../helpers/katha_mock_data.dart';
 import 'package:bhaktivaani/features/katha/data/datasources/katha_remote_datasource.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_impl.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_home_usecase.dart';

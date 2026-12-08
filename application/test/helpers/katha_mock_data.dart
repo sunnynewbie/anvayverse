@@ -1,8 +1,8 @@
-import '../../domain/entities/content_block.dart';
-import '../../domain/entities/segment.dart';
-import '../../domain/entities/source.dart';
-import '../../domain/entities/story.dart';
-import '../../domain/entities/universe.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/source.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/universe.dart';
 
 abstract final class KathaMockData {
   static const List<KathaSource> valmikiRamayanaSources = [

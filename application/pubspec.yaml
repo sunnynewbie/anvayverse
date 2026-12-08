@@ -12,16 +12,12 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  intl: ^0.20.2
-  cupertino_icons: ^1.0.8
   flutter_bloc: ^8.1.6
   equatable: ^2.0.7
   get_it: ^8.0.3
   shared_preferences: ^2.3.5
   go_router: ^18.1.1
   dio: ^5.11.1
-  crypto: ^3.0.6
-  encrypt: ^5.0.3
   secure_api_shield:
     path: ../packages/secure_api_shield
   cached_network_image: ^3.4.1
@@ -40,14 +36,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  generate: true
 
   assets:
     - assets/images/branding/
-    - assets/images/deities/
-    - assets/images/heroes/
-    - assets/images/reader/
-    - assets/images/works/
     - assets/fonts/OFL-Fraunces.txt
     - assets/fonts/OFL-Mukta.txt
     - assets/fonts/OFL-MuktaVaani.txt
