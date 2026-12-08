@@ -287,6 +287,12 @@ pubspec = pubspec.replace(/^version:\s*.*$/m, `version: ${semver3Parts}+${nextBu
 fs.writeFileSync(pubspecPath, pubspec, 'utf8');
 console.log(`  Updated pubspec.yaml -> version: ${semver3Parts}+${nextBuildNumber}`);
 
+// The version shown in Settings.
+const appInfoPath = path.join(appDir, 'lib', 'core', 'constants', 'app_info.dart');
+const appInfo = fs.readFileSync(appInfoPath, 'utf8');
+const shortVersion = semver3Parts.split('.').slice(0, 2).join('.');
+fs.writeFileSync(appInfoPath, appInfo.replace(/(appVersionShort = ')[^']*/, `$1${shortVersion}`), 'utf8');
+
 // 2. Build Release APKs (Split-per-ABI + Universal)
 console.log(`\n[2/5] Building Release APKs with Flutter (Multi-APK Split-per-ABI + Universal)...`);
 
