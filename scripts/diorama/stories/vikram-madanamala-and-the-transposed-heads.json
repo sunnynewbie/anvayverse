@@ -1,0 +1,79 @@
+[
+  {
+    "id": "vikram-madanamala-and-the-transposed-heads-1",
+    "asset": "vikram_madanamala-and-the-transposed-heads_scene_1",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-430,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-450,"z":-290,"scale":1.1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":450,"z":-300,"scale":1.15},
+      {"set":["waves","#3E86B0",60],"x":0,"z":-170},
+      {"set":["lilyPads"],"x":-190,"z":-130},
+      {"set":["lilyPads"],"x":230,"z":-140,"scale":0.9},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["temple"],"x":330,"z":-260,"scale":0.75},
+      {"who":"washerman","x":-190,"z":30,"main":true,"scale":1.15,"mood":"happy"},
+      {"who":"maiden","x":120,"z":10,"flip":true,"main":true,"scale":1.15,"mood":"happy"},
+      {"who":"girl","x":260,"z":40,"flip":true,"mood":"happy"}
+    ]
+  },
+  {
+    "id": "vikram-madanamala-and-the-transposed-heads-2",
+    "asset": "vikram_madanamala-and-the-transposed-heads_scene_2",
+    "theme": "twilight",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#6A5A7A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#54506A",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#2F4A3C","h":300}],"x":-440,"z":-280,"scale":1.1},
+      {"set":["tree",{"leaf":"#3A5236","h":300}],"x":430,"z":-300,"scale":1.1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["temple"],"x":190,"z":-220},
+      {"who":"washerman","x":60,"z":-20,"main":true,"scale":1.1,"pose":"namaste"},
+      {"who":"goddess","x":190,"z":-130,"flip":true,"main":true,"scale":0.9,"y":40},
+      {"who":"maiden","x":-300,"z":40,"mood":"neutral"},
+      {"who":"warrior","x":-170,"z":30,"mood":"neutral","pose":"speak"}
+    ]
+  },
+  {
+    "id": "vikram-madanamala-and-the-transposed-heads-3",
+    "asset": "vikram_madanamala-and-the-transposed-heads_scene_3",
+    "theme": "lamp",
+    "glowAt": [-260,120,60],
+    "frame": 860,
+    "items": [
+      {"set":["room",{"night":true}],"x":0,"z":-260},
+      {"set":["lamp"],"x":-380,"z":40,"scale":1.3,"unlit":true},
+      {"who":"goddess","x":150,"z":-80,"flip":true,"main":true,"scale":1.2,"y":30,"pose":"speak"},
+      {"set":["sparkles"],"x":140,"z":-60,"y":320,"unlit":true},
+      {"who":"maiden","x":-60,"z":60,"main":true,"scale":1.15,"mood":"sad","pose":"kneel"},
+      {"who":"washerman","x":-170,"z":-60,"mood":"closed","rot":90,"y":20,"scale":0.8},
+      {"who":"warrior","x":190,"z":40,"mood":"closed","rot":-90,"y":20,"scale":0.8},
+      {"set":["swordFlat"],"x":60,"z":120}
+    ]
+  },
+  {
+    "id": "vikram-madanamala-and-the-transposed-heads-4",
+    "asset": "vikram_madanamala-and-the-transposed-heads_scene_4",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-440,"z":-270,"scale":1.15},
+      {"set":["tree",{"leaf":"#2F5A3C","h":250}],"x":130,"z":-400,"scale":1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":450,"z":-300,"scale":1.2},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["temple"],"x":-330,"z":-260,"scale":0.7},
+      {"who":"maiden","x":0,"z":10,"main":true,"scale":1.15,"mood":"scared"},
+      {"who":"washerman","x":-200,"z":30,"main":true,"scale":1.15,"mood":"happy"},
+      {"who":"warrior","x":200,"z":30,"flip":true,"main":true,"scale":1.15,"mood":"happy"},
+      {"set":["sparkles"],"x":0,"z":30,"y":260,"unlit":true}
+    ]
+  }
+]

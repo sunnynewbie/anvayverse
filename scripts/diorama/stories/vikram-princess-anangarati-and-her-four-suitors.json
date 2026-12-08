@@ -1,0 +1,70 @@
+[
+  {
+    "id": "vikram-princess-anangarati-and-her-four-suitors-1",
+    "asset": "vikram_princess-anangarati-and-her-four-suitors_scene_1",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-430,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-450,"z":-290,"scale":1.1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":450,"z":-300,"scale":1.15},
+      {"set":["waves","#3E86B0",60],"x":0,"z":-170},
+      {"set":["lilyPads"],"x":-190,"z":-130},
+      {"set":["lilyPads"],"x":230,"z":-140,"scale":0.9},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"who":"shiva","x":240,"z":-120,"flip":true,"main":true,"scale":1,"y":90},
+      {"set":["cloud"],"x":240,"z":-140,"y":80},
+      {"set":["sparkles"],"x":230,"z":-100,"y":340,"unlit":true},
+      {"who":"king","x":-180,"z":40,"main":true,"scale":1.1,"pose":"kneel"},
+      {"who":"queen","x":-40,"z":40,"main":true,"scale":1.05,"pose":"namaste"}
+    ]
+  },
+  {
+    "id": "vikram-princess-anangarati-and-her-four-suitors-2",
+    "asset": "vikram_princess-anangarati-and-her-four-suitors_scene_2",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"who":"princess","x":100,"z":10,"flip":true,"main":true,"scale":1.15,"mood":"neutral","pose":"speak"},
+      {"who":"king","x":-130,"z":20,"main":true,"scale":1.15,"mood":"sad","pose":"speak"},
+      {"set":["silk"],"x":-330,"z":-60,"y":60},
+      {"who":"servant","x":310,"z":-30,"flip":true,"mood":"neutral"},
+      {"who":"prince","x":-330,"z":0,"scale":0.7,"y":60}
+    ]
+  },
+  {
+    "id": "vikram-princess-anangarati-and-her-four-suitors-3",
+    "asset": "vikram_princess-anangarati-and-her-four-suitors_scene_3",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"who":"princess","x":-330,"z":-30,"main":true,"scale":1.05},
+      {"who":"king","x":-220,"z":-60,"scale":1},
+      {"who":"weaver","x":-50,"z":30,"main":true,"scale":1,"mood":"happy","pose":"speak","flip":true},
+      {"who":"merchant","x":80,"z":40,"flip":true,"mood":"happy"},
+      {"who":"parrot","x":100,"z":70,"flip":true,"y":120,"scale":0.9},
+      {"who":"warrior","x":220,"z":30,"flip":true,"main":true,"scale":1.05},
+      {"who":"brahmin","x":350,"z":10,"flip":true}
+    ]
+  },
+  {
+    "id": "vikram-princess-anangarati-and-her-four-suitors-4",
+    "asset": "vikram_princess-anangarati-and-her-four-suitors_scene_4",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"set":["throne"],"x":0,"z":-110},
+      {"who":"king","x":0,"z":-50,"main":true,"scale":1.05,"mood":"scared"},
+      {"who":"princess","x":100,"z":-10,"main":true,"scale":1,"mood":"neutral","flip":true},
+      {"who":"weaver","x":-320,"z":40,"mood":"neutral"},
+      {"who":"merchant","x":-190,"z":20,"mood":"neutral"},
+      {"who":"warrior","x":220,"z":40,"flip":true},
+      {"who":"brahmin","x":340,"z":20,"flip":true}
+    ]
+  }
+]

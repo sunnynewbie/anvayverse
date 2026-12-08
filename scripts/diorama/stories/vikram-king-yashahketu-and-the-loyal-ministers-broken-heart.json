@@ -1,0 +1,84 @@
+[
+  {
+    "id": "vikram-king-yashahketu-and-the-loyal-ministers-broken-heart-1",
+    "asset": "vikram_king-yashahketu-and-the-loyal-ministers-broken-heart_scene_1",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"set":["throne"],"x":-270,"z":-90},
+      {"who":"king","x":-270,"z":-30,"main":true,"scale":1.05,"mood":"happy"},
+      {"who":"maiden","x":-370,"z":0,"mood":"happy"},
+      {"who":"minister","x":80,"z":20,"flip":true,"main":true,"scale":1.2,"mood":"sad"},
+      {"who":"wife","x":230,"z":20,"flip":true,"main":true,"scale":1.1,"pose":"speak"},
+      {"set":["bundles"],"x":-100,"z":80}
+    ]
+  },
+  {
+    "id": "vikram-king-yashahketu-and-the-loyal-ministers-broken-heart-2",
+    "asset": "vikram_king-yashahketu-and-the-loyal-ministers-broken-heart_scene_2",
+    "theme": "river",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":320,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["waves","#6AB0D0",90],"x":0,"z":-320},
+      {"set":["waves","#4E9AC4",70],"x":0,"z":-150},
+      {"set":["waves","#2F78A4",44],"x":0,"z":140},
+      {"set":["wishTree"],"x":170,"z":-110,"scale":0.95},
+      {"who":"princess","x":120,"z":-70,"flip":true,"main":true,"scale":0.9,"y":60},
+      {"set":["boat"],"x":-240,"z":0,"scale":1.5},
+      {"who":"minister","x":-270,"z":-10,"main":true,"scale":0.85,"y":48,"mood":"scared"},
+      {"set":["sparkles"],"x":330,"z":-90,"y":300,"unlit":true}
+    ]
+  },
+  {
+    "id": "vikram-king-yashahketu-and-the-loyal-ministers-broken-heart-3",
+    "asset": "vikram_king-yashahketu-and-the-loyal-ministers-broken-heart_scene_3",
+    "theme": "river",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":320,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["waves","#6AB0D0",90],"x":0,"z":-320},
+      {"set":["waves","#4E9AC4",70],"x":0,"z":-150},
+      {"set":["waves","#2F78A4",44],"x":0,"z":140},
+      {"set":["wishTree"],"x":320,"z":-130,"scale":0.8,"y":-60},
+      {"who":"princess","x":290,"z":-100,"flip":true,"main":true,"scale":0.85,"y":20},
+      {"set":["boat"],"x":-280,"z":-30,"scale":1.4},
+      {"who":"merchant","x":-310,"z":-40,"scale":0.8,"y":44,"mood":"scared","pose":"cheer"},
+      {"who":"ascetic","x":-60,"z":60,"main":true,"scale":1.05,"y":70,"rot":-35,"mood":"happy","pose":"run"},
+      {"set":["drops"],"x":60,"z":100,"y":30,"scale":1.4}
+    ]
+  },
+  {
+    "id": "vikram-king-yashahketu-and-the-loyal-ministers-broken-heart-4",
+    "asset": "vikram_king-yashahketu-and-the-loyal-ministers-broken-heart_scene_4",
+    "theme": "dyer",
+    "ground": "#2E4A6A",
+    "frame": 860,
+    "items": [
+      {"set":["goldCity"],"x":0,"z":-340,"unlit":true},
+      {"set":["sparkles"],"x":-300,"z":-150,"y":250,"unlit":true,"noShadow":true},
+      {"set":["sparkles"],"x":310,"z":-150,"y":280,"unlit":true,"noShadow":true},
+      {"who":"rakshasa","x":200,"z":-10,"flip":true,"main":true,"scale":1.2,"mood":"angry"},
+      {"who":"king","x":-130,"z":30,"main":true,"scale":1.2,"mood":"angry"},
+      {"who":"princess","x":350,"z":30,"flip":true,"scale":0.9,"mood":"scared"},
+      {"set":["lilyPads"],"x":-310,"z":90,"scale":1.2}
+    ]
+  },
+  {
+    "id": "vikram-king-yashahketu-and-the-loyal-ministers-broken-heart-5",
+    "asset": "vikram_king-yashahketu-and-the-loyal-ministers-broken-heart_scene_5",
+    "theme": "lamp",
+    "glowAt": [-260,120,60],
+    "frame": 860,
+    "items": [
+      {"set":["room",{"night":true}],"x":0,"z":-260},
+      {"set":["lamp"],"x":-380,"z":40,"scale":1.3,"unlit":true},
+      {"set":["cot"],"x":40,"z":-50,"scale":1.15},
+      {"who":"minister","x":60,"z":-10,"mood":"closed","rot":90,"y":105,"scale":0.85},
+      {"who":"king","x":-250,"z":30,"main":true,"scale":1.15,"mood":"sad"},
+      {"who":"wife","x":270,"z":30,"flip":true,"main":true,"scale":1.05,"mood":"sad"},
+      {"set":["tears"],"x":240,"z":60,"y":200}
+    ]
+  }
+]

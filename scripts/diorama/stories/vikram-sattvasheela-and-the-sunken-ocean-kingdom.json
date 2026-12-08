@@ -1,0 +1,91 @@
+[
+  {
+    "id": "vikram-sattvasheela-and-the-sunken-ocean-kingdom-1",
+    "asset": "vikram_sattvasheela-and-the-sunken-ocean-kingdom_scene_1",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-440,"z":-270,"scale":1.15},
+      {"set":["tree",{"leaf":"#2F5A3C","h":250}],"x":130,"z":-400,"scale":1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":450,"z":-300,"scale":1.2},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["waves","#3E86B0",40],"x":270,"z":90,"scale":0.45},
+      {"who":"horse","x":-270,"z":-40,"scale":1.1},
+      {"who":"king","x":-60,"z":20,"main":true,"scale":1.15,"mood":"sad"},
+      {"who":"warrior","x":160,"z":30,"flip":true,"main":true,"scale":1.15,"mood":"happy","pose":"speak"},
+      {"set":["mangoes"],"x":60,"z":90}
+    ]
+  },
+  {
+    "id": "vikram-sattvasheela-and-the-sunken-ocean-kingdom-2",
+    "asset": "vikram_sattvasheela-and-the-sunken-ocean-kingdom_scene_2",
+    "theme": "river",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":320,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["waves","#6AB0D0",90],"x":0,"z":-320},
+      {"set":["waves","#4E9AC4",70],"x":0,"z":-150},
+      {"set":["waves","#2F78A4",44],"x":0,"z":140},
+      {"set":["banner"],"x":140,"z":-110,"scale":1.05},
+      {"set":["boat"],"x":-170,"z":-20,"scale":1.4,"rot":8},
+      {"who":"brahmin","x":-260,"z":-30,"scale":0.8,"y":40,"mood":"scared","pose":"cheer"},
+      {"who":"warrior","x":40,"z":60,"main":true,"scale":1.05,"y":80,"rot":-35,"mood":"angry","pose":"run"},
+      {"set":["drops"],"x":90,"z":100,"y":40,"scale":1.4}
+    ]
+  },
+  {
+    "id": "vikram-sattvasheela-and-the-sunken-ocean-kingdom-3",
+    "asset": "vikram_sattvasheela-and-the-sunken-ocean-kingdom_scene_3",
+    "theme": "dyer",
+    "ground": "#2E4A6A",
+    "frame": 860,
+    "items": [
+      {"set":["goldCity"],"x":0,"z":-340,"unlit":true},
+      {"set":["sparkles"],"x":-300,"z":-150,"y":250,"unlit":true,"noShadow":true},
+      {"set":["sparkles"],"x":310,"z":-150,"y":280,"unlit":true,"noShadow":true},
+      {"set":["temple"],"x":290,"z":-200,"scale":0.75},
+      {"who":"princess","x":110,"z":0,"flip":true,"main":true,"scale":1.15,"mood":"happy"},
+      {"who":"maiden","x":250,"z":-40,"flip":true,"scale":0.95},
+      {"who":"maiden","x":350,"z":-70,"flip":true,"scale":0.9},
+      {"who":"warrior","x":-190,"z":30,"main":true,"scale":1.15,"mood":"happy"},
+      {"set":["lilyPads"],"x":-330,"z":90,"scale":1.2}
+    ]
+  },
+  {
+    "id": "vikram-sattvasheela-and-the-sunken-ocean-kingdom-4",
+    "asset": "vikram_sattvasheela-and-the-sunken-ocean-kingdom_scene_4",
+    "theme": "dyer",
+    "ground": "#2E4A6A",
+    "frame": 860,
+    "items": [
+      {"set":["goldCity"],"x":0,"z":-340,"unlit":true},
+      {"set":["sparkles"],"x":-300,"z":-150,"y":250,"unlit":true,"noShadow":true},
+      {"set":["sparkles"],"x":310,"z":-150,"y":280,"unlit":true,"noShadow":true},
+      {"set":["throne"],"x":40,"z":-90},
+      {"who":"king","x":40,"z":-30,"main":true,"scale":1.05,"mood":"neutral"},
+      {"who":"princess","x":220,"z":20,"flip":true,"main":true,"scale":1.15,"pose":"namaste"},
+      {"who":"warrior","x":-210,"z":30,"main":true,"scale":1.15,"mood":"happy"},
+      {"who":"maiden","x":350,"z":-50,"flip":true,"scale":0.9}
+    ]
+  },
+  {
+    "id": "vikram-sattvasheela-and-the-sunken-ocean-kingdom-5",
+    "asset": "vikram_sattvasheela-and-the-sunken-ocean-kingdom_scene_5",
+    "theme": "dyer",
+    "ground": "#2E4A6A",
+    "frame": 860,
+    "items": [
+      {"set":["goldCity"],"x":0,"z":-340,"unlit":true},
+      {"set":["sparkles"],"x":-300,"z":-150,"y":250,"unlit":true,"noShadow":true},
+      {"set":["sparkles"],"x":310,"z":-150,"y":280,"unlit":true,"noShadow":true},
+      {"who":"warrior","x":-140,"z":20,"main":true,"scale":1.15,"mood":"happy","pose":"namaste"},
+      {"who":"princess","x":10,"z":20,"flip":true,"main":true,"scale":1.15,"mood":"happy"},
+      {"who":"king","x":220,"z":30,"flip":true,"main":true,"scale":1.15,"mood":"happy","pose":"speak"},
+      {"set":["sparkles"],"x":-60,"z":30,"y":260,"unlit":true},
+      {"set":["fruit"],"x":140,"z":100,"y":90,"scale":1.3}
+    ]
+  }
+]

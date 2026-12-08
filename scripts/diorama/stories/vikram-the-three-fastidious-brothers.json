@@ -1,0 +1,61 @@
+[
+  {
+    "id": "vikram-the-three-fastidious-brothers-1",
+    "asset": "vikram_the-three-fastidious-brothers_scene_1",
+    "theme": "drought",
+    "ground": "#E8C98A",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":320,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["waves","#6AB0D0",90],"x":0,"z":-330},
+      {"set":["waves","#3E86B0",60],"x":0,"z":-220},
+      {"who":"tortoise","x":0,"z":90,"main":true,"scale":1.4},
+      {"who":"scholar","x":-240,"z":70,"main":true,"scale":1.05,"mood":"angry","pose":"speak"},
+      {"who":"scholar-second","x":190,"z":70,"flip":true,"mood":"angry","pose":"speak"},
+      {"who":"scholar-third","x":330,"z":50,"flip":true,"main":true,"scale":1.05,"mood":"sly","pose":"speak"}
+    ]
+  },
+  {
+    "id": "vikram-the-three-fastidious-brothers-2",
+    "asset": "vikram_the-three-fastidious-brothers_scene_2",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"set":["throne"],"x":-300,"z":-90},
+      {"who":"king","x":-300,"z":-30,"scale":1,"mood":"scared"},
+      {"who":"scholar","x":0,"z":10,"main":true,"scale":1.15,"mood":"angry"},
+      {"set":["feast"],"x":0,"z":110},
+      {"who":"scholar-second","x":200,"z":0,"flip":true,"mood":"happy"},
+      {"who":"scholar-third","x":330,"z":-20,"flip":true,"mood":"happy"}
+    ]
+  },
+  {
+    "id": "vikram-the-three-fastidious-brothers-3",
+    "asset": "vikram_the-three-fastidious-brothers_scene_3",
+    "theme": "lamp",
+    "glowAt": [-260,120,60],
+    "frame": 860,
+    "items": [
+      {"set":["room",{"night":true}],"x":0,"z":-260},
+      {"set":["lamp"],"x":-380,"z":40,"scale":1.3,"unlit":true},
+      {"who":"scholar-second","x":-140,"z":20,"main":true,"scale":1.15,"mood":"scared","pose":"speak"},
+      {"who":"maiden","x":160,"z":20,"flip":true,"main":true,"scale":1.15,"mood":"sad"},
+      {"who":"goat","x":340,"z":-60,"scale":0.7,"silhouette":"#5A3A4A"}
+    ]
+  },
+  {
+    "id": "vikram-the-three-fastidious-brothers-4",
+    "asset": "vikram_the-three-fastidious-brothers_scene_4",
+    "theme": "lamp",
+    "glowAt": [-260,120,60],
+    "frame": 860,
+    "items": [
+      {"set":["room",{"night":true}],"x":0,"z":-260},
+      {"set":["lamp"],"x":-380,"z":40,"scale":1.3,"unlit":true},
+      {"set":["mattressBed"],"x":80,"z":-60,"scale":1.05},
+      {"who":"scholar-third","x":-230,"z":30,"main":true,"scale":1.15,"mood":"scared","pose":"cheer"},
+      {"who":"servant","x":340,"z":40,"flip":true,"main":true,"scale":1,"mood":"scared"}
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "vikram-prince-jimutavahana-and-the-nagas-sacrifice-1",
+    "asset": "vikram_prince-jimutavahana-and-the-nagas-sacrifice_scene_1",
+    "theme": "dawn",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":300,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-440,"z":-290,"scale":1.1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":440,"z":-320,"scale":1.1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["peaks"],"x":0,"z":-480},
+      {"set":["wishTree"],"x":170,"z":-140,"y":60},
+      {"set":["gold"],"x":-40,"z":80,"scale":1.3},
+      {"set":["sparkles"],"x":0,"z":-20,"y":260,"unlit":true,"scale":1.4},
+      {"who":"prince","x":-170,"z":30,"main":true,"scale":1.2,"mood":"happy","pose":"namaste"},
+      {"who":"king","x":-330,"z":0,"mood":"neutral"},
+      {"who":"farmer","x":320,"z":40,"flip":true,"mood":"happy","pose":"cheer"}
+    ]
+  },
+  {
+    "id": "vikram-prince-jimutavahana-and-the-nagas-sacrifice-2",
+    "asset": "vikram_prince-jimutavahana-and-the-nagas-sacrifice_scene_2",
+    "theme": "drought",
+    "ground": "#E8C98A",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":320,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["waves","#6AB0D0",90],"x":0,"z":-330},
+      {"set":["waves","#3E86B0",60],"x":0,"z":-220},
+      {"set":["boneRock"],"x":260,"z":-90},
+      {"set":["bonePile"],"x":80,"z":70,"scale":1.3},
+      {"set":["bonePile"],"x":330,"z":90},
+      {"who":"prince","x":-170,"z":60,"main":true,"scale":1.15,"mood":"sad"},
+      {"who":"warrior","x":-320,"z":40,"main":true,"scale":1,"mood":"sad","pose":"speak"}
+    ]
+  },
+  {
+    "id": "vikram-prince-jimutavahana-and-the-nagas-sacrifice-3",
+    "asset": "vikram_prince-jimutavahana-and-the-nagas-sacrifice_scene_3",
+    "theme": "twilight",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#6A5A7A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#54506A",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#2F4A3C","h":300}],"x":-440,"z":-280,"scale":1.1},
+      {"set":["tree",{"leaf":"#3A5236","h":300}],"x":430,"z":-300,"scale":1.1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["rock"],"x":80,"z":-40,"scale":1.4},
+      {"who":"prince","x":70,"z":-20,"main":true,"scale":1,"y":110,"mood":"happy","pose":"namaste"},
+      {"who":"garuda","x":270,"z":-90,"flip":true,"main":true,"scale":0.95,"y":100,"mood":"angry"},
+      {"who":"naga","x":-190,"z":20,"main":true,"scale":1.05,"mood":"sad"},
+      {"who":"grandmother","x":-340,"z":30,"mood":"scared","pose":"namaste"}
+    ]
+  },
+  {
+    "id": "vikram-prince-jimutavahana-and-the-nagas-sacrifice-4",
+    "asset": "vikram_prince-jimutavahana-and-the-nagas-sacrifice_scene_4",
+    "theme": "twilight",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#6A5A7A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#54506A",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#2F4A3C","h":300}],"x":-440,"z":-280,"scale":1.1},
+      {"set":["tree",{"leaf":"#3A5236","h":300}],"x":430,"z":-300,"scale":1.1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["rock"],"x":150,"z":-80,"scale":1.3},
+      {"who":"garuda","x":210,"z":0,"flip":true,"main":true,"scale":1.1,"mood":"scared"},
+      {"who":"prince","x":50,"z":40,"mood":"closed","rot":75,"y":45,"scale":0.9},
+      {"who":"naga","x":-190,"z":30,"main":true,"scale":1.15,"mood":"scared","pose":"speak"},
+      {"who":"princess","x":-340,"z":-20,"mood":"scared"}
+    ]
+  },
+  {
+    "id": "vikram-prince-jimutavahana-and-the-nagas-sacrifice-5",
+    "asset": "vikram_prince-jimutavahana-and-the-nagas-sacrifice_scene_5",
+    "theme": "dawn",
+    "frame": 860,
+    "items": [
+      {"set":["sun"],"x":300,"z":-560,"y":320,"unlit":true,"noShadow":true},
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-440,"z":-290,"scale":1.1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":440,"z":-320,"scale":1.1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"who":"goddess","x":0,"z":-100,"main":true,"scale":1.2,"y":30},
+      {"set":["flowerRain"],"x":0,"z":-60,"y":300,"unlit":true},
+      {"who":"prince","x":-180,"z":30,"main":true,"scale":1.15,"mood":"happy","pose":"namaste"},
+      {"who":"princess","x":-330,"z":20,"mood":"happy","pose":"namaste"},
+      {"who":"garuda","x":190,"z":20,"flip":true,"main":true,"scale":1,"pose":"namaste"},
+      {"who":"naga","x":320,"z":40,"flip":true,"mood":"happy"}
+    ]
+  }
+]

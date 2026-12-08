@@ -1,0 +1,21 @@
+[
+  {
+    "id": "vikram-betaal-world",
+    "asset": "vikram_betaal_world_cover",
+    "theme": "night",
+    "frame": 780,
+    "glowAt": [-300, 90, 40],
+    "items": [
+      { "set": ["moon"], "x": -385, "y": 335, "z": -560, "unlit": true, "noShadow": true },
+      { "set": ["hills", "#2B2C58", [[-640, -110], [-420, -40], [-190, -170], [40, -60], [300, -190], [520, -70], [700, -130]]], "z": -540, "noShadow": true },
+      { "set": ["deadTree"], "x": -430, "z": -330, "scale": 0.8, "flip": true },
+      { "set": ["deadTree"], "x": 170, "z": -120, "scale": 1.15 },
+      { "who": "betaal-hanging", "main": true, "x": 50, "y": 86, "z": -90, "scale": 1.1, "mood": "sly" },
+      { "who": "vikramaditya", "main": true, "x": -150, "z": 30, "scale": 1.25, "mood": "neutral" },
+      { "set": ["pyre"], "x": -320, "z": -10, "unlit": true },
+      { "who": "jackal", "x": 290, "z": 60, "flip": true, "pose": "howl", "scale": 0.8 },
+      { "set": ["grass", "#2E2A48"], "x": -360, "z": 150, "scale": 1.3 },
+      { "set": ["grass", "#2E2A48"], "x": 380, "z": 140, "scale": 1.2 }
+    ]
+  }
+]
