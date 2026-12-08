@@ -55,7 +55,7 @@ class FigmaScaffold extends StatelessWidget {
                   Column(
                     children: [
                       // Redesigned tabs bring their own header.
-                      if (!isHome && currentTab != AppTab.worlds && currentTab != AppTab.search) ...[
+                      if (currentTab == AppTab.settings) ...[
                         _buildTopAuspiciousBar(context),
                         _buildMainHeader(context),
                       ],
