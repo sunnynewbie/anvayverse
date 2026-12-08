@@ -4,11 +4,13 @@ import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_im
 import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/universe.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_feed_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_story_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_universe_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/katha_bookmark_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/katha_reading_position_usecase.dart';
+import 'package:bhaktivaani/features/katha/presentation/bloc/bookmark/katha_bookmark_bloc.dart';
 import 'package:bhaktivaani/features/katha/presentation/bloc/reader/katha_reader_bloc.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -107,6 +109,25 @@ List<KathaSegment> scenes({bool narrated = false}) => [
     ),
 ];
 
+const crane = KathaStory(
+  id: 'story-crane',
+  universeId: 'u-panchatantra',
+  slug: 'the-crane-and-the-crab',
+  titleEn: 'The Crane and the Crab',
+  titleGu: 'બગલો અને કરચલો',
+  titleHi: 'बगुला और केकड़ा',
+  introductionEn: '',
+  introductionGu: '',
+  introductionHi: '',
+  retellingNoteEn: '',
+  retellingNoteGu: '',
+  retellingNoteHi: '',
+  coverAssetUrl: '',
+  displayOrder: 2,
+  totalSegments: 3,
+  readingMinutes: 5,
+);
+
 class FixtureRemote extends FakeKathaRemoteDataSource {
   FixtureRemote({this.story = jackal, List<KathaSegment>? scenes})
       : scenes = scenes ?? jackalScenes;
@@ -115,7 +136,32 @@ class FixtureRemote extends FakeKathaRemoteDataSource {
   final List<KathaSegment> scenes;
 
   @override
-  Future<KathaStory> getStory(String idOrSlug, {String? lang}) async => story;
+  Future<KathaStory> getStory(String idOrSlug, {String? lang}) async =>
+      idOrSlug == crane.id ? crane : story;
+
+  @override
+  Future<KathaUniverse> getUniverse(String id) async => const KathaUniverse(
+        id: 'u-panchatantra',
+        slug: 'panchatantra',
+        titleEn: 'Panchatantra',
+        titleGu: 'પંચતંત્ર',
+        titleHi: 'पंचतंत्र',
+        shortDescriptionEn: '',
+        shortDescriptionGu: '',
+        shortDescriptionHi: '',
+        coverAssetUrl: '',
+        displayOrder: 1,
+      );
+
+  @override
+  Future<List<KathaStory>> getStories({
+    String? universeId,
+    String? lang,
+    String? status,
+    int? page,
+    int? limit,
+  }) async =>
+      (page ?? 1) > 1 ? [] : [story, crane];
 
   @override
   Future<List<KathaSegment>> getSegments(String storyId, {String? lang}) async =>
@@ -148,6 +194,7 @@ Widget hostReader(
   Widget page, {
   required KathaReaderBloc bloc,
   String languageCode = 'en',
+  KathaRepositoryImpl? repository,
 }) {
   final router = GoRouter(
     routes: [GoRoute(path: '/', builder: (context, state) => page)],
@@ -156,6 +203,11 @@ Widget hostReader(
     providers: [
       BlocProvider<LocaleBloc>(create: (_) => _FixedLocale(languageCode)),
       BlocProvider.value(value: bloc),
+      BlocProvider(
+        create: (_) => KathaBookmarkBloc(
+          bookmarkUseCase: KathaBookmarkUseCase(repository ?? fixtureRepository()),
+        ),
+      ),
     ],
     child: Router.withConfig(config: router),
   );

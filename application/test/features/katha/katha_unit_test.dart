@@ -5,8 +5,6 @@ import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/universe.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_progressive_image.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_card.dart';
-import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_completion_card.dart';
-import '../../helpers/test_helper.dart';
 import 'package:bhaktivaani/core/router/app_router.dart';
 import 'package:go_router/go_router.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
@@ -590,49 +588,6 @@ void main() {
       expect(routePaths, contains(AppRoutes.kathaRead));
       expect(routePaths, contains(AppRoutes.kathaReadDirect));
       expect(routePaths, contains(AppRoutes.kathaReader));
-    });
-
-    testWidgets('KathaStoryCompletionCard renders celebration badges and action buttons', (tester) async {
-      const story = KathaStory(
-        id: 'test-story-1',
-        universeId: 'u-panchatantra',
-        slug: 'test-story',
-        titleEn: 'Test Lion Story',
-        titleGu: 'ટેસ્ટ સિંહ કથા',
-        titleHi: 'टेस्ट सिंह कथा',
-        introductionEn: 'Test intro',
-        introductionGu: 'ટેસ્ટ પરિચય',
-        introductionHi: 'टेस्ट परिचय',
-        retellingNoteEn: '',
-        retellingNoteGu: '',
-        retellingNoteHi: '',
-        coverAssetUrl: 'assets/images/deities/d04_ram.png',
-        displayOrder: 1,
-      );
-
-      await tester.pumpWidget(
-        createLocalizedTestWidget(
-          locale: const Locale('gu'),
-          child: Scaffold(
-            body: KathaStoryCompletionCard(
-              story: story,
-              activeLanguage: 'gu',
-              totalSegments: 5,
-              onReadAgain: () {},
-              onReturnToUniverse: () {},
-              onShareStory: () {},
-              onClose: () {},
-            ),
-          ),
-        ),
-      );
-
-      expect(tester.takeException(), isNull);
-      expect(find.text('ગાથા પરિપૂર્ણ!'), findsOneWidget);
-      expect(find.text('ટેસ્ટ સિંહ કથા'), findsOneWidget);
-      expect(find.text('સ્ટોરી કાર્ડ શેર કરો'), findsOneWidget);
-      expect(find.text('ફરી વાંચો'), findsOneWidget);
-      expect(find.text('સમગ્ર સંગ્રહ'), findsOneWidget);
     });
   });
 }

@@ -65,11 +65,16 @@ abstract final class AppTypography {
   static TextStyle meta({Color color = AppColors.muted}) =>
       body(13, color: color);
 
-  static TextStyle eyebrow({Color color = AppColors.forest}) => body(
+  /// Letter spacing would pull Gujarati and Devanagari words apart.
+  static TextStyle eyebrow({
+    Color color = AppColors.forest,
+    String languageCode = 'en',
+  }) =>
+      body(
         12,
         weight: FontWeight.w700,
         color: color,
-        letterSpacing: 1,
+        letterSpacing: languageCode == 'en' ? 1 : 0,
       );
 
   static const TextStyle topAuspiciousBar = TextStyle(

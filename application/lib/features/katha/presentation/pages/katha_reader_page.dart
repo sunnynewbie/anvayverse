@@ -12,8 +12,12 @@ import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../../data/narration/narration_player.dart';
+import '../../domain/entities/bookmark.dart';
 import '../../domain/entities/scene_helpers.dart';
 import '../../domain/entities/story.dart';
+import '../bloc/bookmark/katha_bookmark_bloc.dart';
+import '../bloc/bookmark/katha_bookmark_event.dart';
+import '../bloc/bookmark/katha_bookmark_state.dart';
 import '../bloc/narration/katha_narration_cubit.dart';
 import '../bloc/reader/katha_reader_bloc.dart';
 import '../bloc/reader/katha_reader_event.dart';
@@ -21,7 +25,7 @@ import '../bloc/reader/katha_reader_state.dart';
 import '../widgets/reader/katha_reader_chrome.dart';
 import '../widgets/reader/katha_reading_settings_sheet.dart';
 import '../widgets/reader/katha_scene_view.dart';
-import '../widgets/katha_story_completion_card.dart';
+import '../widgets/reader/katha_story_complete.dart';
 
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
@@ -147,6 +151,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   void _finish() {
     if (_finished) return;
     _narration.stop();
+    context.read<KathaBookmarkBloc>().add(const LoadKathaBookmarksEvent());
     setState(() => _finished = true);
   }
 
@@ -195,39 +200,86 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     );
   }
 
+  /// The lesson in the reading language, else the editors' English note.
+  String? _moral(KathaReaderLoaded state, String languageCode) {
+    final block = lessonBlock(state.segments, languageCode);
+    if (block?.text?.isNotEmpty ?? false) return block!.text;
+    if (languageCode != 'en') return null;
+    return state.story.fidelityNotes['moral_lesson'] as String?;
+  }
+
+  void _toggleLesson(KathaReaderLoaded state, String moral, bool saved) {
+    final story = state.story;
+    final id = 'bm-lesson-${story.id}';
+    context.read<KathaBookmarkBloc>().add(
+          saved
+              ? RemoveKathaBookmarkEvent(id)
+              : AddKathaBookmarkEvent(
+                  KathaBookmark(
+                    id: id,
+                    type: KathaBookmarkType.lesson,
+                    storyId: story.id,
+                    storyTitle: story.getTitle(state.activeLanguage),
+                    universeId: story.universeId,
+                    snippet: moral,
+                    createdAt: DateTime.now(),
+                  ),
+                ),
+        );
+  }
+
+  Widget _buildComplete(BuildContext context, KathaReaderLoaded state) {
+    final story = state.story;
+    final language = state.activeLanguage;
+    final nextStory = state.nextStory;
+    final moral = _moral(state, language) ?? _moral(state, 'en');
+    // English readers also see the lesson in Gujarati.
+    final nativeMoral = language == 'en' ? _moral(state, 'gu') : null;
+
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.dark,
+      child: Scaffold(
+        backgroundColor: AppColors.paper,
+        body: SafeArea(
+          child: BlocBuilder<KathaBookmarkBloc, KathaBookmarkState>(
+            builder: (context, bookmarks) {
+              final saved = bookmarks is KathaBookmarkLoaded &&
+                  bookmarks.lessonBookmarks.any((b) => b.storyId == story.id);
+              return KathaStoryComplete(
+                story: story,
+                languageCode: language,
+                // The Katha section stands in until the world has loaded.
+                world: state.universe?.getTitle(language) ??
+                    AppLocalizations.of(context).kathaTitle,
+                sceneCount: state.segments.length,
+                moral: moral,
+                nativeMoral: nativeMoral,
+                lessonSaved: saved,
+                nextStory: nextStory,
+                onClose: () => _handleBack(context),
+                onReadAgain: () {
+                  _releasePageController();
+                  context.read<KathaReaderBloc>().add(const UpdateVisibleSegmentEvent(0));
+                  setState(() => _finished = false);
+                },
+                onToggleSaveLesson: () => _toggleLesson(state, moral!, saved),
+                onStartNext: () => _openNextStory(nextStory!, language),
+                onBackToWorld: () => context.go('/katha/universe/${story.universeId}'),
+                onSources: () => context.push('/katha/story/${story.id}/sources'),
+              );
+            },
+          ),
+        ),
+      ),
+    );
+  }
+
   Widget _buildLoaded(BuildContext context, KathaReaderLoaded state) {
     final story = state.story;
     final segments = state.segments;
-    final nextStory = state.nextStory;
     final theme = state.prefs.theme;
 
-    if (_finished || segments.isEmpty) {
-      return Scaffold(
-        body: KathaStoryCompletionCard(
-          story: story,
-          activeLanguage: state.activeLanguage,
-          totalSegments: segments.length,
-          nextStory: nextStory,
-          onNextStory: nextStory == null
-              ? null
-              : () => _openNextStory(nextStory, state.activeLanguage),
-          onReadAgain: () {
-            _releasePageController();
-            context.read<KathaReaderBloc>().add(const UpdateVisibleSegmentEvent(0));
-            setState(() => _finished = false);
-          },
-          onReturnToUniverse: () {
-            if (context.canPop()) {
-              context.pop();
-            } else {
-              context.go('/katha/universe/${story.universeId}');
-            }
-          },
-          onShareStory: () => _shareScene(state, segments.length - 1),
-          onClose: () => _handleBack(context),
-        ),
-      );
-    }
+    if (_finished || segments.isEmpty) return _buildComplete(context, state);
 
     final index = state.currentSegmentIndex.clamp(0, segments.length - 1);
     final isLast = index == segments.length - 1;

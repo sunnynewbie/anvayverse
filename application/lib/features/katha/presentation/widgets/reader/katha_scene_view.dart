@@ -66,7 +66,10 @@ class KathaSceneView extends StatelessWidget {
                   children: [
                     Text(
                       l10n.story('sceneEyebrow', {'n': index + 1, 'total': total}),
-                      style: AppTypography.eyebrow(color: theme.success),
+                      style: AppTypography.eyebrow(
+                        color: theme.success,
+                        languageCode: l10n.locale.languageCode,
+                      ),
                     ),
                     Text(title, style: AppTypography.display(24, color: theme.text)),
                     for (final block in segment.getBlocksForLanguage(languageCode))
@@ -95,6 +98,7 @@ class KathaSceneView extends StatelessWidget {
     if (block == lesson || block.type == ContentBlockType.moral) {
       return _LessonInScene(
         eyebrow: l10n.story('lesson'),
+        eyebrowLanguage: l10n.locale.languageCode,
         text: text,
         source: block.attribution,
         fontSize: prefs.fontSize,
@@ -153,12 +157,14 @@ class KathaSceneView extends StatelessWidget {
 class _LessonInScene extends StatelessWidget {
   const _LessonInScene({
     required this.eyebrow,
+    required this.eyebrowLanguage,
     required this.text,
     required this.source,
     required this.fontSize,
   });
 
   final String eyebrow;
+  final String eyebrowLanguage;
   final String text;
   final String? source;
   final double fontSize;
@@ -175,7 +181,13 @@ class _LessonInScene extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         spacing: 6,
         children: [
-          Text(eyebrow, style: AppTypography.eyebrow(color: AppColors.forestOnDark)),
+          Text(
+            eyebrow,
+            style: AppTypography.eyebrow(
+              color: AppColors.forestOnDark,
+              languageCode: eyebrowLanguage,
+            ),
+          ),
           Text(
             text,
             style: AppTypography.body(
