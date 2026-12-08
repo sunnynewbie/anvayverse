@@ -323,6 +323,63 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.11",
       "githubDownloadUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.11/anvay-v0.11-arm64-v8a.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.12",
+      "buildNumber": 12,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-12-08T19:59:16.136Z",
+      "apkFileName": "anvay-v0.12-arm64-v8a.apk",
+      "apkSizeBytes": 23896801,
+      "apkSizeMb": 22.8,
+      "sha256": "8b6d5f26baf0344f48b241c01487edcf2b94a471b80914898589dd095924c92a",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.12-arm64-v8a.apk",
+          "architecture": "arm64-v8a",
+          "title": "Modern Smartphones (64-bit ARM)",
+          "sizeBytes": 23896801,
+          "sizeMb": 22.8,
+          "sha256": "8b6d5f26baf0344f48b241c01487edcf2b94a471b80914898589dd095924c92a",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.12/anvay-v0.12-arm64-v8a.apk",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.12-armeabi-v7a.apk",
+          "architecture": "armeabi-v7a",
+          "title": "Older Phones (32-bit ARM)",
+          "sizeBytes": 21844445,
+          "sizeMb": 20.8,
+          "sha256": "c4e4da618d9bd2bf34dbe49de3a75fa1573d2e96c674603614a1124c5b991e33",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.12/anvay-v0.12-armeabi-v7a.apk",
+          "isRecommended": false
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.12-x86_64.apk",
+          "architecture": "x86_64",
+          "title": "Emulators & PC (x86_64)",
+          "sizeBytes": 25197749,
+          "sizeMb": 24,
+          "sha256": "c894cb93ce0336dfe1607bfb40d7853ce7bff51e026531f6359be9ef88575e6d",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.12/anvay-v0.12-x86_64.apk",
+          "isRecommended": false
+        },
+        "universal": {
+          "fileName": "anvay-v0.12-universal.apk",
+          "architecture": "universal",
+          "title": "Universal All-in-One (All Devices)",
+          "sizeBytes": 62209819,
+          "sizeMb": 59.3,
+          "sha256": "7e003691420dab7bf4a20a4715d76d5737b691375cc41c0b6d581d27d4f7002e",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.12/anvay-v0.12-universal.apk",
+          "isRecommended": false
+        }
+      },
+      "notes": "New storybook design. Daily Story of the day reminder. Separate story and app languages. Offline downloads. Better search. Smaller code and updated Android build.",
+      "archivePath": "archive/apks/anvay-v0.12-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.12",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.12/anvay-v0.12-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }
