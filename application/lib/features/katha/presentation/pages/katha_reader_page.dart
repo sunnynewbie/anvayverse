@@ -28,7 +28,8 @@ class KathaReaderPage extends StatefulWidget {
 }
 
 class _KathaReaderPageState extends State<KathaReaderPage> {
-  final PageController _pageController = PageController();
+  // Built once the story is loaded, so it can open on the saved scene.
+  PageController? _pageController;
   late String _activeStoryId;
 
   String _resolveInitialLanguage(BuildContext context) {
@@ -53,9 +54,6 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.storyId != widget.storyId) {
       _activeStoryId = widget.storyId;
-      if (_pageController.hasClients) {
-        _pageController.jumpToPage(0);
-      }
       final lang = _resolveInitialLanguage(context);
       context.read<KathaReaderBloc>().add(
             StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
@@ -65,8 +63,16 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   @override
   void dispose() {
-    _pageController.dispose();
+    _pageController?.dispose();
     super.dispose();
+  }
+
+  void _releasePageController() {
+    final old = _pageController;
+    if (old == null) return;
+    _pageController = null;
+    // The outgoing PageView still holds it until this frame ends.
+    WidgetsBinding.instance.addPostFrameCallback((_) => old.dispose());
   }
 
   void _handleBack(BuildContext context) {
@@ -81,9 +87,6 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     setState(() {
       _activeStoryId = nextStory.id;
     });
-    if (_pageController.hasClients) {
-      _pageController.jumpToPage(0);
-    }
     context.read<KathaReaderBloc>().add(
           StartStoryReaderEvent(
             storyId: nextStory.id,
@@ -116,6 +119,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
           if (state is KathaReaderLoading ||
               state is KathaReaderInitial ||
               (state is KathaReaderLoaded && state.story.id != _activeStoryId)) {
+            _releasePageController();
             return const Scaffold(
               backgroundColor: Color(0xFF0F0C09),
               body: Center(child: CircularProgressIndicator(color: AppColors.saffron)),
@@ -173,11 +177,15 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
             final segments = state.segments;
             final nextStory = state.nextStory;
             final hasNextStory = nextStory != null;
+            final pageController = _pageController ??= PageController(
+              initialPage: state.currentSegmentIndex,
+              keepPage: false,
+            );
 
             return Scaffold(
               backgroundColor: const Color(0xFF0A0705),
               body: PageView.builder(
-                controller: _pageController,
+                controller: pageController,
                 scrollDirection: Axis.vertical,
                 physics: const ClampingScrollPhysics(),
                 itemCount: segments.length + (hasNextStory ? 2 : 1),
@@ -254,7 +262,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                       },
                       onClose: () => _handleBack(context),
                       onNextSegment: () {
-                        _pageController.nextPage(
+                        pageController.nextPage(
                           duration: const Duration(milliseconds: 380),
                           curve: Curves.easeOutCubic,
                         );
@@ -273,7 +281,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                           ? () => _openNextStory(nextStory, state.activeLanguage)
                           : null,
                       onReadAgain: () {
-                        _pageController.animateToPage(
+                        pageController.animateToPage(
                           0,
                           duration: const Duration(milliseconds: 500),
                           curve: Curves.easeInOutCubic,

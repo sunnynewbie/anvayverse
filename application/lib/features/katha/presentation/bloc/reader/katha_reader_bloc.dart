@@ -55,11 +55,15 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       languageCode: effectiveLang,
     );
     final bookmarksFuture = bookmarkUseCase.getBookmarks();
+    final positionsFuture = readingPositionUseCase.getReadingPositions();
 
-    final results = await Future.wait([storyFuture, feedFuture, bookmarksFuture]);
+    final results = await Future.wait(
+      [storyFuture, feedFuture, bookmarksFuture, positionsFuture],
+    );
     final storyResult = results[0] as Result<KathaStory>;
     final feedResult = results[1] as Result<List<KathaSegment>>;
     final bookmarksResult = results[2] as Result<List<KathaBookmark>>;
+    final positionsResult = results[3] as Result<List<KathaReadingPosition>>;
 
     if (storyResult.isFailure) {
       emit(KathaReaderError(storyResult.failureOrNull!.message));
@@ -83,11 +87,18 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       }
     }
 
+    final initialIndex = _resumeIndex(
+      positionsResult.dataOrNull ?? const [],
+      story.id,
+      segments,
+    );
+
     emit(KathaReaderLoaded(
       story: story,
       segments: segments,
       activeLanguage: effectiveLang,
       fontSize: prevFontSize,
+      currentSegmentIndex: initialIndex,
       bookmarkedSegmentIds: bookmarkedIds,
     ));
 
@@ -125,7 +136,12 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       }
     }
 
-    // Save initial reading position with proper localized universe title
+    // Record the story as recently read at the scene the reader is on now, which
+    // is the resumed one unless they have already swiped.
+    final latest = state;
+    final index = latest is KathaReaderLoaded && latest.story.id == story.id
+        ? latest.currentSegmentIndex
+        : initialIndex;
     if (segments.isNotEmpty) {
       await readingPositionUseCase.savePosition(
         KathaReadingPosition(
@@ -134,13 +150,26 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
           universeId: story.universeId,
           universeTitle: universeTitle ?? universe?.getTitle(effectiveLang) ?? story.universeId,
           languageCode: effectiveLang,
-          segmentId: segments.first.id,
-          segmentIndex: 0,
+          segmentId: segments[index].id,
+          segmentIndex: index,
           totalSegments: segments.length,
           updatedAt: DateTime.now(),
         ),
       );
     }
+  }
+
+  /// The saved scene for [storyId], matched by id first so that added or
+  /// removed scenes don't shift the reader.
+  int _resumeIndex(
+    List<KathaReadingPosition> positions,
+    String storyId,
+    List<KathaSegment> segments,
+  ) {
+    final saved = positions.where((p) => p.storyId == storyId).firstOrNull;
+    if (saved == null || segments.isEmpty) return 0;
+    final byId = segments.indexWhere((s) => s.id == saved.segmentId);
+    return byId >= 0 ? byId : saved.segmentIndex.clamp(0, segments.length - 1);
   }
 
   Future<void> _onChangeLanguage(
