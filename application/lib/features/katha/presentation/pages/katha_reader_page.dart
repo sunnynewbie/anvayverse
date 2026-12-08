@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:bhaktivaani/core/network/api_endpoints.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
@@ -9,8 +11,10 @@ import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
+import '../../data/narration/narration_player.dart';
 import '../../domain/entities/scene_helpers.dart';
 import '../../domain/entities/story.dart';
+import '../bloc/narration/katha_narration_cubit.dart';
 import '../bloc/reader/katha_reader_bloc.dart';
 import '../bloc/reader/katha_reader_event.dart';
 import '../bloc/reader/katha_reader_state.dart';
@@ -22,9 +26,13 @@ import '../widgets/katha_story_completion_card.dart';
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
 
+  /// Builds the audio player; tests pass their own.
+  final NarrationPlayer Function() createPlayer;
+
   const KathaReaderPage({
     super.key,
     required this.storyId,
+    this.createPlayer = JustAudioNarrationPlayer.new,
   });
 
   @override
@@ -39,6 +47,15 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   /// Past the last scene.
   bool _finished = false;
 
+  late final KathaNarrationCubit _narration;
+  late final StreamSubscription<void> _sceneFinished;
+
+  /// The story, scene and language whose audio is loaded.
+  String? _narrationKey;
+
+  /// Set when the voice turned the page, so it carries on reading.
+  bool _turnedByVoice = false;
+
   String _resolveInitialLanguage(BuildContext context) {
     final rawLang = context.read<LocaleBloc>().state.locale.languageCode.toLowerCase();
     return (rawLang == 'gu' || rawLang == 'hi' || rawLang == 'en')
@@ -50,6 +67,8 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   void initState() {
     super.initState();
     _activeStoryId = widget.storyId;
+    _narration = KathaNarrationCubit(player: widget.createPlayer());
+    _sceneFinished = _narration.sceneFinished.listen((_) => _onNarrationFinished());
     final lang = _resolveInitialLanguage(context);
     context.read<KathaReaderBloc>().add(
           StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
@@ -71,6 +90,8 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   @override
   void dispose() {
+    _sceneFinished.cancel();
+    _narration.close();
     _pageController?.dispose();
     super.dispose();
   }
@@ -95,6 +116,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     setState(() {
       _activeStoryId = nextStory.id;
       _finished = false;
+      _narrationKey = null;
     });
     context.read<KathaReaderBloc>().add(
           StartStoryReaderEvent(
@@ -124,7 +146,36 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   /// Leaves the scenes for what follows the last one.
   void _finish() {
     if (_finished) return;
+    _narration.stop();
     setState(() => _finished = true);
+  }
+
+  void _loadNarration(KathaReaderState state) {
+    if (state is! KathaReaderLoaded ||
+        state.story.id != _activeStoryId ||
+        state.segments.isEmpty) {
+      return;
+    }
+    final index = state.currentSegmentIndex.clamp(0, state.segments.length - 1);
+    final segment = state.segments[index];
+    final key = '${state.story.id}/${segment.id}/${state.activeLanguage}';
+    if (key == _narrationKey) return;
+    _narrationKey = key;
+    final autoPlay = state.prefs.autoPlayNarration || _turnedByVoice;
+    _turnedByVoice = false;
+    _narration.loadScene(segment, state.activeLanguage, autoPlay: autoPlay);
+  }
+
+  void _onNarrationFinished() {
+    final state = context.read<KathaReaderBloc>().state;
+    if (state is! KathaReaderLoaded || !state.prefs.autoAdvance || _finished) return;
+    final index = state.currentSegmentIndex;
+    if (index >= state.segments.length - 1) {
+      _finish();
+      return;
+    }
+    _turnedByVoice = true;
+    _goToScene(index + 1);
   }
 
   void _onSceneChanged(KathaReaderLoaded state, int index) {
@@ -232,6 +283,16 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                   ),
                 ),
               ),
+              BlocBuilder<KathaNarrationCubit, KathaNarrationState>(
+                bloc: _narration,
+                builder: (context, narration) => KathaNarrationBar(
+                  theme: theme,
+                  state: narration,
+                  languageCode: state.activeLanguage,
+                  onToggle: _narration.toggle,
+                  onCycleSpeed: _narration.cycleSpeed,
+                ),
+              ),
               KathaReaderBottomBar(
                 theme: theme,
                 saved: state.bookmarkedSegmentIds.contains(segments[index].id),
@@ -265,7 +326,8 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
         if (didPop) return;
         _handleBack(context);
       },
-      child: BlocBuilder<KathaReaderBloc, KathaReaderState>(
+      child: BlocConsumer<KathaReaderBloc, KathaReaderState>(
+        listener: (context, state) => _loadNarration(state),
         builder: (context, state) {
           if (state is KathaReaderLoading ||
               state is KathaReaderInitial ||

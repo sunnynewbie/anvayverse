@@ -63,7 +63,9 @@ const morals = {
   'hi': 'रंग उधार लिया जा सकता है, आवाज़ नहीं।',
 };
 
-final jackalScenes = [
+final jackalScenes = scenes();
+
+List<KathaSegment> scenes({bool narrated = false}) => [
   for (var i = 0; i < 3; i++)
     KathaSegment(
       id: 'seg-${i + 1}',
@@ -73,6 +75,12 @@ final jackalScenes = [
       titleEn: _titles[i]['en'],
       titleGu: _titles[i]['gu'],
       titleHi: _titles[i]['hi'],
+      narration: narrated
+          ? {
+              for (final language in _texts.keys)
+                language: {'fullAudioUrl': '/audio/$language-${i + 1}.mp3'},
+            }
+          : const {},
       localizedBlocks: {
         for (final language in _texts.keys)
           language: [
