@@ -231,6 +231,10 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   /// The lesson in the reading language, else the editors' English note.
   String? _moral(KathaReaderLoaded state, String languageCode) {
+    // A riddle tale closes on a quote holding both the question and the answer;
+    // the lesson is the answer.
+    final riddle = BetaalRiddle.of(state.story, languageCode);
+    if (riddle != null) return riddle.verdict;
     final block = lessonBlock(state.segments, languageCode);
     if (block?.text?.isNotEmpty ?? false) return block!.text;
     if (languageCode != 'en') return null;
