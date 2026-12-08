@@ -104,6 +104,28 @@ async function main() {
     assert.deepStrictEqual(found.stories.map(s => s.id).sort(), ['a', 'b']);
     assert.deepStrictEqual(found.quotes.map(q => q.segmentId).sort(), ['a1', 'b1']);
     console.log('  ✓ Katha stories, scenes and search passed');
+
+    const post = body => fetch(`${base}/reports`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    }).then(r => r.status);
+    const report = {
+      id: 'rep-1', category: 'translationIssue', description: ' typo ',
+      languageCode: 'gu', storyId: 'a', createdAt: '2026-12-08T10:00:00.000Z',
+    };
+    assert.strictEqual(await post(report), 201);
+    assert.strictEqual(await post(report), 201, 'a retry is accepted');
+    assert.strictEqual(data.katha_reports.items.length, 1, '...and stored once');
+    assert.strictEqual(data.katha_reports.items[0].description, 'typo');
+    assert.strictEqual(await post({ ...report, id: 'rep-2', category: 'nope' }), 400);
+    assert.strictEqual(await post({ ...report, id: { $ne: null } }), 400);
+    assert.strictEqual(await post({ ...report, id: 'rep-3', storyId: ['a'] }), 400);
+    assert.strictEqual(await post({ ...report, id: 'rep-4', description: 'x'.repeat(2001) }), 400);
+    for (let i = 0; i < 3; i++) await post(report);
+    assert.strictEqual(await post(report), 201);
+    assert.strictEqual(await post(report), 429, 'rate limited after 10 a minute');
+    console.log('  ✓ Katha reports passed');
   } finally {
     server.close();
   }

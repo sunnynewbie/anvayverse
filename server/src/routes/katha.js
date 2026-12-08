@@ -1,4 +1,5 @@
 const express = require('express');
+const { rateLimit, ipKeyGenerator } = require('express-rate-limit');
 const { getDb } = require('../db');
 
 const router = express.Router();
@@ -670,6 +671,69 @@ router.get('/segments/:segmentId', async (req, res) => {
   } catch (err) {
     console.error(`Error fetching Katha segment '${req.params.segmentId}':`, err);
     return res.status(500).json({ error: 'Failed to fetch segment', details: err.message });
+  }
+});
+
+// ============================================================================
+// 9. POST /api/katha/reports
+// Anonymous "something is wrong" reports from the app. The client supplies the
+// id so that a retried upload from its offline queue is stored only once.
+// ============================================================================
+const REPORT_CATEGORIES = [
+  'factualInaccuracy', 'translationIssue', 'inappropriateContent', 'illustrationIssue',
+  'brokenSourceLink', 'incorrectEditionOrTranslator', 'missingAttribution', 'other',
+];
+const REPORT_ID = /^[A-Za-z0-9_.-]{1,120}$/;
+const MAX_DESCRIPTION = 2000;
+
+const reportLimiter = rateLimit({
+  windowMs: 60 * 1000,
+  limit: 10,
+  standardHeaders: true,
+  legacyHeaders: false,
+  // Behind Vercel every request arrives from the proxy; it passes the caller in x-real-ip.
+  keyGenerator: req => ipKeyGenerator((process.env.VERCEL && req.headers['x-real-ip']) || req.ip),
+  message: { error: 'Too many reports, please try again later' },
+});
+
+/** The report to store, or an error message for a malformed one. */
+function parseReport(body) {
+  const { id, category, description = '', languageCode } = body || {};
+  if (typeof id !== 'string' || !REPORT_ID.test(id)) return { error: 'Invalid "id"' };
+  if (!REPORT_CATEGORIES.includes(category)) return { error: 'Invalid "category"' };
+  if (typeof description !== 'string' || description.length > MAX_DESCRIPTION) {
+    return { error: `"description" must be text of at most ${MAX_DESCRIPTION} characters` };
+  }
+  if (typeof languageCode !== 'string' || !/^[a-z]{2,3}$/.test(languageCode)) {
+    return { error: 'Invalid "languageCode"' };
+  }
+
+  const report = { category, description: description.trim(), languageCode };
+  for (const key of ['universeId', 'storyId', 'segmentId']) {
+    const value = body[key];
+    if (value === undefined || value === null) continue;
+    if (typeof value !== 'string' || !REPORT_ID.test(value)) return { error: `Invalid "${key}"` };
+    report[key] = value;
+  }
+  const createdAt = new Date(body.createdAt);
+  report.createdAt = Number.isNaN(createdAt.getTime()) ? new Date() : createdAt;
+  return { id, report };
+}
+
+router.post('/reports', reportLimiter, async (req, res) => {
+  const { id, report, error } = parseReport(req.body);
+  if (error) return res.status(400).json({ error });
+
+  try {
+    await getDb().collection('katha_reports').updateOne(
+      { _id: id },
+      { $setOnInsert: { ...report, receivedAt: new Date(), status: 'new' } },
+      { upsert: true },
+    );
+    return res.status(201).json({ id });
+  } catch (err) {
+    console.error('Error saving Katha report:', err);
+    return res.status(500).json({ error: 'Failed to save report' });
   }
 });
 
