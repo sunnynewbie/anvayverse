@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import '../widgets/figma_scaffold.dart';
-import '../../features/settings/presentation/pages/language_settings_page.dart';
+import '../../features/settings/presentation/pages/settings_page.dart';
 import '../../features/settings/presentation/pages/privacy_policy_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
 import '../../features/splash/presentation/pages/welcome_page.dart';
@@ -42,6 +42,7 @@ class AppRoutes {
   static const String kathaBookmarks = '/katha/bookmarks';
   static const String kathaReport = '/katha/report';
   static const String kathaSearch = '/katha/search';
+  static const String kathaRetelling = '/katha/how-we-retell';
 }
 
 final GlobalKey<NavigatorState> rootNavigatorKey =
@@ -114,7 +115,7 @@ final GoRouter appRouter = GoRouter(
           path: AppRoutes.settings,
           name: 'settings',
           pageBuilder: (context, state) => const NoTransitionPage(
-            child: LanguageSettingsPage(),
+            child: SettingsPage(),
           ),
         ),
       ],
@@ -211,6 +212,12 @@ final GoRouter appRouter = GoRouter(
         final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
         return KathaSourcesPage(storyId: storyId);
       },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaRetelling,
+      name: 'katha_retelling',
+      builder: (context, state) => const KathaSourcesPage(),
     ),
     GoRoute(
       parentNavigatorKey: rootNavigatorKey,

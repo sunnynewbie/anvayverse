@@ -97,7 +97,14 @@ class KathaRepositoryImpl implements KathaRepository {
         );
         if (page == null || page == 1) {
           if (remote.isNotEmpty) {
-            await localDataSource.cacheStories(universeId, remote);
+            // A full page may not be all of them, so keep the others cached.
+            var all = remote;
+            if (limit != null && remote.length >= limit) {
+              final ids = {for (final s in remote) s.id};
+              final cached = await localDataSource.getCachedStories(universeId);
+              all = [...remote, ...?cached?.where((s) => !ids.contains(s.id))];
+            }
+            await localDataSource.cacheStories(universeId, all);
           }
         }
         for (final story in remote) {

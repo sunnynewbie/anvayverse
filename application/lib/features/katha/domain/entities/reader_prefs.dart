@@ -18,7 +18,10 @@ class KathaReaderPrefs extends Equatable {
   /// Turn to the next scene when the narration of this one ends.
   final bool autoAdvance;
 
+  final bool keepScreenOn;
+
   const KathaReaderPrefs({
+    this.keepScreenOn = true,
     this.fontSize = 18,
     this.theme = ReaderTheme.paper,
     this.lineHeight = 1.65,
@@ -32,6 +35,7 @@ class KathaReaderPrefs extends Equatable {
     double? lineHeight,
     bool? autoPlayNarration,
     bool? autoAdvance,
+    bool? keepScreenOn,
   }) {
     return KathaReaderPrefs(
       fontSize: (fontSize ?? this.fontSize).clamp(minFontSize, maxFontSize),
@@ -39,6 +43,7 @@ class KathaReaderPrefs extends Equatable {
       lineHeight: lineHeight ?? this.lineHeight,
       autoPlayNarration: autoPlayNarration ?? this.autoPlayNarration,
       autoAdvance: autoAdvance ?? this.autoAdvance,
+      keepScreenOn: keepScreenOn ?? this.keepScreenOn,
     );
   }
 
@@ -48,6 +53,7 @@ class KathaReaderPrefs extends Equatable {
         'lineHeight': lineHeight,
         'autoPlayNarration': autoPlayNarration,
         'autoAdvance': autoAdvance,
+        'keepScreenOn': keepScreenOn,
       };
 
   factory KathaReaderPrefs.fromJson(Map<String, dynamic> json) {
@@ -58,10 +64,11 @@ class KathaReaderPrefs extends Equatable {
       lineHeight: (json['lineHeight'] as num?)?.toDouble(),
       autoPlayNarration: json['autoPlayNarration'] as bool?,
       autoAdvance: json['autoAdvance'] as bool?,
+      keepScreenOn: json['keepScreenOn'] as bool?,
     );
   }
 
   @override
   List<Object?> get props =>
-      [fontSize, theme, lineHeight, autoPlayNarration, autoAdvance];
+      [fontSize, theme, lineHeight, autoPlayNarration, autoAdvance, keepScreenOn];
 }

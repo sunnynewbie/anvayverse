@@ -15,6 +15,7 @@ import '../../data/narration/narration_player.dart';
 import '../../domain/entities/bookmark.dart';
 import '../../domain/entities/scene_helpers.dart';
 import '../../domain/entities/story.dart';
+import '../../../reader/presentation/services/sacred_share_service.dart';
 import '../bloc/bookmark/katha_bookmark_bloc.dart';
 import '../bloc/bookmark/katha_bookmark_event.dart';
 import '../bloc/bookmark/katha_bookmark_state.dart';
@@ -65,6 +66,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   late final KathaNarrationCubit _narration;
   late final StreamSubscription<void> _sceneFinished;
+  bool _screenKeptOn = false;
 
   /// The story, scene and language whose audio is loaded.
   String? _narrationKey;
@@ -113,6 +115,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   @override
   void dispose() {
     _sceneFinished.cancel();
+    if (_screenKeptOn) const SacredShareService().setWakelock(false);
     _narration.close();
     _pageController?.dispose();
     super.dispose();
@@ -174,12 +177,19 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     setState(() => _finished = true);
   }
 
+  void _keepScreenOn(bool on) {
+    if (on == _screenKeptOn) return;
+    _screenKeptOn = on;
+    const SacredShareService().setWakelock(on);
+  }
+
   void _loadNarration(KathaReaderState state) {
     if (state is! KathaReaderLoaded ||
         state.story.id != _activeStoryId ||
         state.segments.isEmpty) {
       return;
     }
+    _keepScreenOn(state.prefs.keepScreenOn);
     final index = state.currentSegmentIndex.clamp(0, state.segments.length - 1);
     final segment = state.segments[index];
     final key = '${state.story.id}/${segment.id}/${state.activeLanguage}';
