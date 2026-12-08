@@ -5,6 +5,7 @@ import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/router/app_router.dart';
+import 'welcome_page.dart';
 
 class SplashPage extends StatefulWidget {
   final Duration delay;
@@ -47,9 +48,10 @@ class _SplashPageState extends State<SplashPage>
 
     // Transition to Home after splash duration
     if (widget.autoNavigate) {
-      _timer = Timer(widget.delay, () {
+      _timer = Timer(widget.delay, () async {
+        final welcome = await FirstRun.isDue();
         if (mounted) {
-          context.go(AppRoutes.home);
+          context.go(welcome ? AppRoutes.welcome : AppRoutes.home);
         }
       });
     }

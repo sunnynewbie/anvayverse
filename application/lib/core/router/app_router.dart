@@ -4,6 +4,7 @@ import '../widgets/figma_scaffold.dart';
 import '../../features/settings/presentation/pages/language_settings_page.dart';
 import '../../features/settings/presentation/pages/privacy_policy_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
+import '../../features/splash/presentation/pages/welcome_page.dart';
 import '../../features/katha/domain/entities/story.dart';
 import '../../features/katha/presentation/pages/katha_home_page.dart';
 import '../../features/katha/presentation/pages/katha_explore_page.dart';
@@ -19,6 +20,7 @@ class AppRoutes {
   const AppRoutes._();
 
   static const String splash = '/splash';
+  static const String welcome = '/welcome';
   static const String home = '/';
   static const String deities = '/deities';
   static const String library = '/library';
@@ -58,6 +60,12 @@ final GoRouter appRouter = GoRouter(
       path: AppRoutes.splash,
       name: 'splash',
       builder: (context, state) => const SplashPage(),
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.welcome,
+      name: 'welcome',
+      builder: (context, state) => const WelcomePage(),
     ),
 
     // ShellRoute wraps primary 5-tab Story World pages with FigmaScaffold
