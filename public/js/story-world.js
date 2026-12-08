@@ -216,6 +216,20 @@
     return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
   }
 
+  // Everything from the API is escaped before it goes into innerHTML.
+  function esc(value) {
+    return String(value == null ? '' : value).replace(
+      /[&<>"']/g,
+      (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
+    );
+  }
+
+  // Some endpoints answer with a plain array, paginated ones wrap it in `key`.
+  function asList(data, key) {
+    if (Array.isArray(data)) return data;
+    return data && Array.isArray(data[key]) ? data[key] : [];
+  }
+
   function pickLang(obj, prefix) {
     const cap = currentLang.charAt(0).toUpperCase() + currentLang.slice(1);
     return obj[`${prefix}${cap}`] || obj[`${prefix}Gu`] || obj[`${prefix}En`] || '';
@@ -243,7 +257,7 @@
     const uniBtns = universes
       .map((u) => {
         const label = pickLang(u, 'title') || u.slug || u.id;
-        return `<button type="button" class="sw-pill ${activeUniverse === u.id ? 'active' : ''}" data-universe="${u.id}">${label}</button>`;
+        return `<button type="button" class="sw-pill ${activeUniverse === u.id ? 'active' : ''}" data-universe="${esc(u.id)}">${esc(label)}</button>`;
       })
       .join('');
 
@@ -258,10 +272,15 @@
   }
 
   function resolveImage(story) {
-    if (story.images && (story.images.thumb || story.images.full)) {
-      return story.images.thumb || story.images.full;
-    }
-    return story.coverAssetUrl || '/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp';
+    const images = story.images || {};
+    return images.thumbWebp || images.fullWebp || story.coverAssetUrl || '/assets/images/katha/variants/blue_jackal_scene_1_dyer_vat_thumb.webp';
+  }
+
+  // A scene's picture is its illustration block.
+  function sceneImage(seg, story) {
+    const art = (Array.isArray(seg.blocks) ? seg.blocks : []).find((b) => b && b.type === 'illustration');
+    const images = (art && art.images) || {};
+    return images.fullWebp || (art && art.assetUrl) || resolveImage(story || {});
   }
 
   function universeLabel(universeId) {
@@ -295,16 +314,16 @@
         const tag = universeLabel(story.universeId) || 'Katha';
         const segCount = story.totalSegments || 1;
         return `
-          <article class="sw-story-card" data-story-id="${story.id || story._id}" tabindex="0" role="button">
+          <article class="sw-story-card" data-story-id="${esc(story.id || story._id)}" tabindex="0" role="button">
             <div class="sw-story-thumb">
-              <img src="${img}" alt="${title}" loading="lazy" />
-              <span class="sw-story-tag">${tag}</span>
+              <img src="${esc(img)}" alt="${esc(title)}" loading="lazy" />
+              <span class="sw-story-tag">${esc(tag)}</span>
             </div>
             <div class="sw-story-body">
-              <h3 class="sw-story-title">${title}</h3>
-              <p class="sw-story-desc">${intro}</p>
+              <h3 class="sw-story-title">${esc(title)}</h3>
+              <p class="sw-story-desc">${esc(intro)}</p>
               <div class="sw-story-meta">
-                <span>${segCount} ${t('scenesLabel')}</span>
+                <span>${esc(segCount)} ${t('scenesLabel')}</span>
                 <span>${t('readStory')}</span>
               </div>
             </div>
@@ -341,31 +360,30 @@
     try {
       const res = await fetch(`/api/katha/stories/${encodeURIComponent(storyId)}/segments?lang=${currentLang}`);
       if (!res.ok) throw new Error('Segments unavailable');
-      const data = await res.json();
-      const list = Array.isArray(data.segments) ? data.segments : [];
+      const list = asList(await res.json(), 'segments');
       if (list.length === 0) {
         scenesEl.innerHTML = `<div class="sw-empty">${t('noStories')}</div>`;
         return;
       }
       scenesEl.innerHTML = list
         .map((seg, idx) => {
-          const img = (seg.images && (seg.images.full || seg.images.thumb)) || seg.imageAssetUrl || resolveImage(story || {});
+          const img = sceneImage(seg, story);
           const blocks = Array.isArray(seg.blocks) ? seg.blocks : [];
           const text = blocks.map((b) => b && b.text).filter(Boolean).join('\n\n');
           const segTitle = pickLang(seg, 'title') || `${t('scenesLabel')} ${idx + 1}`;
           return `
             <div class="sw-scene-block">
-              <img src="${img}" alt="${segTitle}" loading="lazy" />
+              <img src="${esc(img)}" alt="${esc(segTitle)}" loading="lazy" />
               <div class="sw-scene-text">
-                <div class="sw-scene-title">${segTitle}</div>
-                <div>${text}</div>
+                <div class="sw-scene-title">${esc(segTitle)}</div>
+                <div class="sw-scene-body">${esc(text)}</div>
               </div>
             </div>
           `;
         })
         .join('');
     } catch (_) {
-      scenesEl.innerHTML = `<div class="sw-empty">${story ? pickLang(story, 'introduction') : t('noStories')}</div>`;
+      scenesEl.innerHTML = `<div class="sw-empty">${story ? esc(pickLang(story, 'introduction')) : t('noStories')}</div>`;
     }
   }
 
@@ -376,12 +394,10 @@
         fetch('/api/katha/stories?limit=100'),
       ]);
       if (uRes.ok) {
-        const uData = await uRes.json();
-        universes = Array.isArray(uData.universes) ? uData.universes : [];
+        universes = asList(await uRes.json(), 'universes');
       }
       if (sRes.ok) {
-        const sData = await sRes.json();
-        stories = Array.isArray(sData.stories) ? sData.stories : [];
+        stories = asList(await sRes.json(), 'stories');
       }
       if (stories.length === 0) stories = FALLBACK_STORIES;
     } catch (_) {
