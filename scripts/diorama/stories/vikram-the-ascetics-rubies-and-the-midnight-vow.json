@@ -1,0 +1,73 @@
+[
+  {
+    "id": "vikram-the-ascetics-rubies-and-the-midnight-vow-1",
+    "asset": "vikram_the-ascetics-rubies-and-the-midnight-vow_scene_1",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"set":["throne"],"x":-250,"z":-90},
+      {"who":"vikramaditya","x":-250,"z":-30,"main":true,"scale":1.1,"mood":"happy"},
+      {"who":"sorcerer","x":250,"z":20,"flip":true,"pose":"speak","mood":"neutral"},
+      {"who":"monkey","x":-60,"z":70,"main":true,"scale":1.25,"mood":"happy","pose":"sit"},
+      {"set":["sparkles"],"x":70,"z":120,"y":70,"unlit":true},
+      {"set":["gems"],"x":40,"z":110,"scale":0.7}
+    ]
+  },
+  {
+    "id": "vikram-the-ascetics-rubies-and-the-midnight-vow-2",
+    "asset": "vikram_the-ascetics-rubies-and-the-midnight-vow_scene_2",
+    "theme": "court",
+    "frame": 860,
+    "items": [
+      {"set":["palace"],"x":0,"z":-300},
+      {"set":["gems"],"x":-20,"z":40,"scale":1.6},
+      {"set":["sparkles"],"x":-20,"z":50,"y":110,"unlit":true},
+      {"who":"vikramaditya","x":-210,"z":20,"main":true,"scale":1.15,"pose":"speak"},
+      {"who":"sorcerer","x":200,"z":20,"flip":true,"main":true,"scale":1.1,"mood":"sly","pose":"speak"},
+      {"who":"servant","x":-360,"z":-60,"mood":"scared"}
+    ]
+  },
+  {
+    "id": "vikram-the-ascetics-rubies-and-the-midnight-vow-3",
+    "asset": "vikram_the-ascetics-rubies-and-the-midnight-vow_scene_3",
+    "theme": "night",
+    "glowAt": [-300,90,40],
+    "frame": 860,
+    "items": [
+      {"set":["moon"],"x":-300,"z":-560,"y":330,"unlit":true,"noShadow":true},
+      {"set":["hills","#2B2C58",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-540,"noShadow":true},
+      {"set":["deadTree"],"x":-430,"z":-330,"scale":0.8,"flip":true},
+      {"set":["deadTree"],"x":440,"z":-300,"scale":0.85},
+      {"set":["pyre"],"x":-350,"z":-90,"unlit":true},
+      {"set":["bonePile"],"x":300,"z":90,"scale":0.8},
+      {"set":["grass","#2E2A48"],"x":-380,"z":150,"scale":1.3},
+      {"set":["grass","#2E2A48"],"x":390,"z":145,"scale":1.2},
+      {"set":["banyan"],"x":280,"z":-190,"scale":1.05},
+      {"set":["circle"],"x":150,"z":40,"flat":true,"scale":0.8},
+      {"who":"sorcerer","x":160,"z":10,"flip":true,"main":true,"scale":1.15,"mood":"sly","pose":"speak"},
+      {"who":"vikramaditya","x":-150,"z":30,"main":true,"scale":1.15},
+      {"who":"jackal","x":-310,"z":60,"pose":"howl"}
+    ]
+  },
+  {
+    "id": "vikram-the-ascetics-rubies-and-the-midnight-vow-4",
+    "asset": "vikram_the-ascetics-rubies-and-the-midnight-vow_scene_4",
+    "theme": "night",
+    "glowAt": [-300,90,40],
+    "frame": 860,
+    "items": [
+      {"set":["moon"],"x":260,"z":-560,"y":330,"unlit":true,"noShadow":true},
+      {"set":["hills","#2B2C58",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-540,"noShadow":true},
+      {"set":["deadTree"],"x":-430,"z":-330,"scale":0.8,"flip":true},
+      {"set":["deadTree"],"x":440,"z":-300,"scale":0.85},
+      {"set":["pyre"],"x":-350,"z":-90,"unlit":true},
+      {"set":["bonePile"],"x":300,"z":90,"scale":0.8},
+      {"set":["grass","#2E2A48"],"x":-380,"z":150,"scale":1.3},
+      {"set":["grass","#2E2A48"],"x":390,"z":145,"scale":1.2},
+      {"set":["deadTree"],"x":130,"z":-120,"scale":1.15},
+      {"who":"betaal-hanging","x":20,"z":-90,"main":true,"scale":1.1,"y":86,"mood":"sly"},
+      {"who":"vikramaditya","x":-190,"z":30,"main":true,"scale":1.2}
+    ]
+  }
+]

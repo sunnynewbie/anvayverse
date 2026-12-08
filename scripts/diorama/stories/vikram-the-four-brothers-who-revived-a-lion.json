@@ -1,0 +1,80 @@
+[
+  {
+    "id": "vikram-the-four-brothers-who-revived-a-lion-1",
+    "asset": "vikram_the-four-brothers-who-revived-a-lion_scene_1",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-430,"noShadow":true},
+      {"set":["hut"],"x":-340,"z":-190,"scale":1.7},
+      {"set":["hut","#B9774C"],"x":360,"z":-220,"scale":1.6},
+      {"set":["tree",{"leaf":"#3F6B3A","h":260}],"x":60,"z":-400,"scale":1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"who":"scholar","x":-240,"z":30,"main":true,"scale":1.05,"mood":"sad"},
+      {"who":"scholar-second","x":-100,"z":40,"mood":"sad"},
+      {"who":"scholar-third","x":50,"z":30,"main":true,"scale":1.05,"mood":"sad"},
+      {"who":"subuddhi","x":190,"z":40,"mood":"sad"},
+      {"who":"merchant","x":350,"z":-30,"flip":true,"mood":"angry"}
+    ]
+  },
+  {
+    "id": "vikram-the-four-brothers-who-revived-a-lion-2",
+    "asset": "vikram_the-four-brothers-who-revived-a-lion_scene_2",
+    "theme": "twilight",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#6A5A7A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#54506A",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#2F4A3C","h":300}],"x":-440,"z":-280,"scale":1.1},
+      {"set":["tree",{"leaf":"#3A5236","h":300}],"x":430,"z":-300,"scale":1.1},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"who":"scholar","x":0,"z":20,"main":true,"scale":1.2,"mood":"happy","pose":"speak"},
+      {"who":"scholar-second","x":-270,"z":40,"mood":"happy","pose":"cheer"},
+      {"who":"scholar-third","x":210,"z":40,"flip":true,"mood":"happy","pose":"cheer"},
+      {"who":"subuddhi","x":350,"z":-10,"flip":true,"mood":"happy"}
+    ]
+  },
+  {
+    "id": "vikram-the-four-brothers-who-revived-a-lion-3",
+    "asset": "vikram_the-four-brothers-who-revived-a-lion_scene_3",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-440,"z":-270,"scale":1.15},
+      {"set":["tree",{"leaf":"#2F5A3C","h":250}],"x":130,"z":-400,"scale":1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":450,"z":-300,"scale":1.2},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"set":["lionSkeleton"],"x":130,"z":-40},
+      {"who":"scholar","x":-310,"z":40,"main":true,"scale":1.05,"mood":"happy","pose":"speak"},
+      {"who":"scholar-second","x":-180,"z":10,"mood":"happy","pose":"speak"},
+      {"who":"scholar-third","x":-60,"z":-40,"mood":"neutral"},
+      {"who":"subuddhi","x":340,"z":50,"flip":true,"mood":"scared"}
+    ]
+  },
+  {
+    "id": "vikram-the-four-brothers-who-revived-a-lion-4",
+    "asset": "vikram_the-four-brothers-who-revived-a-lion_scene_4",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#9DBF9A",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-620,"noShadow":true},
+      {"set":["hills","#7BA55E",[[-600,-40],[-330,-90],[-80,-30],[220,-100],[470,-35],[680,-80]]],"x":0,"z":-420,"noShadow":true},
+      {"set":["tree",{"leaf":"#3F6B3A","h":300}],"x":-440,"z":-270,"scale":1.15},
+      {"set":["tree",{"leaf":"#2F5A3C","h":250}],"x":130,"z":-400,"scale":1},
+      {"set":["tree",{"leaf":"#557F36","h":280}],"x":450,"z":-300,"scale":1.2},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"who":"lion","x":100,"z":0,"main":true,"flip":true,"scale":1.45,"mood":"angry"},
+      {"who":"scholar","x":-120,"z":40,"main":true,"scale":1.05,"mood":"scared","pose":"run","flip":true},
+      {"who":"scholar-second","x":-240,"z":0,"mood":"scared","pose":"run","flip":true},
+      {"who":"scholar-third","x":-330,"z":-50,"mood":"scared","pose":"run","flip":true},
+      {"who":"subuddhi","x":340,"z":40,"mood":"scared"}
+    ]
+  }
+]

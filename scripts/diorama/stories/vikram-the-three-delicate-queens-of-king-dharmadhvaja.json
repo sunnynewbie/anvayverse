@@ -1,0 +1,63 @@
+[
+  {
+    "id": "vikram-the-three-delicate-queens-of-king-dharmadhvaja-1",
+    "asset": "vikram_the-three-delicate-queens-of-king-dharmadhvaja_scene_1",
+    "theme": "forest",
+    "frame": 860,
+    "items": [
+      {"set":["hills","#A8CBA0",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-640,"noShadow":true},
+      {"set":["mangoTree"],"x":-380,"z":-280},
+      {"set":["tree",{"leaf":"#4E8A3A","h":270}],"x":390,"z":-300,"scale":1.05},
+      {"set":["bush"],"x":-230,"z":-150,"scale":1.3},
+      {"set":["bush","#3F7A44"],"x":280,"z":-170,"scale":1.4},
+      {"set":["lilyPads"],"x":330,"z":130},
+      {"set":["grass"],"x":-390,"z":160},
+      {"set":["grass","#6E9B3F"],"x":395,"z":150,"scale":1.2},
+      {"who":"king","x":-120,"z":20,"main":true,"scale":1.15,"mood":"scared"},
+      {"who":"queen","x":80,"z":30,"flip":true,"main":true,"scale":1.1,"mood":"closed","pose":"kneel"},
+      {"who":"princess","x":240,"z":-20,"flip":true,"mood":"scared"},
+      {"who":"maiden","x":340,"z":-50,"flip":true,"mood":"scared"},
+      {"set":["lilyPads"],"x":80,"z":110,"scale":0.7},
+      {"who":"bee","x":-300,"z":40,"scale":1.2,"y":220},
+      {"who":"bee","x":200,"z":40,"scale":1,"y":270,"flip":true}
+    ]
+  },
+  {
+    "id": "vikram-the-three-delicate-queens-of-king-dharmadhvaja-2",
+    "asset": "vikram_the-three-delicate-queens-of-king-dharmadhvaja_scene_2",
+    "theme": "night",
+    "frame": 860,
+    "items": [
+      {"set":["moon"],"x":-280,"z":-560,"y":330,"unlit":true,"noShadow":true},
+      {"set":["hills","#2B2C58",[[-640,-110],[-420,-40],[-190,-170],[40,-60],[300,-190],[520,-70],[700,-130]]],"x":0,"z":-540,"noShadow":true},
+      {"set":["mangoTree"],"x":-370,"z":-260},
+      {"set":["tree",{"leaf":"#24344A","h":270}],"x":390,"z":-300,"scale":1.05},
+      {"set":["bush","#2A4458"],"x":-230,"z":-150,"scale":1.3},
+      {"set":["bush","#24404E"],"x":280,"z":-170,"scale":1.4},
+      {"set":["grass","#2E2A48"],"x":-380,"z":150,"scale":1.3},
+      {"set":["grass","#2E2A48"],"x":390,"z":145,"scale":1.2},
+      {"set":["hut"],"x":-330,"z":-140,"scale":1.7},
+      {"set":["mortar"],"x":-240,"z":-40},
+      {"who":"wife","x":-330,"z":-20,"mood":"neutral"},
+      {"who":"queen","x":90,"z":30,"main":true,"scale":1.15,"mood":"scared","pose":"cheer"},
+      {"who":"maiden","x":260,"z":20,"flip":true,"main":true,"scale":1,"mood":"scared"},
+      {"set":["howlLines"],"x":-210,"z":0,"y":130}
+    ]
+  },
+  {
+    "id": "vikram-the-three-delicate-queens-of-king-dharmadhvaja-3",
+    "asset": "vikram_the-three-delicate-queens-of-king-dharmadhvaja_scene_3",
+    "theme": "lamp",
+    "glowAt": [-260,120,60],
+    "frame": 860,
+    "items": [
+      {"set":["room",{"night":true}],"x":0,"z":-260},
+      {"set":["lamp"],"x":-380,"z":40,"scale":1.3,"unlit":true},
+      {"set":["cot"],"x":170,"z":-80},
+      {"who":"queen","x":170,"z":-40,"mood":"closed","rot":90,"y":100,"scale":0.8},
+      {"who":"king","x":-170,"z":30,"main":true,"scale":1.15,"mood":"sad"},
+      {"who":"physician","x":0,"z":-20,"main":true,"scale":1,"mood":"sad"},
+      {"who":"maiden","x":340,"z":20,"flip":true,"mood":"sad"}
+    ]
+  }
+]
