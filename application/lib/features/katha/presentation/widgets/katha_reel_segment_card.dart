@@ -310,7 +310,7 @@ class KathaReelSegmentCard extends StatelessWidget {
                                         ...blocks
                                             .where((b) => b.type != ContentBlockType.illustration)
                                             .map((b) {
-                                          if (b.type == ContentBlockType.quote) {
+                                          if (b.type.isCallout) {
                                             return Container(
                                               margin: const EdgeInsets.symmetric(vertical: 6),
                                               padding: const EdgeInsets.all(10),

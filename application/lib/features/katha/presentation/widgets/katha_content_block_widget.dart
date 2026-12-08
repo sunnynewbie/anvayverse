@@ -96,6 +96,9 @@ class KathaContentBlockWidget extends StatelessWidget {
         );
 
       case ContentBlockType.quote:
+      case ContentBlockType.dialogue:
+      case ContentBlockType.moral:
+      case ContentBlockType.verse:
         return Container(
           margin: const EdgeInsets.symmetric(vertical: 12),
           padding: const EdgeInsets.all(12),

@@ -2,6 +2,7 @@ import 'package:bhaktivaani/features/katha/data/datasources/katha_local_datasour
 import 'package:bhaktivaani/core/constants/app_colors.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_impl.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/reader_prefs_repository.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reader_prefs.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
@@ -52,6 +53,23 @@ void main() {
     final result = await repository.getReadingPositions();
     return result.dataOrNull!.single;
   }
+
+  group('content blocks', () {
+    test('dialogue, moral and verse keep their type and speaker', () {
+      for (final name in ['quote', 'dialogue', 'moral', 'verse']) {
+        final block = KathaContentBlock.fromJson({
+          'id': 'b',
+          'type': name,
+          'text': 't',
+          if (name == 'dialogue') 'speaker': 'Lion',
+        });
+        expect(block.type.name, name);
+        expect(block.type.isCallout, isTrue);
+        // Round-trips through the offline cache.
+        expect(KathaContentBlock.fromJson(block.toJson()), block);
+      }
+    });
+  });
 
   group('segment cache', () {
     KathaSegment segment(String lang, String text) => KathaSegment.fromJson({
