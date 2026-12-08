@@ -354,6 +354,8 @@ router.get('/feed', async (req, res) => {
 // 4. GET /api/katha/search
 // Full-text search across story titles and moral quotes with query param 'q'.
 // ============================================================================
+const LINE_TYPES = ['quote', 'moral', 'verse'];
+
 router.get('/search', async (req, res) => {
   try {
     const db = getDb();
@@ -443,24 +445,35 @@ router.get('/search', async (req, res) => {
       if (!publishedIds.has(seg.storyId)) continue;
       const sceneNumber = seg.displayOrder || 1;
       sceneMatches[seg.storyId] = Math.min(sceneMatches[seg.storyId] || sceneNumber, sceneNumber);
-      const locBlocks = seg.localizedBlocks || {};
+      const linesIn = lKey => {
+        const blocks = seg.localizedBlocks?.[lKey];
+        return Array.isArray(blocks) ? blocks.filter(b => LINE_TYPES.includes(b.type) && b.text) : [];
+      };
+      const readerLines = linesIn(lang);
+      const added = new Set();
       for (const lKey of ['gu', 'hi', 'en']) {
-        const blocks = Array.isArray(locBlocks[lKey]) ? locBlocks[lKey] : [];
-        const closing = [...blocks].reverse().find(b => b.type === 'quote');
-        for (const b of blocks) {
-          if (['quote', 'moral', 'verse'].includes(b.type) && b.text && regex.test(b.text)) {
-            quotes.push({
-              storyId: seg.storyId,
-              segmentId: seg._id,
-              lang: lKey,
-              type: b.type,
-              text: b.text,
-              speaker: b.speaker || null,
-              sceneNumber,
-              isLesson: b.type === 'moral' || (b === closing && sceneNumber === lastScene[seg.storyId]),
-            });
-          }
-        }
+        const lines = linesIn(lKey);
+        const closing = [...lines].reverse().find(b => b.type === 'quote');
+        lines.forEach((b, i) => {
+          if (!regex.test(b.text)) return;
+          // Show the line in the reader's language even when the words matched
+          // another one. Lines pair up by position, so only when the counts agree.
+          const paired = readerLines.length === lines.length ? readerLines[i] : null;
+          const shown = paired || b;
+          const shownLang = paired ? lang : lKey;
+          if (added.has(`${shownLang}:${shown.text}`)) return;
+          added.add(`${shownLang}:${shown.text}`);
+          quotes.push({
+            storyId: seg.storyId,
+            segmentId: seg._id,
+            lang: shownLang,
+            type: shown.type,
+            text: shown.text,
+            speaker: shown.speaker || null,
+            sceneNumber,
+            isLesson: b.type === 'moral' || (b === closing && sceneNumber === lastScene[seg.storyId]),
+          });
+        });
       }
     }
 

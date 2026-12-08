@@ -69,7 +69,7 @@ class _KathaReportPageState extends State<KathaReportPage> {
     final storyId = widget.storyId;
     if (storyId == null || storyId.isEmpty) return;
     final repository = widget.repository ?? sl<KathaRepository>();
-    final language = context.read<LocaleBloc>().state.locale.languageCode;
+    final language = context.read<LocaleBloc>().state.storyLanguage;
     final story = (await repository.getStory(storyId)).dataOrNull;
     final segments = widget.segmentId == null
         ? null
@@ -115,7 +115,7 @@ class _KathaReportPageState extends State<KathaReportPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = context.watch<LocaleBloc>().state.locale.languageCode;
+    final language = context.watch<LocaleBloc>().state.storyLanguage;
 
     return PopScope(
       canPop: context.canPop(),

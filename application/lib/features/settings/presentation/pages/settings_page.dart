@@ -10,6 +10,7 @@ import '../../../../core/di/injection.dart';
 import '../../../../core/localization/app_locale.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
+import '../../../../core/notifications/story_reminder.dart';
 import '../../../../core/router/app_router.dart';
 import '../../../../shared/widgets/paper/paper.dart';
 import '../../../katha/data/repositories/reader_prefs_repository.dart';
@@ -23,7 +24,9 @@ import '../widgets/download_worlds_sheet.dart';
 class SettingsPage extends StatefulWidget {
   final KathaRepository? repository;
 
-  const SettingsPage({super.key, this.repository});
+  final StoryReminder? reminder;
+
+  const SettingsPage({super.key, this.repository, this.reminder});
 
   @override
   State<SettingsPage> createState() => _SettingsPageState();
@@ -33,6 +36,8 @@ class _SettingsPageState extends State<SettingsPage> {
   late final KathaRepository _repository = widget.repository ?? sl<KathaRepository>();
   final _prefsStore = KathaReaderPrefsRepository();
   KathaReaderPrefs _prefs = const KathaReaderPrefs();
+  late final StoryReminder _reminder = widget.reminder ?? StoryReminder();
+  bool _reminderOn = false;
   int _downloaded = 0;
 
   @override
@@ -41,12 +46,30 @@ class _SettingsPageState extends State<SettingsPage> {
     _prefsStore.load().then((prefs) {
       if (mounted) setState(() => _prefs = prefs);
     });
+    _reminder.isOn().then((on) {
+      if (mounted) setState(() => _reminderOn = on);
+    });
+  }
+
+  Future<void> _setReminder(bool on) async {
+    if (!on) {
+      setState(() => _reminderOn = false);
+      return _reminder.turnOff();
+    }
+    final l10n = AppLocalizations.of(context);
+    final set = await _reminder.turnOn(l10n.locale);
+    if (!mounted) return;
+    setState(() => _reminderOn = set);
+    if (!set) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(l10n.story('reminderDenied'))));
+    }
   }
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _countDownloads(context.watch<LocaleBloc>().state.locale.languageCode);
+    _countDownloads(context.watch<LocaleBloc>().state.storyLanguage);
   }
 
   Future<void> _countDownloads(String language) async {
@@ -142,12 +165,7 @@ class _SettingsPageState extends State<SettingsPage> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final code = context.watch<LocaleBloc>().state.locale.languageCode;
-    // The same mapping the reader uses for languages stories are not told in.
-    final storyLanguage = switch (code) {
-      'gu' || 'hi' || 'en' => code,
-      'sa' || 'mr' => 'hi',
-      _ => 'gu',
-    };
+    final storyLanguage = context.watch<LocaleBloc>().state.storyLanguage;
     final appLanguage = AppLocale.all.where((l) => l.code == code).firstOrNull;
     final themeName = l10n.story(
       switch (_prefs.theme) {
@@ -173,7 +191,8 @@ class _SettingsPageState extends State<SettingsPage> {
                 l10n.story('storyLanguage'),
                 trailing: LanguageSegment(
                   languageCode: storyLanguage,
-                  onChanged: (language) => _setLanguage(Locale(language)),
+                  onChanged: (language) =>
+                      context.read<LocaleBloc>().add(ChangeStoryLanguageEvent(language)),
                 ),
               ),
               _row(
@@ -209,6 +228,16 @@ class _SettingsPageState extends State<SettingsPage> {
                         {'n': _downloaded},
                       ),
                 onTap: () => _downloads(storyLanguage),
+              ),
+              _row(
+                l10n.story('reminder'),
+                value: MaterialLocalizations.of(context)
+                    .formatTimeOfDay(const TimeOfDay(hour: StoryReminder.hour, minute: 0)),
+                trailing: PaperSwitch(
+                  value: _reminderOn,
+                  semanticLabel: l10n.story('reminder'),
+                  onChanged: _setReminder,
+                ),
               ),
             ]),
             _section(l10n.story('sectionAbout', {'version': appVersionShort}), [

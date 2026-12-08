@@ -52,7 +52,7 @@ const scene = (id, storyId, extra = {}) => ({
   _id: id, storyId, displayOrder: 1, status: 'published',
   localizedBlocks: {
     en: [{ type: 'quote', text: 'The jackal howled.' }],
-    gu: [{ type: 'paragraph', text: 'શિયાળ' }],
+    gu: [{ type: 'paragraph', text: 'શિયાળ' }, { type: 'quote', text: 'શિયાળ રડ્યું.' }],
   },
   ...extra,
 });
@@ -105,6 +105,12 @@ async function main() {
     assert.deepStrictEqual(found.quotes.map(q => q.segmentId).sort(), ['a1', 'b1']);
     assert.ok(found.quotes.every(q => q.sceneNumber >= 1 && typeof q.isLesson === 'boolean'));
     assert.deepStrictEqual(Object.keys(found.sceneMatches).sort(), ['a', 'b']);
+
+    const inGujarati = (await get('/search?q=howled&lang=gu')).body.quotes;
+    assert.deepStrictEqual(inGujarati.map(q => [q.lang, q.text]), [['gu', 'શિયાળ રડ્યું.'], ['gu', 'શિયાળ રડ્યું.']],
+      'an English word finds the line in the story language');
+    const inHindi = (await get('/search?q=howled&lang=hi')).body.quotes;
+    assert.ok(inHindi.every(q => q.lang === 'en'), 'keeps the matched line when there is no translation');
     console.log('  ✓ Katha stories, scenes and search passed');
 
     const post = body => fetch(`${base}/reports`, {

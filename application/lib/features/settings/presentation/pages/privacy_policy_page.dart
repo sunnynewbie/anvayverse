@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_localizations.dart';
-import '../../../../shared/widgets/shared_widgets.dart';
+import '../../../../shared/widgets/app_container.dart';
 
 /// Privacy Policy & Play Store Compliance Page matching Figma Frame 7:1765
 /// "Privacy Policy & Play Store Compliance (ગોપનીયતા અને સેટિંગ્સ)"

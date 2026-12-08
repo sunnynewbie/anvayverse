@@ -112,7 +112,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
       });
       return;
     }
-    final language = context.read<LocaleBloc>().state.locale.languageCode;
+    final language = context.read<LocaleBloc>().state.storyLanguage;
     setState(() {
       _searched = query;
       _loading = true;
@@ -141,7 +141,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = context.watch<LocaleBloc>().state.locale.languageCode;
+    final language = context.watch<LocaleBloc>().state.storyLanguage;
 
     return Scaffold(
       backgroundColor: AppColors.paper,
