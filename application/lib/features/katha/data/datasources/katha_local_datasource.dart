@@ -14,7 +14,10 @@ abstract class KathaLocalDataSource {
   Future<List<KathaBookmark>> getBookmarks();
   Future<void> addBookmark(KathaBookmark bookmark);
   Future<void> removeBookmark(String bookmarkId);
+  /// Queues a report until it has been uploaded.
   Future<void> saveReport(KathaReport report);
+  Future<List<KathaReport>> getPendingReports();
+  Future<void> removePendingReport(String reportId);
 
   // High-level SWR Caching
   Future<List<KathaUniverse>?> getCachedUniverses();
@@ -156,17 +159,25 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
   Future<void> saveReport(KathaReport report) async {
     final prefs = await SharedPreferences.getInstance();
     final rawList = prefs.getStringList(_keyReports) ?? [];
-    rawList.add(jsonEncode({
-      'id': report.id,
-      if (report.universeId != null) 'universeId': report.universeId,
-      if (report.storyId != null) 'storyId': report.storyId,
-      if (report.segmentId != null) 'segmentId': report.segmentId,
-      'category': report.category.name,
-      'description': report.description,
-      'languageCode': report.languageCode,
-      'createdAt': report.createdAt.toIso8601String(),
-    }));
+    rawList.add(jsonEncode(report.toJson()));
     await prefs.setStringList(_keyReports, rawList);
+  }
+
+  @override
+  Future<List<KathaReport>> getPendingReports() async {
+    final prefs = await SharedPreferences.getInstance();
+    return (prefs.getStringList(_keyReports) ?? [])
+        .map((raw) => KathaReport.fromJson(jsonDecode(raw) as Map<String, dynamic>))
+        .toList();
+  }
+
+  @override
+  Future<void> removePendingReport(String reportId) async {
+    final prefs = await SharedPreferences.getInstance();
+    final kept = (prefs.getStringList(_keyReports) ?? [])
+        .where((raw) => (jsonDecode(raw) as Map<String, dynamic>)['id'] != reportId)
+        .toList();
+    await prefs.setStringList(_keyReports, kept);
   }
 
   // --- High-Level Persistent Caching Implementation ---

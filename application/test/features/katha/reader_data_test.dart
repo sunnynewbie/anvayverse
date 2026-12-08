@@ -5,6 +5,7 @@ import 'package:bhaktivaani/features/katha/data/repositories/reader_prefs_reposi
 import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reader_prefs.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/report.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_feed_usecase.dart';
@@ -26,12 +27,13 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   late KathaRepositoryImpl repository;
+  late FakeKathaRemoteDataSource remote;
 
   setUp(() {
     SharedPreferences.setMockInitialValues({});
     repository = KathaRepositoryImpl(
       localDataSource: KathaLocalDataSourceImpl(),
-      remoteDataSource: FakeKathaRemoteDataSource(),
+      remoteDataSource: remote = FakeKathaRemoteDataSource(),
     );
   });
 
@@ -54,6 +56,39 @@ void main() {
     final result = await repository.getReadingPositions();
     return result.dataOrNull!.single;
   }
+
+  group('problem reports', () {
+    KathaReport report(String id) => KathaReport(
+          id: id,
+          storyId: _storyId,
+          category: KathaReportCategory.translationIssue,
+          description: 'typo',
+          languageCode: 'gu',
+          createdAt: DateTime.utc(2026, 12, 8),
+        );
+    Future<List<KathaReport>> pending() =>
+        KathaLocalDataSourceImpl().getPendingReports();
+
+    test('are uploaded and leave the queue', () async {
+      expect((await repository.submitReport(report('r1'))).isSuccess, isTrue);
+      await repository.flushPendingReports();
+      expect(remote.sentReports, [report('r1')]);
+      expect(await pending(), isEmpty);
+    });
+
+    test('wait while offline and go out on the next flush', () async {
+      remote.shouldThrow = true;
+      expect((await repository.submitReport(report('r1'))).isSuccess, isTrue);
+      await repository.submitReport(report('r2'));
+      await repository.flushPendingReports();
+      expect(await pending(), hasLength(2));
+
+      remote.shouldThrow = false;
+      await repository.flushPendingReports();
+      expect(remote.sentReports.map((r) => r.id), ['r1', 'r2']);
+      expect(await pending(), isEmpty);
+    });
+  });
 
   group('story fields', () {
     test('survive the offline cache', () {

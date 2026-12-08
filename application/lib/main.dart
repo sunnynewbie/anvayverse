@@ -14,6 +14,7 @@ import 'core/localization/app_localizations.dart';
 import 'core/localization/fallback_localizations_delegate.dart';
 import 'core/localization/bloc/locale_bloc.dart';
 import 'core/router/app_router.dart';
+import 'features/katha/domain/repositories/katha_repository.dart';
 import 'features/navigation/presentation/bloc/navigation_bloc.dart';
 import 'features/settings/presentation/bloc/settings_bloc.dart';
 import 'features/katha/presentation/bloc/home/katha_home_bloc.dart';
@@ -30,6 +31,9 @@ void main() async {
   await initServiceLocator();
   // Anonymous privacy-first session & first-run telemetry
   sl<AppAnalyticsService>().initSessionAndCheckFirstInstall();
+  // Send problem reports written while offline, now and on each return.
+  sl<KathaRepository>().flushPendingReports();
+  AppLifecycleListener(onResume: () => sl<KathaRepository>().flushPendingReports());
   runApp(const AnvayApp());
 
 }

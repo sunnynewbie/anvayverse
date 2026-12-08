@@ -99,6 +99,14 @@ class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
     return KathaMockData.stories.take(5).toList();
   }
 
+  final List<KathaReport> sentReports = [];
+
+  @override
+  Future<void> submitReport(KathaReport report) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    sentReports.add(report);
+  }
+
   @override
   Future<List<KathaStory>> searchStories(String query, {String? lang}) async {
     if (shouldThrow) throw Exception('Network connection error');
