@@ -1,4 +1,5 @@
 import 'package:equatable/equatable.dart';
+import '../../../domain/entities/reader_prefs.dart';
 import '../../../domain/entities/story.dart';
 
 abstract class KathaReaderEvent extends Equatable {
@@ -39,6 +40,15 @@ class StepReaderFontSizeEvent extends KathaReaderEvent {
 
   @override
   List<Object?> get props => [delta];
+}
+
+class UpdateReaderPrefsEvent extends KathaReaderEvent {
+  final KathaReaderPrefs prefs;
+
+  const UpdateReaderPrefsEvent(this.prefs);
+
+  @override
+  List<Object?> get props => [prefs];
 }
 
 class UpdateVisibleSegmentEvent extends KathaReaderEvent {

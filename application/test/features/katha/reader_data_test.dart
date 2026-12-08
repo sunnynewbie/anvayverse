@@ -1,5 +1,8 @@
 import 'package:bhaktivaani/features/katha/data/datasources/katha_local_datasource.dart';
+import 'package:bhaktivaani/core/constants/app_colors.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_impl.dart';
+import 'package:bhaktivaani/features/katha/data/repositories/reader_prefs_repository.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/reader_prefs.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_feed_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_story_usecase.dart';
@@ -48,6 +51,37 @@ void main() {
     final result = await repository.getReadingPositions();
     return result.dataOrNull!.single;
   }
+
+  group('reader settings', () {
+    test('defaults, then whatever was saved', () async {
+      final store = KathaReaderPrefsRepository();
+      expect(await store.load(), const KathaReaderPrefs());
+
+      const chosen = KathaReaderPrefs(
+        fontSize: 22,
+        theme: ReaderTheme.night,
+        lineHeight: 1.9,
+        autoPlayNarration: true,
+        autoAdvance: true,
+      );
+      await store.save(chosen);
+      expect(await store.load(), chosen);
+    });
+
+    test('font size steps stay in range and persist across readers', () async {
+      final first = buildBloc();
+      await open(first);
+      for (var i = 0; i < 20; i++) {
+        first.add(const StepReaderFontSizeEvent(1));
+      }
+      await pumpEventQueue();
+      await first.close();
+
+      final second = buildBloc();
+      expect((await open(second)).fontSize, KathaReaderPrefs.maxFontSize);
+      await second.close();
+    });
+  });
 
   group('resume reading', () {
     test('a new story opens on the first scene', () async {
