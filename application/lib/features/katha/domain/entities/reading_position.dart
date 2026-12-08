@@ -29,6 +29,9 @@ class KathaReadingPosition extends Equatable {
 
   double get progress => totalSegments > 0 ? (segmentIndex + 1) / totalSegments : 0.0;
 
+  /// Reaching the last scene counts as having read the story.
+  bool get isFinished => segmentIndex + 1 >= totalSegments;
+
   @override
   List<Object?> get props => [
         storyId,
