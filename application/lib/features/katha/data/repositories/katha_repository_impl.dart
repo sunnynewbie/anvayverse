@@ -153,17 +153,6 @@ class KathaRepositoryImpl implements KathaRepository {
     return Error(NotFoundFailure('Failed to load story: $storyId'));
   }
 
-  List<KathaSegment> _expandSegments(List<KathaSegment> segments) {
-    if (segments.length > 1) {
-      return segments;
-    }
-    if (segments.isEmpty) {
-      return segments;
-    }
-    final single = segments.first;
-    return single.splitIntoScenes();
-  }
-
   @override
   Future<Result<List<KathaSegment>>> getStoryFeed(String storyId, {String languageCode = 'gu'}) async {
     // 1. Prioritize Remote API
@@ -171,19 +160,17 @@ class KathaRepositoryImpl implements KathaRepository {
       try {
         final remote = await remoteDataSource!.getSegments(storyId, lang: languageCode);
         if (remote.isNotEmpty) {
-          final expanded = _expandSegments(remote);
-          await localDataSource.cacheSegments(storyId, expanded);
-          return Success(expanded);
+          await localDataSource.cacheSegments(storyId, remote, languageCode: languageCode);
+          return Success(remote);
         }
       } catch (_) {}
     }
 
     // 2. Offline fallback: local cache
     try {
-      final cached = await localDataSource.getCachedSegments(storyId);
+      final cached = await localDataSource.getCachedSegments(storyId, languageCode: languageCode);
       if (cached != null && cached.isNotEmpty) {
-        final expanded = _expandSegments(cached);
-        return Success(expanded);
+        return Success(cached);
       }
     } catch (_) {}
 

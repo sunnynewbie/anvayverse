@@ -4,6 +4,7 @@ import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_im
 import 'package:bhaktivaani/features/katha/data/repositories/reader_prefs_repository.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reader_prefs.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_feed_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_story_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_universe_usecase.dart';
@@ -51,6 +52,46 @@ void main() {
     final result = await repository.getReadingPositions();
     return result.dataOrNull!.single;
   }
+
+  group('segment cache', () {
+    KathaSegment segment(String lang, String text) => KathaSegment.fromJson({
+          'id': 's1',
+          'storyId': _storyId,
+          'canonicalSegmentKey': 'k',
+          'lang': lang,
+          'blocks': [
+            {'id': 'b', 'type': 'paragraph', 'text': text},
+          ],
+        });
+
+    test('each language keeps its own copy', () async {
+      final cache = KathaLocalDataSourceImpl();
+      await cache.cacheSegments(_storyId, [segment('gu', 'ગુ')], languageCode: 'gu');
+      await cache.cacheSegments(_storyId, [segment('hi', 'हि')], languageCode: 'hi');
+
+      Future<String?> read(String lang) async {
+        final list = await cache.getCachedSegments(_storyId, languageCode: lang);
+        return list?.single.getBlocksForLanguage(lang).single.text;
+      }
+
+      expect(await read('gu'), 'ગુ');
+      expect(await read('hi'), 'हि');
+      // Never downloaded: any cached language beats an error offline.
+      expect(await read('en'), 'ગુ');
+    });
+
+    test('fallback blocks are filed under the language served', () {
+      final served = KathaSegment.fromJson({
+        'id': 's1',
+        'lang': 'hi',
+        'servedLang': 'gu',
+        'blocks': [
+          {'id': 'b', 'type': 'paragraph', 'text': 'ગુ'},
+        ],
+      });
+      expect(served.localizedBlocks.keys, ['gu']);
+    });
+  });
 
   group('reader settings', () {
     test('defaults, then whatever was saved', () async {
