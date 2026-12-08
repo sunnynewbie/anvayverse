@@ -23,6 +23,22 @@ class KathaStory extends Equatable {
   final int totalSegments;
   final List<KathaSource> sources;
 
+  /// The following story in the same world, if any.
+  final String? nextStoryId;
+  final int? readingMinutes;
+  final List<String> availableLanguages;
+  final bool hasNarration;
+
+  /// Riddle and verdict of a Vikram & Betaal tale, keyed by language code.
+  final Map<String, String> betaalRiddle;
+  final Map<String, String> vikramVerdict;
+
+  /// `{lang: [option, …], answerIndex: n}` when the riddle is multiple choice.
+  final Map<String, dynamic>? betaalOptions;
+
+  /// Editorial notes, e.g. `moral_lesson` and `beats`.
+  final Map<String, dynamic> fidelityNotes;
+
   const KathaStory({
     required this.id,
     required this.universeId,
@@ -43,6 +59,14 @@ class KathaStory extends Equatable {
     this.contentVersion = 1,
     this.totalSegments = 1,
     this.sources = const [],
+    this.nextStoryId,
+    this.readingMinutes,
+    this.availableLanguages = const [],
+    this.hasNarration = false,
+    this.betaalRiddle = const {},
+    this.vikramVerdict = const {},
+    this.betaalOptions,
+    this.fidelityNotes = const {},
   });
 
   String getTitle(String lang) {
@@ -97,7 +121,25 @@ class KathaStory extends Equatable {
       contentVersion: ((json['contentVersion'] ?? json['content_version']) as num?)?.toInt() ?? 1,
       totalSegments: ((json['totalSegments'] ?? json['total_segments']) as num?)?.toInt() ?? 1,
       sources: sources,
+      nextStoryId: json['nextStoryId'] as String?,
+      readingMinutes: (json['readingMinutes'] as num?)?.toInt(),
+      availableLanguages:
+          (json['availableLanguages'] as List?)?.whereType<String>().toList() ?? const [],
+      hasNarration: json['hasNarration'] == true,
+      betaalRiddle: _byLanguage(json, 'betaalRiddle'),
+      vikramVerdict: _byLanguage(json, 'vikramVerdict'),
+      betaalOptions: json['betaalOptions'] as Map<String, dynamic>?,
+      fidelityNotes: json['fidelityNotes'] as Map<String, dynamic>? ?? const {},
     );
+  }
+
+  /// Collects `<field>En/Gu/Hi` into a map of the ones that are filled in.
+  static Map<String, String> _byLanguage(Map<String, dynamic> json, String field) {
+    return {
+      for (final (lang, suffix) in const [('en', 'En'), ('gu', 'Gu'), ('hi', 'Hi')])
+        if (json['$field$suffix'] case final String text when text.isNotEmpty)
+          lang: text,
+    };
   }
 
   Map<String, dynamic> toJson() {
@@ -121,6 +163,16 @@ class KathaStory extends Equatable {
       'contentVersion': contentVersion,
       'totalSegments': totalSegments,
       'sources': sources.map((s) => s.toJson()).toList(),
+      if (nextStoryId != null) 'nextStoryId': nextStoryId,
+      if (readingMinutes != null) 'readingMinutes': readingMinutes,
+      'availableLanguages': availableLanguages,
+      'hasNarration': hasNarration,
+      for (final (lang, suffix) in const [('en', 'En'), ('gu', 'Gu'), ('hi', 'Hi')]) ...{
+        if (betaalRiddle[lang] != null) 'betaalRiddle$suffix': betaalRiddle[lang],
+        if (vikramVerdict[lang] != null) 'vikramVerdict$suffix': vikramVerdict[lang],
+      },
+      if (betaalOptions != null) 'betaalOptions': betaalOptions,
+      'fidelityNotes': fidelityNotes,
     };
   }
 
@@ -145,5 +197,13 @@ class KathaStory extends Equatable {
         contentVersion,
         totalSegments,
         sources,
+        nextStoryId,
+        readingMinutes,
+        availableLanguages,
+        hasNarration,
+        betaalRiddle,
+        vikramVerdict,
+        betaalOptions,
+        fidelityNotes,
       ];
 }

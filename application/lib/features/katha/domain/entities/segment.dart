@@ -15,6 +15,9 @@ class KathaSegment extends Equatable {
   final List<KathaSource> sources;
   final KathaContentStatus status;
 
+  /// Recorded narration by language code.
+  final Map<String, dynamic> narration;
+
   const KathaSegment({
     required this.id,
     required this.storyId,
@@ -26,6 +29,7 @@ class KathaSegment extends Equatable {
     required this.localizedBlocks,
     this.sources = const [],
     this.status = KathaContentStatus.published,
+    this.narration = const {},
   });
 
   String? getTitle(String lang) {
@@ -100,6 +104,7 @@ class KathaSegment extends Equatable {
       titleHi: (json['titleHi'] ?? json['title_hi']) as String? ?? fallbackTitle,
       localizedBlocks: blocksMap,
       sources: sources,
+      narration: json['narration'] as Map<String, dynamic>? ?? const {},
       status: (json['status'] == 'draft') ? KathaContentStatus.draft : KathaContentStatus.published,
     );
   }
@@ -121,6 +126,7 @@ class KathaSegment extends Equatable {
       'localizedBlocks': rawBlocks,
       'sources': sources.map((s) => s.toJson()).toList(),
       'status': status.name,
+      if (narration.isNotEmpty) 'narration': narration,
     };
   }
 
@@ -136,5 +142,6 @@ class KathaSegment extends Equatable {
         localizedBlocks,
         sources,
         status,
+        narration,
       ];
 }

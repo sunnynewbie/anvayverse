@@ -6,6 +6,7 @@ import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reader_prefs.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_feed_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_story_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_universe_usecase.dart';
@@ -53,6 +54,29 @@ void main() {
     final result = await repository.getReadingPositions();
     return result.dataOrNull!.single;
   }
+
+  group('story fields', () {
+    test('survive the offline cache', () {
+      final story = KathaStory.fromJson({
+        'id': 's',
+        'nextStoryId': 'n',
+        'readingMinutes': 4,
+        'availableLanguages': ['gu', 'en'],
+        'hasNarration': true,
+        'betaalRiddleEn': 'Who is the father?',
+        'betaalRiddleGu': null,
+        'vikramVerdictEn': 'The elder.',
+        'betaalOptions': {
+          'en': ['a', 'b', 'c'],
+          'answerIndex': 1,
+        },
+        'fidelityNotes': {'moral_lesson': 'Unity wins.'},
+      });
+      expect(story.betaalRiddle, {'en': 'Who is the father?'});
+      expect(story.nextStoryId, 'n');
+      expect(KathaStory.fromJson(story.toJson()), story);
+    });
+  });
 
   group('content blocks', () {
     test('dialogue, moral and verse keep their type and speaker', () {

@@ -15,6 +15,74 @@ router.use((req, res, next) => {
   next();
 });
 
+// Documents written before statuses existed have none; they count as published.
+const PUBLISHED_SEGMENT = { $in: ['published', null] };
+const LANGUAGES = ['gu', 'hi', 'en'];
+const WORDS_PER_MINUTE = 130; // read-aloud pace
+
+/** What a story's scenes say about it: languages, length and narration. */
+function storyFacts(segments) {
+  const blocksOf = (seg, lang) => (seg.localizedBlocks || {})[lang] || [];
+  const availableLanguages = LANGUAGES.filter(
+    lang => segments.length > 0 && segments.every(seg => blocksOf(seg, lang).length > 0),
+  );
+
+  const countLang = availableLanguages.includes('en') ? 'en' : availableLanguages[0];
+  const words = countLang
+    ? segments
+      .flatMap(seg => blocksOf(seg, countLang))
+      .reduce((n, b) => n + (b.text ? b.text.trim().split(/\s+/).length : 0), 0)
+    : 0;
+
+  const hasNarration = segments.some(seg =>
+    Object.keys(seg.narration || {}).length > 0
+    || Object.values(seg.localizedBlocks || {}).some(blocks => blocks.some(b => b.audioUrl)));
+
+  return {
+    availableLanguages,
+    readingMinutes: words ? Math.max(1, Math.round(words / WORDS_PER_MINUTE)) : null,
+    hasNarration,
+  };
+}
+
+/** Formats stories and adds the fields derived from scenes and neighbours. */
+async function formatStories(db, stories, lang) {
+  if (!stories.length) return [];
+
+  const [segments, siblings] = await Promise.all([
+    db.collection('katha_segments')
+      .find(
+        { storyId: { $in: stories.map(s => s._id) }, status: PUBLISHED_SEGMENT },
+        { projection: { storyId: 1, localizedBlocks: 1, narration: 1 } },
+      )
+      .toArray(),
+    db.collection('katha_stories')
+      .find(
+        { universeId: { $in: [...new Set(stories.map(s => s.universeId))] }, status: 'published' },
+        { projection: { _id: 1, universeId: 1, displayOrder: 1 } },
+      )
+      .sort({ displayOrder: 1, _id: 1 })
+      .toArray(),
+  ]);
+
+  return stories.map(story => {
+    const inUniverse = siblings.filter(s => s.universeId === story.universeId);
+    const at = inUniverse.findIndex(s => s._id === story._id);
+    return {
+      ...formatStory(story, lang),
+      ...storyFacts(segments.filter(seg => seg.storyId === story._id)),
+      nextStoryId: at >= 0 && inUniverse[at + 1] ? inUniverse[at + 1]._id : null,
+    };
+  });
+}
+
+/** The language whose blocks are returned when [lang] is asked for. */
+function resolveBlocks(localized, lang) {
+  const servedLang = [lang, 'gu', 'en', ...Object.keys(localized)]
+    .find(l => localized[l] && localized[l].length) || lang;
+  return { servedLang, blocks: localized[servedLang] || [] };
+}
+
 /**
  * Normalizes a universe document for client responses.
  */
@@ -78,6 +146,7 @@ function formatStory(s, lang) {
     vikramVerdictEn: s.vikramVerdictEn || null,
     vikramVerdictGu: s.vikramVerdictGu || null,
     vikramVerdictHi: s.vikramVerdictHi || null,
+    betaalOptions: s.betaalOptions || null,
     colorPalette: s.colorPalette || [],
   };
 
@@ -133,11 +202,9 @@ function formatSegment(seg, lang) {
     const l = lang.toLowerCase();
     doc.lang = l;
     doc.title = l === 'gu' ? (seg.titleGu || seg.titleEn) : (l === 'hi' ? (seg.titleHi || seg.titleEn) : seg.titleEn);
-    let resolvedBlocks = (seg.localizedBlocks || {})[l];
-    if (!resolvedBlocks || !resolvedBlocks.length) {
-      resolvedBlocks = (seg.localizedBlocks || {})['gu'] || (seg.localizedBlocks || {})['en'] || (Object.values(seg.localizedBlocks || {})[0] || []);
-    }
-    doc.blocks = resolvedBlocks;
+    const { servedLang, blocks } = resolveBlocks(seg.localizedBlocks || {}, l);
+    doc.servedLang = servedLang;
+    doc.blocks = blocks;
     delete doc.localizedBlocks; // Prune multi-language tree to optimize payload by ~68%
   }
 
@@ -273,7 +340,7 @@ router.get('/feed', async (req, res) => {
 
     res.setHeader('Cache-Control', CACHE_HEADER);
     return res.json({
-      featuredStories: featuredStories.map(s => formatStory(s, lang)),
+      featuredStories: await formatStories(db, featuredStories, lang),
       universes: universes.map(formatUniverse),
     });
   } catch (err) {
@@ -307,6 +374,7 @@ router.get('/search', async (req, res) => {
 
     // 1. Search stories by titles and introductions across all 3 languages
     const storyFilter = {
+      status: 'published',
       $or: [
         { titleEn: regex },
         { titleGu: regex },
@@ -325,6 +393,7 @@ router.get('/search', async (req, res) => {
 
     // 2. Search segments for moral quotes / verses matching 'q'
     const segmentFilter = {
+      status: PUBLISHED_SEGMENT,
       $or: [
         { 'localizedBlocks.en.text': regex },
         { 'localizedBlocks.gu.text': regex },
@@ -340,17 +409,27 @@ router.get('/search', async (req, res) => {
       .limit(30)
       .toArray();
 
-    // Extract moral quotes and collect missing storyIds
-    const quotes = [];
-    const missingStoryIds = new Set();
-    const existingStoryIdSet = new Set(storiesByTitle.map(s => s._id));
+    // Fetch any additional published stories whose segments matched
+    const known = new Set(storiesByTitle.map(s => s._id));
+    const missingStoryIds = [...new Set(matchedSegments.map(s => s.storyId))]
+      .filter(id => id && !known.has(id));
+    const additionalStories = missingStoryIds.length
+      ? await db.collection('katha_stories')
+        .find({ _id: { $in: missingStoryIds }, status: 'published' })
+        .toArray()
+      : [];
+    const allStories = storiesByTitle.concat(additionalStories);
+    const publishedIds = new Set(allStories.map(s => s._id));
 
+    // Extract matching lines, only from stories that are published
+    const quotes = [];
     for (const seg of matchedSegments) {
+      if (!publishedIds.has(seg.storyId)) continue;
       const locBlocks = seg.localizedBlocks || {};
       for (const lKey of ['gu', 'hi', 'en']) {
         const blocks = Array.isArray(locBlocks[lKey]) ? locBlocks[lKey] : [];
         for (const b of blocks) {
-          if ((b.type === 'moral' || b.type === 'verse') && b.text && regex.test(b.text)) {
+          if (['quote', 'moral', 'verse'].includes(b.type) && b.text && regex.test(b.text)) {
             quotes.push({
               storyId: seg.storyId,
               segmentId: seg._id,
@@ -362,26 +441,13 @@ router.get('/search', async (req, res) => {
           }
         }
       }
-
-      if (seg.storyId && !existingStoryIdSet.has(seg.storyId)) {
-        missingStoryIds.add(seg.storyId);
-      }
-    }
-
-    // Fetch any additional stories whose segments matched
-    let allStories = [...storiesByTitle];
-    if (missingStoryIds.size > 0) {
-      const additionalStories = await db.collection('katha_stories')
-        .find({ _id: { $in: Array.from(missingStoryIds) } })
-        .toArray();
-      allStories = allStories.concat(additionalStories);
     }
 
     res.setHeader('Cache-Control', CACHE_HEADER);
     return res.json({
       query: q,
       total: allStories.length,
-      stories: allStories.map(s => formatStory(s, lang)),
+      stories: await formatStories(db, allStories, lang),
       quotes,
     });
   } catch (err) {
@@ -429,7 +495,7 @@ router.get('/stories', async (req, res) => {
     ]);
 
     res.setHeader('Cache-Control', CACHE_HEADER);
-    const formatted = stories.map(s => formatStory(s, lang));
+    const formatted = await formatStories(db, stories, lang);
 
     if (hasPagination) {
       return res.json({
@@ -467,7 +533,8 @@ router.get('/stories/:idOrSlug', async (req, res) => {
     }
 
     res.setHeader('Cache-Control', CACHE_HEADER);
-    return res.json(formatStory(story, lang));
+    const [formatted] = await formatStories(db, [story], lang);
+    return res.json(formatted);
   } catch (err) {
     console.error(`Error fetching Katha story '${req.params.idOrSlug}':`, err);
     return res.status(500).json({ error: 'Failed to fetch story', details: err.message });
@@ -492,12 +559,14 @@ async function handleStorySegmentsRequest(req, res, storyIdOrSlug) {
     });
     if (story) {
       targetStoryId = story._id;
+      if (story.status && story.status !== 'published') return res.json([]);
     }
+    const filter = { storyId: targetStoryId, status: PUBLISHED_SEGMENT };
 
     if (metadataOnly) {
       // Project only metadata fields (omit large localizedBlocks array for fast index listing)
       const segments = await db.collection('katha_segments').find(
-        { storyId: targetStoryId },
+        filter,
         {
           projection: {
             _id: 1,
@@ -521,7 +590,7 @@ async function handleStorySegmentsRequest(req, res, storyIdOrSlug) {
 
     // Default: fetch full segment documents with localizedBlocks and narration
     const segments = await db.collection('katha_segments')
-      .find({ storyId: targetStoryId })
+      .find(filter)
       .sort({ displayOrder: 1 })
       .toArray();
 
@@ -562,7 +631,7 @@ router.get('/segments/:segmentId', async (req, res) => {
       $or: [{ _id: segmentId }, { id: segmentId }, { canonicalSegmentKey: segmentId }]
     });
 
-    if (!seg) {
+    if (!seg || (seg.status && seg.status !== 'published')) {
       return res.status(404).json({ error: `Segment '${segmentId}' not found` });
     }
 
@@ -584,15 +653,13 @@ router.get('/segments/:segmentId', async (req, res) => {
 
     if (lang) {
       // Resolve single-language blocks with fallback (requested -> gu -> en -> first available)
-      let resolvedBlocks = localized[lang];
-      if (!resolvedBlocks || !resolvedBlocks.length) {
-        resolvedBlocks = localized['gu'] || localized['en'] || (Object.values(localized)[0] || []);
-      }
+      const { servedLang, blocks } = resolveBlocks(localized, lang);
       responseDoc.lang = lang;
+      responseDoc.servedLang = servedLang;
       responseDoc.title = lang === 'gu'
         ? (seg.titleGu || seg.titleEn)
         : (lang === 'hi' ? (seg.titleHi || seg.titleEn) : seg.titleEn);
-      responseDoc.blocks = resolvedBlocks;
+      responseDoc.blocks = blocks;
     } else {
       // Return full multilingual localized blocks map
       responseDoc.localizedBlocks = localized;
