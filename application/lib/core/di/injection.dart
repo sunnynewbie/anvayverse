@@ -3,7 +3,6 @@ import '../analytics/app_analytics_service.dart';
 import '../network/api_service.dart';
 import '../network/dio_client.dart';
 import '../../features/navigation/presentation/bloc/navigation_bloc.dart';
-import '../../features/settings/presentation/bloc/settings_bloc.dart';
 import '../localization/bloc/locale_bloc.dart';
 import '../../features/katha/data/datasources/katha_local_datasource.dart';
 import '../../features/katha/data/datasources/katha_remote_datasource.dart';
@@ -38,9 +37,6 @@ Future<void> initServiceLocator({DioClient? customDioClient}) async {
   sl.registerLazySingleton<LocaleBloc>(() => LocaleBloc(dioClient: sl())..add(const LoadSavedLocaleEvent()));
 
   // Settings
-  sl.registerFactory<SettingsBloc>(
-    () => SettingsBloc(apiService: sl()),
-  );
 
   // KATHA Feature Registrations
   sl.registerLazySingleton<KathaLocalDataSource>(() => KathaLocalDataSourceImpl());

@@ -16,7 +16,6 @@ import 'core/localization/bloc/locale_bloc.dart';
 import 'core/router/app_router.dart';
 import 'features/katha/domain/repositories/katha_repository.dart';
 import 'features/navigation/presentation/bloc/navigation_bloc.dart';
-import 'features/settings/presentation/bloc/settings_bloc.dart';
 import 'features/katha/presentation/bloc/home/katha_home_bloc.dart';
 import 'features/katha/presentation/bloc/home/katha_home_event.dart';
 import 'features/katha/presentation/bloc/universe/katha_universe_bloc.dart';
@@ -50,9 +49,6 @@ class AnvayApp extends StatelessWidget {
         ),
         BlocProvider<LocaleBloc>(
           create: (_) => sl<LocaleBloc>(),
-        ),
-        BlocProvider<SettingsBloc>(
-          create: (_) => sl<SettingsBloc>(),
         ),
         BlocProvider<KathaHomeBloc>(
           create: (_) => sl<KathaHomeBloc>(),

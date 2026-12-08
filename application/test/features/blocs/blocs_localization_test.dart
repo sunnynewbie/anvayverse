@@ -10,7 +10,6 @@ import 'package:bhaktivaani/features/library/domain/usecases/search_works_usecas
 import 'package:bhaktivaani/features/library/presentation/bloc/library_bloc.dart';
 import 'package:bhaktivaani/features/reader/presentation/bloc/reader_bloc.dart';
 import 'package:bhaktivaani/features/search/presentation/bloc/search_bloc.dart';
-import 'package:bhaktivaani/features/settings/presentation/bloc/settings_bloc.dart';
 
 import '../../helpers/test_helper.dart';
 
@@ -212,36 +211,6 @@ void main() {
               s.status == SearchStatus.success &&
               s.query == 'શિવ' &&
               s.searchResults.any((w) => w.slug.contains('shiv'))),
-        ]),
-      );
-    });
-
-    test('SettingsBloc handles version fetch and toggles without setState', () async {
-      final fakeApi = FakeApiService();
-      fakeApi.mockWorksResponse = {};
-      final settingsBloc = SettingsBloc(apiService: fakeApi);
-
-      expect(settingsBloc.state.keepAwake, isTrue);
-      expect(settingsBloc.state.autoScroll, isFalse);
-
-      settingsBloc.add(const ToggleSettingsKeepAwakeEvent(false));
-      await expectLater(
-        settingsBloc.stream,
-        emits(predicate<SettingsState>((s) => !s.keepAwake)),
-      );
-
-      settingsBloc.add(const ToggleSettingsAutoScrollEvent(true));
-      await expectLater(
-        settingsBloc.stream,
-        emits(predicate<SettingsState>((s) => s.autoScroll)),
-      );
-
-      settingsBloc.add(const LoadContentVersionEvent());
-      await expectLater(
-        settingsBloc.stream,
-        emitsInOrder([
-          predicate<SettingsState>((s) => s.isLoadingVersion),
-          predicate<SettingsState>((s) => !s.isLoadingVersion),
         ]),
       );
     });

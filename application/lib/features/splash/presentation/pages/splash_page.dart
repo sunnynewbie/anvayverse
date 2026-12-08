@@ -69,7 +69,7 @@ class _SplashPageState extends State<SplashPage>
     final l10n = AppLocalizations.of(context);
 
     return Scaffold(
-      backgroundColor: AppColors.pearlSurface,
+      backgroundColor: AppColors.paper,
       body: Container(
         width: double.infinity,
         height: double.infinity,
@@ -142,7 +142,7 @@ class _SplashPageState extends State<SplashPage>
                       style: AppTypography.sectionHeader.copyWith(
                         fontSize: 26,
                         fontWeight: FontWeight.bold,
-                        color: AppColors.templeMaroon,
+                        color: AppColors.disagree,
                         letterSpacing: 0.5,
                       ),
                     ),
@@ -161,7 +161,7 @@ class _SplashPageState extends State<SplashPage>
                       l10n.kathaSubtitle,
                       style: AppTypography.cardSubtitle.copyWith(
                         fontSize: 12,
-                        color: AppColors.textMuted,
+                        color: AppColors.muted,
                         letterSpacing: 0.8,
                       ),
                     ),

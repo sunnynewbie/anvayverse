@@ -131,7 +131,7 @@ class KathaProgressiveImage extends StatelessWidget {
     Widget imageBox = Container(
       clipBehavior: borderRadius != null ? Clip.antiAlias : Clip.none,
       decoration: BoxDecoration(
-        color: AppColors.cardSurface,
+        color: AppColors.card,
         borderRadius: borderRadius,
       ),
       child: Stack(
@@ -224,7 +224,7 @@ class KathaProgressiveImage extends StatelessWidget {
                         altText!,
                         style: const TextStyle(
                           fontSize: 11,
-                          color: AppColors.textSecondary,
+                          color: AppColors.inkSoft,
                           fontStyle: FontStyle.italic,
                         ),
                         textAlign: TextAlign.center,
