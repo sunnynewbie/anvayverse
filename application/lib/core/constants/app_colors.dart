@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Design tokens extracted 1:1 from Figma (File: x0typ2oXXazOnrOuxvzpOE)
 abstract final class AppColors {
