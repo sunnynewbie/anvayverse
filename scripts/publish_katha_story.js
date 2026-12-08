@@ -3,8 +3,10 @@
  * Replaces the text of one story's scenes with reviewed drafts.
  *
  * The draft folder holds scene-1.json … scene-N.json and, for a riddle tale,
- * verdict.json ({ en, gu, hi }). Pictures, sources and IDs of the scenes stay;
- * paragraphs and scene titles are replaced, and a closing quote is dropped.
+ * riddle.json and verdict.json ({ en, gu, hi }). Optional title.json and
+ * introduction.json correct the story's own title and introduction. Pictures,
+ * sources and IDs of the scenes stay; paragraphs and scene titles are
+ * replaced, and a closing quote is dropped.
  *
  * Usage:
  *   node scripts/publish_katha_story.js <storyId> <draftDir>           # preview
@@ -51,16 +53,23 @@ async function main() {
     throw new Error('The draft has more scenes than the story.');
   }
 
+  const storySet = { contentVersion: (story.contentVersion || 1) + 1 };
+  const fields = [
+    ['title.json', 'title'], ['introduction.json', 'introduction'],
+    ['riddle.json', 'betaalRiddle'], ['verdict.json', 'vikramVerdict'],
+  ];
+  for (const [file, field] of fields) {
+    if (!fs.existsSync(path.join(draftDir, file))) continue;
+    const text = read(file);
+    for (const [code, suffix] of Object.entries(LANGUAGES)) {
+      if (text[code]) storySet[field + suffix] = text[code];
+    }
+  }
   const changes = segments.map((segment, i) => ({
     collection: 'katha_segments',
     doc: segment,
-    set: revise(story, segment, drafts[i]),
+    set: revise({ ...story, ...storySet }, segment, drafts[i]),
   }));
-  const storySet = { contentVersion: (story.contentVersion || 1) + 1 };
-  if (fs.existsSync(path.join(draftDir, 'verdict.json'))) {
-    const verdict = read('verdict.json');
-    for (const [code, suffix] of Object.entries(LANGUAGES)) storySet[`vikramVerdict${suffix}`] = verdict[code];
-  }
   changes.push({ collection: 'katha_stories', doc: story, set: storySet });
 
   console.log(`${story.titleEn}: ${segments.length} scenes and the story record`);
