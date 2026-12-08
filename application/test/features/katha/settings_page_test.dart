@@ -1,25 +1,43 @@
 import 'dart:io';
 
 import 'package:bhaktivaani/core/constants/app_info.dart';
+import 'package:bhaktivaani/core/notifications/story_reminder.dart';
 import 'package:bhaktivaani/core/widgets/figma_scaffold.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/reader_prefs_repository.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/download_world_usecase.dart';
 import 'package:bhaktivaani/features/settings/presentation/pages/settings_page.dart';
 import 'package:bhaktivaani/shared/widgets/paper/paper.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'discover_fixtures.dart';
 import 'story_fixtures.dart';
 
+class FakeReminder extends StoryReminder {
+  FakeReminder({required this.allowed});
+
+  final bool allowed;
+  bool on = false;
+
+  @override
+  Future<bool> isOn() async => on;
+
+  @override
+  Future<bool> turnOn(Locale locale) async => on = allowed;
+
+  @override
+  Future<void> turnOff() async => on = false;
+}
+
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
-  Future<void> pump(WidgetTester tester, [String language = 'en']) {
+  Future<void> pump(WidgetTester tester, [String language = 'en', StoryReminder? reminder]) {
     final repository = fixtureRepository(ShelfRemote());
     return pumpShell(
       tester,
-      SettingsPage(repository: repository),
+      SettingsPage(repository: repository, reminder: reminder),
       repository: repository,
       languageCode: language,
       tabPath: '/settings',
@@ -42,11 +60,30 @@ void main() {
     // Auto-play starts off, keeping the screen on starts on.
     await tester.tap(find.byType(PaperSwitch).first);
     await tester.pump();
-    await tester.tap(find.byType(PaperSwitch).last);
+    await tester.tap(find.byType(PaperSwitch).at(1));
     await tester.pump();
     final saved = await tester.runAsync(KathaReaderPrefsRepository().load);
     expect(saved!.autoPlayNarration, isTrue);
     expect(saved.keepScreenOn, isFalse);
+  });
+
+  testWidgets('the reminder turns on and off', (tester) async {
+    final reminder = FakeReminder(allowed: true);
+    await pump(tester, 'en', reminder);
+    await tester.tap(find.byType(PaperSwitch).last);
+    await tester.pump();
+    expect(reminder.on, isTrue);
+    await tester.tap(find.byType(PaperSwitch).last);
+    await tester.pump();
+    expect(reminder.on, isFalse);
+  });
+
+  testWidgets('a refused permission leaves the reminder off and says why', (tester) async {
+    await pump(tester, 'en', FakeReminder(allowed: false));
+    await tester.tap(find.byType(PaperSwitch).last);
+    await tester.pump();
+    expect(tester.widget<PaperSwitch>(find.byType(PaperSwitch).last).value, isFalse);
+    expect(find.textContaining('allow notifications'), findsOneWidget);
   });
 
   testWidgets('text size opens the reading settings and updates the row', (tester) async {

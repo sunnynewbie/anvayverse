@@ -14,6 +14,12 @@ class LocaleBloc extends Bloc<LocaleEvent, LocaleState> {
   static const String _kPrefStoryKey = 'story_language_code';
   final DioClient? dioClient;
 
+  /// The app language saved on this phone, for work done before any screen.
+  static Future<Locale> savedLocale() async {
+    final code = (await SharedPreferences.getInstance()).getString(_kPrefLocaleKey);
+    return code != null && code.isNotEmpty ? AppLocale.findByCode(code).locale : const Locale('en');
+  }
+
   LocaleBloc({this.dioClient}) : super(LocaleState(locale: const Locale('en'))) {
     on<LoadSavedLocaleEvent>((event, emit) async {
       var next = LocaleState(locale: const Locale('en'));

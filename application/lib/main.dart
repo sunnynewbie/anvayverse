@@ -10,6 +10,7 @@ import 'core/constants/app_typography.dart';
 import 'core/widgets/custom_error_widget.dart';
 import 'core/di/injection.dart';
 import 'core/localization/app_locale.dart';
+import 'core/notifications/story_reminder.dart';
 import 'core/localization/app_localizations.dart';
 import 'core/localization/fallback_localizations_delegate.dart';
 import 'core/localization/bloc/locale_bloc.dart';
@@ -32,7 +33,14 @@ void main() async {
   sl<AppAnalyticsService>().initSessionAndCheckFirstInstall();
   // Send problem reports written while offline, now and on each return.
   sl<KathaRepository>().flushPendingReports();
-  AppLifecycleListener(onResume: () => sl<KathaRepository>().flushPendingReports());
+  // Reschedule the reminder on launch and return, in case the clock changed.
+  Future<void> refreshReminder() async =>
+      StoryReminder().refresh(await LocaleBloc.savedLocale());
+  refreshReminder();
+  AppLifecycleListener(onResume: () {
+    sl<KathaRepository>().flushPendingReports();
+    refreshReminder();
+  });
   runApp(const AnvayApp());
 
 }
@@ -68,9 +76,11 @@ class AnvayApp extends StatelessWidget {
       ],
       child: BlocListener<LocaleBloc, LocaleState>(
         listenWhen: (previous, current) =>
-            previous.storyLanguage != current.storyLanguage,
+            previous.storyLanguage != current.storyLanguage ||
+            previous.locale != current.locale,
         listener: (context, localeState) {
           context.read<KathaHomeBloc>().add(const LoadKathaHomeEvent());
+          StoryReminder().refresh(localeState.locale);
         },
         child: BlocBuilder<LocaleBloc, LocaleState>(
           builder: (context, localeState) {
