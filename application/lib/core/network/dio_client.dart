@@ -16,11 +16,11 @@ class DioClient {
     Dio? customDio,
     ApiShieldClient? shieldClient,
   })  : shieldClient = shieldClient ??
+            // No literal default secret here: any string hardcoded in this public repo is
+            // effectively public, since it ships straight into the compiled APK. The real
+            // secret must be injected at build time via --dart-define=API_SHIELD_SECRET=...
             ApiShieldClient(
-              secret: const String.fromEnvironment(
-                'API_SHIELD_SECRET',
-                defaultValue: 'bhaktivani_secure_master_key_2026_xyz',
-              ),
+              secret: const String.fromEnvironment('API_SHIELD_SECRET'),
             ),
         dio = customDio ??
             Dio(

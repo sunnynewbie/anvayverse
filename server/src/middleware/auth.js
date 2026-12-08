@@ -1,3 +1,19 @@
+const crypto = require('crypto');
+
+// Constant-time string compare, padded to equal length first so timingSafeEqual
+// never throws on a length mismatch (that itself would leak length via exception timing).
+function safeEqual(a, b) {
+  const aBuf = Buffer.from(String(a));
+  const bBuf = Buffer.from(String(b));
+  if (aBuf.length !== bBuf.length) {
+    // Still run a fixed-cost comparison against a dummy of matching length so this
+    // branch doesn't resolve faster than the equal-length case.
+    crypto.timingSafeEqual(aBuf, Buffer.alloc(aBuf.length));
+    return false;
+  }
+  return crypto.timingSafeEqual(aBuf, bBuf);
+}
+
 // Simple optional auth middleware. Set DISABLE_AUTH=true to bypass authentication entirely.
 function authenticate(req, res, next) {
   // 1️⃣ Bypass auth when disabled (useful for dev, device‑token flow, or when login is not required)
@@ -22,7 +38,7 @@ function authenticate(req, res, next) {
       return res.status(500).json({ error: 'Server authentication credentials are not configured' });
     }
 
-    if (user === validUser && pass === validPass) {
+    if (safeEqual(user, validUser) && safeEqual(pass, validPass)) {
       req.user = { username: user };
       return next();
     }

@@ -1,10 +1,15 @@
 const assert = require('assert');
 const http = require('http');
+
+// Set this before requiring the server so it (via dotenv, which never overrides an
+// already-set var) picks up this exact test secret instead of whatever is in .env.
+process.env.API_SHIELD_SECRET = process.env.API_SHIELD_SECRET || 'test_integration_secret_do_not_use_in_prod';
+
 const app = require('./src/server');
 const { ApiShield } = require('../packages/api_shield_node');
 
 const shield = new ApiShield({
-  secret: 'anvay_secure_master_key_2026_xyz',
+  secret: process.env.API_SHIELD_SECRET,
 });
 
 function makeRequest(server, options, body = null) {
