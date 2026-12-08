@@ -86,7 +86,7 @@ class _KathaSourcesPageState extends State<KathaSourcesPage> {
 
   Future<void> _load() async {
     setState(() => _failed = false);
-    final language = context.read<LocaleBloc>().state.locale.languageCode;
+    final language = context.read<LocaleBloc>().state.storyLanguage;
     final story = (await _repository.getStory(widget.storyId!)).dataOrNull;
     if (!mounted) return;
     if (story == null) {
@@ -128,7 +128,7 @@ class _KathaSourcesPageState extends State<KathaSourcesPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = context.watch<LocaleBloc>().state.locale.languageCode;
+    final language = context.watch<LocaleBloc>().state.storyLanguage;
     final story = _story;
     final subtitle = story == null
         ? ''

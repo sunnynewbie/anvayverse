@@ -68,7 +68,7 @@ class AnvayApp extends StatelessWidget {
       ],
       child: BlocListener<LocaleBloc, LocaleState>(
         listenWhen: (previous, current) =>
-            previous.locale.languageCode != current.locale.languageCode,
+            previous.storyLanguage != current.storyLanguage,
         listener: (context, localeState) {
           context.read<KathaHomeBloc>().add(const LoadKathaHomeEvent());
         },

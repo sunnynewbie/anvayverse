@@ -75,7 +75,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   bool _turnedByVoice = false;
 
   String _resolveInitialLanguage(BuildContext context) {
-    final rawLang = context.read<LocaleBloc>().state.locale.languageCode.toLowerCase();
+    final rawLang = context.read<LocaleBloc>().state.storyLanguage;
     return (rawLang == 'gu' || rawLang == 'hi' || rawLang == 'en')
         ? rawLang
         : (rawLang == 'sa' || rawLang == 'mr' ? 'hi' : 'gu');
@@ -421,7 +421,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                     .add(BookmarkCurrentSegmentEvent(segments[index].id)),
                 onChangeLanguage: (language) {
                   // The app and the story change language together.
-                  context.read<LocaleBloc>().add(ChangeLocaleEvent(Locale(language)));
+                  context.read<LocaleBloc>().add(ChangeStoryLanguageEvent(language));
                   context.read<KathaReaderBloc>().add(ChangeReaderLanguageEvent(language));
                 },
                 onPrevious: index == 0 ? null : () => _goToScene(index - 1),

@@ -46,7 +46,7 @@ class _SettingsPageState extends State<SettingsPage> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _countDownloads(context.watch<LocaleBloc>().state.locale.languageCode);
+    _countDownloads(context.watch<LocaleBloc>().state.storyLanguage);
   }
 
   Future<void> _countDownloads(String language) async {
@@ -142,12 +142,7 @@ class _SettingsPageState extends State<SettingsPage> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final code = context.watch<LocaleBloc>().state.locale.languageCode;
-    // The same mapping the reader uses for languages stories are not told in.
-    final storyLanguage = switch (code) {
-      'gu' || 'hi' || 'en' => code,
-      'sa' || 'mr' => 'hi',
-      _ => 'gu',
-    };
+    final storyLanguage = context.watch<LocaleBloc>().state.storyLanguage;
     final appLanguage = AppLocale.all.where((l) => l.code == code).firstOrNull;
     final themeName = l10n.story(
       switch (_prefs.theme) {
@@ -173,7 +168,8 @@ class _SettingsPageState extends State<SettingsPage> {
                 l10n.story('storyLanguage'),
                 trailing: LanguageSegment(
                   languageCode: storyLanguage,
-                  onChanged: (language) => _setLanguage(Locale(language)),
+                  onChanged: (language) =>
+                      context.read<LocaleBloc>().add(ChangeStoryLanguageEvent(language)),
                 ),
               ),
               _row(

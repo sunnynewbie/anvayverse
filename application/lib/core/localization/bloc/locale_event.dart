@@ -21,3 +21,11 @@ class ChangeLocaleEvent extends LocaleEvent {
   List<Object?> get props => [locale];
 }
 
+class ChangeStoryLanguageEvent extends LocaleEvent {
+  final String languageCode;
+
+  const ChangeStoryLanguageEvent(this.languageCode);
+
+  @override
+  List<Object?> get props => [languageCode];
+}

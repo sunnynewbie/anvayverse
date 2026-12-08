@@ -57,7 +57,7 @@ class _KathaHomePageState extends State<KathaHomePage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final activeLanguage = context.watch<LocaleBloc>().state.locale.languageCode;
+    final activeLanguage = context.watch<LocaleBloc>().state.storyLanguage;
 
     return PopScope(
       canPop: context.canPop(),

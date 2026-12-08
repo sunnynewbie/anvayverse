@@ -97,7 +97,7 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = context.watch<LocaleBloc>().state.locale.languageCode;
+    final language = context.watch<LocaleBloc>().state.storyLanguage;
 
     return Scaffold(
       backgroundColor: AppColors.paper,

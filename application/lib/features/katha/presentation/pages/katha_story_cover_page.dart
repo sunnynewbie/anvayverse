@@ -56,7 +56,7 @@ class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final language = context.watch<LocaleBloc>().state.locale.languageCode;
+    final language = context.watch<LocaleBloc>().state.storyLanguage;
     if (language != _language) {
       _language = language;
       _loadDetails(language);

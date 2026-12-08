@@ -11,32 +11,47 @@ export 'locale_state.dart';
 
 class LocaleBloc extends Bloc<LocaleEvent, LocaleState> {
   static const String _kPrefLocaleKey = 'app_language_code';
+  static const String _kPrefStoryKey = 'story_language_code';
   final DioClient? dioClient;
 
   LocaleBloc({this.dioClient}) : super(LocaleState(locale: const Locale('en'))) {
     on<LoadSavedLocaleEvent>((event, emit) async {
+      var next = LocaleState(locale: const Locale('en'));
       try {
         final prefs = await SharedPreferences.getInstance();
         final savedCode = prefs.getString(_kPrefLocaleKey);
-        if (savedCode != null && savedCode.isNotEmpty) {
-          final item = AppLocale.findByCode(savedCode);
-          dioClient?.setLanguage(item.code);
-          emit(LocaleState(locale: item.locale));
-          return;
-        }
+        next = LocaleState(
+          locale: savedCode != null && savedCode.isNotEmpty
+              ? AppLocale.findByCode(savedCode).locale
+              : const Locale('en'),
+          storyChoice: prefs.getString(_kPrefStoryKey),
+        );
       } catch (_) {}
-      dioClient?.setLanguage('en');
-      emit(LocaleState(locale: const Locale('en')));
+      _apply(next, emit);
     });
 
     on<ChangeLocaleEvent>((event, emit) async {
-      dioClient?.setLanguage(event.locale.languageCode);
-      emit(LocaleState(locale: event.locale));
-      try {
-        final prefs = await SharedPreferences.getInstance();
-        await prefs.setString(_kPrefLocaleKey, event.locale.languageCode);
-      } catch (_) {}
+      _apply(LocaleState(locale: event.locale, storyChoice: state.storyChoice), emit);
+      await _save(_kPrefLocaleKey, event.locale.languageCode);
     });
+
+    on<ChangeStoryLanguageEvent>((event, emit) async {
+      _apply(LocaleState(locale: state.locale, storyChoice: event.languageCode), emit);
+      await _save(_kPrefStoryKey, event.languageCode);
+    });
+  }
+
+  /// The server answers in the language stories are read in.
+  void _apply(LocaleState next, Emitter<LocaleState> emit) {
+    dioClient?.setLanguage(next.storyLanguage);
+    emit(next);
+  }
+
+  Future<void> _save(String key, String value) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(key, value);
+    } catch (_) {}
   }
 }
 
