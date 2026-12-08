@@ -22,6 +22,7 @@ import '../bloc/narration/katha_narration_cubit.dart';
 import '../bloc/reader/katha_reader_bloc.dart';
 import '../bloc/reader/katha_reader_event.dart';
 import '../bloc/reader/katha_reader_state.dart';
+import '../widgets/reader/katha_betaal_riddle.dart';
 import '../widgets/reader/katha_reader_chrome.dart';
 import '../widgets/reader/katha_reading_settings_sheet.dart';
 import '../widgets/reader/katha_scene_view.dart';
@@ -50,6 +51,9 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   /// Past the last scene.
   bool _finished = false;
+
+  /// Past Betaal's riddle too, for the stories that have one.
+  bool _riddleDone = false;
 
   late final KathaNarrationCubit _narration;
   late final StreamSubscription<void> _sceneFinished;
@@ -85,6 +89,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     if (oldWidget.storyId != widget.storyId) {
       _activeStoryId = widget.storyId;
       _finished = false;
+      _riddleDone = false;
       final lang = _resolveInitialLanguage(context);
       context.read<KathaReaderBloc>().add(
             StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
@@ -120,6 +125,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     setState(() {
       _activeStoryId = nextStory.id;
       _finished = false;
+      _riddleDone = false;
       _narrationKey = null;
     });
     context.read<KathaReaderBloc>().add(
@@ -260,7 +266,10 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                 onReadAgain: () {
                   _releasePageController();
                   context.read<KathaReaderBloc>().add(const UpdateVisibleSegmentEvent(0));
-                  setState(() => _finished = false);
+                  setState(() {
+                    _finished = false;
+                    _riddleDone = false;
+                  });
                 },
                 onToggleSaveLesson: () => _toggleLesson(state, moral!, saved),
                 onStartNext: () => _openNextStory(nextStory!, language),
@@ -274,12 +283,40 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     );
   }
 
+  Widget _buildRiddle(
+    BuildContext context,
+    KathaReaderLoaded state,
+    BetaalRiddle riddle,
+  ) {
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: Scaffold(
+        backgroundColor: AppColors.night,
+        body: SafeArea(
+          child: KathaBetaalRiddle(
+            key: ValueKey(state.story.id),
+            story: state.story,
+            segment: state.segments.lastOrNull,
+            languageCode: state.activeLanguage,
+            riddle: riddle,
+            onClose: () => _handleBack(context),
+            onContinue: () => setState(() => _riddleDone = true),
+          ),
+        ),
+      ),
+    );
+  }
+
   Widget _buildLoaded(BuildContext context, KathaReaderLoaded state) {
     final story = state.story;
     final segments = state.segments;
     final theme = state.prefs.theme;
 
-    if (_finished || segments.isEmpty) return _buildComplete(context, state);
+    if (_finished || segments.isEmpty) {
+      final riddle = BetaalRiddle.of(story, state.activeLanguage);
+      if (riddle != null && !_riddleDone) return _buildRiddle(context, state, riddle);
+      return _buildComplete(context, state);
+    }
 
     final index = state.currentSegmentIndex.clamp(0, segments.length - 1);
     final isLast = index == segments.length - 1;

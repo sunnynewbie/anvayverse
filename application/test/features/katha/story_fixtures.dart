@@ -212,3 +212,46 @@ Widget hostReader(
     child: Router.withConfig(config: router),
   );
 }
+
+/// A tale that ends in a riddle, with or without answers to pick from.
+KathaStory riddleStory({bool withOptions = true}) => KathaStory(
+      id: jackal.id,
+      universeId: 'u-vikram',
+      slug: 'the-swapped-heads',
+      titleEn: 'The Swapped Heads',
+      titleGu: 'બદલાયેલાં માથાં',
+      titleHi: 'बदले हुए सिर',
+      introductionEn: '',
+      introductionGu: '',
+      introductionHi: '',
+      retellingNoteEn: '',
+      retellingNoteGu: '',
+      retellingNoteHi: '',
+      coverAssetUrl: '',
+      displayOrder: 6,
+      betaalRiddle: const {
+        'en': 'In her grief she joined their heads back, but swapped them. '
+            'Tell me, king: which one is now her husband?',
+        'gu': 'શોકમાં તેણે બંનેનાં માથાં જોડ્યાં, પણ અદલાબદલી થઈ ગઈ. '
+            'કહો રાજા: હવે તેનો પતિ કોણ?',
+        'hi': 'शोक में उसने दोनों के सिर जोड़े, पर अदला-बदली हो गई। '
+            'बताओ राजा: अब उसका पति कौन है?',
+      },
+      vikramVerdict: const {
+        'en': 'The one with the husband’s head. The head rules the body.',
+        'gu': 'જેના પર પતિનું માથું છે તે. માથું શરીરનું રાજા છે.',
+        'hi': 'जिस पर पति का सिर है। सिर शरीर का राजा है।',
+      },
+      betaalOptions: withOptions
+          ? const {
+              'en': [
+                'The one with her husband’s body',
+                'The one with her husband’s head',
+                'Neither of them any more',
+              ],
+              'gu': ['પતિના ધડવાળો', 'પતિના માથાવાળો', 'બેમાંથી કોઈ નહીં'],
+              'hi': ['पति के धड़ वाला', 'पति के सिर वाला', 'दोनों में से कोई नहीं'],
+              'answerIndex': 1,
+            }
+          : null,
+    );
