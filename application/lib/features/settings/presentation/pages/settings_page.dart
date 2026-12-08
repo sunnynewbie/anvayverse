@@ -204,7 +204,10 @@ class _SettingsPageState extends State<SettingsPage> {
                 l10n.story('downloadStories'),
                 value: _downloaded == 0
                     ? ''
-                    : l10n.story('worldsDownloaded', {'n': _downloaded}),
+                    : l10n.story(
+                        _downloaded == 1 ? 'oneWorldDownloaded' : 'worldsDownloaded',
+                        {'n': _downloaded},
+                      ),
                 onTap: () => _downloads(storyLanguage),
               ),
             ]),
