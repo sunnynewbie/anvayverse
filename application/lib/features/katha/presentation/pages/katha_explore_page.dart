@@ -189,9 +189,10 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
   }
 
   Widget _worldCard(AppLocalizations l10n, KathaUniverse universe, String language) {
-    final name = universe.getTitle(language);
+    final name = universe.getShortTitle(language);
     // The other two scripts, so the world is recognised in any of them.
     final scripts = {universe.titleGu, universe.titleHi}
+        .map(KathaUniverse.shorten)
         .where((t) => t.isNotEmpty && t != name)
         .join(' · ');
     return PaperCard(

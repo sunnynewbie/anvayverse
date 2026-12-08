@@ -305,7 +305,7 @@ class _KathaSearchPageState extends State<KathaSearchPage> {
     String language,
   ) {
     final world =
-        _universes.where((u) => u.id == story.universeId).firstOrNull?.getTitle(language);
+        _universes.where((u) => u.id == story.universeId).firstOrNull?.getShortTitle(language);
     final titles = '${story.titleEn}\n${story.titleGu}\n${story.titleHi}'.toLowerCase();
     final scene = results.sceneMatches[story.id];
     final where = terms.any((t) => titles.contains(t.toLowerCase()))

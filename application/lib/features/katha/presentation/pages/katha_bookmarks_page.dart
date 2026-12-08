@@ -237,7 +237,7 @@ class _KathaBookmarksPageState extends State<KathaBookmarksPage> {
     final world = _universes
         .where((u) => u.id == bookmark.universeId)
         .firstOrNull
-        ?.getTitle(language);
+        ?.getShortTitle(language);
     final progress = position == null
         ? l10n.story('notStarted')
         : position.isFinished

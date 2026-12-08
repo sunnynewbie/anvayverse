@@ -100,7 +100,7 @@ class _KathaSourcesPageState extends State<KathaSourcesPage> {
         (await _repository.getStoryFeed(story.id, languageCode: 'en')).dataOrNull;
     if (!mounted) return;
     setState(() {
-      _worldName = universe?.getTitle(language) ?? '';
+      _worldName = universe?.getShortTitle(language) ?? '';
       _segments = segments ?? const [];
     });
   }

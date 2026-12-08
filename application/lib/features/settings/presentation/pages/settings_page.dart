@@ -71,7 +71,7 @@ class _SettingsPageState extends State<SettingsPage> {
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
         ),
-        builder: builder,
+        builder: (sheet) => SafeArea(top: false, child: builder(sheet)),
       );
 
   Future<void> _readingSettings() => _sheet(

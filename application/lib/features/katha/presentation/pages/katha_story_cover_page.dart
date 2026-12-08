@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
@@ -84,7 +85,7 @@ class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
     if (!mounted || language != _language) return;
     setState(() {
       _segments = segments ?? const [];
-      _worldName = universe?.getTitle(language) ?? '';
+      _worldName = universe?.getShortTitle(language) ?? '';
     });
   }
 
@@ -103,33 +104,40 @@ class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
       },
       child: Scaffold(
         backgroundColor: AppColors.paper,
-        body: story != null
-            ? _content(l10n, story, _language!)
-            : SafeArea(
-                child: Stack(
-                  children: [
-                    Positioned(top: 12, left: 12, child: _backButton(l10n)),
-                    Center(
-                      child: _failed
-                          ? Column(
-                              mainAxisSize: MainAxisSize.min,
-                              spacing: 12,
-                              children: [
-                                Text(
-                                  l10n.story('storyUnavailable'),
-                                  style: AppTypography.body(15),
-                                ),
-                                PrimaryPillButton(
-                                  label: l10n.kathaRetry,
-                                  onPressed: _loadStory,
-                                ),
-                              ],
-                            )
-                          : const CircularProgressIndicator(color: AppColors.saffron),
+        body: AnnotatedRegion<SystemUiOverlayStyle>(
+          value: SystemUiOverlayStyle.dark,
+          child: SafeArea(
+            bottom: false,
+            child: story != null
+                ? _content(l10n, story, _language!)
+                : SafeArea(
+                    child: Stack(
+                      children: [
+                        Positioned(top: 12, left: 12, child: _backButton(l10n)),
+                        Center(
+                          child: _failed
+                              ? Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  spacing: 12,
+                                  children: [
+                                    Text(
+                                      l10n.story('storyUnavailable'),
+                                      style: AppTypography.body(15),
+                                    ),
+                                    PrimaryPillButton(
+                                      label: l10n.kathaRetry,
+                                      onPressed: _loadStory,
+                                    ),
+                                  ],
+                                )
+                              : const CircularProgressIndicator(color: AppColors.saffron),
+                        ),
+                      ],
                     ),
-                  ],
-                ),
-              ),
+                  ),
+          ),
+        ),
+
         bottomNavigationBar: story == null ? null : _actions(l10n, story),
       ),
     );
@@ -175,7 +183,6 @@ class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
         .take(2)
         .join(' · ');
     final intro = story.getIntroduction(language);
-    final top = 12 + MediaQuery.paddingOf(context).top;
 
     return ListView(
       padding: const EdgeInsets.only(bottom: 12),
@@ -188,8 +195,8 @@ class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
               version: story.contentVersion,
               altText: title,
             ),
-            Positioned(top: top, left: 12, child: _backButton(l10n)),
-            Positioned(top: top, right: 12, child: _saveButton(l10n, story)),
+            Positioned(top: 12, left: 12, child: _backButton(l10n)),
+            Positioned(top: 12, right: 12, child: _saveButton(l10n, story)),
           ],
         ),
         Padding(

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
@@ -83,38 +84,44 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
       },
       child: Scaffold(
         backgroundColor: AppColors.paper,
-        body: BlocConsumer<KathaUniverseBloc, KathaUniverseState>(
-          listenWhen: (before, after) =>
-              before is! KathaUniverseLoaded ||
-              after is KathaUniverseLoaded &&
-                  after.details.currentPage != before.details.currentPage,
-          listener: (_, state) => _loadRest(state),
-          builder: (context, state) {
-            if (state is KathaUniverseError) {
-              return SafeArea(
-                child: Stack(
-                  children: [
-                    Positioned(top: 12, left: 12, child: _backButton(l10n)),
-                    Center(
-                      child: PrimaryPillButton(
-                        label: l10n.kathaRetry,
-                        onPressed: () => context
-                            .read<KathaUniverseBloc>()
-                            .add(LoadKathaUniverseEvent(widget.universeId)),
-                      ),
+        body: AnnotatedRegion<SystemUiOverlayStyle>(
+          value: SystemUiOverlayStyle.dark,
+          child: SafeArea(
+            child: BlocConsumer<KathaUniverseBloc, KathaUniverseState>(
+              listenWhen: (before, after) =>
+                  before is! KathaUniverseLoaded ||
+                  after is KathaUniverseLoaded &&
+                      after.details.currentPage != before.details.currentPage,
+              listener: (_, state) => _loadRest(state),
+              builder: (context, state) {
+                if (state is KathaUniverseError) {
+                  return SafeArea(
+                    child: Stack(
+                      children: [
+                        Positioned(top: 12, left: 12, child: _backButton(l10n)),
+                        Center(
+                          child: PrimaryPillButton(
+                            label: l10n.kathaRetry,
+                            onPressed: () => context
+                                .read<KathaUniverseBloc>()
+                                .add(LoadKathaUniverseEvent(widget.universeId)),
+                          ),
+                        ),
+                      ],
                     ),
-                  ],
-                ),
-              );
-            }
-            if (state is! KathaUniverseLoaded) {
-              return const Center(
-                child: CircularProgressIndicator(color: AppColors.saffron),
-              );
-            }
-            return _content(l10n, state, language);
-          },
+                  );
+                }
+                if (state is! KathaUniverseLoaded) {
+                  return const Center(
+                    child: CircularProgressIndicator(color: AppColors.saffron),
+                  );
+                }
+                return _content(l10n, state, language);
+              },
+            ),
+          ),
         ),
+
       ),
     );
   }
@@ -217,7 +224,7 @@ class _KathaUniverseDetailPageState extends State<KathaUniverseDetailPage> {
           ),
         ),
         Positioned(
-          top: 12 + MediaQuery.paddingOf(context).top,
+          top: 12,
           left: 12,
           child: _backButton(l10n),
         ),
