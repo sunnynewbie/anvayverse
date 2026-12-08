@@ -1,0 +1,2565 @@
+{
+  "collection": "jataka-tales",
+  "generated_at": "2026-12-06T09:52:42.710Z",
+  "total_images": 82,
+  "failed": 0,
+  "staging": true,
+  "by_image_name": {
+    "jataka_the-golden-bowl_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-bowl-scene-1",
+      "original_filename": "jataka_the-golden-bowl_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACwBACdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdAYvq1f+m3r6/WXpX3P9FESUAAP7oojs4GkO1232Thke6+6/b5s1bTJS8RC1WNMsZ9CSxWh87A/Yg2jgd4r5vWnRXt05btDKA/T+bbwQZ7rbpbErbJ20waPjNAluOukCEX1kVtqBIkwcgCGaXBODbffYAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "In the ancient city of Andhapura, a once-wealthy merchant family had fallen into deep poverty. All that remained of their former prosperity was a single old bowl, encrusted with years of grime and soo",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "grandmother",
+            "age": "elderly"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-bowl_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-bowl-scene-2",
+      "original_filename": "jataka_the-golden-bowl_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDwg0if7tRRG5wNAAP7xygaL0/uqSPU7XcadkV6Xja3C32I/7Cw+3/CG1zFXxwl2P8NK3LsTt8WoioXo9fMC6KCPNeM520lUunZEAAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A traveling hawker entered their street, crying out pots and trinkets for sale. The little girl pleaded with her grandmother to trade the tarnished bowl for a small glass trinket. Scratching the botto",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hawker",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "grandmother",
+            "age": "elderly"
+          },
+          {
+            "type": "human",
+            "role": "granddaughter",
+            "age": "child"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-bowl_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-bowl-scene-3",
+      "original_filename": "jataka_the-golden-bowl_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYgCdEf/gPI4xx1Qi4aV2KyQA/vHQQu7xc3VqZsSLviBp6MjjduJTJ/6hDdmw2f4mhI3GyUR6KnVm5Q0QL7mmOzQXZCxisbHh6bZKnOnJ1Dg16+6CVEoAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Soon after, a second hawker—the Bodhisatta, known as Seriva the Honest—walked down the quiet street. When the girl brought out the discarded bowl, he rubbed away the charcoal and bowed in genuine reve",
+        "setting": "river",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hawker",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "granddaughter",
+            "age": "child"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-bowl_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-bowl-scene-4",
+      "original_filename": "jataka_the-golden-bowl_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-bowl_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOkBvk1QHjtEsF15tiAAP7x0ELu8dHzLwXf7q/CKVlnnwor5h3uCIHwsXZH1RkRgpBtg6jztlvXE272J+qjROMNgQRvrj7XOnJw02ek5tX+0sAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The greedy hawker returned in haste, ready to feign pity and claim the bowl for a solitary trinket. But the grandmother sternly turned him away, revealing that an honest merchant had already bestowed ",
+        "setting": "river",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "hawker",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "grandmother",
+            "age": "elderly"
+          }
+        ]
+      }
+    },
+    "jataka_the-banyan-deer_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-banyan-deer-scene-1",
+      "original_filename": "jataka_the-banyan-deer_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdMoADX3tGqJjhbHyAAP7x0LNdrKjUxxP50wnyf+sqMGjLgw9YT8GaZT3pnYCbfef+/8UoRrd92/1WWcT7gIJaMM8lt7kB/4QuAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The King of Benares was obsessed with hunting deer, forcing the citizens to abandon their daily farming and trade to drive wild herds into the royal park. Trapped inside were two magnificent herds: th",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-banyan-deer_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-banyan-deer-scene-2",
+      "original_filename": "jataka_the-banyan-deer_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYAA4APtFWpEuoJKOhsAgBABoJZgCdMoADZCwLMaUaty9YAlB4AP7evftJFcpW4x9L0b8kvNoL56+zvILgjP4wvxrnZQQhxq2fEVeAsbu6aqGO8b70iTEnkyLvKUvQW2wPgR72dS0T94Ea6ZemOH7aQVdWGwcwR77UKJkXss6uR3Rh0QIZKbTA8yAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Seeing the innocent deer trampled and maimed in blind panic, the Banyan Deer King approached the human king with dignified nobility. He proposed a solemn covenant: instead of shooting at random into t",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "dawn",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-banyan-deer_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-banyan-deer-scene-3",
+      "original_filename": "jataka_the-banyan-deer_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDsO0vU3zAWIMAD+8dBC7u5Wdqbcezg+4e0HOMzy5aFV6BtZ5PNuyvfsyy+RmnKQEjfUwnRLfELCQ+RArlrn+N06hQlBcAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The agreement brought calm for many months until the lot fell upon a pregnant doe of the Branch herd. Desperate to protect her unborn fawn, she begged her leader to let her turn be delayed until after",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "granddaughter",
+            "age": "child"
+          }
+        ]
+      }
+    },
+    "jataka_the-banyan-deer_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-banyan-deer-scene-4",
+      "original_filename": "jataka_the-banyan-deer_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAA4APtFipk0oJiOiMAgBABoJQBdgMWSWqQEO9Ft+mLcAAP79K5zyPYc6Wm0X6tNPiMDh++HZB7ADoXzSViNUd/4DLux8hNAgB6S6cN74N/m1he8omkvD/XeH7xthZZ7+VUjvuOUEaPp0QeOjQzFMagmfj7Bx/hnxw/gA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Touched with boundless compassion, the Banyan Deer King resolved that no mother should die for two lives. Without uttering a word to the herd, he walked serenely to the execution block and laid his ow",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-banyan-deer_scene_5": {
+      "asset_id": "ASSET_TODO:jataka-the-banyan-deer-scene-5",
+      "original_filename": "jataka_the-banyan-deer_scene_5.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_5_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_5_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-banyan-deer_scene_5_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACKKYgGHqQifPQAA/vHQs12sqNe8arQSNgST5Nalr5hsdD5nu8MO8uhz+eTvruZnq1PpdevU//ADPw5j746irKt2OOsKQNTKAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The King of Benares hurried to the grove and fell to his knees in wonder. 'O noble king of deer, why do you stand here?' The Bodhisatta explained the mother doe's plight. Deeply humbled by a beast who",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "somber",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-talkative-tortoise_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-talkative-tortoise-scene-1",
+      "original_filename": "jataka_the-talkative-tortoise_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAA4APtFYpEuoJSOhsAgBABoJQBOmUABpuxBcxSUzVIAA/vHI93a/n7/f5OBBz119Vo7wnyhDtZ7LwpBP3qJieeN6XQA1AAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "In a peaceful Himalayan lake, a tortoise lived in warm companionship with two wild golden swans. When the drought arrived, the swans decided to migrate to the cave of Chittakuta in the golden mountain",
+        "setting": "pond",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tortoise"
+          }
+        ]
+      }
+    },
+    "jataka_the-talkative-tortoise_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-talkative-tortoise-scene-2",
+      "original_filename": "jataka_the-talkative-tortoise_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHekTpY7yeyHAAA/vHFsMcgbgzIZmiL8pCVWpDSZjS1a/UIjHDIuUKUjCHJ6+vlOPyeHsgqSUIrO9lX9NrZP4ZjEk0vAAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Because the tortoise could not fly, the clever birds brought a stout wooden stick. 'Bite tight in the center,' they instructed him, 'while we grip the two ends in our beaks. But mark this well: you mu",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tortoise"
+          }
+        ]
+      }
+    },
+    "jataka_the-talkative-tortoise_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-talkative-tortoise-scene-3",
+      "original_filename": "jataka_the-talkative-tortoise_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYgCdLwABy4kcp+8ae9uJNAAA/vHQKyxoovUwPN6OQ6hxCgW4v6qpK8GimQYsJjVH+np81uCDAvj3Sf35H8HdUXJpNhly/xUzmS2yx97WWmbosw8eCubEjwtIMQAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As they soared high above the city of Benares, village children and cowherds pointed to the sky, laughing and shouting: 'Look at the two swans carrying a foolish tortoise!' Stung by vanity and raging ",
+        "setting": "village_hut",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "joyful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tortoise"
+          }
+        ]
+      }
+    },
+    "jataka_the-talkative-tortoise_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-talkative-tortoise-scene-4",
+      "original_filename": "jataka_the-talkative-tortoise_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-talkative-tortoise_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOmUABqpsk+Hzhgkx4AAP7x0HTFmYDkKSb5tOiCJnk61NuPZwwPtGV20lWUxcR9JD+33DO1C4rO6dQ6VnBmgsFGGGIDcH/tW4tHnI0dlsc2ibRJ5uQAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The instant his jaws unclamped, the tortoise plummeted from the heavens into the royal courtyard, splitting asunder upon the flagstones. The King of Benares was shaken, but his wise advisor (the Bodhi",
+        "setting": "village_hut",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tortoise"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-donkey-in-the-lions-skin_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-donkey-in-the-lions-skin-scene-1",
+      "original_filename": "jataka_the-donkey-in-the-lions-skin_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOkERhgHXZ+j7fwPhu4AP7wxazmORcigNd/CsZrMWzGjcVKA44nJvGBWLA+8fnCRelunLWjVLJTURhNF0paEjb/QXWEXAAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A hawker traveled from town to town with a tired donkey carrying his heavy packs. To save money on fodder, the cunning merchant draped a dried lion's pelt over the donkey and turned him loose into the",
+        "setting": "village_hut",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "donkey"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-donkey-in-the-lions-skin_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-donkey-in-the-lions-skin-scene-2",
+      "original_filename": "jataka_the-donkey-in-the-lions-skin_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACsACHe0EVnPiogZZNVbgAA/vDJco0uaBIlcwAfvtCWORdCZ5BUS+43O3zNoO6ZZmcv0Yr1vt28OUtV+B93QIa8plQqUSt2u/l/AClNorRqkVxMAAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "For nights, terrified villagers fled whenever they spotted the supposed beast of prey. But seeing their crops destroyed, the farmers banded together with wooden clubs, drums, and flaming torches, shou",
+        "setting": "village_hut",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-donkey-in-the-lions-skin_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-donkey-in-the-lions-skin-scene-3",
+      "original_filename": "jataka_the-donkey-in-the-lions-skin_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-donkey-in-the-lions-skin_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJZQCdACFKkNdPsodioB4AAP7x0HTF89O0y1I0mONApXZg0pyfVXxtW7WQKMG8vLz8M8stVxYgksZ05uqYS1u5cZuoBReJwyzm0RysAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Terrified by the roaring drums and shouting mob, the donkey lost all composure and let out a shrill, unmistakable bray: 'Hee-haw! Hee-haw!' The villagers instantly burst into laughter, threw off their",
+        "setting": "village_hut",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "donkey"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-great-monkey-king_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-great-monkey-king-scene-1",
+      "original_filename": "jataka_the-great-monkey-king_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJYgCdEf/gO6ilEfabqZAA/vHQdMYXVzRxTwTtl5I4Wb2EvqiTnatjplvjtDa8VX2BZt+G1VqFgnQZ3m3ooAplFihiLunUDWpS6ljZ/lwPdydLamWAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "High on the forested banks of the holy Ganges, a troop of eighty thousand monkeys made their home in a colossal wild mango tree, led by their noble Monkey King (the Bodhisatta). Its sweet fruit hung r",
+        "setting": "river",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-great-monkey-king_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-great-monkey-king-scene-2",
+      "original_filename": "jataka_the-great-monkey-king_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoMYLJnz6oDw2lCwpw3Buqr9KAAA/vDJco5v5D1PRxyr0x1gb5k0glIrdX9ihNcYlkIWClWVbUs2Bw2i3wNcK38S54Jgt3Jo4dVRvQzF4vVUkaKkitBjsOxFnwAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Despite their care, one ripe fruit, hidden by an ant nest, fell into the river and floated into the royal fishing nets of the King of Benares. Enchanted by its celestial flavor, the human king sailed ",
+        "setting": "river",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "joyful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-great-monkey-king_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-great-monkey-king-scene-3",
+      "original_filename": "jataka_the-great-monkey-king_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYgCw7GlXa07/uu7QpVDkAP79+CUf7tdS1l73ehPDvn1C31wwNRYcf7W11JK0uOfyCcodBsCqWYWbqeNKUwf3jbDaTr1MTSXIpJMKybFPQ+I+CFKkmkq6AoziygAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Hearing his troop weeping in terror, the Monkey King bounded eighty cubits across the rushing river to the mountain cliff. He cut a sturdy bamboo cane, tied one end to a tree on the cliff, and tied th",
+        "setting": "river",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-great-monkey-king_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-great-monkey-king-scene-4",
+      "original_filename": "jataka_the-great-monkey-king_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBdgAt6yCuwNnCOJ6AD4JCRhU6cHowE6RWrC4bRTHA7eYxrA4lwUgjsYTSTnvkPcHL1NL6LCCrbF8Rb7eAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "'Run over my back to safety!' cried the Bodhisatta. One by one, eighty thousand monkeys crossed his trembling body to safety. But the last monkey was his jealous cousin Devadatta. Seeing his rival vul",
+        "setting": "palace",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-great-monkey-king_scene_5": {
+      "asset_id": "ASSET_TODO:jataka-the-great-monkey-king-scene-5",
+      "original_filename": "jataka_the-great-monkey-king_scene_5.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_5_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_5_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-great-monkey-king_scene_5_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUCrAByoj7/5c+dZxsR+9RMu3166cAP7oojs4GkQMG32ThkiVPwJgyyFG4iiPUh7ROWzAtMWuWEI+AY0cErzbdSSDmv/M5UKL7shyRaka0ejlGUePmTFiN0IJOny3tV66XI97UByTXv6lQM3u8x4f+0NH3cr1WH+FeWcwLPfG3o2ZJhrBdsWMQxH+QAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The King of Benares, watching in awe, ordered a silk sheet spread below and gently lowered the wounded hero. Weeping, the human king asked: 'You made yourself a bridge for those who were your subjects",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-crane-and-the-crab-baka-jataka_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-crane-and-the-crab-baka-jataka-scene-1",
+      "original_filename": "jataka_the-crane-and-the-crab-baka-jataka_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJQBOmUABpuxATV5SRTtPwAP7xyPd2v5+/3+WVbCP7d2ygOY6RUV/LAtwXcE4QH0dRv3bL9MAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "During a harsh summer drought, a forest pond dried to mud. A crafty crane stood beside the shallow water weeping crocodile tears, offering to carry the panicked fish one by one in his bill to a deep, ",
+        "setting": "pond",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "fish"
+          }
+        ]
+      }
+    },
+    "jataka_the-crane-and-the-crab-baka-jataka_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-crane-and-the-crab-baka-jataka-scene-2",
+      "original_filename": "jataka_the-crane-and-the-crab-baka-jataka_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJQBOmUABpuxATV5SRTtPwAP7xyPd2v5+/3+WVbCP7d2ygOY6RUV/LAtwXcE4QH0dRv3bL9MAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "To win their trust, he carried one fish to see the mountain lake and returned him unharmed. Convinced, the fish lined up eagerly. Every day, the crane flew off with a trusting passenger, landed upon a",
+        "setting": "pond",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "fish"
+          }
+        ]
+      }
+    },
+    "jataka_the-crane-and-the-crab-baka-jataka_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-crane-and-the-crab-baka-jataka-scene-3",
+      "original_filename": "jataka_the-crane-and-the-crab-baka-jataka_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA4APtFWpkuoJKOhsAgBABoJQBOmUABpyla+vKoTzmgA/vHG8/XNSm0KBR/FLEi2fHqOSVEWd5Wj2zZRzrY0s/6fDI1/pP6/4k0dRv3bMdMIAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "When all the fish were gone, the crane offered to transport the pond's old crab. Suspicious of the bird's sudden generosity, the crab said: 'Friend, your beak is smooth and I might slip. Let me hold o",
+        "setting": "pond",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crab"
+          },
+          {
+            "type": "animal",
+            "species": "fish"
+          }
+        ]
+      }
+    },
+    "jataka_the-crane-and-the-crab-baka-jataka_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-crane-and-the-crab-baka-jataka-scene-4",
+      "original_filename": "jataka_the-crane-and-the-crab-baka-jataka_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-crane-and-the-crab-baka-jataka_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAA4APtFapkuoJaOhsAgBABoJYwCdACHXT7Xs7HV2oAD+8ch/+3NOnpum+sO6Fk3BLzFhAOBESsXuG/fQaDhlRGXo72AA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As they approached the tree, the crab saw the grisly bone heap and knew the truth. Tightening his pincers like a blacksmith's tongs, he squeezed the crane's throat until the traitor wept for mercy and",
+        "setting": "pond",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "somber",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crab"
+          }
+        ]
+      }
+    },
+    "jataka_the-lion-and-the-woodpecker_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-lion-and-the-woodpecker-scene-1",
+      "original_filename": "jataka_the-lion-and-the-woodpecker_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoYAA4APtFYpEwoJSOiMAgBABoJZQCdAYqC32Q2choPllaIUAD+8cnxI4aSgG0ZuphTgrtOkjxx+8/PAP9d71bzMeJUd/bHvVh58+ysiSeN9wBuDJ7ULo3JiAuqPzAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A fierce lion tore hungrily into freshly hunted meat when a sharp bone splinter lodged crosswise in his throat. In terrible agony, unable to swallow water or hunt, the beast roared in misery through t",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          }
+        ]
+      }
+    },
+    "jataka_the-lion-and-the-woodpecker_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-lion-and-the-woodpecker-scene-2",
+      "original_filename": "jataka_the-lion-and-the-woodpecker_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoYAA4ALplotFoiqCgoCACYSgCdAEO47k+yAajl2vGWHKAA/vfnHXczWhFiMp9wGC6wPWM8IfxWkTiecVIWWlBxsNAkK5QGqc0QFnKMPsDus8HWkVTPEC+ERR0ifSEGh/0vKnio9Zr0AiomvkFzemijN5dAbKNFZEmn0TkLkYAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A kind woodpecker (the Bodhisatta) took pity on the suffering predator. Knowing a carnivore's treacherous nature, the clever bird propped a stout wooden stick between the lion's upper and lower jaws t",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-lion-and-the-woodpecker_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-lion-and-the-woodpecker-scene-3",
+      "original_filename": "jataka_the-lion-and-the-woodpecker_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-lion-and-the-woodpecker_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDuE3SvNbU5M9V2gAP7x0ELuqT8eEzEj3GzMyeBVOU6XrW0Jun8PcKPu2JWJxUXine+Hksr6ZZxpz+pK/luoJnrjBC723QAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Days later, the woodpecker saw the lion devouring a fresh buffalo and politely asked for a small scrap of meat. The lion snarled in contempt: 'You entered between my fangs and came out alive; is that ",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-hare-in-the-moon_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-hare-in-the-moon-scene-1",
+      "original_filename": "jataka_the-hare-in-the-moon_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDvW05DLz15hgDVAAP7x0ELuqT8eD4uaM9RgIVpkiOZP7QQ8ZWxCQfFfO/t1GL1ddnQ52rKJCB2BGrzjbk6+oyoW7gAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "In a peaceful forest lived four devoted companions: a hare (the Bodhisatta), a monkey, a jackal, and an otter. On the holy full moon day of Uposatha, the hare taught his friends: 'Today let us give fo",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-hare-in-the-moon_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-hare-in-the-moon-scene-2",
+      "original_filename": "jataka_the-hare-in-the-moon_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoYAA4ALplotFoiqCgoCACYSgC7Ef/gefex8kGN2QAA/vfnDsfbkjvcGDQdW3ECQCL8ZZqTex9Qwvm5KxOvkWPA+r3J9zuDWgs4AAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The otter retrieved seven red carps from the river; the jackal found a pot of curd and meat; the monkey picked luscious sweet mangoes. But the gentle hare grazed on grass and worried: 'I cannot offer ",
+        "setting": "river",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "animal",
+            "species": "monkey"
+          }
+        ]
+      }
+    },
+    "jataka_the-hare-in-the-moon_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-hare-in-the-moon-scene-3",
+      "original_filename": "jataka_the-hare-in-the-moon_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgA0UQ8i44uU4xMnQAAOIfkYNaiWmbBFl2VvdNoAC2b8CRVc7w62P4hh4VzYwmknQ6KfkDVL7A3SIUc+VF76mbk5cCjuk+csXAwk4JLzYwDnyVt8K6l/9wsy9ixUyYV+QWQ5x+ZDL6n+HN9xmewAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The King of the Gods, Sakka, perceived the hare's noble thoughts from his heavenly throne. Disguised as an impoverished, trembling old brahmin, Sakka appeared in the forest and begged for food to rest",
+        "setting": "palace",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "brahmin",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-hare-in-the-moon_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-hare-in-the-moon-scene-4",
+      "original_filename": "jataka_the-hare-in-the-moon_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdMoAllhffVECViBN+D6aAAP7x0Cprsb1PI0w6ICRAfCRw0lAaxfd8Lv0Ax42kTGdSeuKz40Zb4W2dxeDsrrgu/RuHQZvWV1j4kTUKNMZ4LBOSkCGU+8YN3BgAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "'Kind friend,' spoke the hare joyfully, 'kindle a fire of glowing coals. I will give you my flesh, roasted and sweet.' Shaking his fur thrice so no tiny insects upon him would perish, the Bodhisatta l",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-hare-in-the-moon_scene_5": {
+      "asset_id": "ASSET_TODO:jataka-the-hare-in-the-moon-scene-5",
+      "original_filename": "jataka_the-hare-in-the-moon_scene_5.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_5_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_5_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-hare-in-the-moon_scene_5_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBOmUABpWy5qqPBBhcr9iAAA/vHQKmuxf9+zM6m4PjMmHVGmWbZvP8rkHaDhwvmZwtKQTd+co4BR/aLfaGwGHtL9flqtYu+pkhWKVoAhXnJ/fdq3UYQ7gBlQcZc80RyxQAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Sakka shed his mortal disguise and revealed his luminous divine form: 'O Bodhisatta, your virtue shines through all the heavens!' Crushing a mountain peak, Sakka drew the ink of divine nectar and pain",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-sandy-road_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-sandy-road-scene-1",
+      "original_filename": "jataka_the-sandy-road_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-sandy-road_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJaACsIKnDBBp2b7NBnYqlsMAA/vDJco6Hu8DUrCLOhglnG9AZjG7fWQ4ESxPni6gmFaBPR/U5NCYwBjLGBrYSzmly49gx0xrsNAOur7PRIMZAyiRN6T9QAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A wise caravan master (the Bodhisatta) led five hundred carts across a desolate desert of burning sand sixty leagues wide. Because the sun roasted the dunes like charcoal, the caravan rested by day un",
+        "setting": "desert",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-sandy-road_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-sandy-road-scene-2",
+      "original_filename": "jataka_the-sandy-road_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-sandy-road_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDeClfN6SIkTWLeJCAD+8Mlyjm/jzZUeX/i6+fBntxcnSajJKyPjuaNUZ9PebHN41rpJJFifqiJ6hi0gAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "On the final night, only one league remained. The carters, expecting to see green trees by morning, cast away their firewood and emptied their remaining water jars. But the weary star-pilot fell aslee",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-sandy-road_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-sandy-road-scene-3",
+      "original_filename": "jataka_the-sandy-road_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-sandy-road_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYsE2NcjoptjEs3YZgAA/vHQL3ycNWKHvRpq6pts5roGCeebGiXR5qSloiJPdcdvQZ+cmx1IHv+EUQmToEzaCS+d7r8qndivxI5cS57VJk4/MS7Zqtxkb3LxXEQAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "While the men wept and threw themselves onto the burning sand, the Bodhisatta walked the dunes with observant eyes. Spotting a clump of lush green grass, he deduced: 'Water must run close beneath this",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "somber",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-sandy-road_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-sandy-road-scene-4",
+      "original_filename": "jataka_the-sandy-road_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-sandy-road_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-sandy-road_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYgCdEftgPDK/idisDsFg3IAA/vHQKmuxf9+zM6m4PjQEXV9AA1jJIE/n5pt5z7lY7bBVJL4Wu+5vmFf5Q77EKUB+7OGzSRpT895WjFOJdDJLBRRr39/NMhaJfjwAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Sixty cubits down, the diggers struck solid bedrock and gave up in despair. But the Bodhisatta climbed into the pit, laid his ear to the stone, and heard water gurgling beneath. A stout youth took a s",
+        "setting": "river",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-mallard_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-mallard-scene-1",
+      "original_filename": "jataka_the-golden-mallard_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYAA4APtFapkyoJSOiMAgBABoJYwCdACHaj5R6XO/+jV/3/CAA/vHIyosOE1uBAzrNUiLdbVjyRbt2vEj7SutMscHINBkXKON053r7edfQ8YiHj6korEnDiPPL20zooq06eancS10IKkbwXUFzRXFaxtj8TLcSFjuuAOkjV4AAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A wealthy brahmin passed away and was reborn as a golden-feathered goose with memory of his past life. Looking down from the skies, he saw his former wife and three daughters living in bitter destitut",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "swan"
+          },
+          {
+            "type": "human",
+            "role": "brahmin",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-mallard_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-mallard-scene-2",
+      "original_filename": "jataka_the-golden-mallard_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBYdhC43wg5Zhs0X6FPwAAD+8dArLGh8PX58cEQlv218625/3VvCDFIDW4Q9mK3H8QhUT0H58b574SxY4+HdZF+JrNKl/0xkervAAF0rBfn9kTnDPyNOgGmgAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Moved by compassion, the golden bird flew into their courtyard and spoke in human tongue: 'I was your father. Weep no more; I shall give you one of my golden feathers from time to time so you may live",
+        "setting": "village_hut",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-mallard_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-mallard-scene-3",
+      "original_filename": "jataka_the-golden-mallard_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBYdhC43wg5Zhs0X6FPwAAD+8dArLGh8PX58cEQlv218625/3VvCDFIDW4Q9mK3H8QhUT0H58b574SxY4+HdZF+JrNKl/0xkervAAF0rBfn9kTnDPyNOgGmgAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "With every visit, their home grew wealthier. But the mother grew insatiably greedy: 'Wild birds are fickle. What if he flies away forever? When he returns, we must seize him and pluck all his feathers",
+        "setting": "village_hut",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-golden-mallard_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-golden-mallard-scene-4",
+      "original_filename": "jataka_the-golden-mallard_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-golden-mallard_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHekVUgQDZLVjeWgAD+8cWwxyBuDMhmaIvykJVakNJmNLVr8kvwzbe/HrNmTqaPT69ESttyWwCpJQis8bIJgXckJhMYkml4AAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "When the friendly goose landed, the woman seized him by the neck and brutally plucked every single feather. But as soon as they were torn from the flesh against the bird's will, the feathers turned in",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "swan"
+          }
+        ]
+      }
+    },
+    "jataka_the-timid-hare-and-the-falling-sky_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-timid-hare-and-the-falling-sky-scene-1",
+      "original_filename": "jataka_the-timid-hare-and-the-falling-sky_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A timid hare was resting under a palm tree when a heavy Vilva fruit fell and struck a palm leaf with a loud thud.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-timid-hare-and-the-falling-sky_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-timid-hare-and-the-falling-sky-scene-2",
+      "original_filename": "jataka_the-timid-hare-and-the-falling-sky_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The hare, without looking back, assumed the earth was collapsing and ran in sheer terror.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-timid-hare-and-the-falling-sky_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-timid-hare-and-the-falling-sky-scene-3",
+      "original_filename": "jataka_the-timid-hare-and-the-falling-sky_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoYAA4APtFWpkuoJKOhsAgBABoJQBYdhDrVwt9iPO8AAP7xxUfv0zdSy1YZLugN6tJJpx9hErGGtaatBs0DQAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Seeing him flee, another hare asked what was wrong, and the panicked hare yelled, 'The earth is falling apart!' Soon, a hundred hares, then boars, deer, tigers, and elephants joined the blind stampede",
+        "setting": "ocean",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          }
+        ]
+      }
+    },
+    "jataka_the-timid-hare-and-the-falling-sky_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-timid-hare-and-the-falling-sky-scene-4",
+      "original_filename": "jataka_the-timid-hare-and-the-falling-sky_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoYAA4ALplotFoiqCgoCACYSgCdAEO47k+yAajl2vGWHKAA/vfnHXczWhFiMp9wGC6wPWM8IfxWkTiecVIWWlBxsNAkK5QGqc0QFnKMPsDus8HWkVTPEC+ERR0ifSEGh/0vKnio9Zr0AiomvkFzemijN5dAbKNFZEmn0TkLkYAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A wise Lion (the Bodhisatta) saw the chaos, roared to halt the stampede, and asked the cause.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-timid-hare-and-the-falling-sky_scene_5": {
+      "asset_id": "ASSET_TODO:jataka-the-timid-hare-and-the-falling-sky-scene-5",
+      "original_filename": "jataka_the-timid-hare-and-the-falling-sky_scene_5.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_5_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_5_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-timid-hare-and-the-falling-sky_scene_5_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdACHekS6LlC91dAAA/vHFsMcgbgzIZmiL8pCVWpDSZjS1a/VSOvhSMjqAaaWe4bU+HLHO/Mfi7RVrdfq1QDYGzAa8TNXbAAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Tracing the rumor back to the first hare, the Lion took the trembling creature back to the exact spot. He showed him the fallen fruit and the unharmed earth, calming the animals and saving thousands o",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          }
+        ]
+      }
+    },
+    "jataka_the-water-demons-of-the-desert_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-water-demons-of-the-desert-scene-1",
+      "original_filename": "jataka_the-water-demons-of-the-desert_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJZACdMoADSYUCHN26kSKwAP7x0Cprsd65Y7nGgPW/HJNy/pG3CXrB86FFu4Oes3Q2Rf5zTZ1c4dWzFePiZpDwiOBec7qG9WPeHm6N7g7Kimv5mEAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Two merchant leaders prepared to cross a vast, arid desert. The foolish merchant left first.",
+        "setting": "desert",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-water-demons-of-the-desert_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-water-demons-of-the-desert-scene-2",
+      "original_filename": "jataka_the-water-demons-of-the-desert_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Halfway across, he met a group of men with wet hair and lotus garlands, driving mud-splattered carts. These were demons (Yakkhas) in disguise.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-water-demons-of-the-desert_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-water-demons-of-the-desert-scene-3",
+      "original_filename": "jataka_the-water-demons-of-the-desert_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUWALLGruMQMgAAP7x0Cprsb6+fb2BpKMuR+HUsyahgcn84/9H8q+eribZ7be5JdLwTSowJCf5BQz3IKZ8kAALJHyv0lgslxS3tYp8ECUZDPOuMH2YAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "They told the merchant a great rainstorm was just ahead and advised him to dump his heavy water barrels to travel faster. He did, but found no rain and his entire caravan perished.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-water-demons-of-the-desert_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-water-demons-of-the-desert-scene-4",
+      "original_filename": "jataka_the-water-demons-of-the-desert_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-water-demons-of-the-desert_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwBACdASoYAA4APtFWo0uoJKMhsAgBABoJZACdFQdFPyLf/tN7nAb11vB6YWbxAYAA/uiiOzgaRDIb4hORAdHDg0IMs0U7ZjzYnVHW0FsSz3VzQ2Wyv1/1IRisHS1PDdR2RZSXIyn7rwD7D+yERhqCQVK/i4VWidq7dEpjDN+ZIdZc/2l3s+yOsPD+HqGR3IiJlkKjrYVEqOFwaV+i+vUAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Weeks later, the wise merchant (the Bodhisatta) took the same route. He met the same demons who offered the same advice. But the wise leader observed the dry winds and cloudless sky, realizing the str",
+        "setting": "desert",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-royal-elephant-and-the-stray-dog_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-royal-elephant-and-the-stray-dog-scene-1",
+      "original_filename": "jataka_the-royal-elephant-and-the-stray-dog_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHaj7pBWho3V80AAP7xxbDHHUCWgZ58lOnbD9qQAsdkDh3nUrJ3fC6e2tCKvO401oxIk6FPuhVDQ8SmKeg/OqZSv9iYAw4AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A stray dog began lingering near the royal elephant stables, eating the sweet rice dropped by the mighty state elephant. Over time, the grand beast and the small dog became inseparable friends, playin",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "animal",
+            "species": "dog"
+          }
+        ]
+      }
+    },
+    "jataka_the-royal-elephant-and-the-stray-dog_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-royal-elephant-and-the-stray-dog-scene-2",
+      "original_filename": "jataka_the-royal-elephant-and-the-stray-dog_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBadBEHzZbTNtpErO/AAAP7xzmfmh5bTEKqht5frI8J0jv+efuIf/VBaC+hQPtcC+8gvzPhM9/DznmIw0JTZvG8wbUBp9ksBDetG2wvQYG3CsNgffmKdYAAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "One day, a villager admired the dog and bought him from the elephant keeper. With his friend gone, the great elephant became deeply depressed, refusing all food and water.",
+        "setting": "village_hut",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "animal",
+            "species": "dog"
+          }
+        ]
+      }
+    },
+    "jataka_the-royal-elephant-and-the-stray-dog_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-royal-elephant-and-the-stray-dog-scene-3",
+      "original_filename": "jataka_the-royal-elephant-and-the-stray-dog_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACFp9DNFfg3kXDr7AAD+8dB0xhdXMb1whn9b0lY3WlL1gmFVDRbUfgPquTThSdVGReYTc8yK5rtrcwnRLgaoprPsIeKYh+UUf7MIoAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The King sent his wise minister (the Bodhisatta) to investigate. Finding no physical illness, the minister deduced the elephant was suffering from a broken heart due to a lost companion.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-royal-elephant-and-the-stray-dog_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-royal-elephant-and-the-stray-dog-scene-4",
+      "original_filename": "jataka_the-royal-elephant-and-the-stray-dog_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-royal-elephant-and-the-stray-dog_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDvW043GH11ZfvMAAP7x0ELuwr6sJvonavlwxj9fOIvQNqtCXaYz2lxG7xwqjSl8Ob9ip3WrKHx7OkA60E+bmEMLmopIgAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The King ordered the dog returned. As soon as the dog ran back into the stable, the elephant embraced him with his trunk, shed tears of joy, and finally began to eat. True friendship sees no differenc",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "joyful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "animal",
+            "species": "dog"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-partridge-the-monkey-and-the-elephant_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-partridge-the-monkey-and-the-elephant-scene-1",
+      "original_filename": "jataka_the-partridge-the-monkey-and-the-elephant_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACHaj7pBWho4RSmcgAD+8cWwxx1AloGefJTp2w/akALHZA4d51Kyd3wuntrQirzuNNaMSJNqtXcHHQvadXjnwwvzuZOYEPAAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A partridge, a monkey, and an elephant lived together in a forest.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "animal",
+            "species": "monkey"
+          }
+        ]
+      }
+    },
+    "jataka_the-partridge-the-monkey-and-the-elephant_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-partridge-the-monkey-and-the-elephant-scene-2",
+      "original_filename": "jataka_the-partridge-the-monkey-and-the-elephant_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As they grew, they realized they lacked a hierarchy to maintain order and respect.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-partridge-the-monkey-and-the-elephant_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-partridge-the-monkey-and-the-elephant-scene-3",
+      "original_filename": "jataka_the-partridge-the-monkey-and-the-elephant_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "They decided the oldest should be the leader.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-partridge-the-monkey-and-the-elephant_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-partridge-the-monkey-and-the-elephant-scene-4",
+      "original_filename": "jataka_the-partridge-the-monkey-and-the-elephant_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-partridge-the-monkey-and-the-elephant_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APtFUpEuoJKOhsAgBABoJQBOgBDuE3SN5ns8aoxgA/vHQQu6pPx4TMSPcbMzJ4FU5Tpes8VF5FzcZpQNPF46Oea24eHtpqJD+ogVy1z0nghQlETAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "To determine this, they looked at a massive Banyan tree. The elephant said, 'When I was a baby, I used to walk over this tree when it was just a small bush.' The monkey said, 'When I was a baby, I use",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-patient-buffalo-and-the-mischievous-monkey-scene-1",
+      "original_filename": "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOgBDuE3O9/McO5XUsAAP7x0ELuqT8eEzEj3GzMyeBVOU6Xrl/YDh7QMLW2/Da1y6ltmpx7zyCx7ktRy2wDTDJJat0nwF1RmAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A massive, gentle water buffalo (the Bodhisatta) lived peacefully in the forest. A wicked monkey would constantly harass him—swinging from his horns, blocking his eyes, and riding on his back.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-patient-buffalo-and-the-mischievous-monkey-scene-2",
+      "original_filename": "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdACHekTwTOxlzfZ0NgAD+8cWwxyBuDMhmaIvykJVakNJmNLVr9pT4yK+IZFyhSkYQ5PX18px+Tw9kFSShFZ1+rnps574G0qIIAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The buffalo endured it with absolute calm. A tree sprite observed this and asked the buffalo why he didn't crush the nuisance.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "buffalo"
+          }
+        ]
+      }
+    },
+    "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-patient-buffalo-and-the-mischievous-monkey-scene-3",
+      "original_filename": "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwC06Yt830gNHBPkYCfOgmIAAP7xyMqK9wf/7XXe0JQbHlGlk7q6DlHYDs976Ux6MvL3+vJbEiToUyw1EJaRjfMbIRPxhk1zaWGGmt6QlYAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The buffalo replied, 'If I lose my temper, I lose my virtue. The monkey's ignorance is his problem, not mine.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          }
+        ]
+      }
+    },
+    "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-patient-buffalo-and-the-mischievous-monkey-scene-4",
+      "original_filename": "jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-patient-buffalo-and-the-mischievous-monkey_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoYAA4APtFWpUwoJKOiMAgBABoJYwC06Yt830gNHBPkYCfOgmIAAP7xyMqK9wf/7XXe0JQbHlGlk7q6DlHYDs976Ux6MvL3+vJbEiToUyw1EJaRjfMbIRPxhk1zaWGGmt6QlYAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Soon, he will do this to someone lacking patience, and that will be his end.' The next day, the gentle buffalo went elsewhere to graze, and a fierce, bad-tempered buffalo took his spot under the tree.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "monkey"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          }
+        ]
+      }
+    },
+    "jataka_the-quails-and-the-fowlers-net_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-quails-and-the-fowlers-net-scene-1",
+      "original_filename": "jataka_the-quails-and-the-fowlers-net_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACKKYeocBYEYzAD+8dCzXayo3qDj9f/grqNtaBIGTYBPH9jB+dFQzTL+YTwBM7EhWSLoejetw0+dew1Uhw89Mik86ZlMEpERMAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A fowler made his living by throwing a large net over flocks of quails. The Quail King (the Bodhisatta) taught his flock a survival trick: 'When the net falls, each of you stick your head through a me",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-quails-and-the-fowlers-net_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-quails-and-the-fowlers-net-scene-2",
+      "original_filename": "jataka_the-quails-and-the-fowlers-net_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAYsE3HiysSc5/6rL0cAA/vHQHjrzfzWdyDIe4XWloWCJAEp+/HaOUSmyElCKdZajNJtdDx4bD+yi4hS16gsvt0mn/hJrr8b7gDck5ZxuAgj+65BX6KN0uAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "We will drop it on a thorn bush and escape from underneath.' The trick worked perfectly for weeks, leaving the hunter empty-handed. But one day, a quail accidentally stepped on another's head while la",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-quails-and-the-fowlers-net_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-quails-and-the-fowlers-net-scene-3",
+      "original_filename": "jataka_the-quails-and-the-fowlers-net_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAYsE3HiysSc5/6rL0cAA/vHQHjrzfzWdyDIe4XWloWCJAEp+/HaOUSmyElCKdZajNJtdDx4bD+yi4hS16gsvt0mn/hJrr8b7gDck5ZxuAgj+65BX6KN0uAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A bitter argument erupted. The next time the fowler threw his net, instead of flying up together, the quails argued over who should lift the heaviest part.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-quails-and-the-fowlers-net_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-quails-and-the-fowlers-net-scene-4",
+      "original_filename": "jataka_the-quails-and-the-fowlers-net_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-quails-and-the-fowlers-net_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAYsE3HiysSc5/6rL0cAA/vHQHjrzfzWdyDIe4XWloWCJAEp+/HaOUSmyElCKdZajNJtdDx4bD+yi4hS16gsvt0mn/hJrr8b7gDck5ZxuAgj+65BX6KN0uAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "'You lift it!' 'No, you!' Because of their division, they remained on the ground. The hunter simply folded up the net and took them all away. Unity brings strength and survival; division brings ruin.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-woodpecker-the-tortoise-and-the-antelope-scene-1",
+      "original_filename": "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJYgCdMoADTiGKMc/E4RQTXAD+8dBC7qk/HhaApc/k4+CSUW9sfcn4oE+mRKuRrv5IYYZHTQT2Eapx90OFJN9xeeF0jFKKh3CGPAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Three friends—an antelope (the Bodhisatta), a woodpecker, and a tortoise—lived near a forest lake.",
+        "setting": "pond",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "animal",
+            "species": "tortoise"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-woodpecker-the-tortoise-and-the-antelope-scene-2",
+      "original_filename": "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAC0B4a0QE9AA/vA8vzxK7y4PCneF+GIoglYvBKdF31GQkx3KU6Gu08C8UyJwW3BgAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "One night, the antelope stepped into a leather snare set by a hunter.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "tense",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-woodpecker-the-tortoise-and-the-antelope-scene-3",
+      "original_filename": "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJZACdACK54oLfYthW6zfHAAD+3r37SRXKVuMfS9+j5tJIm97gAAZ5+yEUM9dZlaiDmMRXlEXvofAltMDZKsiXYvWP8RUe0KYc7P7jfkfty1iODaeZziToOIAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The woodpecker and tortoise found him the next morning.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "dawn",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tortoise"
+          }
+        ]
+      }
+    },
+    "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-woodpecker-the-tortoise-and-the-antelope-scene-4",
+      "original_filename": "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwAwCdASoYAA4AAsBMJZQC7AYq/vpAd2gfWJX4MlNFwXAAAP735yboocz+hmpc+8KRDzidYiwNtx+6uS2JmqwyrmgTczLLRoKsfvtXxms55vSgwm7d75a/E0zGVEAwB+Vo1ZftO6PCWeCJxmGZr+p4NpVAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "They devised a plan: the tortoise, with his sharp jaws, would chew through the tough leather trap, while the woodpecker would stall the hunter.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tortoise"
+          },
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_5": {
+      "asset_id": "ASSET_TODO:jataka-the-woodpecker-the-tortoise-and-the-antelope-scene-5",
+      "original_filename": "jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_5.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_5_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_5_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-woodpecker-the-tortoise-and-the-antelope_scene_5_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJZQC06CG5Z2Ir7bGxPpQAAP7x0ENFt/HxKKRJPxoFK7MGlOT6q+NDmWIuVP7/nAV2aNCMRCQg8lOSBvnMdfNTJJ6XWkqylWCOWpC47nuAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The woodpecker flew to the hunter's hut and kept flapping at his face every time he tried to leave, delaying him for hours. By the time the hunter finally reached the trap, the tortoise had chewed thr",
+        "setting": "village_hut",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "deer"
+          },
+          {
+            "type": "animal",
+            "species": "tortoise"
+          },
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-flattered-crow-and-the-deceitful-jackal_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-flattered-crow-and-the-deceitful-jackal-scene-1",
+      "original_filename": "jataka_the-flattered-crow-and-the-deceitful-jackal_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdACHajjilbZva4AD+8cjKiw4TW4EDOs1SIt1tWPJFu3a80q7nCsLmcGMi5QnyvkVU8mztRIk6FPLtpdZ3MrxcmlbgzX07JDAmx0Q5gAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A crow was sitting on the branch of a Jambu (rose-apple) tree, eating the sweet red fruit. A hungry jackal wandered beneath the tree and wanted the fruit, but couldn't climb.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "animal",
+            "species": "jackal"
+          }
+        ]
+      }
+    },
+    "jataka_the-flattered-crow-and-the-deceitful-jackal_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-flattered-crow-and-the-deceitful-jackal-scene-2",
+      "original_filename": "jataka_the-flattered-crow-and-the-deceitful-jackal_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJQBOmUABp1UU1nF69gAD+8LrjumKeNqi6pgs1STpvyZCUsl6H0AHtUh7z4uCelHA7apXsKHAL3gnO8FUAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "He decided to use deceit. Looking up, the jackal sang praises of the crow, calling him a 'noble bird with a voice like a nightingale and a form like a peacock.' The crow, though possessing a harsh caw",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "animal",
+            "species": "jackal"
+          }
+        ]
+      }
+    },
+    "jataka_the-flattered-crow-and-the-deceitful-jackal_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-flattered-crow-and-the-deceitful-jackal-scene-3",
+      "original_filename": "jataka_the-flattered-crow-and-the-deceitful-jackal_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-flattered-crow-and-the-deceitful-jackal_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOgBDvVWyBX7hETwlDAAP7x0ELuwr6r9MmJz5cRc3Xv4IZ3vgH1l4pP6aVMp1X3ECcr/mFvEmHk7HHONOf1dvt620ZEdVS95SIGb4iMAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thrilled by the compliments, the crow replied, 'Only a truly noble and perceptive creature like yourself could recognize such beauty!' The crow immediately shook the branch, dropping a cluster of the ",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "joyful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-kings-appraiser-and-the-measure-of-rice-scene-1",
+      "original_filename": "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoYAA4APtFWpEuoJKOhsAgBABoJQBOmUCrAByoj7/5c+dZxsR+9RMu3166cAP7oojs4GkQMG32ThkiVPwJgyyFG4iiPUh7ROWzAtMWuWEI+AY0cErzbdSSDmv/M5UKL7shyRaka0ejlGUePmTFiN0IJOny3tV66XI97UByTXv6lQM3u8x4f+0NH3cr1WH+FeWcwLPfG3o2ZJhrBdsWMQxH+QAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A king had an honest royal appraiser (the Bodhisatta) who valued goods fairly, meaning the king had to pay market price for merchants' goods.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-kings-appraiser-and-the-measure-of-rice-scene-2",
+      "original_filename": "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdMoAllRffVGZdmRd2VOwt9AAA/vHQKmuxvTe+bGgIb6DdWj3YIwMECI5LW9YtgmzdllhYLwUVAVM3SJkx3glzTDkLtrqRf1G8c/K+QXtSOkllDueg5QmwlJn44AA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Wanting to cheat merchants and save gold, the greedy king fired the honest man and replaced him with an ignorant, greedy peasant who simply priced everything as cheaply as possible.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-kings-appraiser-and-the-measure-of-rice-scene-3",
+      "original_filename": "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "One day, a horse dealer arrived with 500 magnificent steeds.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-kings-appraiser-and-the-measure-of-rice-scene-4",
+      "original_filename": "jataka_the-kings-appraiser-and-the-measure-of-rice_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-kings-appraiser-and-the-measure-of-rice_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAA4APtFWo0uoJKMhsAgBABoJQBOgA0UQ8i44vTZB9MYAAOIfkYNaiWmbBFl2VvdNoAC2b8CRVc7w62P4hh4VzYwmknQ6KfkDVL7A1m1K+Juk0Z7OjEV/hkpPwnVpZo1Px+LzuUsuP7IQ5atm8ReZ/kd9QXGpGvZKIAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The foolish appraiser valued the entire herd at a single measure of rice. The furious horse dealer secretly went to the former appraiser for advice. The Bodhisatta told him to bribe the fool and ask h",
+        "setting": "palace",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          },
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-cloud-horse-and-the-demon-isle_scene_1": {
+      "asset_id": "ASSET_TODO:jataka-the-cloud-horse-and-the-demon-isle-scene-1",
+      "original_filename": "jataka_the-cloud-horse-and-the-demon-isle_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Five hundred merchants were shipwrecked on an island populated by female Yakkhas (goblins). Disguised as beautiful women, the demons welcomed the men, offering them food, music, and marriage, secretly",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-cloud-horse-and-the-demon-isle_scene_2": {
+      "asset_id": "ASSET_TODO:jataka-the-cloud-horse-and-the-demon-isle-scene-2",
+      "original_filename": "jataka_the-cloud-horse-and-the-demon-isle_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJZACdABxMsfmbKdNrAXgAAP5TNBlfb1dcPnxrUFuaw2MWPDZwkLbpTaENuDln9fcsQ7mzfEM7H4JkUn43/P4CYDhTVE35t5BicJy7y7ydKjo3/aAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The merchant leader soon discovered human bones hidden in the women's palace and realized their true nature. He warned his men they must escape.",
+        "setting": "palace",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "triumphant",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-cloud-horse-and-the-demon-isle_scene_3": {
+      "asset_id": "ASSET_TODO:jataka-the-cloud-horse-and-the-demon-isle-scene-3",
+      "original_filename": "jataka_the-cloud-horse-and-the-demon-isle_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoYAA4APtFWo0uoJKMhsAgBABoJYwCdMoAllhffVECViBN+D6aAAP7x0Cprsb1PI0w6ICRAfCRw0lAaxfd8Lv0Ax42kTGdSeuKz40Zb4W2dxeDsrrgu/RuHQZvWV1j4kTUKNMZ4LBOSkCGU+8YN3BgAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "A magnificent flying white horse, known as the Cloud Horse (the Bodhisatta), flew over the island and announced he would carry anyone to safety who wished to leave. Two hundred and fifty men, seduced ",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "bodhisatta",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "jataka_the-cloud-horse-and-the-demon-isle_scene_4": {
+      "asset_id": "ASSET_TODO:jataka-the-cloud-horse-and-the-demon-isle-scene-4",
+      "original_filename": "jataka_the-cloud-horse-and-the-demon-isle_scene_4.png",
+      "full_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_4_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_4_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/jataka_the-cloud-horse-and-the-demon-isle_scene_4_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBYdhC43wg5Zhs0X6FPwAAD+8dArLGh8PX58cEQlv218625/3VvCDFIDW4Q9mK3H8QhUT0H58b574SxY4+HdZF+JrNKl/0xkervAAF0rBfn9kTnDPyNOgGmgAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "The wise leader and the remaining men climbed onto the horse's back and clung to its tail, flying safely back to their homes. The men who stayed were devoured the very next day. Yielding to short-term",
+        "setting": "village_hut",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    }
+  }
+}

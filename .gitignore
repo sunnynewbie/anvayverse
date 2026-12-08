@@ -77,3 +77,6 @@ scripts/seed_*.js
 scripts/migrate_*.*
 
 
+
+# Built by scripts/threejs/build-bundle.js
+scripts/threejs/scene-renderer.bundle.js
