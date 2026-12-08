@@ -25,6 +25,7 @@ class CircleIconButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Semantics(
+      container: true,
       label: semanticLabel,
       button: true,
       enabled: onPressed != null,
@@ -60,8 +61,10 @@ class PrimaryPillButton extends StatelessWidget {
     this.icon,
     this.trailingIcon,
     this.height = 48,
+    this.horizontalPadding = 20,
   });
 
+  final double horizontalPadding;
   final Widget? trailingIcon;
   final String label;
   final VoidCallback? onPressed;
@@ -78,7 +81,7 @@ class PrimaryPillButton extends StatelessWidget {
         disabledBackgroundColor: AppColors.chip,
         disabledForegroundColor: AppColors.muted,
         minimumSize: Size(48, height),
-        padding: const EdgeInsets.symmetric(horizontal: 20),
+        padding: EdgeInsets.symmetric(horizontal: horizontalPadding),
         shape: const StadiumBorder(),
         textStyle: AppTypography.body(16, weight: FontWeight.w700, height: 1.2),
       ),
