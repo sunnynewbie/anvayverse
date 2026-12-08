@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { execSync } = require('child_process');
+const updateSiteVersion = require('./update_site_version');
 
 // Determine root directory (handles being run from root, scripts, or application)
 let rootDir = process.cwd();
@@ -19,8 +20,6 @@ const archiveDir = path.join(rootDir, 'archive', 'apks');
 const appDir = path.join(rootDir, 'application');
 const pubspecPath = path.join(appDir, 'pubspec.yaml');
 const vercelJsonPath = path.join(rootDir, 'vercel.json');
-const indexHtmlPath = path.join(rootDir, 'public', 'index.html');
-const appJsPath = path.join(rootDir, 'public', 'js', 'app.js');
 const downloadsDir = path.join(rootDir, 'public', 'downloads');
 const gitRepoUrl = 'https://github.com/sunnynewbie/anvayverse';
 
@@ -412,43 +411,13 @@ vercelJson = vercelJson.replace(/filename=\\"anvay-v.*?\.apk\\"/g, `filename=\\"
 fs.writeFileSync(vercelJsonPath, vercelJson, 'utf8');
 console.log(`  Updated vercel.json download headers`);
 
-// Update public/index.html (preserve per-architecture links, update versions, sizes, and SHA-256)
-let indexHtml = fs.readFileSync(indexHtmlPath, 'utf8');
-for (const v of builtVariants) {
-  const archHrefRegex = new RegExp(`/downloads/anvay-v[\\d\\.]+-${v.targetSuffix}\\.apk`, 'g');
-  const archDlRegex = new RegExp(`download="anvay-v[\\d\\.]+-${v.targetSuffix}\\.apk"`, 'g');
-  const archSizeRegex = new RegExp(`(<div id="apk-size-${v.arch}"[^>]*>).*?(<\\/div>)`, 'g');
-  indexHtml = indexHtml.replace(archHrefRegex, `/downloads/${v.targetApkName}`);
-  indexHtml = indexHtml.replace(archDlRegex, `download="${v.targetApkName}"`);
-  indexHtml = indexHtml.replace(archSizeRegex, `$1${v.sizeMb} MB$2`);
-}
-indexHtml = indexHtml.replace(
-  /<span data-i18n="btnDownloadApk">Download APK \(v.*?\)<\/span>/g,
-  `<span data-i18n="btnDownloadApk">Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)</span>`
-);
-indexHtml = indexHtml.replace(
-  /<span>Android Version .*? \(Build .*?\)<\/span>/g,
-  `<span>Android Version ${nextVersion} (Build ${nextBuildNumber})</span>`
-);
-indexHtml = indexHtml.replace(
-  /<span data-i18n="btnDownloadApkCard">Download APK \(v.*? • .*? MB\)<\/span>/g,
-  `<span data-i18n="btnDownloadApkCard">Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)</span>`
-);
-indexHtml = indexHtml.replace(
-  /(<span class="checksum-code" id="apk-sha256-code">).*?(<\/span>)/g,
-  `$1${defaultVariant.sha256.toUpperCase()}$2`
-);
-fs.writeFileSync(indexHtmlPath, indexHtml, 'utf8');
-console.log(`  Updated public/index.html download links, per-arch sizes, and SHA-256`);
-
-// Update public/js/app.js
-let appJs = fs.readFileSync(appJsPath, 'utf8');
-appJs = appJs.replace(/btnDownloadApk:\s*'Download APK \(v.*?\)'/g, `btnDownloadApk: 'Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)'`);
-appJs = appJs.replace(/btnDownloadApkCard:\s*'Download APK \(v.*? • .*? MB\)'/g, `btnDownloadApkCard: 'Download APK (v${nextVersion} • ${defaultVariant.sizeMb} MB)'`);
-appJs = appJs.replace(/filename:\s*'anvay-v.*?\.apk'/g, `filename: '${defaultVariant.targetApkName}'`);
-appJs = appJs.replace(/version:\s*'[\d\.]+'/g, `version: '${nextVersion}'`);
-fs.writeFileSync(appJsPath, appJs, 'utf8');
-console.log(`  Updated public/js/app.js translation dictionaries`);
+// Update the website's version, sizes, links and SHA-256
+updateSiteVersion({
+  version: nextVersion,
+  buildNumber: nextBuildNumber,
+  apks: Object.fromEntries(builtVariants.map(v => [v.arch, { ...v, fileName: v.targetApkName }])),
+});
+console.log(`  Updated the website's download links, sizes, and SHA-256`);
 
 // 4. Record deployment & update version.json (before git commit so metadata is included)
 let githubReleaseUrl = `${gitRepoUrl}/releases/tag/v${nextVersion}`;
