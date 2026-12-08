@@ -100,7 +100,10 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
       final map = jsonDecode(item) as Map<String, dynamic>;
       return KathaBookmark(
         id: map['id'] as String,
-        type: map['type'] == 'story' ? KathaBookmarkType.story : KathaBookmarkType.segment,
+        type: KathaBookmarkType.values
+                .where((t) => t.name == map['type'])
+                .firstOrNull ??
+            KathaBookmarkType.segment,
         storyId: map['storyId'] as String,
         storyTitle: map['storyTitle'] as String,
         universeId: map['universeId'] as String,

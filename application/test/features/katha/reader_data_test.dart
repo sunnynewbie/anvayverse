@@ -2,6 +2,7 @@ import 'package:bhaktivaani/features/katha/data/datasources/katha_local_datasour
 import 'package:bhaktivaani/core/constants/app_colors.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/katha_repository_impl.dart';
 import 'package:bhaktivaani/features/katha/data/repositories/reader_prefs_repository.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/bookmark.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reader_prefs.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/reading_position.dart';
@@ -13,6 +14,9 @@ import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_story_useca
 import 'package:bhaktivaani/features/katha/domain/usecases/get_katha_universe_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/katha_bookmark_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/katha_reading_position_usecase.dart';
+import 'package:bhaktivaani/features/katha/presentation/bloc/bookmark/katha_bookmark_bloc.dart';
+import 'package:bhaktivaani/features/katha/presentation/bloc/bookmark/katha_bookmark_event.dart';
+import 'package:bhaktivaani/features/katha/presentation/bloc/bookmark/katha_bookmark_state.dart';
 import 'package:bhaktivaani/features/katha/presentation/bloc/reader/katha_reader_bloc.dart';
 import 'package:bhaktivaani/features/katha/presentation/bloc/reader/katha_reader_event.dart';
 import 'package:bhaktivaani/features/katha/presentation/bloc/reader/katha_reader_state.dart';
@@ -56,6 +60,31 @@ void main() {
     final result = await repository.getReadingPositions();
     return result.dataOrNull!.single;
   }
+
+  group('lesson bookmarks', () {
+    test('are stored and listed apart from scenes and stories', () async {
+      final bloc = KathaBookmarkBloc(bookmarkUseCase: KathaBookmarkUseCase(repository));
+      bloc.add(
+        AddKathaBookmarkEvent(
+          KathaBookmark(
+            id: 'bm-lesson-s',
+            type: KathaBookmarkType.lesson,
+            storyId: _storyId,
+            storyTitle: 'Story',
+            universeId: 'u-ramayana',
+            snippet: 'Unity wins.',
+            createdAt: DateTime(2026, 12, 8),
+          ),
+        ),
+      );
+      final state = await bloc.stream.firstWhere((s) => s is KathaBookmarkLoaded)
+          as KathaBookmarkLoaded;
+      expect(state.lessonBookmarks.single.snippet, 'Unity wins.');
+      expect(state.segmentBookmarks, isEmpty);
+      expect(state.storyBookmarks, isEmpty);
+      await bloc.close();
+    });
+  });
 
   group('problem reports', () {
     KathaReport report(String id) => KathaReport(

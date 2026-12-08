@@ -31,6 +31,9 @@ class KathaBookmarkBloc extends Bloc<KathaBookmarkEvent, KathaBookmarkState> {
         emit(KathaBookmarkLoaded(
           storyBookmarks: stories,
           segmentBookmarks: segments,
+          lessonBookmarks: bookmarks
+              .where((b) => b.type == KathaBookmarkType.lesson)
+              .toList(),
         ));
       },
       failure: (failure) => emit(KathaBookmarkError(failure.message)),
