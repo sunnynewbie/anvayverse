@@ -1,0 +1,1472 @@
+{
+  "collection": "hitopadesha",
+  "generated_at": "2026-12-06T09:51:10.354Z",
+  "total_images": 48,
+  "failed": 0,
+  "staging": true,
+  "by_image_name": {
+    "hitopadesha_the-pigeons-and-the-fowlers-net_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-pigeons-and-the-fowlers-net-scene-1",
+      "original_filename": "hitopadesha_the-pigeons-and-the-fowlers-net_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACFriM6t4rmyEs1AAP7x0HTGF1YK+3BFBbS6I0s/+xk0V+yLp9+Yvx3VHNLW93hwauuE+E2viAEoSAKyUQzVEsmr7sWqpAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book I: Mitralabha of Narayana's Hitopadesha: Pigeon King Chitragriva leads his trapped flock to fly upward together with the fowler's net, then seeks his friend Hiranyaka the mouse to gnaw them ",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "pigeon"
+          },
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-pigeons-and-the-fowlers-net_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-pigeons-and-the-fowlers-net-scene-2",
+      "original_filename": "hitopadesha_the-pigeons-and-the-fowlers-net_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAYsE3HiysSc5/6rL0cAA/vHQHjrzfzWdyDIe4XWloWCJAEp+/HaOUSmyElCKdZajNJtdDx4bD+yi4hS16gsvt0mn/hJrr8b7gDck5ZxuAgj+65BX6KN0uAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Pigeons and the Fowler's Net', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-pigeons-and-the-fowlers-net_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-pigeons-and-the-fowlers-net-scene-3",
+      "original_filename": "hitopadesha_the-pigeons-and-the-fowlers-net_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-pigeons-and-the-fowlers-net_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAYsE3HiysSc5/6rL0cAA/vHQHjrzfzWdyDIe4XWloWCJAEp+/HaOUSmyElCKdZajNJtdDx4bD+yi4hS16gsvt0mn/hJrr8b7gDck5ZxuAgj+65BX6KN0uAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Pigeons and the Fowler's Net' with Narayana's timeless counsel: Unity turns the smallest creatures into an unconquerable force. Unity turns the smallest creatures into an unconquer",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-old-tiger-and-the-golden-bangle-scene-1",
+      "original_filename": "hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBOmUGVsnJHikXwEPjs8Y3YAAP79+CUf7tdS1l73Zdcdd0k6ottPfH533Th/L9/L/BbMm8YgPsad1iIfHHvGi9whs+Lg7Q+fJLjeZCTFF66yn5QyGcaXjUIADJdR0Tkj3pFm1WPalE+bAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book I: Mitralabha of Narayana's Hitopadesha: An aging tiger holds out a gleaming golden bangle by a marshy lake, luring a greedy traveler into the deep mud where he cannot escape.",
+        "setting": "pond",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "triumphant",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tiger"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-old-tiger-and-the-golden-bangle_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-old-tiger-and-the-golden-bangle-scene-2",
+      "original_filename": "hitopadesha_the-old-tiger-and-the-golden-bangle_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHekVD/cIFbh5QAAP7xxbDHIG4MyGZoi/KQlVqQ0mY0tWvvCm+AEDwrT8ytB6HwpkKCgV7kIRlQ2xjzJBHcZdllRBAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Old Tiger and the Golden Bangle', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tiger"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-old-tiger-and-the-golden-bangle_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-old-tiger-and-the-golden-bangle-scene-3",
+      "original_filename": "hitopadesha_the-old-tiger-and-the-golden-bangle_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-old-tiger-and-the-golden-bangle_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHekVD/cIFbh5QAAP7xxbDHIG4MyGZoi/KQlVqQ0mY0tWvvCm+AEDwrT8ytB6HwpkKCgV7kIRlQ2xjzJBHcZdllRBAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Old Tiger and the Golden Bangle' with Narayana's timeless counsel: Never trust the sudden generosity of a lifelong predator. Never trust the sudden generosity of a lifelong predato",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "tiger"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-deer-the-crow-and-the-jackal_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-deer-the-crow-and-the-jackal-scene-1",
+      "original_filename": "hitopadesha_the-deer-the-crow-and-the-jackal_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJZQCdACHXTYx8sPpgAAD+8cnB35RYB4+L6gNYGPdg43hkghUoz+0PWuuLvFkpme9HoRLP5Ugu//LbSZVQcYVakZp1fwAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book I: Mitralabha of Narayana's Hitopadesha: A cunning jackal leads a trusting deer into a farmer's snare, but the deer's loyal friend the crow devises a clever feigned-death plan to rescue him.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "somber",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "animal",
+            "species": "deer"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-deer-the-crow-and-the-jackal_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-deer-the-crow-and-the-jackal-scene-2",
+      "original_filename": "hitopadesha_the-deer-the-crow-and-the-jackal_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdACHcP18D+7KTE+AA/vHFR++97kTyBWvNynBJhVDOieke5XZaRBgX1eIhPgfq7RAFIMqQ/j2ZavXHwugyOU+9/MgA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Deer, the Crow, and the Jackal', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "animal",
+            "species": "deer"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-deer-the-crow-and-the-jackal_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-deer-the-crow-and-the-jackal-scene-3",
+      "original_filename": "hitopadesha_the-deer-the-crow-and-the-jackal_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-deer-the-crow-and-the-jackal_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APtFWpUwoJKOiMAgBABoJYwCdACHcP18D+7KTE+AA/vHFR++97kTyBWvNynBJhVDOieke5XZaRBgX1eIhPgfq7RAFIMqQ/j2ZavXHwugyOU+9/MgA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Deer, the Crow, and the Jackal' with Narayana's timeless counsel: True friendship is proven in adversity, while flattery hides treachery. True friendship is proven in adversity, wh",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "animal",
+            "species": "deer"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-blind-vulture-and-the-cat_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-blind-vulture-and-the-cat-scene-1",
+      "original_filename": "hitopadesha_the-blind-vulture-and-the-cat_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACHekVD/cIFbh5QAAP7xxbDHIG4MyGZoi/KQlVqQ0mY0tWvvCm9+PWbMnU0encVSu04wrKrq5iF9dOm53jzhkRQAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book I: Mitralabha of Narayana's Hitopadesha: A blind vulture shelters a smooth-talking cat in his hollow tree, only to be blamed when the cat secretly devours the nestlings.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-blind-vulture-and-the-cat_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-blind-vulture-and-the-cat-scene-2",
+      "original_filename": "hitopadesha_the-blind-vulture-and-the-cat_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACHekVD/cIFbh5QAAP7xxbDHIG4MyGZoi/KQlVqQ0mY0tWvvCm9+PWbMnU0encVSu04wrKrq5iF9dOm53jzhkRQAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Blind Vulture and the Cat', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-blind-vulture-and-the-cat_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-blind-vulture-and-the-cat-scene-3",
+      "original_filename": "hitopadesha_the-blind-vulture-and-the-cat_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-blind-vulture-and-the-cat_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACHekVD/cIFbh5QAAP7xxbDHIG4MyGZoi/KQlVqQ0mY0tWvvCm9+PWbMnU0encVSu04wrKrq5iF9dOm53jzhkRQAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Blind Vulture and the Cat' with Narayana's timeless counsel: Know a stranger's true character before granting shelter. Know a stranger's true character before granting shelter.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-bull-sanjivaka-and-the-lion-pingalaka-scene-1",
+      "original_filename": "hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdACHcP1zChSW9gkJrQAD+8cVH773uRPIFa83KcEmFUM074VUZGGgPaqUGi3CDG/2EbxKbNRqLjzTz16dbZi1VIAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book II: Suhridbheda of Narayana's Hitopadesha: An abandoned bull becomes the closest companion of the Lion King, until a jealous jackal poisons both their minds with whispered suspicions.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "jackal"
+          },
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-bull-sanjivaka-and-the-lion-pingalaka-scene-2",
+      "original_filename": "hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJYwC06Yt830gIdgV7VOQsAAD+8cjKivcH/+113tCUGx5RpZO6ug5YfseFPq2uM4IQvZSoXLdtZRIk6FMsNRCW25DNSTuSv5FVweUZcD3MYkqmVgAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Bull Sanjivaka and the Lion Pingalaka', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-bull-sanjivaka-and-the-lion-pingalaka-scene-3",
+      "original_filename": "hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-bull-sanjivaka-and-the-lion-pingalaka_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA4APtFUpEuoJKOhsAgBABoJYwC06Yt830gIdgV7VOQsAAD+8cjKivcH/+113tCUGx5RpZO6ug5YfseFPq2uM4IQvZSoXLdtZRIk6FMsNRCW25DNSTuSv5FVweUZcD3MYkqmVgAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Bull Sanjivaka and the Lion Pingalaka' with Narayana's timeless counsel: Listening to envious whispers destroys the noblest friendships. Listening to envious whispers destroys the ",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "buffalo"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-washermans-donkey-and-the-watchdog-scene-1",
+      "original_filename": "hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APtFYpkwoJSOiMAgBABoJQBYdhDv1N/toujEwQ4AA/vC6z6GaukaS3XsT7SNHBRiyw1N5I01ISPvGy56AsHa3DMfvlAH6wa3sWnVnQ2AdD7gVssAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book II: Suhridbheda of Narayana's Hitopadesha: When a thief enters at night, the donkey brays loudly to do the watchdog's duty, waking his tired master who beats him in anger.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "night",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "donkey"
+          },
+          {
+            "type": "human",
+            "role": "hunter",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-washermans-donkey-and-the-watchdog_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-washermans-donkey-and-the-watchdog-scene-2",
+      "original_filename": "hitopadesha_the-washermans-donkey-and-the-watchdog_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHaj3T5hb/vPJsFVAAA/vHIyosOE1uBAzrNUiLdbVjyRbt2vMjZvfSNW1wIZcZd7VP+quUYl5K/cR0jJ/ZFO8BVSvmWJkBZiXrGWqHdqTAZFuUC/7Vvwx5bd4S6sDZjHEFrPYj0AAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Washerman's Donkey and the Watchdog', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "donkey"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-washermans-donkey-and-the-watchdog_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-washermans-donkey-and-the-watchdog-scene-3",
+      "original_filename": "hitopadesha_the-washermans-donkey-and-the-watchdog_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-washermans-donkey-and-the-watchdog_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHaj3T5hb/vPJsFVAAA/vHIyosOE1uBAzrNUiLdbVjyRbt2vMjZvfSNW1wIZcZd7VP+quUYl5K/cR0jJ/ZFO8BVSvmWJkBZiXrGWqHdqTAZFuUC/7Vvwx5bd4S6sDZjHEFrPYj0AAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Washerman's Donkey and the Watchdog' with Narayana's timeless counsel: Meddling in another's duty often brings unintended harm. Meddling in another's duty often brings unintended h",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "donkey"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-lion-the-mouse-and-the-cat_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-lion-the-mouse-and-the-cat-scene-1",
+      "original_filename": "hitopadesha_the-lion-the-mouse-and-the-cat_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHcP1mpu3nldSwAAP7xxUfvve5E8gVrzcpwSYVQzJdtB8WiSmZ7s9M9zKzXMyh6f4YOGGKUeYUGidkkHrAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book II: Suhridbheda of Narayana's Hitopadesha: A lion hires a cat to guard his cave from a mouse; once the cat catches the mouse, the lion stops feeding the cat, teaching a lesson on indispensab",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-lion-the-mouse-and-the-cat_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-lion-the-mouse-and-the-cat-scene-2",
+      "original_filename": "hitopadesha_the-lion-the-mouse-and-the-cat_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYAA4APtFUpEuoJKOhsAgBABoJYwCdACHcP1mpu3nldSwAAP7xxUfvve5E8gVrzcpwSYVQzJdtB8WiSmZ7s9M9zKzXMyh6f4YOGGKUeYUGidkkHrAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Lion, the Mouse, and the Cat', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-lion-the-mouse-and-the-cat_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-lion-the-mouse-and-the-cat-scene-3",
+      "original_filename": "hitopadesha_the-lion-the-mouse-and-the-cat_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-lion-the-mouse-and-the-cat_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYAA4APtFYpkwoJSOiMAgBABoJZQCdACHUoZQVUQJQAP7xyVd+Ion0w38VmeJyskE6yQQk4/Sen9bYzfeHM/IaSoQxx+qyziU9sz1JEZnMWoKYAoWoAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Lion, the Mouse, and the Cat' with Narayana's timeless counsel: Wisdom remembers gratitude even after a danger has passed. Wisdom remembers gratitude even after a danger has passed",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "animal",
+            "species": "lion"
+          },
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-bell-of-the-mountain-demon_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-bell-of-the-mountain-demon-scene-1",
+      "original_filename": "hitopadesha_the-bell-of-the-mountain-demon_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APtFUo0uoJKMhsAgBABoJZQCdAYsE3HiysSc5/6rL0cAA/vHQHjrzfzWdyDIe4XWloWCJAEp+/HaOUSmyElCKdZajNJtdDx4bD+yi4hS16gsvt0mn/hJrr8b7gDck5ZxuAgj+65BX6KN0uAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book II: Suhridbheda of Narayana's Hitopadesha: A town flees in terror from a ringing bell on a hilltop until a sharp-witted woman discovers it is only a troop of monkeys playing with a stolen be",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-bell-of-the-mountain-demon_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-bell-of-the-mountain-demon-scene-2",
+      "original_filename": "hitopadesha_the-bell-of-the-mountain-demon_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Bell of the Mountain Demon', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-bell-of-the-mountain-demon_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-bell-of-the-mountain-demon-scene-3",
+      "original_filename": "hitopadesha_the-bell-of-the-mountain-demon_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-bell-of-the-mountain-demon_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Bell of the Mountain Demon' with Narayana's timeless counsel: Calm investigation dispels the fiercest rumors. Calm investigation dispels the fiercest rumors.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-swans-and-the-peacocks_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-swans-and-the-peacocks-scene-1",
+      "original_filename": "hitopadesha_the-swans-and-the-peacocks_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQAwCdASoYAA4APtE4sFMoIiWjmAEAGglAF2AxaZY7ErWpbru38AAA/vzVyfE78DWBUBeZY/XTcg3297wBzamF81vBeYwXsMixaMRcuVmY8R+vMbcQxhNWBKMo7EXCzM56+96uvmNMiayH9VapTtOoOEl3fGiCmlRT67ufF/hnxw/gAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book III: Vigraha of Narayana's Hitopadesha: Rivalry between the Swan King Hiranyagarbha and the Peacock King Chitravarna escalates into war, testing the counsel of wise ministers.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "swan"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-swans-and-the-peacocks_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-swans-and-the-peacocks-scene-2",
+      "original_filename": "hitopadesha_the-swans-and-the-peacocks_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Swans and the Peacocks', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-swans-and-the-peacocks_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-swans-and-the-peacocks-scene-3",
+      "original_filename": "hitopadesha_the-swans-and-the-peacocks_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-swans-and-the-peacocks_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Swans and the Peacocks' with Narayana's timeless counsel: A ruler's greatest strength lies in calm, farsighted counsel. A ruler's greatest strength lies in calm, farsighted counsel",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-hares-and-the-elephant-king_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-hares-and-the-elephant-king-scene-1",
+      "original_filename": "hitopadesha_the-hares-and-the-elephant-king_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoYAA4APtFYpEwoJSOiMAgBABoJZACdMoAKRbQatcGV+7gA/v15vvv+qPIHFZjerddCIAlu7kPG+thxxchroI62YEt8w4CclE8YnjwQlDtQlF340pTB/eNsNpOs0JpLkUkmFZNinoe5pyHW5A7rAX9B2CjpqDeAAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book III: Vigraha of Narayana's Hitopadesha: When a herd of elephants tramples the hares' burrows by the Moon Lake, clever hare Vijaya points to the trembling moon reflection to persuade the Elep",
+        "setting": "pond",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-hares-and-the-elephant-king_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-hares-and-the-elephant-king-scene-2",
+      "original_filename": "hitopadesha_the-hares-and-the-elephant-king_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYAA4APtFWpkuoJKOhsAgBABoJQBdgMXEWqQGyoEABJXxKxIAA/v34OMn7HaXF9rKPWTjX5ms0vZ7NAOYc0aAPoc2R5Gco62D9b7TjVNSOXYYTCD4TskhDoDA5mt2QmyCfRzCB2KEBxgpOuQ7O+AGDSFwhX1htPPUpYIXf6DWw/gAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Hares and the Elephant King', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-hares-and-the-elephant-king_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-hares-and-the-elephant-king-scene-3",
+      "original_filename": "hitopadesha_the-hares-and-the-elephant-king_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-hares-and-the-elephant-king_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYAA4APtFWpkuoJKOhsAgBABoJQBdgMXEWqQGyoEABJXxKxIAA/v34OMn7HaXF9rKPWTjX5ms0vZ7NAOYc0aAPoc2R5Gco62D9b7TjVNSOXYYTCD4TskhDoDA5mt2QmyCfRzCB2KEBxgpOuQ7O+AGDSFwhX1htPPUpYIXf6DWw/gAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Hares and the Elephant King' with Narayana's timeless counsel: Tact and intelligence accomplish what brute strength cannot. Tact and intelligence accomplish what brute strength can",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "elephant"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-crow-and-the-quail-on-the-road_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-crow-and-the-quail-on-the-road-scene-1",
+      "original_filename": "hitopadesha_the-crow-and-the-quail-on-the-road_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHajjmx//hXDuTeAAD+8cjKiw4TW4EDOs1SIt1tWPJFu3a80q7nCsLmcGMi5Rx0inws/6q5RiXkr9xHSMn9kU7wFVK+ZYmQFmJesZaod2pMBkW5QL/tW/DHltHPy2atSryLEuP10AAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book III: Vigraha of Narayana's Hitopadesha: A gentle quail travels with a mischievous crow who steals curds from a sleeping traveler, leaving the innocent quail to suffer the blame.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          },
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-crow-and-the-quail-on-the-road_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-crow-and-the-quail-on-the-road-scene-2",
+      "original_filename": "hitopadesha_the-crow-and-the-quail-on-the-road_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHekTwTVS9oaOKgAAD+8cWwxyBuDMhmaIvykJVakNJmNLVr9pT4o8q2ptZYco5SHXihkubcuZLahAWLSRACBfATZYriZq/HAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Crow and the Quail on the Road', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-crow-and-the-quail-on-the-road_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-crow-and-the-quail-on-the-road-scene-3",
+      "original_filename": "hitopadesha_the-crow-and-the-quail-on-the-road_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-crow-and-the-quail-on-the-road_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHekTwTVS9oaOKgAAD+8cWwxyBuDMhmaIvykJVakNJmNLVr9pT4o8q2ptZYco5SHXihkubcuZLahAWLSRACBfATZYriZq/HAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Crow and the Quail on the Road' with Narayana's timeless counsel: The company you keep shapes your fate. The company you keep shapes your fate.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "crow"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-potter-who-became-a-warrior_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-potter-who-became-a-warrior-scene-1",
+      "original_filename": "hitopadesha_the-potter-who-became-a-warrior_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoYAA4APtFUpEuoJKOhsAgBABoJZQCdAYsY3HiysSNH/xTfMgAA/vHQHjrzfzWdyDIe4XW/nTJ/0OocJNaOUTSGPyJa6P01GaTdBHjx+H9lGLCs70JeUbVh5//ArOz433AG4N5MnsEQd6RwmPSP/zb/1QAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book III: Vigraha of Narayana's Hitopadesha: A humble potter with a forehead scar from broken pottery is mistaken for a fearless hero by a king, until the eve of battle reveals his true craft.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "tense",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-potter-who-became-a-warrior_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-potter-who-became-a-warrior-scene-2",
+      "original_filename": "hitopadesha_the-potter-who-became-a-warrior_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Potter Who Became a Warrior', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-potter-who-became-a-warrior_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-potter-who-became-a-warrior-scene-3",
+      "original_filename": "hitopadesha_the-potter-who-became-a-warrior_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-potter-who-became-a-warrior_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Potter Who Became a Warrior' with Narayana's timeless counsel: Truth eventually outshines every borrowed reputation. Truth eventually outshines every borrowed reputation.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "default",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-sage-and-the-mouse-turned-tiger-scene-1",
+      "original_filename": "hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdACHcP1mpu3nldSwAAP7xxUfvve5E8gVrzcpwSYVQzJdtB8WiSmZ7s9M9zKzXMyh6f4YOGGKUeYUGidkkHrAAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book IV: Sandhi of Narayana's Hitopadesha: A compassionate sage transforms a frightened mouse into a cat, a dog, and finally a tiger—only to turn him back into a mouse when arrogance makes him tu",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "animal",
+            "species": "tiger"
+          },
+          {
+            "type": "animal",
+            "species": "cat"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-sage-and-the-mouse-turned-tiger-scene-2",
+      "original_filename": "hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACHajsqs009kd8oAAP7xyMqLDhNbgQM6zVIi3W1Y8kW7dry1agL3tGMejLy/z0nC9EiToU8u2l2GO5IlfkosuayMyFC2fo8HGkQAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Sage and the Mouse Turned Tiger', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "animal",
+            "species": "tiger"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-sage-and-the-mouse-turned-tiger-scene-3",
+      "original_filename": "hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-sage-and-the-mouse-turned-tiger_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA4APtFYpEwoJSOiMAgBABoJYwCdACHajsqs009kd8oAAP7xyMqLDhNbgQM6zVIi3W1Y8kW7dry1agL3tGMejLy/z0nC9EiToU8u2l2GO5IlfkosuayMyFC2fo8HGkQAAA==",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Sage and the Mouse Turned Tiger' with Narayana's timeless counsel: Ingratitude strips away every unearned blessing. Ingratitude strips away every unearned blessing.",
+        "setting": "forest",
+        "composition": "two_shot",
+        "placement_hint": "left_right_facing",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "mouse"
+          },
+          {
+            "type": "animal",
+            "species": "tiger"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-brahmin-and-the-three-rogues_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-brahmin-and-the-three-rogues-scene-1",
+      "original_filename": "hitopadesha_the-brahmin-and-the-three-rogues_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFWpEuoJKOhsAgBABoJYwCdACHetpnDK7eaQgAA/vHQQu6pPx4Pi5oz1GAhWmSI5k/tBjJTl6Jpm2u3W1QLuHEsGha7A8irI13UD4PcONoWLiE7ajv8AAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book IV: Sandhi of Narayana's Hitopadesha: Three clever rogues stand along a road and each insist that the sacrificial goat on a brahmin's shoulders is an unclean dog, making him abandon it.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "goat"
+          },
+          {
+            "type": "animal",
+            "species": "dog"
+          },
+          {
+            "type": "human",
+            "role": "brahmin",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-brahmin-and-the-three-rogues_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-brahmin-and-the-three-rogues-scene-2",
+      "original_filename": "hitopadesha_the-brahmin-and-the-three-rogues_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Brahmin and the Three Rogues', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "brahmin",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-brahmin-and-the-three-rogues_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-brahmin-and-the-three-rogues-scene-3",
+      "original_filename": "hitopadesha_the-brahmin-and-the-three-rogues_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-brahmin-and-the-three-rogues_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUjcpn/s8TkXTMAAD+8dAqa7G+vn29gaSjLkfh1LMmoYHJ/OP/R/Kvnq4m2e23uSXioyjJTG3R3TFbqTZu6kmbvNsUJtVXOepzc9P0wLj942imau2AAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Brahmin and the Three Rogues' with Narayana's timeless counsel: Doubt planted by repeated falsehood can shake even clear eyes. Doubt planted by repeated falsehood can shake even cl",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "brahmin",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-snake-and-the-frogs_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-snake-and-the-frogs-scene-1",
+      "original_filename": "hitopadesha_the-snake-and-the-frogs_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgBDvW05FtxO1JFx6YAP7x0ELuqT8eD4uaM9RgIVpkiOZP7QMb42WkQYg2a/+a4pnuZWa55q38BJnAeKYhgQXWPH8yAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book IV: Sandhi of Narayana's Hitopadesha: An old serpent pretends humility to serve as a carriage for the Frog King, gradually devouring the frogs who mistook weakness for virtue.",
+        "setting": "forest",
+        "composition": "wide",
+        "placement_hint": "left",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "snake"
+          },
+          {
+            "type": "animal",
+            "species": "frog"
+          },
+          {
+            "type": "human",
+            "role": "king",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-snake-and-the-frogs_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-snake-and-the-frogs-scene-2",
+      "original_filename": "hitopadesha_the-snake-and-the-frogs_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHekTpY7yeyHAAA/vHFsMcgbgzIZmiL8pCVWpDSZjS1a/UIoGVoZFyhSkYQ5PX18px+Tw9kFSShFZ3sq/ptbJ/DMYkoGMAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Snake and the Frogs', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "snake"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-snake-and-the-frogs_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-snake-and-the-frogs-scene-3",
+      "original_filename": "hitopadesha_the-snake-and-the-frogs_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-snake-and-the-frogs_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdACHekTpY7yeyHAAA/vHFsMcgbgzIZmiL8pCVWpDSZjS1a/UIoGVoZFyhSkYQ5PX18px+Tw9kFSShFZ3sq/ptbJ/DMYkoGMAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Snake and the Frogs' with Narayana's timeless counsel: Never invite an ancient enemy into your inner circle. Never invite an ancient enemy into your inner circle.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "animal",
+            "species": "snake"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-wise-minister-and-the-treaty-of-peace-scene-1",
+      "original_filename": "hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_1_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUWALLGruMQMgAAP7x0Cprsb6+fb2BpKMuR+HUsyahgcn84/9H8q+eribZ7be5JdLwTSowJCf5BQz3IKZ8kAALJHyv0lgslxS3tYp8ECUZDPOuMH2YAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "From Book IV: Sandhi of Narayana's Hitopadesha: Through patience, diplomacy, and truthful negotiation, the wise minister Chakravaka reconciles warring kingdoms and establishes an enduring treaty of pe",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_2": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-wise-minister-and-the-treaty-of-peace-scene-2",
+      "original_filename": "hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_2.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_2_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_2_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_2_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJYwCdAYuQ3mJUWALLGruMQMgAAP7x0Cprsb6+fb2BpKMuR+HUsyahgcn84/9H8q+eribZ7be5JdLwTSowJCf5BQz3IKZ8kAALJHyv0lgslxS3tYp8ECUZDPOuMH2YAAA=",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "As the trial unfolds in 'The Wise Minister and the Treaty of Peace', discernment and character are put to the test before every witness.",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "peaceful",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    },
+    "hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_3": {
+      "asset_id": "ASSET_TODO:hitopadesha-the-wise-minister-and-the-treaty-of-peace-scene-3",
+      "original_filename": "hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_3.png",
+      "full_webp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_3_full.webp",
+      "thumb_webp": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_3_thumb.webp",
+      "full_jpg": "/assets/images/katha/variants/hitopadesha_the-wise-minister-and-the-treaty-of-peace_scene_3_full.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBOgMWvbzEp8cW2RBMnZUgQAAP7x0CprsQozUnNGPVW0s9HvX9zSrqfLpEnMr5uOElYLfHzMRLT7OLVryGxsM+6VUX0EX6PPO397HyK6dUKlrqFX2R/+bGo2nAAA",
+      "aspect_ratio": "16:9",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "inferred_brief": {
+        "moment": "Thus concludes 'The Wise Minister and the Treaty of Peace' with Narayana's timeless counsel: Honourable peace is the highest victory of statesmanship. Honourable peace is the highest victory of states",
+        "setting": "forest",
+        "composition": "medium",
+        "placement_hint": "center",
+        "mood": "triumphant",
+        "time_of_day": "day",
+        "characters": [
+          {
+            "type": "human",
+            "role": "merchant",
+            "age": "adult"
+          }
+        ]
+      }
+    }
+  }
+}

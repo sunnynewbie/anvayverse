@@ -2,6 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
+const mongoSanitize = require('express-mongo-sanitize');
 const { connect, ping } = require('./db');
 
 const languagesRouter = require('./routes/languages');
@@ -15,9 +16,18 @@ const { ApiShield } = require('../../packages/api_shield_node');
 const app = express();
 const PORT = process.env.PORT || 6500;
 
-// Initialize ApiShield Enterprise Protection
+// Initialize ApiShield Enterprise Protection.
+// No hardcoded fallback secret: ApiShield itself throws if enabled without a real
+// API_SHIELD_SECRET. To run locally without the shield, set ENABLE_API_SHIELD=false.
+// NOTE on coverage: every route mounted below is listed in excludePaths, so this shield
+// does not currently gate any live traffic. That is intentional, not an oversight -
+// /api/katha, /api/share, /download etc. are all public, unauthenticated, non-sensitive
+// read endpoints that the plain-JS web portal (public/js/story-world.js) calls directly
+// with no way to hold a signing secret in the browser. The shield exists for a future
+// endpoint that needs it (e.g. write/admin routes); it is not "protecting" public content
+// today, and should not be presented as if it were.
 const shield = new ApiShield({
-  secret: process.env.API_SHIELD_SECRET || 'anvay_secure_master_key_2026_xyz',
+  secret: process.env.API_SHIELD_SECRET,
   excludePaths: [
     /^\/$/,
     /^\/api$/,
@@ -58,6 +68,12 @@ app.use((req, res, next) => {
 });
 
 app.use(express.json({ limit: '10mb' }));
+
+// Strip Mongo operator keys ($ne, $where, ...) and dotted-path keys from
+// req.body/req.query/req.params so client input can never be interpreted as a query
+// operator. Express's default query parser (qs) turns bracket syntax like
+// ?status[$ne]=x into nested objects, which would otherwise reach .find() filters as-is.
+app.use(mongoSanitize({ replaceWith: '_' }));
 
 // Response encryption & Request guard middleware
 app.use(shield.responseEncryptionMiddleware());

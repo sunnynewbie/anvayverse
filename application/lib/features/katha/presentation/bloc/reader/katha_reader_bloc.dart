@@ -1,6 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../../core/utils/result.dart';
+import '../../../data/repositories/reader_prefs_repository.dart';
 import '../../../domain/entities/bookmark.dart';
+import '../../../domain/entities/reader_prefs.dart';
 import '../../../domain/entities/reading_position.dart';
 import '../../../domain/entities/segment.dart';
 import '../../../domain/entities/story.dart';
@@ -19,6 +21,7 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
   final GetKathaUniverseUseCase getKathaUniverseUseCase;
   final KathaReadingPositionUseCase readingPositionUseCase;
   final KathaBookmarkUseCase bookmarkUseCase;
+  final KathaReaderPrefsRepository prefsRepository;
 
   KathaReaderBloc({
     required this.getKathaStoryUseCase,
@@ -26,10 +29,13 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
     required this.getKathaUniverseUseCase,
     required this.readingPositionUseCase,
     required this.bookmarkUseCase,
-  }) : super(const KathaReaderInitial()) {
+    KathaReaderPrefsRepository? prefsRepository,
+  })  : prefsRepository = prefsRepository ?? KathaReaderPrefsRepository(),
+        super(const KathaReaderInitial()) {
     on<StartStoryReaderEvent>(_onStartReader);
     on<ChangeReaderLanguageEvent>(_onChangeLanguage);
     on<StepReaderFontSizeEvent>(_onStepFontSize);
+    on<UpdateReaderPrefsEvent>(_onUpdatePrefs);
     on<UpdateVisibleSegmentEvent>(_onUpdateVisibleSegment);
     on<BookmarkCurrentSegmentEvent>(_onBookmarkCurrentSegment);
   }
@@ -38,7 +44,6 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
     StartStoryReaderEvent event,
     Emitter<KathaReaderState> emit,
   ) async {
-    final prevFontSize = state is KathaReaderLoaded ? (state as KathaReaderLoaded).fontSize : 18.0;
     emit(const KathaReaderLoading());
 
     final rawLang = event.languageCode.toLowerCase();
@@ -55,11 +60,16 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       languageCode: effectiveLang,
     );
     final bookmarksFuture = bookmarkUseCase.getBookmarks();
+    final positionsFuture = readingPositionUseCase.getReadingPositions();
+    final prefsFuture = prefsRepository.load();
 
-    final results = await Future.wait([storyFuture, feedFuture, bookmarksFuture]);
+    final results = await Future.wait(
+      [storyFuture, feedFuture, bookmarksFuture, positionsFuture],
+    );
     final storyResult = results[0] as Result<KathaStory>;
     final feedResult = results[1] as Result<List<KathaSegment>>;
     final bookmarksResult = results[2] as Result<List<KathaBookmark>>;
+    final positionsResult = results[3] as Result<List<KathaReadingPosition>>;
 
     if (storyResult.isFailure) {
       emit(KathaReaderError(storyResult.failureOrNull!.message));
@@ -71,6 +81,7 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       return;
     }
 
+    final prefs = await prefsFuture;
     final story = storyResult.dataOrNull!;
     final segments = feedResult.dataOrNull!;
 
@@ -83,11 +94,18 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       }
     }
 
+    final initialIndex = _resumeIndex(
+      positionsResult.dataOrNull ?? const [],
+      story.id,
+      segments,
+    );
+
     emit(KathaReaderLoaded(
       story: story,
       segments: segments,
       activeLanguage: effectiveLang,
-      fontSize: prevFontSize,
+      prefs: prefs,
+      currentSegmentIndex: initialIndex,
       bookmarkedSegmentIds: bookmarkedIds,
     ));
 
@@ -125,7 +143,12 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       }
     }
 
-    // Save initial reading position with proper localized universe title
+    // Record the story as recently read at the scene the reader is on now, which
+    // is the resumed one unless they have already swiped.
+    final latest = state;
+    final index = latest is KathaReaderLoaded && latest.story.id == story.id
+        ? latest.currentSegmentIndex
+        : initialIndex;
     if (segments.isNotEmpty) {
       await readingPositionUseCase.savePosition(
         KathaReadingPosition(
@@ -134,13 +157,26 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
           universeId: story.universeId,
           universeTitle: universeTitle ?? universe?.getTitle(effectiveLang) ?? story.universeId,
           languageCode: effectiveLang,
-          segmentId: segments.first.id,
-          segmentIndex: 0,
+          segmentId: segments[index].id,
+          segmentIndex: index,
           totalSegments: segments.length,
           updatedAt: DateTime.now(),
         ),
       );
     }
+  }
+
+  /// The saved scene for [storyId], matched by id first so that added or
+  /// removed scenes don't shift the reader.
+  int _resumeIndex(
+    List<KathaReadingPosition> positions,
+    String storyId,
+    List<KathaSegment> segments,
+  ) {
+    final saved = positions.where((p) => p.storyId == storyId).firstOrNull;
+    if (saved == null || segments.isEmpty) return 0;
+    final byId = segments.indexWhere((s) => s.id == saved.segmentId);
+    return byId >= 0 ? byId : saved.segmentIndex.clamp(0, segments.length - 1);
   }
 
   Future<void> _onChangeLanguage(
@@ -196,14 +232,31 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
     }
   }
 
-  void _onStepFontSize(
+  Future<void> _onStepFontSize(
     StepReaderFontSizeEvent event,
     Emitter<KathaReaderState> emit,
-  ) {
+  ) async {
     if (state is! KathaReaderLoaded) return;
     final current = state as KathaReaderLoaded;
-    final newSize = (current.fontSize + event.delta).clamp(14.0, 30.0);
-    emit(current.copyWith(fontSize: newSize));
+    await _applyPrefs(
+      current.prefs.copyWith(fontSize: current.fontSize + event.delta),
+      emit,
+    );
+  }
+
+  Future<void> _onUpdatePrefs(
+    UpdateReaderPrefsEvent event,
+    Emitter<KathaReaderState> emit,
+  ) =>
+      _applyPrefs(event.prefs, emit);
+
+  Future<void> _applyPrefs(
+    KathaReaderPrefs prefs,
+    Emitter<KathaReaderState> emit,
+  ) async {
+    if (state is! KathaReaderLoaded) return;
+    emit((state as KathaReaderLoaded).copyWith(prefs: prefs));
+    await prefsRepository.save(prefs);
   }
 
   Future<void> _onUpdateVisibleSegment(

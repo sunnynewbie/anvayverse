@@ -1,26 +1,47 @@
+import 'dart:async';
+
 import 'package:bhaktivaani/core/network/api_endpoints.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:share_plus/share_plus.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
-import '../../domain/entities/content_block.dart';
+import '../../data/narration/narration_player.dart';
+import '../../domain/entities/bookmark.dart';
+import '../../domain/entities/scene_helpers.dart';
 import '../../domain/entities/story.dart';
+import '../bloc/bookmark/katha_bookmark_bloc.dart';
+import '../bloc/bookmark/katha_bookmark_event.dart';
+import '../bloc/bookmark/katha_bookmark_state.dart';
+import '../bloc/narration/katha_narration_cubit.dart';
 import '../bloc/reader/katha_reader_bloc.dart';
 import '../bloc/reader/katha_reader_event.dart';
 import '../bloc/reader/katha_reader_state.dart';
-import '../widgets/katha_reel_segment_card.dart';
-import '../widgets/katha_story_completion_card.dart';
+import '../widgets/reader/katha_betaal_riddle.dart';
+import '../widgets/reader/katha_reader_chrome.dart';
+import '../widgets/reader/katha_reading_settings_sheet.dart';
+import '../widgets/reader/katha_scene_view.dart';
+import '../widgets/reader/katha_story_complete.dart';
 
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
 
+  /// Start the narration as the story opens.
+  final bool listen;
+
+  /// Builds the audio player; tests pass their own.
+  final NarrationPlayer Function() createPlayer;
+
   const KathaReaderPage({
     super.key,
     required this.storyId,
+    this.listen = false,
+    this.createPlayer = JustAudioNarrationPlayer.new,
   });
 
   @override
@@ -28,8 +49,24 @@ class KathaReaderPage extends StatefulWidget {
 }
 
 class _KathaReaderPageState extends State<KathaReaderPage> {
-  final PageController _pageController = PageController();
+  // Built once the story is loaded, so it can open on the saved scene.
+  PageController? _pageController;
   late String _activeStoryId;
+
+  /// Past the last scene.
+  bool _finished = false;
+
+  /// Past Betaal's riddle too, for the stories that have one.
+  bool _riddleDone = false;
+
+  late final KathaNarrationCubit _narration;
+  late final StreamSubscription<void> _sceneFinished;
+
+  /// The story, scene and language whose audio is loaded.
+  String? _narrationKey;
+
+  /// Set when the voice turned the page, so it carries on reading.
+  bool _turnedByVoice = false;
 
   String _resolveInitialLanguage(BuildContext context) {
     final rawLang = context.read<LocaleBloc>().state.locale.languageCode.toLowerCase();
@@ -42,6 +79,9 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   void initState() {
     super.initState();
     _activeStoryId = widget.storyId;
+    _turnedByVoice = widget.listen;
+    _narration = KathaNarrationCubit(player: widget.createPlayer());
+    _sceneFinished = _narration.sceneFinished.listen((_) => _onNarrationFinished());
     final lang = _resolveInitialLanguage(context);
     context.read<KathaReaderBloc>().add(
           StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
@@ -53,9 +93,8 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.storyId != widget.storyId) {
       _activeStoryId = widget.storyId;
-      if (_pageController.hasClients) {
-        _pageController.jumpToPage(0);
-      }
+      _finished = false;
+      _riddleDone = false;
       final lang = _resolveInitialLanguage(context);
       context.read<KathaReaderBloc>().add(
             StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
@@ -65,8 +104,18 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   @override
   void dispose() {
-    _pageController.dispose();
+    _sceneFinished.cancel();
+    _narration.close();
+    _pageController?.dispose();
     super.dispose();
+  }
+
+  void _releasePageController() {
+    final old = _pageController;
+    if (old == null) return;
+    _pageController = null;
+    // The outgoing PageView still holds it until this frame ends.
+    WidgetsBinding.instance.addPostFrameCallback((_) => old.dispose());
   }
 
   void _handleBack(BuildContext context) {
@@ -80,10 +129,10 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   void _openNextStory(KathaStory nextStory, String languageCode) {
     setState(() {
       _activeStoryId = nextStory.id;
+      _finished = false;
+      _riddleDone = false;
+      _narrationKey = null;
     });
-    if (_pageController.hasClients) {
-      _pageController.jumpToPage(0);
-    }
     context.read<KathaReaderBloc>().add(
           StartStoryReaderEvent(
             storyId: nextStory.id,
@@ -101,6 +150,266 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     precacheImage(NetworkImage(fullUrl), context);
   }
 
+  void _goToScene(int index) {
+    _pageController?.animateToPage(
+      index,
+      duration: const Duration(milliseconds: 320),
+      curve: Curves.easeOutCubic,
+    );
+  }
+
+  /// Leaves the scenes for what follows the last one.
+  void _finish() {
+    if (_finished) return;
+    _narration.stop();
+    context.read<KathaBookmarkBloc>().add(const LoadKathaBookmarksEvent());
+    setState(() => _finished = true);
+  }
+
+  void _loadNarration(KathaReaderState state) {
+    if (state is! KathaReaderLoaded ||
+        state.story.id != _activeStoryId ||
+        state.segments.isEmpty) {
+      return;
+    }
+    final index = state.currentSegmentIndex.clamp(0, state.segments.length - 1);
+    final segment = state.segments[index];
+    final key = '${state.story.id}/${segment.id}/${state.activeLanguage}';
+    if (key == _narrationKey) return;
+    _narrationKey = key;
+    final autoPlay = state.prefs.autoPlayNarration || _turnedByVoice;
+    _turnedByVoice = false;
+    _narration.loadScene(segment, state.activeLanguage, autoPlay: autoPlay);
+  }
+
+  void _onNarrationFinished() {
+    final state = context.read<KathaReaderBloc>().state;
+    if (state is! KathaReaderLoaded || !state.prefs.autoAdvance || _finished) return;
+    final index = state.currentSegmentIndex;
+    if (index >= state.segments.length - 1) {
+      _finish();
+      return;
+    }
+    _turnedByVoice = true;
+    _goToScene(index + 1);
+  }
+
+  void _onSceneChanged(KathaReaderLoaded state, int index) {
+    context.read<KathaReaderBloc>().add(UpdateVisibleSegmentEvent(index));
+    final next = index + 1 < state.segments.length ? state.segments[index + 1] : null;
+    if (next != null) {
+      _precacheUrl(sceneArt(state.story, next, state.activeLanguage).url);
+    }
+  }
+
+  void _shareScene(KathaReaderLoaded state, int index) {
+    final story = state.story;
+    final lang = state.activeLanguage;
+    final title = sceneTitle(story, state.segments[index], lang);
+    SharePlus.instance.share(
+      ShareParams(text: '$title · ${story.getTitle(lang)}\n\n— ANVAY'),
+    );
+  }
+
+  /// The lesson in the reading language, else the editors' English note.
+  String? _moral(KathaReaderLoaded state, String languageCode) {
+    final block = lessonBlock(state.segments, languageCode);
+    if (block?.text?.isNotEmpty ?? false) return block!.text;
+    if (languageCode != 'en') return null;
+    return state.story.fidelityNotes['moral_lesson'] as String?;
+  }
+
+  void _toggleLesson(KathaReaderLoaded state, String moral, bool saved) {
+    final story = state.story;
+    final id = 'bm-lesson-${story.id}';
+    context.read<KathaBookmarkBloc>().add(
+          saved
+              ? RemoveKathaBookmarkEvent(id)
+              : AddKathaBookmarkEvent(
+                  KathaBookmark(
+                    id: id,
+                    type: KathaBookmarkType.lesson,
+                    storyId: story.id,
+                    storyTitle: story.getTitle(state.activeLanguage),
+                    universeId: story.universeId,
+                    snippet: moral,
+                    createdAt: DateTime.now(),
+                  ),
+                ),
+        );
+  }
+
+  Widget _buildComplete(BuildContext context, KathaReaderLoaded state) {
+    final story = state.story;
+    final language = state.activeLanguage;
+    final nextStory = state.nextStory;
+    final moral = _moral(state, language) ?? _moral(state, 'en');
+    // English readers also see the lesson in Gujarati.
+    final nativeMoral = language == 'en' ? _moral(state, 'gu') : null;
+
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.dark,
+      child: Scaffold(
+        backgroundColor: AppColors.paper,
+        body: SafeArea(
+          child: BlocBuilder<KathaBookmarkBloc, KathaBookmarkState>(
+            builder: (context, bookmarks) {
+              final saved = bookmarks is KathaBookmarkLoaded &&
+                  bookmarks.lessonBookmarks.any((b) => b.storyId == story.id);
+              return KathaStoryComplete(
+                story: story,
+                languageCode: language,
+                // The Katha section stands in until the world has loaded.
+                world: state.universe?.getTitle(language) ??
+                    AppLocalizations.of(context).kathaTitle,
+                sceneCount: state.segments.length,
+                moral: moral,
+                nativeMoral: nativeMoral,
+                lessonSaved: saved,
+                nextStory: nextStory,
+                onClose: () => _handleBack(context),
+                onReadAgain: () {
+                  _releasePageController();
+                  context.read<KathaReaderBloc>().add(const UpdateVisibleSegmentEvent(0));
+                  setState(() {
+                    _finished = false;
+                    _riddleDone = false;
+                  });
+                },
+                onToggleSaveLesson: () => _toggleLesson(state, moral!, saved),
+                onStartNext: () => _openNextStory(nextStory!, language),
+                onBackToWorld: () => context.go('/katha/universe/${story.universeId}'),
+                onSources: () => context.push('/katha/story/${story.id}/sources'),
+              );
+            },
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildRiddle(
+    BuildContext context,
+    KathaReaderLoaded state,
+    BetaalRiddle riddle,
+  ) {
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: Scaffold(
+        backgroundColor: AppColors.night,
+        body: SafeArea(
+          child: KathaBetaalRiddle(
+            key: ValueKey(state.story.id),
+            story: state.story,
+            segment: state.segments.lastOrNull,
+            languageCode: state.activeLanguage,
+            riddle: riddle,
+            onClose: () => _handleBack(context),
+            onContinue: () => setState(() => _riddleDone = true),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildLoaded(BuildContext context, KathaReaderLoaded state) {
+    final story = state.story;
+    final segments = state.segments;
+    final theme = state.prefs.theme;
+
+    if (_finished || segments.isEmpty) {
+      final riddle = BetaalRiddle.of(story, state.activeLanguage);
+      if (riddle != null && !_riddleDone) return _buildRiddle(context, state, riddle);
+      return _buildComplete(context, state);
+    }
+
+    final index = state.currentSegmentIndex.clamp(0, segments.length - 1);
+    final isLast = index == segments.length - 1;
+    final pageController = _pageController ??= PageController(
+      initialPage: index,
+      keepPage: false,
+    );
+    final lesson = lessonBlock(segments, state.activeLanguage);
+
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: theme == ReaderTheme.night
+          ? SystemUiOverlayStyle.light
+          : SystemUiOverlayStyle.dark,
+      child: Scaffold(
+        backgroundColor: theme.background,
+        body: SafeArea(
+          child: Column(
+            children: [
+              KathaReaderTopBar(
+                theme: theme,
+                title: story.getTitle(state.activeLanguage),
+                index: index,
+                total: segments.length,
+                onClose: () => _handleBack(context),
+                onShare: () => _shareScene(state, index),
+                onSettings: () =>
+                    showReadingSettings(context, context.read<KathaReaderBloc>()),
+              ),
+              Expanded(
+                // Swiping on past the last scene finishes the story.
+                child: NotificationListener<OverscrollNotification>(
+                  onNotification: (notification) {
+                    if (notification.depth == 0 && notification.overscroll > 0 && isLast) {
+                      _finish();
+                    }
+                    return false;
+                  },
+                  child: PageView.builder(
+                    controller: pageController,
+                    physics: const ClampingScrollPhysics(),
+                    itemCount: segments.length,
+                    onPageChanged: (i) => _onSceneChanged(state, i),
+                    itemBuilder: (context, i) => KathaSceneView(
+                      key: ValueKey(segments[i].id),
+                      story: story,
+                      segment: segments[i],
+                      index: i,
+                      total: segments.length,
+                      languageCode: state.activeLanguage,
+                      prefs: state.prefs,
+                      lesson: lesson,
+                    ),
+                  ),
+                ),
+              ),
+              BlocBuilder<KathaNarrationCubit, KathaNarrationState>(
+                bloc: _narration,
+                builder: (context, narration) => KathaNarrationBar(
+                  theme: theme,
+                  state: narration,
+                  languageCode: state.activeLanguage,
+                  onToggle: _narration.toggle,
+                  onCycleSpeed: _narration.cycleSpeed,
+                ),
+              ),
+              KathaReaderBottomBar(
+                theme: theme,
+                saved: state.bookmarkedSegmentIds.contains(segments[index].id),
+                languageCode: state.activeLanguage,
+                isLast: isLast,
+                onToggleSave: () => context
+                    .read<KathaReaderBloc>()
+                    .add(BookmarkCurrentSegmentEvent(segments[index].id)),
+                onChangeLanguage: (language) {
+                  // The app and the story change language together.
+                  context.read<LocaleBloc>().add(ChangeLocaleEvent(Locale(language)));
+                  context.read<KathaReaderBloc>().add(ChangeReaderLanguageEvent(language));
+                },
+                onPrevious: index == 0 ? null : () => _goToScene(index - 1),
+                onNext: isLast ? _finish : () => _goToScene(index + 1),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -111,22 +420,24 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
         if (didPop) return;
         _handleBack(context);
       },
-      child: BlocBuilder<KathaReaderBloc, KathaReaderState>(
+      child: BlocConsumer<KathaReaderBloc, KathaReaderState>(
+        listener: (context, state) => _loadNarration(state),
         builder: (context, state) {
           if (state is KathaReaderLoading ||
               state is KathaReaderInitial ||
               (state is KathaReaderLoaded && state.story.id != _activeStoryId)) {
+            _releasePageController();
             return const Scaffold(
-              backgroundColor: Color(0xFF0F0C09),
+              backgroundColor: AppColors.paper,
               body: Center(child: CircularProgressIndicator(color: AppColors.saffron)),
             );
           }
 
           if (state is KathaReaderError) {
             return Scaffold(
-              backgroundColor: const Color(0xFF0F0C09),
+              backgroundColor: AppColors.paper,
               appBar: AppBar(
-                backgroundColor: const Color(0xFF0F0C09),
+                backgroundColor: AppColors.paper,
                 elevation: 0,
                 leading: IconButton(
                   icon: const Icon(Icons.arrow_back_ios_new, size: 18, color: AppColors.saffron),
@@ -143,7 +454,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                       const SizedBox(height: 12),
                       Text(
                         state.message,
-                        style: AppTypography.cardTitle.copyWith(color: Colors.white),
+                        style: AppTypography.body(16, weight: FontWeight.w700),
                         textAlign: TextAlign.center,
                       ),
                       const SizedBox(height: 16),
@@ -168,150 +479,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
             );
           }
 
-          if (state is KathaReaderLoaded) {
-            final story = state.story;
-            final segments = state.segments;
-            final nextStory = state.nextStory;
-            final hasNextStory = nextStory != null;
-
-            return Scaffold(
-              backgroundColor: const Color(0xFF0A0705),
-              body: PageView.builder(
-                controller: _pageController,
-                scrollDirection: Axis.vertical,
-                physics: const ClampingScrollPhysics(),
-                itemCount: segments.length + (hasNextStory ? 2 : 1),
-                onPageChanged: (index) {
-                  if (index < segments.length) {
-                    context.read<KathaReaderBloc>().add(
-                          UpdateVisibleSegmentEvent(index),
-                        );
-
-                    // Precache next segment artwork for 120fps snap
-                    if (index + 1 < segments.length && mounted) {
-                      final nextBlocks = segments[index + 1].getBlocksForLanguage(state.activeLanguage);
-                      for (final b in nextBlocks) {
-                        if (b.type == ContentBlockType.illustration) {
-                          _precacheUrl(b.fullWebp ?? b.assetUrl);
-                          break;
-                        }
-                      }
-                    } else if (index == segments.length - 1 && hasNextStory) {
-                      _precacheUrl(nextStory.images?['fullWebp'] as String? ?? nextStory.coverAssetUrl);
-                    }
-                  } else if (index == segments.length + 1 && hasNextStory) {
-                    // Swiped up past the completion card → jump straight into Scene 1 of the next story
-                    _openNextStory(nextStory, state.activeLanguage);
-                  }
-                },
-                itemBuilder: (context, index) {
-                  // 1. REEL SEGMENT VIEWPORT CARDS
-                  if (index < segments.length) {
-                    final segment = segments[index];
-                    final isBookmarked = state.bookmarkedSegmentIds.contains(segment.id);
-
-                    return KathaReelSegmentCard(
-                      story: story,
-                      segment: segment,
-                      segmentIndex: index,
-                      totalSegments: segments.length,
-                      activeLanguage: state.activeLanguage,
-                      fontSize: state.fontSize,
-                      isBookmarked: isBookmarked,
-                      onToggleBookmark: () {
-                        context.read<KathaReaderBloc>().add(
-                              BookmarkCurrentSegmentEvent(segment.id),
-                            );
-                      },
-                      onShareStory: () {
-                        final storyTitle = story.getTitle(state.activeLanguage);
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
-                            content: Text('“$storyTitle” — ${l10n.kathaReaderSharing}'),
-                            backgroundColor: AppColors.saffronDark,
-                            behavior: SnackBarBehavior.floating,
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                          ),
-                        );
-                      },
-                      onStepFontSize: (delta) {
-                        context.read<KathaReaderBloc>().add(
-                              StepReaderFontSizeEvent(delta),
-                            );
-                      },
-                      onChangeLanguage: (newLang) {
-                        // Sync both App Locale and Reader BLoC
-                        context.read<LocaleBloc>().add(ChangeLocaleEvent(Locale(newLang)));
-                        context.read<KathaReaderBloc>().add(ChangeReaderLanguageEvent(newLang));
-                      },
-                      onOpenSources: () {
-                        context.push('/katha/story/${story.id}/sources');
-                      },
-                      onOpenReport: () {
-                        context.push(
-                          '/katha/report?storyId=${story.id}&segmentId=${segment.id}',
-                        );
-                      },
-                      onClose: () => _handleBack(context),
-                      onNextSegment: () {
-                        _pageController.nextPage(
-                          duration: const Duration(milliseconds: 380),
-                          curve: Curves.easeOutCubic,
-                        );
-                      },
-                    );
-                  }
-
-                  // 2. CELEBRATORY STORY COMPLETION CARD (with Next Up preview & swipe-up cue)
-                  if (index == segments.length) {
-                    return KathaStoryCompletionCard(
-                      story: story,
-                      activeLanguage: state.activeLanguage,
-                      totalSegments: segments.length,
-                      nextStory: nextStory,
-                      onNextStory: hasNextStory
-                          ? () => _openNextStory(nextStory, state.activeLanguage)
-                          : null,
-                      onReadAgain: () {
-                        _pageController.animateToPage(
-                          0,
-                          duration: const Duration(milliseconds: 500),
-                          curve: Curves.easeInOutCubic,
-                        );
-                      },
-                      onReturnToUniverse: () {
-                        if (context.canPop()) {
-                          context.pop();
-                        } else {
-                          context.go('/katha/universe/${story.universeId}');
-                        }
-                      },
-                      onShareStory: () {
-                        final storyTitle = story.getTitle(state.activeLanguage);
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
-                            content: Text('✨ “$storyTitle” — ${l10n.kathaReaderShareReady}'),
-                            backgroundColor: AppColors.saffronDark,
-                            behavior: SnackBarBehavior.floating,
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                          ),
-                        );
-                      },
-                      onClose: () => _handleBack(context),
-                    );
-                  }
-
-                  // 3. CONTINUOUS SWIPE-UP HANDOFF PAGE (triggers _openNextStory on landing)
-                  return const ColoredBox(
-                    color: Color(0xFF0A0705),
-                    child: Center(
-                      child: CircularProgressIndicator(color: AppColors.saffron),
-                    ),
-                  );
-                },
-              ),
-            );
-          }
+          if (state is KathaReaderLoaded) return _buildLoaded(context, state);
 
           return const SizedBox.shrink();
         },

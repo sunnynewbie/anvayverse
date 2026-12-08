@@ -11,13 +11,27 @@ const crypto = require('crypto');
  */
 class ApiShield {
   constructor(options = {}) {
-    this.secret = options.secret || process.env.API_SHIELD_SECRET || 'bhaktivani_secure_master_key_2026_xyz';
+    this.enabled = options.enabled !== undefined ? options.enabled : (process.env.ENABLE_API_SHIELD !== 'false');
+    this.secret = options.secret || process.env.API_SHIELD_SECRET;
+
+    // Fail closed: a shield with no real secret is worse than no shield, because it gives
+    // operators false confidence while being trivially bypassable. Never fall back to a
+    // literal default here - that value would be sitting in this public source file.
+    if (this.enabled && !this.secret) {
+      throw new Error(
+        'ApiShield: no secret configured. Set API_SHIELD_SECRET (env) or pass { secret } explicitly, ' +
+        'or set { enabled: false } / ENABLE_API_SHIELD=false to run without the shield.'
+      );
+    }
+
     this.maxSkewSeconds = options.maxSkewSeconds || 60;
     this.excludePaths = options.excludePaths || ['/health', '/docs', '/favicon.ico'];
-    this.enabled = options.enabled !== undefined ? options.enabled : (process.env.ENABLE_API_SHIELD !== 'false');
 
-    // Derive a fixed 32-byte key from the secret using SHA-256
-    this.keyBuffer = crypto.createHash('sha256').update(this.secret).digest();
+    // Derive a fixed 32-byte key from the secret using SHA-256. Skipped when disabled
+    // with no secret, so a deliberately-disabled shield can still be constructed.
+    this.keyBuffer = this.secret
+      ? crypto.createHash('sha256').update(this.secret).digest()
+      : null;
 
     // Cache of recently observed nonces to prevent replay attacks within maxSkew window
     this.observedNonces = new Map();
@@ -205,23 +219,15 @@ class ApiShield {
       // Normalize path (ignoring query strings, preserving full mount prefix)
       const targetPath = (req.originalUrl ? req.originalUrl.split('?')[0] : req.path);
 
-      // Verify HMAC-SHA256 signature against configured secret and recognized fallbacks
-      const allowedSecrets = Array.from(new Set([
-        self.secret,
-        'anvay_secure_master_key_2026_xyz',
-        'bhaktivani_secure_master_key_2026_xyz'
-      ].filter(Boolean)));
-
+      // Verify HMAC-SHA256 signature against the configured secret only. There must be no
+      // fallback literals here: any value hardcoded in this source file is public, since the
+      // file ships in an open-source repo, and would let anyone forge a valid signature.
       let isValid = false;
       const sigBuf = Buffer.from(clientSignature, 'hex');
-
-      for (const candidateSecret of allowedSecrets) {
-        const expectedSignature = self.computeSignature(req.method, targetPath, timestamp, nonce, candidateSecret);
-        const expBuf = Buffer.from(expectedSignature, 'hex');
-        if (sigBuf.length === expBuf.length && crypto.timingSafeEqual(sigBuf, expBuf)) {
-          isValid = true;
-          break;
-        }
+      const expectedSignature = self.computeSignature(req.method, targetPath, timestamp, nonce);
+      const expBuf = Buffer.from(expectedSignature, 'hex');
+      if (sigBuf.length === expBuf.length && crypto.timingSafeEqual(sigBuf, expBuf)) {
+        isValid = true;
       }
 
       if (!isValid) {

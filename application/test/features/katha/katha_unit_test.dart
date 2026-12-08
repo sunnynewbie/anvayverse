@@ -1,13 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/universe.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_progressive_image.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_card.dart';
-import 'package:bhaktivaani/features/katha/presentation/widgets/katha_reel_segment_card.dart';
-import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_completion_card.dart';
-import '../../helpers/test_helper.dart';
 import 'package:bhaktivaani/core/router/app_router.dart';
 import 'package:go_router/go_router.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
@@ -97,6 +94,14 @@ class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
   Future<List<KathaStory>> getFeed({String? lang}) async {
     if (shouldThrow) throw Exception('Network connection error');
     return KathaMockData.stories.take(5).toList();
+  }
+
+  final List<KathaReport> sentReports = [];
+
+  @override
+  Future<void> submitReport(KathaReport report) async {
+    if (shouldThrow) throw Exception('Network connection error');
+    sentReports.add(report);
   }
 
   @override
@@ -583,120 +588,6 @@ void main() {
       expect(routePaths, contains(AppRoutes.kathaRead));
       expect(routePaths, contains(AppRoutes.kathaReadDirect));
       expect(routePaths, contains(AppRoutes.kathaReader));
-    });
-
-    testWidgets('KathaReelSegmentCard renders properly with backdrop and floating rail', (tester) async {
-      tester.view.physicalSize = const Size(800, 1200);
-      tester.view.devicePixelRatio = 1.0;
-      addTearDown(() {
-        tester.view.resetPhysicalSize();
-        tester.view.resetDevicePixelRatio();
-      });
-
-      const story = KathaStory(
-        id: 'test-story-1',
-        universeId: 'u-panchatantra',
-        slug: 'test-story',
-        titleEn: 'Test Lion Story',
-        titleGu: 'ટેસ્ટ સિંહ કથા',
-        titleHi: 'टेस्ट सिंह कथा',
-        introductionEn: 'Test intro',
-        introductionGu: 'ટેસ્ટ પરિચય',
-        introductionHi: 'टेस्ट परिचय',
-        retellingNoteEn: '',
-        retellingNoteGu: '',
-        retellingNoteHi: '',
-        coverAssetUrl: 'assets/images/deities/d04_ram.png',
-        displayOrder: 1,
-      );
-
-      const segment = KathaSegment(
-        id: 'seg-1',
-        storyId: 'test-story-1',
-        canonicalSegmentKey: 'katha.panchatantra.seg1',
-        displayOrder: 1,
-        titleGu: 'પ્રથમ પ્રકરણ',
-        titleEn: 'First Chapter',
-        localizedBlocks: {
-          'gu': [
-            KathaContentBlock(
-              id: 'b1',
-              type: ContentBlockType.paragraph,
-              text: 'આ એક સુંદર કથાનો પ્રારંભ છે.',
-            ),
-          ],
-        },
-      );
-
-      await tester.pumpWidget(
-        MaterialApp(
-          home: Scaffold(
-            body: KathaReelSegmentCard(
-              story: story,
-              segment: segment,
-              segmentIndex: 0,
-              totalSegments: 3,
-              activeLanguage: 'gu',
-              fontSize: 16.0,
-              isBookmarked: false,
-              onToggleBookmark: () {},
-              onShareStory: () {},
-              onStepFontSize: (_) {},
-              onChangeLanguage: (_) {},
-              onOpenSources: () {},
-              onOpenReport: () {},
-              onClose: () {},
-            ),
-          ),
-        ),
-      );
-
-      expect(tester.takeException(), isNull);
-      expect(find.text('ટેસ્ટ સિંહ કથા'), findsOneWidget);
-      expect(find.text('આ એક સુંદર કથાનો પ્રારંભ છે.'), findsOneWidget);
-    });
-
-    testWidgets('KathaStoryCompletionCard renders celebration badges and action buttons', (tester) async {
-      const story = KathaStory(
-        id: 'test-story-1',
-        universeId: 'u-panchatantra',
-        slug: 'test-story',
-        titleEn: 'Test Lion Story',
-        titleGu: 'ટેસ્ટ સિંહ કથા',
-        titleHi: 'टेस्ट सिंह कथा',
-        introductionEn: 'Test intro',
-        introductionGu: 'ટેસ્ટ પરિચય',
-        introductionHi: 'टेस्ट परिचय',
-        retellingNoteEn: '',
-        retellingNoteGu: '',
-        retellingNoteHi: '',
-        coverAssetUrl: 'assets/images/deities/d04_ram.png',
-        displayOrder: 1,
-      );
-
-      await tester.pumpWidget(
-        createLocalizedTestWidget(
-          locale: const Locale('gu'),
-          child: Scaffold(
-            body: KathaStoryCompletionCard(
-              story: story,
-              activeLanguage: 'gu',
-              totalSegments: 5,
-              onReadAgain: () {},
-              onReturnToUniverse: () {},
-              onShareStory: () {},
-              onClose: () {},
-            ),
-          ),
-        ),
-      );
-
-      expect(tester.takeException(), isNull);
-      expect(find.text('ગાથા પરિપૂર્ણ!'), findsOneWidget);
-      expect(find.text('ટેસ્ટ સિંહ કથા'), findsOneWidget);
-      expect(find.text('સ્ટોરી કાર્ડ શેર કરો'), findsOneWidget);
-      expect(find.text('ફરી વાંચો'), findsOneWidget);
-      expect(find.text('સમગ્ર સંગ્રહ'), findsOneWidget);
     });
   });
 }

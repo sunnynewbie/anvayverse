@@ -38,6 +38,7 @@ class ApiEndpoints {
   static const String kathaSegments = '/api/katha/segments';
   static const String kathaFeed = '/api/katha/feed';
   static const String kathaSearch = '/api/katha/search';
+  static const String kathaReports = '/api/katha/reports';
 
   /// Sanitizes URL path segments to prevent path traversal or injection.
   static String sanitizePathSegment(String input) {

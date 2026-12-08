@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'app_locale.dart';
+import 'story_strings.dart';
 
 /// Central devotional localization service providing translations across
 /// 7 Indian languages (Gujarati, Hindi, Sanskrit, Marathi, Bengali, Tamil, Telugu) + English.
@@ -1468,7 +1469,7 @@ class AppLocalizations {
       'appNameSub': 'अन्वय',
       'appTagline': 'Illustrated Indian Story World',
       'tabHome': 'Home',
-      'tabWorlds': 'Worlds',
+      'tabWorlds': 'Explore',
       'tabDeities': 'Deities',
       'tabLibrary': 'Library',
       'tabNiyam': 'Nitya Niyam',
@@ -1734,9 +1735,20 @@ class AppLocalizations {
         _bundledValues['en'] ??
         _bundledValues['gu']!;
     return langMap[key] ??
+        storyStrings[locale.languageCode]?[key] ??
         _bundledValues['en']?[key] ??
+        storyStrings['en']?[key] ??
         _bundledValues['gu']?[key] ??
         key;
+  }
+
+  /// A story-screen string from [storyStrings], with `{name}` filled in.
+  String story(String key, [Map<String, Object> args = const {}]) {
+    var text = translate(key);
+    for (final entry in args.entries) {
+      text = text.replaceAll('{${entry.key}}', '${entry.value}');
+    }
+    return text;
   }
 
   // Strongly typed convenience accessors

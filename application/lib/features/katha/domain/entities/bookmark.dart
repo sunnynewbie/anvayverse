@@ -1,6 +1,7 @@
 import 'package:equatable/equatable.dart';
 
-enum KathaBookmarkType { story, segment }
+/// A `lesson` keeps a story's moral in [KathaBookmark.snippet].
+enum KathaBookmarkType { story, segment, lesson }
 
 class KathaBookmark extends Equatable {
   final String id;

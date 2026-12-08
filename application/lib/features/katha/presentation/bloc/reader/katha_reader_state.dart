@@ -1,4 +1,5 @@
 import 'package:equatable/equatable.dart';
+import '../../../domain/entities/reader_prefs.dart';
 import '../../../domain/entities/segment.dart';
 import '../../../domain/entities/story.dart';
 import '../../../domain/entities/universe.dart';
@@ -22,7 +23,7 @@ class KathaReaderLoaded extends KathaReaderState {
   final KathaStory story;
   final List<KathaSegment> segments;
   final String activeLanguage;
-  final double fontSize;
+  final KathaReaderPrefs prefs;
   final int currentSegmentIndex;
   final Set<String> bookmarkedSegmentIds;
   final KathaStory? nextStory;
@@ -33,7 +34,7 @@ class KathaReaderLoaded extends KathaReaderState {
     required this.story,
     required this.segments,
     required this.activeLanguage,
-    this.fontSize = 18.0,
+    this.prefs = const KathaReaderPrefs(),
     this.currentSegmentIndex = 0,
     this.bookmarkedSegmentIds = const {},
     this.nextStory,
@@ -41,11 +42,13 @@ class KathaReaderLoaded extends KathaReaderState {
     this.universe,
   });
 
+  double get fontSize => prefs.fontSize;
+
   KathaReaderLoaded copyWith({
     KathaStory? story,
     List<KathaSegment>? segments,
     String? activeLanguage,
-    double? fontSize,
+    KathaReaderPrefs? prefs,
     int? currentSegmentIndex,
     Set<String>? bookmarkedSegmentIds,
     KathaStory? nextStory,
@@ -57,7 +60,7 @@ class KathaReaderLoaded extends KathaReaderState {
       story: story ?? this.story,
       segments: segments ?? this.segments,
       activeLanguage: activeLanguage ?? this.activeLanguage,
-      fontSize: fontSize ?? this.fontSize,
+      prefs: prefs ?? this.prefs,
       currentSegmentIndex: currentSegmentIndex ?? this.currentSegmentIndex,
       bookmarkedSegmentIds: bookmarkedSegmentIds ?? this.bookmarkedSegmentIds,
       nextStory: clearNextStory ? null : (nextStory ?? this.nextStory),
@@ -71,7 +74,7 @@ class KathaReaderLoaded extends KathaReaderState {
         story,
         segments,
         activeLanguage,
-        fontSize,
+        prefs,
         currentSegmentIndex,
         bookmarkedSegmentIds,
         nextStory,

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:bhaktivaani/core/localization/bloc/locale_bloc.dart';
 import 'package:bhaktivaani/features/deities/domain/usecases/get_deities_usecase.dart';

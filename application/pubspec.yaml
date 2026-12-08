@@ -27,6 +27,11 @@ dependencies:
   cached_network_image: ^3.4.1
   path_provider: ^2.1.5
   url_launcher: ^6.3.1
+  material_ui: ^1.13.0
+  cupertino_ui: ^1.1.8
+  just_audio: ^0.10.6
+  audio_session: ^0.2.4
+  share_plus: ^13.3.1
 
 dev_dependencies:
   flutter_test:
@@ -43,3 +48,26 @@ flutter:
     - assets/images/heroes/
     - assets/images/reader/
     - assets/images/works/
+    - assets/fonts/OFL-Fraunces.txt
+    - assets/fonts/OFL-Mukta.txt
+    - assets/fonts/OFL-MuktaVaani.txt
+
+  # Bundled so story text renders offline (SIL Open Font License).
+  fonts:
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/Fraunces-Variable.ttf
+    - family: Mukta Vaani
+      fonts:
+        - asset: assets/fonts/MuktaVaani-Regular.ttf
+        - asset: assets/fonts/MuktaVaani-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/MuktaVaani-Bold.ttf
+          weight: 700
+    - family: Mukta
+      fonts:
+        - asset: assets/fonts/Mukta-Regular.ttf
+        - asset: assets/fonts/Mukta-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Mukta-Bold.ttf
+          weight: 700

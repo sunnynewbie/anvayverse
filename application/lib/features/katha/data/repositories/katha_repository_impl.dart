@@ -1,3 +1,7 @@
+import 'dart:async';
+
+import 'package:dio/dio.dart';
+
 import '../../../../core/error/failures.dart';
 import '../../../../core/utils/result.dart';
 import '../../domain/entities/bookmark.dart';
@@ -153,17 +157,6 @@ class KathaRepositoryImpl implements KathaRepository {
     return Error(NotFoundFailure('Failed to load story: $storyId'));
   }
 
-  List<KathaSegment> _expandSegments(List<KathaSegment> segments) {
-    if (segments.length > 1) {
-      return segments;
-    }
-    if (segments.isEmpty) {
-      return segments;
-    }
-    final single = segments.first;
-    return single.splitIntoScenes();
-  }
-
   @override
   Future<Result<List<KathaSegment>>> getStoryFeed(String storyId, {String languageCode = 'gu'}) async {
     // 1. Prioritize Remote API
@@ -171,19 +164,17 @@ class KathaRepositoryImpl implements KathaRepository {
       try {
         final remote = await remoteDataSource!.getSegments(storyId, lang: languageCode);
         if (remote.isNotEmpty) {
-          final expanded = _expandSegments(remote);
-          await localDataSource.cacheSegments(storyId, expanded);
-          return Success(expanded);
+          await localDataSource.cacheSegments(storyId, remote, languageCode: languageCode);
+          return Success(remote);
         }
       } catch (_) {}
     }
 
     // 2. Offline fallback: local cache
     try {
-      final cached = await localDataSource.getCachedSegments(storyId);
+      final cached = await localDataSource.getCachedSegments(storyId, languageCode: languageCode);
       if (cached != null && cached.isNotEmpty) {
-        final expanded = _expandSegments(cached);
-        return Success(expanded);
+        return Success(cached);
       }
     } catch (_) {}
 
@@ -257,9 +248,39 @@ class KathaRepositoryImpl implements KathaRepository {
   Future<Result<String>> submitReport(KathaReport report) async {
     try {
       await localDataSource.saveReport(report);
-      return Success(report.id);
     } catch (e) {
-      return Error(ServerFailure(e.toString()));
+      return Error(CacheFailure(e.toString()));
+    }
+    // Queued is enough for the reader; the upload carries on behind.
+    unawaited(flushPendingReports());
+    return Success(report.id);
+  }
+
+  Future<void>? _flushing;
+
+  @override
+  Future<void> flushPendingReports() =>
+      _flushing ??= _sendPendingReports().whenComplete(() => _flushing = null);
+
+  Future<void> _sendPendingReports() async {
+    final remote = remoteDataSource;
+    if (remote == null) return;
+    try {
+      // Re-read each time to pick up reports queued during an upload.
+      while (true) {
+        final report = (await localDataSource.getPendingReports()).firstOrNull;
+        if (report == null) return;
+        try {
+          await remote.submitReport(report);
+        } on DioException catch (e) {
+          // A report the server rejects as malformed would block the queue
+          // forever. Anything else is worth retrying later.
+          if (!const [400, 413, 422].contains(e.response?.statusCode)) return;
+        }
+        await localDataSource.removePendingReport(report.id);
+      }
+    } catch (_) {
+      // Offline or unreadable: the queue stays for next time.
     }
   }
 }

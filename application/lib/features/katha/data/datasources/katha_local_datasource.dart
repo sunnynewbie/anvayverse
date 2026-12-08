@@ -14,7 +14,10 @@ abstract class KathaLocalDataSource {
   Future<List<KathaBookmark>> getBookmarks();
   Future<void> addBookmark(KathaBookmark bookmark);
   Future<void> removeBookmark(String bookmarkId);
+  /// Queues a report until it has been uploaded.
   Future<void> saveReport(KathaReport report);
+  Future<List<KathaReport>> getPendingReports();
+  Future<void> removePendingReport(String reportId);
 
   // High-level SWR Caching
   Future<List<KathaUniverse>?> getCachedUniverses();
@@ -25,8 +28,10 @@ abstract class KathaLocalDataSource {
   Future<void> cacheStory(KathaStory story);
   Future<KathaSegment?> getCachedSegment(String segmentId);
   Future<void> cacheSegment(KathaSegment segment);
-  Future<List<KathaSegment>?> getCachedSegments(String storyId);
-  Future<void> cacheSegments(String storyId, List<KathaSegment> segments);
+  /// The copy cached for [languageCode], or any other language of the story if
+  /// that one was never downloaded.
+  Future<List<KathaSegment>?> getCachedSegments(String storyId, {required String languageCode});
+  Future<void> cacheSegments(String storyId, List<KathaSegment> segments, {required String languageCode});
 }
 
 class KathaLocalDataSourceImpl implements KathaLocalDataSource {
@@ -37,7 +42,9 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
   static const String _keyPrefixStories = 'katha_cached_stories_v2_';
   static const String _keyPrefixStory = 'katha_cached_story_v2_';
   static const String _keyPrefixSegment = 'katha_cached_segment_v2_';
-  static const String _keyPrefixSegments = 'katha_cached_segments_v2_';
+  static const String _keyPrefixSegments = 'katha_cached_segments_v3_';
+  // Written before the cache was split by language.
+  static const String _keyPrefixSegmentsLegacy = 'katha_cached_segments_v2_';
 
   @override
   Future<List<KathaReadingPosition>> getReadingPositions() async {
@@ -93,7 +100,10 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
       final map = jsonDecode(item) as Map<String, dynamic>;
       return KathaBookmark(
         id: map['id'] as String,
-        type: map['type'] == 'story' ? KathaBookmarkType.story : KathaBookmarkType.segment,
+        type: KathaBookmarkType.values
+                .where((t) => t.name == map['type'])
+                .firstOrNull ??
+            KathaBookmarkType.segment,
         storyId: map['storyId'] as String,
         storyTitle: map['storyTitle'] as String,
         universeId: map['universeId'] as String,
@@ -152,17 +162,25 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
   Future<void> saveReport(KathaReport report) async {
     final prefs = await SharedPreferences.getInstance();
     final rawList = prefs.getStringList(_keyReports) ?? [];
-    rawList.add(jsonEncode({
-      'id': report.id,
-      if (report.universeId != null) 'universeId': report.universeId,
-      if (report.storyId != null) 'storyId': report.storyId,
-      if (report.segmentId != null) 'segmentId': report.segmentId,
-      'category': report.category.name,
-      'description': report.description,
-      'languageCode': report.languageCode,
-      'createdAt': report.createdAt.toIso8601String(),
-    }));
+    rawList.add(jsonEncode(report.toJson()));
     await prefs.setStringList(_keyReports, rawList);
+  }
+
+  @override
+  Future<List<KathaReport>> getPendingReports() async {
+    final prefs = await SharedPreferences.getInstance();
+    return (prefs.getStringList(_keyReports) ?? [])
+        .map((raw) => KathaReport.fromJson(jsonDecode(raw) as Map<String, dynamic>))
+        .toList();
+  }
+
+  @override
+  Future<void> removePendingReport(String reportId) async {
+    final prefs = await SharedPreferences.getInstance();
+    final kept = (prefs.getStringList(_keyReports) ?? [])
+        .where((raw) => (jsonDecode(raw) as Map<String, dynamic>)['id'] != reportId)
+        .toList();
+    await prefs.setStringList(_keyReports, kept);
   }
 
   // --- High-Level Persistent Caching Implementation ---
@@ -246,9 +264,13 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
   }
 
   @override
-  Future<List<KathaSegment>?> getCachedSegments(String storyId) async {
+  Future<List<KathaSegment>?> getCachedSegments(String storyId, {required String languageCode}) async {
     final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString('$_keyPrefixSegments$storyId');
+    final raw = [languageCode, 'gu', 'en', 'hi']
+            .map((lang) => prefs.getString('$_keyPrefixSegments${lang}_$storyId'))
+            .nonNulls
+            .firstOrNull ??
+        prefs.getString('$_keyPrefixSegmentsLegacy$storyId');
     if (raw == null) return null;
     try {
       final list = jsonDecode(raw) as List;
@@ -259,9 +281,9 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
   }
 
   @override
-  Future<void> cacheSegments(String storyId, List<KathaSegment> segments) async {
+  Future<void> cacheSegments(String storyId, List<KathaSegment> segments, {required String languageCode}) async {
     final prefs = await SharedPreferences.getInstance();
     final raw = jsonEncode(segments.map((s) => s.toJson()).toList());
-    await prefs.setString('$_keyPrefixSegments$storyId', raw);
+    await prefs.setString('$_keyPrefixSegments${languageCode}_$storyId', raw);
   }
 }

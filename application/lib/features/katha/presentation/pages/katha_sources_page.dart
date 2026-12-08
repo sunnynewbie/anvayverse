@@ -1,12 +1,14 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_typography.dart';
 import '../../../../core/di/injection.dart';
+import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/localization/bloc/locale_bloc.dart';
 import '../../../../core/router/app_router.dart';
 import '../../../../core/utils/result.dart';
+import '../../../../shared/widgets/paper/paper.dart';
 import '../../domain/entities/story.dart';
 import '../../domain/usecases/get_katha_story_usecase.dart';
 import '../widgets/katha_app_bar.dart';
@@ -172,6 +174,11 @@ class KathaSourcesPage extends StatelessWidget {
                 ),
               );
             }),
+            OutlinePillButton(
+              label: AppLocalizations.of(context).kathaReaderReportIssue,
+              color: AppColors.saffron,
+              onPressed: () => context.push('/katha/report?storyId=${story.id}'),
+            ),
           ],
         ),
       ),

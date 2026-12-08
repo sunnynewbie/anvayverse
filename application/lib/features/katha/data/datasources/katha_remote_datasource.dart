@@ -1,5 +1,6 @@
 import '../../../../core/network/api_endpoints.dart';
 import '../../../../core/network/dio_client.dart';
+import '../../domain/entities/report.dart';
 import '../../domain/entities/segment.dart';
 import '../../domain/entities/story.dart';
 import '../../domain/entities/universe.dart';
@@ -13,6 +14,7 @@ abstract class KathaRemoteDataSource {
   Future<KathaSegment> getSegment(String segmentId, {String? lang});
   Future<List<KathaStory>> getFeed({String? lang});
   Future<List<KathaStory>> searchStories(String query, {String? lang});
+  Future<void> submitReport(KathaReport report);
 }
 
 class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
@@ -195,6 +197,11 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
       return data.map((s) => KathaStory.fromJson(s as Map<String, dynamic>)).toList();
     }
     return [];
+  }
+
+  @override
+  Future<void> submitReport(KathaReport report) async {
+    await dioClient.dio.post(ApiEndpoints.kathaReports, data: report.toJson());
   }
 
   @override

@@ -1,9 +1,12 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'core/analytics/app_analytics_service.dart';
 import 'core/constants/app_colors.dart';
 import 'core/constants/app_strings.dart';
+import 'core/constants/app_typography.dart';
 import 'core/widgets/custom_error_widget.dart';
 import 'core/di/injection.dart';
 import 'core/localization/app_locale.dart';
@@ -11,6 +14,7 @@ import 'core/localization/app_localizations.dart';
 import 'core/localization/fallback_localizations_delegate.dart';
 import 'core/localization/bloc/locale_bloc.dart';
 import 'core/router/app_router.dart';
+import 'features/katha/domain/repositories/katha_repository.dart';
 import 'features/navigation/presentation/bloc/navigation_bloc.dart';
 import 'features/settings/presentation/bloc/settings_bloc.dart';
 import 'features/katha/presentation/bloc/home/katha_home_bloc.dart';
@@ -27,6 +31,9 @@ void main() async {
   await initServiceLocator();
   // Anonymous privacy-first session & first-run telemetry
   sl<AppAnalyticsService>().initSessionAndCheckFirstInstall();
+  // Send problem reports written while offline, now and on each return.
+  sl<KathaRepository>().flushPendingReports();
+  AppLifecycleListener(onResume: () => sl<KathaRepository>().flushPendingReports());
   runApp(const AnvayApp());
 
 }
@@ -86,6 +93,8 @@ class AnvayApp extends StatelessWidget {
             ],
             theme: ThemeData(
               useMaterial3: true,
+              fontFamily: AppTypography.bodyFamily,
+              fontFamilyFallback: AppTypography.fontFallbacks,
               scaffoldBackgroundColor: AppColors.pearlSurface,
               colorScheme: ColorScheme.fromSeed(
                 seedColor: AppColors.saffron,

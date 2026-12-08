@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../constants/app_colors.dart';
@@ -7,7 +7,7 @@ import '../localization/app_localizations.dart';
 import '../router/app_router.dart';
 import '../../features/navigation/presentation/bloc/navigation_bloc.dart';
 import '../../shared/widgets/accessible_icon_button.dart';
-import 'figma_bottom_nav_tray.dart';
+import '../../shared/widgets/paper/paper_bottom_nav.dart';
 
 /// Reusable Master Scaffold matching Figma 1:1
 class FigmaScaffold extends StatelessWidget {
@@ -47,15 +47,18 @@ class FigmaScaffold extends StatelessWidget {
             }
           },
           child: Scaffold(
-            backgroundColor: AppColors.pearlSurface,
+            backgroundColor: isHome ? AppColors.paper : AppColors.pearlSurface,
             body: SafeArea(
               bottom: false,
               child: Stack(
                 children: [
                   Column(
                     children: [
-                      _buildTopAuspiciousBar(context),
-                      _buildMainHeader(context),
+                      // The redesigned home brings its own header.
+                      if (!isHome) ...[
+                        _buildTopAuspiciousBar(context),
+                        _buildMainHeader(context),
+                      ],
                       Expanded(child: body),
                     ],
                   ),
@@ -65,7 +68,7 @@ class FigmaScaffold extends StatelessWidget {
                   left: 0,
                   right: 0,
                   bottom: 0,
-                  child: FigmaBottomNavTray(
+                  child: PaperBottomNav(
                     activeTab: _currentTabFromPath(GoRouterState.of(context).uri.path),
                     onTabSelected: (tab) {
                       context.read<NavigationBloc>().add(ChangeTabEvent(tab));

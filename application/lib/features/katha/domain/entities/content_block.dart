@@ -1,6 +1,18 @@
 import 'package:equatable/equatable.dart';
 
-enum ContentBlockType { paragraph, heading, illustration, quote }
+enum ContentBlockType {
+  paragraph,
+  heading,
+  illustration,
+  quote,
+  dialogue,
+  moral,
+  verse;
+
+  /// Types set apart from the running text.
+  bool get isCallout =>
+      this == quote || this == dialogue || this == moral || this == verse;
+}
 
 class KathaContentBlock extends Equatable {
   final String id;
@@ -12,6 +24,9 @@ class KathaContentBlock extends Equatable {
   final String? altText;
   final String? caption;
   final String? attribution;
+
+  /// Who is talking, for a [ContentBlockType.dialogue] block.
+  final String? speaker;
   final Map<String, dynamic>? images;
 
   const KathaContentBlock({
@@ -24,6 +39,7 @@ class KathaContentBlock extends Equatable {
     this.altText,
     this.caption,
     this.attribution,
+    this.speaker,
     this.images,
   });
 
@@ -49,9 +65,16 @@ class KathaContentBlock extends Equatable {
         type = ContentBlockType.illustration;
         break;
       case 'quote':
-      case 'moral':
-      case 'verse':
         type = ContentBlockType.quote;
+        break;
+      case 'dialogue':
+        type = ContentBlockType.dialogue;
+        break;
+      case 'moral':
+        type = ContentBlockType.moral;
+        break;
+      case 'verse':
+        type = ContentBlockType.verse;
         break;
       default:
         type = ContentBlockType.paragraph;
@@ -81,6 +104,7 @@ class KathaContentBlock extends Equatable {
       altText: (json['altText'] ?? json['alt_text']) as String?,
       caption: json['caption'] as String?,
       attribution: (json['attribution'] ?? json['speaker']) as String?,
+      speaker: json['speaker'] as String?,
       images: parsedImages,
     );
   }
@@ -96,6 +120,7 @@ class KathaContentBlock extends Equatable {
       if (altText != null) 'altText': altText,
       if (caption != null) 'caption': caption,
       if (attribution != null) 'attribution': attribution,
+      if (speaker != null) 'speaker': speaker,
       if (images != null) 'images': images,
     };
   }
@@ -111,6 +136,7 @@ class KathaContentBlock extends Equatable {
         altText,
         caption,
         attribution,
+        speaker,
         images,
       ];
 }

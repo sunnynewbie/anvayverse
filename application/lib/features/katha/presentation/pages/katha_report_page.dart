@@ -1,4 +1,6 @@
-import 'package:flutter/material.dart';
+import 'dart:math';
+
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
@@ -190,7 +192,8 @@ class _KathaReportPageState extends State<KathaReportPage> {
                           : () {
                               if (_descController.text.trim().isEmpty) return;
                               final rep = KathaReport(
-                                id: 'rep-${DateTime.now().millisecondsSinceEpoch}',
+                                // Unique across devices: the server dedupes on it.
+                                id: 'rep-${DateTime.now().millisecondsSinceEpoch}-${Random().nextInt(0x7fffffff)}',
                                 storyId: widget.storyId,
                                 segmentId: widget.segmentId,
                                 category: _selectedCategory,

@@ -10,14 +10,39 @@ class KathaHomeBloc extends Bloc<KathaHomeEvent, KathaHomeState> {
   KathaHomeBloc({required this.getKathaHomeUseCase}) : super(const KathaHomeInitial()) {
     on<LoadKathaHomeEvent>(_onLoadHome);
     on<LoadMoreKathaUniversesEvent>(_onLoadMoreUniverses);
+    on<SelectKathaWorldEvent>(_onSelectWorld);
+  }
+
+  Future<void> _onSelectWorld(
+    SelectKathaWorldEvent event,
+    Emitter<KathaHomeState> emit,
+  ) async {
+    final current = state;
+    if (current is! KathaHomeLoaded) return;
+    // Light the chip at once; its stories follow.
+    emit(current.copyWith(
+      data: current.data.copyWith(selectedUniverseId: event.universeId),
+    ));
+    final stories = await getKathaHomeUseCase.storiesOf(event.universeId);
+    final latest = state;
+    if (latest is! KathaHomeLoaded ||
+        latest.data.selectedUniverseId != event.universeId) {
+      return;
+    }
+    emit(latest.copyWith(data: latest.data.copyWith(worldStories: stories)));
   }
 
   Future<void> _onLoadHome(
     LoadKathaHomeEvent event,
     Emitter<KathaHomeState> emit,
   ) async {
-    emit(const KathaHomeLoading());
-    final result = await getKathaHomeUseCase(page: 1);
+    final current = state;
+    final loaded = current is KathaHomeLoaded ? current : null;
+    if (!event.silent || loaded == null) emit(const KathaHomeLoading());
+    final result = await getKathaHomeUseCase(
+      page: 1,
+      universeId: loaded?.data.selectedUniverseId,
+    );
     result.when(
       success: (data) => emit(KathaHomeLoaded(data)),
       failure: (failure) => emit(KathaHomeError(failure.message)),

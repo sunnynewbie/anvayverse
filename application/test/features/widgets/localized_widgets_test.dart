@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:bhaktivaani/core/widgets/custom_error_widget.dart';
-import 'package:bhaktivaani/core/widgets/figma_bottom_nav_tray.dart';
+import 'package:bhaktivaani/shared/widgets/paper/paper_bottom_nav.dart';
 import 'package:bhaktivaani/features/deities/domain/usecases/get_deities_usecase.dart';
 import 'package:bhaktivaani/features/deities/presentation/bloc/deity_bloc.dart';
 import 'package:bhaktivaani/features/deities/presentation/pages/deity_explorer_page.dart';
@@ -162,14 +162,14 @@ void main() {
       expect(find.text('शिव तांडव स्तोत्रम'), findsOneWidget);
     });
 
-    testWidgets('FigmaBottomNavTray renders all 5 tabs localized and handles selection', (tester) async {
+    testWidgets('PaperBottomNav renders all 5 tabs localized and handles selection', (tester) async {
       AppTab? selectedTab;
 
       // English
       await tester.pumpWidget(
         createLocalizedTestWidget(
           locale: const Locale('en'),
-          child: FigmaBottomNavTray(
+          child: PaperBottomNav(
             activeTab: AppTab.home,
             onTabSelected: (tab) => selectedTab = tab,
           ),
@@ -178,19 +178,19 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Home'), findsOneWidget);
-      expect(find.text('Worlds'), findsOneWidget);
+      expect(find.text('Explore'), findsOneWidget);
       expect(find.text('Search'), findsOneWidget);
       expect(find.text('Saved'), findsOneWidget);
       expect(find.text('Settings'), findsOneWidget);
 
-      await tester.tap(find.text('Worlds'));
+      await tester.tap(find.text('Explore'));
       expect(selectedTab, AppTab.worlds);
 
       // Gujarati
       await tester.pumpWidget(
         createLocalizedTestWidget(
           locale: const Locale('gu'),
-          child: FigmaBottomNavTray(
+          child: PaperBottomNav(
             activeTab: AppTab.worlds,
             onTabSelected: (_) {},
           ),

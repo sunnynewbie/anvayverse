@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node src/server.js",
-    "test": "node test-api.js",
+    "test": "node test-api.js && node test-katha.js",
     "verify": "node _verify.js"
   },
   "dependencies": {

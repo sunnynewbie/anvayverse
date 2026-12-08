@@ -18,5 +18,8 @@ abstract class KathaRepository {
   Future<Result<void>> addBookmark(KathaBookmark bookmark);
   Future<Result<void>> removeBookmark(String bookmarkId);
   Future<Result<String>> submitReport(KathaReport report);
+
+  /// Uploads reports still waiting on the device.
+  Future<void> flushPendingReports();
   Future<Result<List<KathaStory>>> searchStories(String query, {String languageCode = 'gu'});
 }

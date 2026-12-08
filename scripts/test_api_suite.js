@@ -17,12 +17,16 @@
 process.env.NODE_ENV = 'test';
 process.env.API_USER = process.env.API_USER || 'qa_test_admin';
 process.env.API_PASSWORD = process.env.API_PASSWORD || 'qa_test_secret_2026';
-process.env.API_SHIELD_SECRET = process.env.API_SHIELD_SECRET || 'anvay_secure_master_key_2026_xyz';
 
 const assert = require('assert');
 const http = require('http');
 const https = require('https');
 const crypto = require('crypto');
+
+// This suite runs the server in-process (via require below), so a fresh random secret
+// here is just as valid as any fixed string, and avoids reusing a literal that would
+// otherwise sit in this public repo as a de-facto default secret.
+process.env.API_SHIELD_SECRET = process.env.API_SHIELD_SECRET || crypto.randomBytes(32).toString('hex');
 const app = require('../server/src/server');
 const { ApiShield } = require('../packages/api_shield_node');
 
