@@ -137,7 +137,7 @@ class _KathaStoryCoverPageState extends State<KathaStoryCoverPage> {
 
   Widget _backButton(AppLocalizations l10n) => CircleIconButton(
         icon: const PaperIcon(PaperIcons.chevronLeft, size: 18),
-        semanticLabel: l10n.story('back'),
+        semanticLabel: l10n.story('goBack'),
         onPressed: _back,
       );
 

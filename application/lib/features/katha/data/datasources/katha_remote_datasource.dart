@@ -4,6 +4,7 @@ import '../../domain/entities/report.dart';
 import '../../domain/entities/segment.dart';
 import '../../domain/entities/story.dart';
 import '../../domain/entities/universe.dart';
+import '../../domain/entities/search_results.dart';
 
 abstract class KathaRemoteDataSource {
   Future<List<KathaUniverse>> getUniverses({int? page, int? limit, String? status});
@@ -13,7 +14,7 @@ abstract class KathaRemoteDataSource {
   Future<List<KathaSegment>> getSegments(String storyId, {String? lang});
   Future<KathaSegment> getSegment(String segmentId, {String? lang});
   Future<List<KathaStory>> getFeed({String? lang});
-  Future<List<KathaStory>> searchStories(String query, {String? lang});
+  Future<KathaSearchResults> search(String query, {String? lang});
   Future<void> submitReport(KathaReport report);
 }
 
@@ -205,26 +206,22 @@ class KathaRemoteDataSourceImpl implements KathaRemoteDataSource {
   }
 
   @override
-  Future<List<KathaStory>> searchStories(String query, {String? lang}) async {
-    final queryParams = <String, dynamic>{'q': query};
-    if (lang != null) queryParams['lang'] = lang;
-
+  Future<KathaSearchResults> search(String query, {String? lang}) async {
     final response = await dioClient.dio.get(
       ApiEndpoints.kathaSearch,
-      queryParameters: queryParams,
+      queryParameters: {'q': query, 'lang': ?lang},
     );
     final data = response.data;
-    if (data is Map && data['stories'] is List) {
-      return (data['stories'] as List)
-          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
-          .toList();
-    } else if (data is Map && data['results'] is List) {
-      return (data['results'] as List)
-          .map((s) => KathaStory.fromJson(s as Map<String, dynamic>))
-          .toList();
-    } else if (data is List) {
-      return data.map((s) => KathaStory.fromJson(s as Map<String, dynamic>)).toList();
-    }
-    return [];
+    List<Map<String, dynamic>> list(Object? value) =>
+        value is List ? value.cast<Map<String, dynamic>>() : const [];
+    if (data is! Map) return const KathaSearchResults();
+    final scenes = data['sceneMatches'];
+    return KathaSearchResults(
+      stories: list(data['stories']).map(KathaStory.fromJson).toList(),
+      quotes: list(data['quotes']).map(KathaQuote.fromJson).toList(),
+      sceneMatches: scenes is Map
+          ? {for (final e in scenes.entries) e.key as String: (e.value as num).toInt()}
+          : const {},
+    );
   }
 }

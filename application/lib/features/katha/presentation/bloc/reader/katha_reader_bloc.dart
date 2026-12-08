@@ -94,11 +94,10 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
       }
     }
 
-    final initialIndex = _resumeIndex(
-      positionsResult.dataOrNull ?? const [],
-      story.id,
-      segments,
-    );
+    final asked = segments.indexWhere((s) => s.id == event.segmentId);
+    final initialIndex = asked >= 0
+        ? asked
+        : _resumeIndex(positionsResult.dataOrNull ?? const [], story.id, segments);
 
     emit(KathaReaderLoaded(
       story: story,

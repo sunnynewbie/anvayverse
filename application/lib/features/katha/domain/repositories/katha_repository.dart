@@ -5,6 +5,7 @@ import '../entities/report.dart';
 import '../entities/segment.dart';
 import '../entities/story.dart';
 import '../entities/universe.dart';
+import '../entities/search_results.dart';
 
 abstract class KathaRepository {
   Future<Result<List<KathaUniverse>>> getUniverses({int? page, int? limit, String? status});
@@ -21,5 +22,5 @@ abstract class KathaRepository {
 
   /// Uploads reports still waiting on the device.
   Future<void> flushPendingReports();
-  Future<Result<List<KathaStory>>> searchStories(String query, {String languageCode = 'gu'});
+  Future<Result<KathaSearchResults>> search(String query, {String languageCode = 'gu'});
 }

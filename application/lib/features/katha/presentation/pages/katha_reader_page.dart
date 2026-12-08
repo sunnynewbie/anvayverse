@@ -31,6 +31,9 @@ import '../widgets/reader/katha_story_complete.dart';
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
 
+  /// The scene to open on.
+  final String? segmentId;
+
   /// Start the narration as the story opens.
   final bool listen;
 
@@ -41,6 +44,7 @@ class KathaReaderPage extends StatefulWidget {
     super.key,
     required this.storyId,
     this.listen = false,
+    this.segmentId,
     this.createPlayer = JustAudioNarrationPlayer.new,
   });
 
@@ -84,7 +88,11 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     _sceneFinished = _narration.sceneFinished.listen((_) => _onNarrationFinished());
     final lang = _resolveInitialLanguage(context);
     context.read<KathaReaderBloc>().add(
-          StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
+          StartStoryReaderEvent(
+            storyId: _activeStoryId,
+            languageCode: lang,
+            segmentId: widget.segmentId,
+          ),
         );
   }
 

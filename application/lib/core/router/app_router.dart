@@ -92,9 +92,16 @@ final GoRouter appRouter = GoRouter(
         GoRoute(
           path: AppRoutes.kathaSearch,
           name: 'katha_search',
-          pageBuilder: (context, state) => const NoTransitionPage(
-            child: KathaSearchPage(showAppBar: false),
-          ),
+          pageBuilder: (context, state) {
+            final query = state.uri.queryParameters['q'];
+            return NoTransitionPage(
+              child: KathaSearchPage(
+                key: ValueKey(query),
+                showAppBar: false,
+                initialQuery: query,
+              ),
+            );
+          },
         ),
         GoRoute(
           path: AppRoutes.kathaBookmarks,
@@ -174,6 +181,7 @@ final GoRouter appRouter = GoRouter(
         return KathaReaderPage(
           storyId: storyId,
           listen: state.uri.queryParameters['listen'] == '1',
+          segmentId: state.uri.queryParameters['segment'],
         );
       },
     ),

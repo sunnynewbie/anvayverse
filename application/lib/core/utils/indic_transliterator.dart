@@ -33,6 +33,20 @@ abstract final class IndicTransliterator {
     }
   }
 
+  /// [text] respelt in the other of the Gujarati and Devanagari scripts; empty
+  /// for anything else.
+  static List<String> otherSpellings(String text) {
+    final hasGujarati = text.runes.any((c) => c >= 0x0A81 && c <= 0x0AF0);
+    if (hasGujarati) return [_convert(text, _devanagariBase)];
+    const shift = _gujaratiBase - _devanagariBase;
+    // The danda (U+0964, U+0965) is shared by both scripts.
+    final respelt = String.fromCharCodes([
+      for (final c in text.runes)
+        c >= 0x0901 && c <= 0x0970 && c != 0x0964 && c != 0x0965 ? c + shift : c,
+    ]);
+    return respelt == text ? const [] : [respelt];
+  }
+
   static String _convert(String text, int targetBase) {
     final buffer = StringBuffer();
     for (int i = 0; i < text.length; i++) {

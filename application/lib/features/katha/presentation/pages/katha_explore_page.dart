@@ -109,7 +109,7 @@ class _KathaExplorePageState extends State<KathaExplorePage> {
                     if (widget.showAppBar)
                       CircleIconButton(
                         icon: const PaperIcon(PaperIcons.chevronLeft, size: 18),
-                        semanticLabel: l10n.story('back'),
+                        semanticLabel: l10n.story('goBack'),
                         onPressed: () => context.canPop()
                             ? context.pop()
                             : context.go(AppRoutes.katha),
