@@ -262,8 +262,10 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     final language = state.activeLanguage;
     final nextStory = state.nextStory;
     final moral = _moral(state, language) ?? _moral(state, 'en');
-    // English readers also see the lesson in Gujarati.
-    final nativeMoral = language == 'en' ? _moral(state, 'gu') : null;
+    // English readers also see the lesson in Gujarati, unless the story's
+    // Gujarati text is still the English one.
+    final gujarati = language == 'en' ? _moral(state, 'gu') : null;
+    final nativeMoral = gujarati == moral ? null : gujarati;
 
     return AnnotatedRegion<SystemUiOverlayStyle>(
       value: SystemUiOverlayStyle.dark,
