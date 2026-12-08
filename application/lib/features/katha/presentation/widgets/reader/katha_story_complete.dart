@@ -232,7 +232,8 @@ class _KathaStoryCompleteState extends State<KathaStoryComplete> {
                     Text(
                       widget.moral!,
                       style: AppTypography.display(
-                        24,
+                        // Some lessons run to a paragraph.
+                        widget.moral!.length > 160 ? 19 : 24,
                         weight: FontWeight.w600,
                         color: AppColors.paper,
                         height: 1.3,

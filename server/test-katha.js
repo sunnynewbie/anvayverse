@@ -103,6 +103,8 @@ async function main() {
     const found = (await get('/search?q=jackal')).body;
     assert.deepStrictEqual(found.stories.map(s => s.id).sort(), ['a', 'b']);
     assert.deepStrictEqual(found.quotes.map(q => q.segmentId).sort(), ['a1', 'b1']);
+    assert.ok(found.quotes.every(q => q.sceneNumber >= 1 && typeof q.isLesson === 'boolean'));
+    assert.deepStrictEqual(Object.keys(found.sceneMatches).sort(), ['a', 'b']);
     console.log('  ✓ Katha stories, scenes and search passed');
 
     const post = body => fetch(`${base}/reports`, {

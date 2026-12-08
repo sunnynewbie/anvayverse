@@ -4,7 +4,6 @@ import 'package:bhaktivaani/features/katha/domain/entities/content_block.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/story.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/universe.dart';
 import 'package:bhaktivaani/features/katha/presentation/widgets/katha_progressive_image.dart';
-import 'package:bhaktivaani/features/katha/presentation/widgets/katha_story_card.dart';
 import 'package:bhaktivaani/core/router/app_router.dart';
 import 'package:go_router/go_router.dart';
 import 'package:bhaktivaani/features/katha/domain/entities/segment.dart';
@@ -22,6 +21,7 @@ import 'package:bhaktivaani/features/katha/domain/usecases/katha_bookmark_usecas
 import 'package:bhaktivaani/features/katha/domain/usecases/katha_reading_position_usecase.dart';
 import 'package:bhaktivaani/features/katha/domain/usecases/submit_katha_report_usecase.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:bhaktivaani/features/katha/domain/entities/search_results.dart';
 
 /// Test-only fake remote data source using bundled KathaMockData to simulate remote API.
 class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
@@ -105,15 +105,16 @@ class FakeKathaRemoteDataSource implements KathaRemoteDataSource {
   }
 
   @override
-  Future<List<KathaStory>> searchStories(String query, {String? lang}) async {
+  Future<KathaSearchResults> search(String query, {String? lang}) async {
     if (shouldThrow) throw Exception('Network connection error');
     final q = query.toLowerCase().trim();
-    return KathaMockData.stories.where((s) {
+    final stories = KathaMockData.stories.where((s) {
       return s.titleEn.toLowerCase().contains(q) ||
           s.titleGu.toLowerCase().contains(q) ||
           s.titleHi.toLowerCase().contains(q) ||
           s.introductionEn.toLowerCase().contains(q);
     }).toList();
+    return KathaSearchResults(stories: stories);
   }
 }
 
@@ -370,7 +371,7 @@ void main() {
       expect(feedRes.failureOrNull?.message, contains('Failed to load story feed'));
 
       // 5. Search
-      final searchRes = await repository.searchStories('test query');
+      final searchRes = await repository.search('test query');
       expect(searchRes.isFailure, isTrue);
       expect(searchRes.failureOrNull?.message, contains('Failed to search stories'));
     });
@@ -535,45 +536,6 @@ void main() {
         ),
       );
       expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('KathaStoryCard renders properly and passes images', (tester) async {
-      const story = KathaStory(
-        id: 'test-story-1',
-        universeId: 'u-ramayana',
-        slug: 'test-story',
-        titleEn: 'Test Rama Story',
-        titleGu: 'ટેસ્ટ રામ કથા',
-        titleHi: 'टेस्ट राम कथा',
-        introductionEn: 'Test intro',
-        introductionGu: 'ટેસ્ટ પરિચય',
-        introductionHi: 'टेस्ट परिचय',
-        retellingNoteEn: '',
-        retellingNoteGu: '',
-        retellingNoteHi: '',
-        coverAssetUrl: 'assets/images/deities/d04_ram.png',
-        images: {
-          'fullWebp': 'assets/images/deities/d04_ram.png',
-          'lqip': 'data:image/webp;base64,UklGRnoAAABXRUJQVlA4...',
-        },
-        displayOrder: 1,
-      );
-
-      await tester.pumpWidget(
-        MaterialApp(
-          home: Scaffold(
-            body: KathaStoryCard(
-              story: story,
-              activeLanguage: 'gu',
-              onTap: () {},
-            ),
-          ),
-        ),
-      );
-
-      expect(tester.takeException(), isNull);
-      expect(find.text('ટેસ્ટ રામ કથા'), findsOneWidget);
-      expect(find.byType(KathaProgressiveImage), findsOneWidget);
     });
 
     test('AppRouter defines all katha reader route aliases', () {

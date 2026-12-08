@@ -95,6 +95,25 @@ class KathaProgressiveImage extends StatelessWidget {
 
   String? get _lqip => (images?['lqip'] ?? images?['placeholder']) as String?;
 
+  /// Where this picture is fetched from and cached under, so it can be
+  /// downloaded ahead of being shown.
+  static ({String url, String key})? cacheSource({
+    String? assetUrl,
+    Map<String, dynamic>? images,
+    dynamic version,
+  }) {
+    final image =
+        KathaProgressiveImage(assetUrl: assetUrl, images: images, version: version);
+    final source = image._resolvedSource;
+    if (source == null) return null;
+    final base = image._buildFullUrl(source);
+    final v = image._effectiveVersion;
+    return (
+      url: image._buildRequestUrl(base, v),
+      key: image._buildEffectiveCacheKey(base, v),
+    );
+  }
+
   /// Programmatic eviction of an image from device cache (useful on pull-to-refresh)
   static Future<void> evict(String source, {dynamic version, String? cacheKey}) async {
     final cleanPath = source.startsWith('/') ? source.substring(1) : source;
@@ -112,7 +131,7 @@ class KathaProgressiveImage extends StatelessWidget {
     Widget imageBox = Container(
       clipBehavior: borderRadius != null ? Clip.antiAlias : Clip.none,
       decoration: BoxDecoration(
-        color: AppColors.cardSurface,
+        color: AppColors.card,
         borderRadius: borderRadius,
       ),
       child: Stack(
@@ -205,7 +224,7 @@ class KathaProgressiveImage extends StatelessWidget {
                         altText!,
                         style: const TextStyle(
                           fontSize: 11,
-                          color: AppColors.textSecondary,
+                          color: AppColors.inkSoft,
                           fontStyle: FontStyle.italic,
                         ),
                         textAlign: TextAlign.center,

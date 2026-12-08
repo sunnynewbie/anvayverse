@@ -13,6 +13,7 @@ import '../../domain/entities/universe.dart';
 import '../../domain/repositories/katha_repository.dart';
 import '../datasources/katha_local_datasource.dart';
 import '../datasources/katha_remote_datasource.dart';
+import '../../domain/entities/search_results.dart';
 
 class KathaRepositoryImpl implements KathaRepository {
   final KathaLocalDataSource localDataSource;
@@ -96,7 +97,14 @@ class KathaRepositoryImpl implements KathaRepository {
         );
         if (page == null || page == 1) {
           if (remote.isNotEmpty) {
-            await localDataSource.cacheStories(universeId, remote);
+            // A full page may not be all of them, so keep the others cached.
+            var all = remote;
+            if (limit != null && remote.length >= limit) {
+              final ids = {for (final s in remote) s.id};
+              final cached = await localDataSource.getCachedStories(universeId);
+              all = [...remote, ...?cached?.where((s) => !ids.contains(s.id))];
+            }
+            await localDataSource.cacheStories(universeId, all);
           }
         }
         for (final story in remote) {
@@ -182,10 +190,10 @@ class KathaRepositoryImpl implements KathaRepository {
   }
 
   @override
-  Future<Result<List<KathaStory>>> searchStories(String query, {String languageCode = 'gu'}) async {
+  Future<Result<KathaSearchResults>> search(String query, {String languageCode = 'gu'}) async {
     try {
       if (remoteDataSource != null) {
-        final remote = await remoteDataSource!.searchStories(query, lang: languageCode);
+        final remote = await remoteDataSource!.search(query, lang: languageCode);
         return Success(remote);
       }
       return const Error(ServerFailure('Remote data source unavailable for search'));

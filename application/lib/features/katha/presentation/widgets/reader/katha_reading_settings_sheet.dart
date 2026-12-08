@@ -25,9 +25,12 @@ Future<void> showReadingSettings(BuildContext context, KathaReaderBloc bloc) {
       bloc: bloc,
       builder: (context, state) {
         if (state is! KathaReaderLoaded) return const SizedBox.shrink();
-        return KathaReadingSettings(
-          prefs: state.prefs,
-          onChanged: (prefs) => bloc.add(UpdateReaderPrefsEvent(prefs)),
+        return SafeArea(
+          top: false,
+          child: KathaReadingSettings(
+            prefs: state.prefs,
+            onChanged: (prefs) => bloc.add(UpdateReaderPrefsEvent(prefs)),
+          ),
         );
       },
     ),

@@ -93,6 +93,15 @@ void main() {
     expect(find.textContaining('You said'), findsNothing);
   });
 
+  testWidgets('the lesson of a riddle tale is the verdict', (tester) async {
+    await reachRiddle(tester, story: riddleStory(withOptions: false));
+    await tap(tester, 'Think it over, then reveal Vikram’s answer');
+    await tap(tester, 'Continue the tale');
+    await tester.pump(const Duration(milliseconds: 400));
+    final complete = tester.widget<KathaStoryComplete>(find.byType(KathaStoryComplete));
+    expect(complete.moral, 'The one with the husband’s head. The head rules the body.');
+  });
+
   test('an answer index outside the choices is ignored', () {
     final story = KathaStory.fromJson({
       'id': 's',

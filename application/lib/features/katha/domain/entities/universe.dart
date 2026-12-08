@@ -46,6 +46,12 @@ class KathaUniverse extends Equatable {
     return titleHi.isNotEmpty ? titleHi : (titleGu.isNotEmpty ? titleGu : titleEn);
   }
 
+  /// The title without a trailing explanation in brackets, for cards and chips.
+  String getShortTitle(String lang) => shorten(getTitle(lang));
+
+  static String shorten(String title) =>
+      title.replaceFirst(RegExp(r'\s*\([^()]*\)\s*$'), '');
+
   String getShortDescription(String lang) {
     if (lang == 'gu') return shortDescriptionGu.isNotEmpty ? shortDescriptionGu : (shortDescriptionEn.isNotEmpty ? shortDescriptionEn : shortDescriptionHi);
     if (lang == 'hi') return shortDescriptionHi.isNotEmpty ? shortDescriptionHi : (shortDescriptionEn.isNotEmpty ? shortDescriptionEn : shortDescriptionGu);

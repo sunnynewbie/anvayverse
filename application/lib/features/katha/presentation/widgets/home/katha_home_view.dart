@@ -340,7 +340,7 @@ class KathaHomeView extends StatelessWidget {
         children: [
           for (final universe in data.universes)
             ChoiceChip(
-              label: Text(universe.getTitle(languageCode)),
+              label: Text(universe.getShortTitle(languageCode)),
               selected: universe.id == data.selectedUniverseId,
               onSelected: (_) => onSelectWorld(universe.id),
               showCheckmark: false,

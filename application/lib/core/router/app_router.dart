@@ -1,9 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import '../widgets/figma_scaffold.dart';
-import '../../features/settings/presentation/pages/language_settings_page.dart';
+import '../../features/settings/presentation/pages/settings_page.dart';
 import '../../features/settings/presentation/pages/privacy_policy_page.dart';
 import '../../features/splash/presentation/pages/splash_page.dart';
+import '../../features/splash/presentation/pages/welcome_page.dart';
 import '../../features/katha/domain/entities/story.dart';
 import '../../features/katha/presentation/pages/katha_home_page.dart';
 import '../../features/katha/presentation/pages/katha_explore_page.dart';
@@ -19,6 +20,7 @@ class AppRoutes {
   const AppRoutes._();
 
   static const String splash = '/splash';
+  static const String welcome = '/welcome';
   static const String home = '/';
   static const String deities = '/deities';
   static const String library = '/library';
@@ -40,6 +42,7 @@ class AppRoutes {
   static const String kathaBookmarks = '/katha/bookmarks';
   static const String kathaReport = '/katha/report';
   static const String kathaSearch = '/katha/search';
+  static const String kathaRetelling = '/katha/how-we-retell';
 }
 
 final GlobalKey<NavigatorState> rootNavigatorKey =
@@ -58,6 +61,12 @@ final GoRouter appRouter = GoRouter(
       path: AppRoutes.splash,
       name: 'splash',
       builder: (context, state) => const SplashPage(),
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.welcome,
+      name: 'welcome',
+      builder: (context, state) => const WelcomePage(),
     ),
 
     // ShellRoute wraps primary 5-tab Story World pages with FigmaScaffold
@@ -84,9 +93,16 @@ final GoRouter appRouter = GoRouter(
         GoRoute(
           path: AppRoutes.kathaSearch,
           name: 'katha_search',
-          pageBuilder: (context, state) => const NoTransitionPage(
-            child: KathaSearchPage(showAppBar: false),
-          ),
+          pageBuilder: (context, state) {
+            final query = state.uri.queryParameters['q'];
+            return NoTransitionPage(
+              child: KathaSearchPage(
+                key: ValueKey(query),
+                showAppBar: false,
+                initialQuery: query,
+              ),
+            );
+          },
         ),
         GoRoute(
           path: AppRoutes.kathaBookmarks,
@@ -99,7 +115,7 @@ final GoRouter appRouter = GoRouter(
           path: AppRoutes.settings,
           name: 'settings',
           pageBuilder: (context, state) => const NoTransitionPage(
-            child: LanguageSettingsPage(),
+            child: SettingsPage(),
           ),
         ),
       ],
@@ -166,6 +182,7 @@ final GoRouter appRouter = GoRouter(
         return KathaReaderPage(
           storyId: storyId,
           listen: state.uri.queryParameters['listen'] == '1',
+          segmentId: state.uri.queryParameters['segment'],
         );
       },
     ),
@@ -195,6 +212,12 @@ final GoRouter appRouter = GoRouter(
         final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
         return KathaSourcesPage(storyId: storyId);
       },
+    ),
+    GoRoute(
+      parentNavigatorKey: rootNavigatorKey,
+      path: AppRoutes.kathaRetelling,
+      name: 'katha_retelling',
+      builder: (context, state) => const KathaSourcesPage(),
     ),
     GoRoute(
       parentNavigatorKey: rootNavigatorKey,

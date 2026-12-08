@@ -422,13 +422,31 @@ router.get('/search', async (req, res) => {
     const allStories = storiesByTitle.concat(additionalStories);
     const publishedIds = new Set(allStories.map(s => s._id));
 
+    // The last scene of each matched story, whose closing quote is its lesson.
+    const lastScene = {};
+    if (publishedIds.size) {
+      const scenes = await db.collection('katha_segments')
+        .find(
+          { storyId: { $in: [...publishedIds] }, status: PUBLISHED_SEGMENT },
+          { projection: { storyId: 1, displayOrder: 1 } },
+        )
+        .toArray();
+      for (const s of scenes) {
+        lastScene[s.storyId] = Math.max(lastScene[s.storyId] || 0, s.displayOrder || 1);
+      }
+    }
+
     // Extract matching lines, only from stories that are published
     const quotes = [];
+    const sceneMatches = {};
     for (const seg of matchedSegments) {
       if (!publishedIds.has(seg.storyId)) continue;
+      const sceneNumber = seg.displayOrder || 1;
+      sceneMatches[seg.storyId] = Math.min(sceneMatches[seg.storyId] || sceneNumber, sceneNumber);
       const locBlocks = seg.localizedBlocks || {};
       for (const lKey of ['gu', 'hi', 'en']) {
         const blocks = Array.isArray(locBlocks[lKey]) ? locBlocks[lKey] : [];
+        const closing = [...blocks].reverse().find(b => b.type === 'quote');
         for (const b of blocks) {
           if (['quote', 'moral', 'verse'].includes(b.type) && b.text && regex.test(b.text)) {
             quotes.push({
@@ -438,6 +456,8 @@ router.get('/search', async (req, res) => {
               type: b.type,
               text: b.text,
               speaker: b.speaker || null,
+              sceneNumber,
+              isLesson: b.type === 'moral' || (b === closing && sceneNumber === lastScene[seg.storyId]),
             });
           }
         }
@@ -450,6 +470,7 @@ router.get('/search', async (req, res) => {
       total: allStories.length,
       stories: await formatStories(db, allStories, lang),
       quotes,
+      sceneMatches,
     });
   } catch (err) {
     console.error('Error executing Katha search:', err);

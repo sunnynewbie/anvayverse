@@ -28,12 +28,12 @@ class CustomErrorWidget extends StatelessWidget {
             const SizedBox(height: 16),
             Text(
               errorTitle,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: AppColors.textPrimary),
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: AppColors.ink),
             ),
             const SizedBox(height: 8),
             Text(
               details.exceptionAsString(),
-              style: const TextStyle(fontSize: 12, color: AppColors.textMuted),
+              style: const TextStyle(fontSize: 12, color: AppColors.muted),
               textAlign: TextAlign.center,
               maxLines: 4,
               overflow: TextOverflow.ellipsis,

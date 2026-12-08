@@ -14,14 +14,18 @@ class StartStoryReaderEvent extends KathaReaderEvent {
   final String languageCode;
   final KathaStory? initialStory;
 
+  /// The scene to open on, instead of where the reader last was.
+  final String? segmentId;
+
   const StartStoryReaderEvent({
+    this.segmentId,
     required this.storyId,
     required this.languageCode,
     this.initialStory,
   });
 
   @override
-  List<Object?> get props => [storyId, languageCode, initialStory];
+  List<Object?> get props => [storyId, languageCode, initialStory, segmentId];
 }
 
 class ChangeReaderLanguageEvent extends KathaReaderEvent {

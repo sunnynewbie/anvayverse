@@ -15,6 +15,7 @@ import '../../data/narration/narration_player.dart';
 import '../../domain/entities/bookmark.dart';
 import '../../domain/entities/scene_helpers.dart';
 import '../../domain/entities/story.dart';
+import '../../../reader/presentation/services/sacred_share_service.dart';
 import '../bloc/bookmark/katha_bookmark_bloc.dart';
 import '../bloc/bookmark/katha_bookmark_event.dart';
 import '../bloc/bookmark/katha_bookmark_state.dart';
@@ -31,6 +32,9 @@ import '../widgets/reader/katha_story_complete.dart';
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
 
+  /// The scene to open on.
+  final String? segmentId;
+
   /// Start the narration as the story opens.
   final bool listen;
 
@@ -41,6 +45,7 @@ class KathaReaderPage extends StatefulWidget {
     super.key,
     required this.storyId,
     this.listen = false,
+    this.segmentId,
     this.createPlayer = JustAudioNarrationPlayer.new,
   });
 
@@ -61,6 +66,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   late final KathaNarrationCubit _narration;
   late final StreamSubscription<void> _sceneFinished;
+  bool _screenKeptOn = false;
 
   /// The story, scene and language whose audio is loaded.
   String? _narrationKey;
@@ -84,7 +90,11 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     _sceneFinished = _narration.sceneFinished.listen((_) => _onNarrationFinished());
     final lang = _resolveInitialLanguage(context);
     context.read<KathaReaderBloc>().add(
-          StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
+          StartStoryReaderEvent(
+            storyId: _activeStoryId,
+            languageCode: lang,
+            segmentId: widget.segmentId,
+          ),
         );
   }
 
@@ -105,6 +115,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   @override
   void dispose() {
     _sceneFinished.cancel();
+    if (_screenKeptOn) const SacredShareService().setWakelock(false);
     _narration.close();
     _pageController?.dispose();
     super.dispose();
@@ -166,12 +177,19 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     setState(() => _finished = true);
   }
 
+  void _keepScreenOn(bool on) {
+    if (on == _screenKeptOn) return;
+    _screenKeptOn = on;
+    const SacredShareService().setWakelock(on);
+  }
+
   void _loadNarration(KathaReaderState state) {
     if (state is! KathaReaderLoaded ||
         state.story.id != _activeStoryId ||
         state.segments.isEmpty) {
       return;
     }
+    _keepScreenOn(state.prefs.keepScreenOn);
     final index = state.currentSegmentIndex.clamp(0, state.segments.length - 1);
     final segment = state.segments[index];
     final key = '${state.story.id}/${segment.id}/${state.activeLanguage}';
@@ -213,6 +231,10 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
 
   /// The lesson in the reading language, else the editors' English note.
   String? _moral(KathaReaderLoaded state, String languageCode) {
+    // A riddle tale closes on a quote holding both the question and the answer;
+    // the lesson is the answer.
+    final riddle = BetaalRiddle.of(state.story, languageCode);
+    if (riddle != null) return riddle.verdict;
     final block = lessonBlock(state.segments, languageCode);
     if (block?.text?.isNotEmpty ?? false) return block!.text;
     if (languageCode != 'en') return null;
@@ -244,8 +266,10 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     final language = state.activeLanguage;
     final nextStory = state.nextStory;
     final moral = _moral(state, language) ?? _moral(state, 'en');
-    // English readers also see the lesson in Gujarati.
-    final nativeMoral = language == 'en' ? _moral(state, 'gu') : null;
+    // English readers also see the lesson in Gujarati, unless the story's
+    // Gujarati text is still the English one.
+    final gujarati = language == 'en' ? _moral(state, 'gu') : null;
+    final nativeMoral = gujarati == moral ? null : gujarati;
 
     return AnnotatedRegion<SystemUiOverlayStyle>(
       value: SystemUiOverlayStyle.dark,

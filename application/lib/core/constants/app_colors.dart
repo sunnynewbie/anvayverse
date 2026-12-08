@@ -57,7 +57,6 @@ abstract final class AppColors {
   static const Color textOnAmber = Color(0xFFFFF8E7);
   static const Color onlineSuccess = forest;
   static const Color successBg = forestTint;
-  static const Color offlineAmber = Color(0xFFD97706);
   static const Color destructive = Color(0xFFB91C1C);
 }
 
