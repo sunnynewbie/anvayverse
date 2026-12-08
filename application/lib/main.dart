@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart'
 import 'core/analytics/app_analytics_service.dart';
 import 'core/constants/app_colors.dart';
 import 'core/constants/app_strings.dart';
+import 'core/constants/app_typography.dart';
 import 'core/widgets/custom_error_widget.dart';
 import 'core/di/injection.dart';
 import 'core/localization/app_locale.dart';
@@ -88,6 +89,8 @@ class AnvayApp extends StatelessWidget {
             ],
             theme: ThemeData(
               useMaterial3: true,
+              fontFamily: AppTypography.bodyFamily,
+              fontFamilyFallback: AppTypography.fontFallbacks,
               scaffoldBackgroundColor: AppColors.pearlSurface,
               colorScheme: ColorScheme.fromSeed(
                 seedColor: AppColors.saffron,

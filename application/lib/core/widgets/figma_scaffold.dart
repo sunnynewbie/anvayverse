@@ -7,7 +7,7 @@ import '../localization/app_localizations.dart';
 import '../router/app_router.dart';
 import '../../features/navigation/presentation/bloc/navigation_bloc.dart';
 import '../../shared/widgets/accessible_icon_button.dart';
-import 'figma_bottom_nav_tray.dart';
+import '../../shared/widgets/paper/paper_bottom_nav.dart';
 
 /// Reusable Master Scaffold matching Figma 1:1
 class FigmaScaffold extends StatelessWidget {
@@ -65,7 +65,7 @@ class FigmaScaffold extends StatelessWidget {
                   left: 0,
                   right: 0,
                   bottom: 0,
-                  child: FigmaBottomNavTray(
+                  child: PaperBottomNav(
                     activeTab: _currentTabFromPath(GoRouterState.of(context).uri.path),
                     onTabSelected: (tab) {
                       context.read<NavigationBloc>().add(ChangeTabEvent(tab));

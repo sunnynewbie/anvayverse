@@ -1468,7 +1468,7 @@ class AppLocalizations {
       'appNameSub': 'अन्वय',
       'appTagline': 'Illustrated Indian Story World',
       'tabHome': 'Home',
-      'tabWorlds': 'Worlds',
+      'tabWorlds': 'Explore',
       'tabDeities': 'Deities',
       'tabLibrary': 'Library',
       'tabNiyam': 'Nitya Niyam',

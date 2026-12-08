@@ -2,7 +2,15 @@ import 'package:material_ui/material_ui.dart';
 import 'app_colors.dart';
 
 abstract final class AppTypography {
+  /// Titles. A variable font, so use [display] to set its weight.
+  static const String displayFamily = 'Fraunces';
+
+  /// Gujarati and Latin body text; Mukta covers Devanagari.
+  static const String bodyFamily = 'Mukta Vaani';
+
   static const List<String> fontFallbacks = [
+    'Mukta Vaani',
+    'Mukta',
     'Nirmala UI',
     'Noto Sans Gujarati',
     'Noto Sans Devanagari',
@@ -17,6 +25,52 @@ abstract final class AppTypography {
     'Vrinda',
     'sans-serif',
   ];
+
+  static TextStyle display(
+    double size, {
+    FontWeight weight = FontWeight.w700,
+    Color color = AppColors.ink,
+    double height = 1.2,
+  }) =>
+      TextStyle(
+        fontFamily: displayFamily,
+        fontFamilyFallback: fontFallbacks,
+        fontSize: size,
+        fontWeight: weight,
+        fontVariations: [
+          FontVariation('wght', weight.value.toDouble()),
+          FontVariation('opsz', size.clamp(9, 144).toDouble()),
+        ],
+        color: color,
+        height: height,
+      );
+
+  static TextStyle body(
+    double size, {
+    FontWeight weight = FontWeight.w400,
+    Color color = AppColors.ink,
+    double height = 1.5,
+    double? letterSpacing,
+  }) =>
+      TextStyle(
+        fontFamily: bodyFamily,
+        fontFamilyFallback: fontFallbacks,
+        fontSize: size,
+        fontWeight: weight,
+        color: color,
+        height: height,
+        letterSpacing: letterSpacing,
+      );
+
+  static TextStyle meta({Color color = AppColors.muted}) =>
+      body(13, color: color);
+
+  static TextStyle eyebrow({Color color = AppColors.forest}) => body(
+        12,
+        weight: FontWeight.w700,
+        color: color,
+        letterSpacing: 1,
+      );
 
   static const TextStyle topAuspiciousBar = TextStyle(
     fontSize: 11,
