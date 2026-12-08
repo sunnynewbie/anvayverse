@@ -31,12 +31,16 @@ import '../widgets/reader/katha_story_complete.dart';
 class KathaReaderPage extends StatefulWidget {
   final String storyId;
 
+  /// Start the narration as the story opens.
+  final bool listen;
+
   /// Builds the audio player; tests pass their own.
   final NarrationPlayer Function() createPlayer;
 
   const KathaReaderPage({
     super.key,
     required this.storyId,
+    this.listen = false,
     this.createPlayer = JustAudioNarrationPlayer.new,
   });
 
@@ -75,6 +79,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   void initState() {
     super.initState();
     _activeStoryId = widget.storyId;
+    _turnedByVoice = widget.listen;
     _narration = KathaNarrationCubit(player: widget.createPlayer());
     _sceneFinished = _narration.sceneFinished.listen((_) => _onNarrationFinished());
     final lang = _resolveInitialLanguage(context);

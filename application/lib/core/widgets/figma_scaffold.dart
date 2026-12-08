@@ -47,15 +47,18 @@ class FigmaScaffold extends StatelessWidget {
             }
           },
           child: Scaffold(
-            backgroundColor: AppColors.pearlSurface,
+            backgroundColor: isHome ? AppColors.paper : AppColors.pearlSurface,
             body: SafeArea(
               bottom: false,
               child: Stack(
                 children: [
                   Column(
                     children: [
-                      _buildTopAuspiciousBar(context),
-                      _buildMainHeader(context),
+                      // The redesigned home brings its own header.
+                      if (!isHome) ...[
+                        _buildTopAuspiciousBar(context),
+                        _buildMainHeader(context),
+                      ],
                       Expanded(child: body),
                     ],
                   ),

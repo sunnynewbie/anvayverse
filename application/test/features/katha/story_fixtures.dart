@@ -189,6 +189,9 @@ class _FixedLocale extends LocaleBloc {
   }
 }
 
+/// An app language that is set from the start.
+LocaleBloc fixedLocale(String code) => _FixedLocale(code);
+
 /// A reader screen with the router and blocs it expects above it.
 Widget hostReader(
   Widget page, {
@@ -201,7 +204,7 @@ Widget hostReader(
   );
   return MultiBlocProvider(
     providers: [
-      BlocProvider<LocaleBloc>(create: (_) => _FixedLocale(languageCode)),
+      BlocProvider<LocaleBloc>(create: (_) => fixedLocale(languageCode)),
       BlocProvider.value(value: bloc),
       BlocProvider(
         create: (_) => KathaBookmarkBloc(

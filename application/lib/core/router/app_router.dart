@@ -163,7 +163,10 @@ final GoRouter appRouter = GoRouter(
       name: 'katha_read',
       builder: (context, state) {
         final storyId = state.pathParameters['storyId'] ?? 'story-ram-balakanda';
-        return KathaReaderPage(storyId: storyId);
+        return KathaReaderPage(
+          storyId: storyId,
+          listen: state.uri.queryParameters['listen'] == '1',
+        );
       },
     ),
     GoRoute(
