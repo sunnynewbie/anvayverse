@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:bhaktivaani/core/network/api_endpoints.dart';
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -23,6 +23,7 @@ import '../bloc/narration/katha_narration_cubit.dart';
 import '../bloc/reader/katha_reader_bloc.dart';
 import '../bloc/reader/katha_reader_event.dart';
 import '../bloc/reader/katha_reader_state.dart';
+import '../widgets/katha_progressive_image.dart';
 import '../widgets/reader/katha_betaal_riddle.dart';
 import '../widgets/reader/katha_reader_chrome.dart';
 import '../widgets/reader/katha_reading_settings_sheet.dart';
@@ -153,12 +154,12 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
         );
   }
 
-  void _precacheUrl(String? url) {
-    if (url == null || url.isEmpty || !mounted) return;
-    final fullUrl = (url.startsWith('http://') || url.startsWith('https://'))
-        ? url
-        : '${ApiEndpoints.defaultBaseUrl}/${url.startsWith('/') ? url.substring(1) : url}';
-    precacheImage(NetworkImage(fullUrl), context);
+  /// Loads the next scene's picture under the key the scene itself will ask for.
+  void _precacheArt(({String? url, Map<String, dynamic>? images, String? alt}) art) {
+    if (!mounted) return;
+    final source = KathaProgressiveImage.cacheSource(assetUrl: art.url, images: art.images);
+    if (source == null) return;
+    precacheImage(CachedNetworkImageProvider(source.url, cacheKey: source.key), context);
   }
 
   void _goToScene(int index) {
@@ -173,6 +174,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
   void _finish() {
     if (_finished) return;
     _narration.stop();
+    context.read<KathaReaderBloc>().add(const CompleteStoryReaderEvent());
     context.read<KathaBookmarkBloc>().add(const LoadKathaBookmarksEvent());
     setState(() => _finished = true);
   }
@@ -216,16 +218,24 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
     context.read<KathaReaderBloc>().add(UpdateVisibleSegmentEvent(index));
     final next = index + 1 < state.segments.length ? state.segments[index + 1] : null;
     if (next != null) {
-      _precacheUrl(sceneArt(state.story, next, state.activeLanguage).url);
+      _precacheArt(sceneArt(state.story, next, state.activeLanguage));
     }
   }
 
   void _shareScene(KathaReaderLoaded state, int index) {
     final story = state.story;
     final lang = state.activeLanguage;
-    final title = sceneTitle(story, state.segments[index], lang);
+    final segment = state.segments[index];
+    final title = sceneTitle(story, segment, lang);
+    final excerpt = shareExcerpt(segment.getBlocksForLanguage(lang));
     SharePlus.instance.share(
-      ShareParams(text: '$title · ${story.getTitle(lang)}\n\n— ANVAY'),
+      ShareParams(
+        text: [
+          '$title · ${story.getTitle(lang)}',
+          if (excerpt != null) '“$excerpt”',
+          '— ANVAY',
+        ].join('\n\n'),
+      ),
     );
   }
 
@@ -420,7 +430,7 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                     .read<KathaReaderBloc>()
                     .add(BookmarkCurrentSegmentEvent(segments[index].id)),
                 onChangeLanguage: (language) {
-                  // The app and the story change language together.
+                  // The reader's language is the story language, apart from the app's.
                   context.read<LocaleBloc>().add(ChangeStoryLanguageEvent(language));
                   context.read<KathaReaderBloc>().add(ChangeReaderLanguageEvent(language));
                 },
@@ -445,7 +455,16 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
         _handleBack(context);
       },
       child: BlocConsumer<KathaReaderBloc, KathaReaderState>(
-        listener: (context, state) => _loadNarration(state),
+        listener: (context, state) {
+          if (state is KathaReaderLoaded && state.unavailableLanguage != null) {
+            // The switch could not be made: the story language goes back too.
+            context.read<LocaleBloc>().add(ChangeStoryLanguageEvent(state.activeLanguage));
+            ScaffoldMessenger.of(context).showSnackBar(
+              SnackBar(content: Text(l10n.story('languageOffline'))),
+            );
+          }
+          _loadNarration(state);
+        },
         builder: (context, state) {
           if (state is KathaReaderLoading ||
               state is KathaReaderInitial ||
@@ -491,7 +510,12 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
                         onPressed: () {
                           final lang = _resolveInitialLanguage(context);
                           context.read<KathaReaderBloc>().add(
-                                StartStoryReaderEvent(storyId: _activeStoryId, languageCode: lang),
+                                StartStoryReaderEvent(
+                                  storyId: _activeStoryId,
+                                  languageCode: lang,
+                                  // The scene that was asked for, if one was.
+                                  segmentId: widget.segmentId,
+                                ),
                               );
                         },
                         child: Text(l10n.kathaRetry),
@@ -503,7 +527,15 @@ class _KathaReaderPageState extends State<KathaReaderPage> {
             );
           }
 
-          if (state is KathaReaderLoaded) return _buildLoaded(context, state);
+          // The labels follow the language of the story on the page, so that
+          // "Next" and "Scene 2" do not come in another language than the text.
+          if (state is KathaReaderLoaded) {
+            return Localizations.override(
+              context: context,
+              locale: Locale(state.activeLanguage),
+              child: Builder(builder: (context) => _buildLoaded(context, state)),
+            );
+          }
 
           return const SizedBox.shrink();
         },

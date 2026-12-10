@@ -33,7 +33,8 @@ class SettingsPage extends StatefulWidget {
 }
 
 class _SettingsPageState extends State<SettingsPage> {
-  late final KathaRepository _repository = widget.repository ?? sl<KathaRepository>();
+  late final KathaRepository _repository =
+      widget.repository ?? sl<KathaRepository>();
   final _prefsStore = KathaReaderPrefsRepository();
   KathaReaderPrefs _prefs = const KathaReaderPrefs();
   late final StoryReminder _reminder = widget.reminder ?? StoryReminder();
@@ -61,8 +62,9 @@ class _SettingsPageState extends State<SettingsPage> {
     if (!mounted) return;
     setState(() => _reminderOn = set);
     if (!set) {
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(l10n.story('reminderDenied'))));
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(l10n.story('reminderDenied'))));
     }
   }
 
@@ -82,59 +84,73 @@ class _SettingsPageState extends State<SettingsPage> {
     _prefsStore.save(prefs);
   }
 
-  void _setLanguage(Locale locale) =>
-      context.read<LocaleBloc>().add(ChangeLocaleEvent(locale));
+  void _setLanguage(Locale locale) {
+    final bloc = context.read<LocaleBloc>();
+    // A language with no stories of its own would hand the reader another one.
+    // Keep the language being read instead.
+    if (bloc.state.storyChoice == null && !LocaleState.hasStories(locale)) {
+      bloc.add(ChangeStoryLanguageEvent(bloc.state.storyLanguage));
+    }
+    bloc.add(ChangeLocaleEvent(locale));
+  }
 
   Future<void> _sheet(WidgetBuilder builder) => showModalBottomSheet<void>(
-        context: context,
-        isScrollControlled: true,
-        useSafeArea: true,
-        useRootNavigator: true,
-        backgroundColor: AppColors.card,
-        shape: const RoundedRectangleBorder(
-          borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
-        ),
-        builder: (sheet) => SafeArea(top: false, child: builder(sheet)),
-      );
+    context: context,
+    isScrollControlled: true,
+    useSafeArea: true,
+    useRootNavigator: true,
+    backgroundColor: AppColors.card,
+    shape: const RoundedRectangleBorder(
+      borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
+    ),
+    builder: (sheet) => SafeArea(top: false, child: builder(sheet)),
+  );
 
   Future<void> _readingSettings() => _sheet(
-        (_) => StatefulBuilder(
-          builder: (context, setSheetState) => KathaReadingSettings(
-            prefs: _prefs,
-            onChanged: (prefs) {
-              _save(prefs);
-              setSheetState(() {});
-            },
-          ),
-        ),
-      );
+    (_) => StatefulBuilder(
+      builder: (context, setSheetState) => KathaReadingSettings(
+        prefs: _prefs,
+        onChanged: (prefs) {
+          _save(prefs);
+          setSheetState(() {});
+        },
+      ),
+    ),
+  );
 
-  Future<void> _appLanguage(String current) => _sheet(
-        (sheet) => SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(vertical: 12),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (final item in AppLocale.all)
-                ListTile(
-                  title: Text(item.nativeName, style: AppTypography.body(17)),
-                  subtitle: Text(item.englishName, style: AppTypography.meta()),
-                  selected: item.code == current,
-                  trailing: item.code == current
-                      ? const PaperIcon(
-                          PaperIcons.checkCircle,
-                          color: AppColors.forest,
-                        )
-                      : null,
-                  onTap: () {
-                    _setLanguage(item.locale);
-                    Navigator.of(sheet).pop();
-                  },
-                ),
-            ],
-          ),
-        ),
-      );
+  Future<void> _appLanguage(String current) => _sheet((sheet) {
+    final l10n = AppLocalizations.of(sheet);
+    return SingleChildScrollView(
+      padding: const EdgeInsets.symmetric(vertical: 12),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final item in AppLocale.all)
+            ListTile(
+              title: Text(item.nativeName, style: AppTypography.body(17)),
+              subtitle: Text(
+                // The story screens are written in these three only.
+                const {'en', 'gu', 'hi'}.contains(item.code)
+                    ? item.englishName
+                    : '${item.englishName} · ${l10n.story('partlyTranslated')}',
+                style: AppTypography.meta(),
+              ),
+              selected: item.code == current,
+              trailing: item.code == current
+                  ? const PaperIcon(
+                      PaperIcons.checkCircle,
+                      color: AppColors.forest,
+                    )
+                  : null,
+              onTap: () {
+                _setLanguage(item.locale);
+                Navigator.of(sheet).pop();
+              },
+            ),
+        ],
+      ),
+    );
+  });
 
   Future<void> _downloads(String language) async {
     await _sheet(
@@ -167,13 +183,11 @@ class _SettingsPageState extends State<SettingsPage> {
     final code = context.watch<LocaleBloc>().state.locale.languageCode;
     final storyLanguage = context.watch<LocaleBloc>().state.storyLanguage;
     final appLanguage = AppLocale.all.where((l) => l.code == code).firstOrNull;
-    final themeName = l10n.story(
-      switch (_prefs.theme) {
-        ReaderTheme.paper => 'themePaper',
-        ReaderTheme.sepia => 'themeSepia',
-        ReaderTheme.night => 'themeNight',
-      },
-    );
+    final themeName = l10n.story(switch (_prefs.theme) {
+      ReaderTheme.paper => 'themePaper',
+      ReaderTheme.sepia => 'themeSepia',
+      ReaderTheme.night => 'themeNight',
+    });
 
     return Scaffold(
       backgroundColor: AppColors.paper,
@@ -191,8 +205,9 @@ class _SettingsPageState extends State<SettingsPage> {
                 l10n.story('storyLanguage'),
                 trailing: LanguageSegment(
                   languageCode: storyLanguage,
-                  onChanged: (language) =>
-                      context.read<LocaleBloc>().add(ChangeStoryLanguageEvent(language)),
+                  onChanged: (language) => context.read<LocaleBloc>().add(
+                    ChangeStoryLanguageEvent(language),
+                  ),
                 ),
               ),
               _row(
@@ -224,15 +239,18 @@ class _SettingsPageState extends State<SettingsPage> {
                 value: _downloaded == 0
                     ? ''
                     : l10n.story(
-                        _downloaded == 1 ? 'oneWorldDownloaded' : 'worldsDownloaded',
+                        _downloaded == 1
+                            ? 'oneWorldDownloaded'
+                            : 'worldsDownloaded',
                         {'n': _downloaded},
                       ),
                 onTap: () => _downloads(storyLanguage),
               ),
               _row(
                 l10n.story('reminder'),
-                value: MaterialLocalizations.of(context)
-                    .formatTimeOfDay(const TimeOfDay(hour: StoryReminder.hour, minute: 0)),
+                value: MaterialLocalizations.of(context).formatTimeOfDay(
+                  const TimeOfDay(hour: StoryReminder.hour, minute: 0),
+                ),
                 trailing: PaperSwitch(
                   value: _reminderOn,
                   semanticLabel: l10n.story('reminder'),
@@ -269,7 +287,11 @@ class _SettingsPageState extends State<SettingsPage> {
         children: [
           Text(
             title,
-            style: AppTypography.body(13, weight: FontWeight.w700, color: AppColors.muted),
+            style: AppTypography.body(
+              13,
+              weight: FontWeight.w700,
+              color: AppColors.muted,
+            ),
           ),
           PaperCard(
             radius: 16,
@@ -313,12 +335,22 @@ class _SettingsPageState extends State<SettingsPage> {
             spacing: 8,
             children: [
               Expanded(
-                child: Text(label, style: AppTypography.body(15, weight: FontWeight.w700)),
+                child: Text(
+                  label,
+                  style: AppTypography.body(15, weight: FontWeight.w700),
+                ),
               ),
               if (value.isNotEmpty)
-                Text(value, style: AppTypography.body(14, color: AppColors.muted)),
+                Text(
+                  value,
+                  style: AppTypography.body(14, color: AppColors.muted),
+                ),
               if (onTap != null)
-                const PaperIcon(PaperIcons.chevronRight, size: 16, color: AppColors.muted),
+                const PaperIcon(
+                  PaperIcons.chevronRight,
+                  size: 16,
+                  color: AppColors.muted,
+                ),
               ?trailing,
             ],
           ),
@@ -327,8 +359,13 @@ class _SettingsPageState extends State<SettingsPage> {
     );
   }
 
-  Widget _switchRow(String label, bool value, ValueChanged<bool> onChanged) => _row(
+  Widget _switchRow(String label, bool value, ValueChanged<bool> onChanged) =>
+      _row(
         label,
-        trailing: PaperSwitch(value: value, semanticLabel: label, onChanged: onChanged),
+        trailing: PaperSwitch(
+          value: value,
+          semanticLabel: label,
+          onChanged: onChanged,
+        ),
       );
 }

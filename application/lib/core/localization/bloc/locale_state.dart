@@ -14,13 +14,18 @@ class LocaleState extends Equatable {
 
   /// The language stories are shown in. Stories are told in Gujarati, Hindi and
   /// English; other app languages borrow the closest of these.
-  String get storyLanguage =>
-      storyChoice ??
-      switch (locale.languageCode) {
+  String get storyLanguage => storyChoice ?? storyLanguageFor(locale);
+
+  static String storyLanguageFor(Locale locale) => switch (locale.languageCode) {
         'gu' || 'hi' || 'en' => locale.languageCode,
         'sa' || 'mr' => 'hi',
         _ => 'gu',
       };
+
+  /// Whether stories come in this language or a close one, rather than being
+  /// a stand-in chosen for it.
+  static bool hasStories(Locale locale) =>
+      const {'gu', 'hi', 'en', 'sa', 'mr'}.contains(locale.languageCode);
 
   @override
   List<Object?> get props => [locale, storyChoice];

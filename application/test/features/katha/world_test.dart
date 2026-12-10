@@ -28,6 +28,7 @@ void main() {
         segmentIndex: index,
         totalSegments: 3,
         updatedAt: DateTime(2026, 12, 8),
+        completed: index == 2,
       ));
     }
     await pumpShell(

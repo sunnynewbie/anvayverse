@@ -59,3 +59,18 @@ KathaContentBlock? lessonBlock(List<KathaSegment> segments, String languageCode)
       .where((b) => b.type == ContentBlockType.quote)
       .lastOrNull;
 }
+
+/// The opening of a scene, short enough to send in a message, or null when it
+/// has no running text.
+String? shareExcerpt(List<KathaContentBlock> blocks, {int maxLength = 220}) {
+  final text = blocks
+      .where((b) => b.type == ContentBlockType.paragraph)
+      .map((b) => b.text?.trim() ?? '')
+      .where((t) => t.isNotEmpty)
+      .firstOrNull;
+  if (text == null) return null;
+  if (text.length <= maxLength) return text;
+  // Break at a word so that a Gujarati or Hindi letter is never split.
+  final cut = text.lastIndexOf(' ', maxLength);
+  return '${text.substring(0, cut > maxLength ~/ 2 ? cut : maxLength).trimRight()}…';
+}

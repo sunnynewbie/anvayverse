@@ -37,6 +37,7 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
     on<StepReaderFontSizeEvent>(_onStepFontSize);
     on<UpdateReaderPrefsEvent>(_onUpdatePrefs);
     on<UpdateVisibleSegmentEvent>(_onUpdateVisibleSegment);
+    on<CompleteStoryReaderEvent>(_onCompleteStory);
     on<BookmarkCurrentSegmentEvent>(_onBookmarkCurrentSegment);
   }
 
@@ -196,25 +197,8 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
     emit(current.copyWith(
       activeLanguage: newLang,
       universeTitle: newUniverseTitle,
+      clearUnavailableLanguage: true,
     ));
-
-    // Update reading position with new language and localized titles
-    if (current.segments.isNotEmpty && current.currentSegmentIndex < current.segments.length) {
-      final seg = current.segments[current.currentSegmentIndex];
-      await readingPositionUseCase.savePosition(
-        KathaReadingPosition(
-          storyId: current.story.id,
-          storyTitle: current.story.getTitle(newLang),
-          universeId: current.story.universeId,
-          universeTitle: newUniverseTitle ?? current.story.universeId,
-          languageCode: newLang,
-          segmentId: seg.id,
-          segmentIndex: current.currentSegmentIndex,
-          totalSegments: current.segments.length,
-          updatedAt: DateTime.now(),
-        ),
-      );
-    }
 
     // Only fetch remote feed if in-memory blocks are missing for this language
     if (!hasInMemoryBlocks) {
@@ -222,12 +206,48 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
         current.story.id,
         languageCode: newLang,
       );
-      if (feedResult.isSuccess && !emit.isDone && state is KathaReaderLoaded) {
-        final latest = state as KathaReaderLoaded;
-        if (latest.story.id == current.story.id && latest.activeLanguage == newLang) {
-          emit(latest.copyWith(segments: feedResult.dataOrNull!));
-        }
+      if (emit.isDone || state is! KathaReaderLoaded) return;
+      final latest = state as KathaReaderLoaded;
+      if (latest.story.id != current.story.id || latest.activeLanguage != newLang) return;
+      final served = feedResult.dataOrNull;
+      final hasText = served != null &&
+          served.isNotEmpty &&
+          served.every((s) => s.localizedBlocks[newLang]?.isNotEmpty ?? false);
+      // The story is told in this language, yet its text did not come: there is
+      // no connection, and none of it was saved. (A cached copy of another
+      // language comes back as a success, so the text itself is checked.)
+      final told = current.story.availableLanguages;
+      if (!hasText && (told.isEmpty || told.contains(newLang))) {
+        // Stay with the language being read rather than show another one's text.
+        emit(latest.copyWith(
+          activeLanguage: current.activeLanguage,
+          universeTitle: current.universeTitle,
+          unavailableLanguage: newLang,
+        ));
+        return;
       }
+      if (served != null) emit(latest.copyWith(segments: served));
+    }
+
+    // Update reading position with new language and localized titles
+    final latest = state;
+    if (latest is KathaReaderLoaded &&
+        latest.segments.isNotEmpty &&
+        latest.currentSegmentIndex < latest.segments.length) {
+      final seg = latest.segments[latest.currentSegmentIndex];
+      await readingPositionUseCase.savePosition(
+        KathaReadingPosition(
+          storyId: latest.story.id,
+          storyTitle: latest.story.getTitle(newLang),
+          universeId: latest.story.universeId,
+          universeTitle: newUniverseTitle ?? latest.story.universeId,
+          languageCode: newLang,
+          segmentId: seg.id,
+          segmentIndex: latest.currentSegmentIndex,
+          totalSegments: latest.segments.length,
+          updatedAt: DateTime.now(),
+        ),
+      );
     }
   }
 
@@ -280,6 +300,32 @@ class KathaReaderBloc extends Bloc<KathaReaderEvent, KathaReaderState> {
         segmentIndex: event.segmentIndex,
         totalSegments: current.segments.length,
         updatedAt: DateTime.now(),
+      ),
+    );
+  }
+
+  Future<void> _onCompleteStory(
+    CompleteStoryReaderEvent event,
+    Emitter<KathaReaderState> emit,
+  ) async {
+    if (state is! KathaReaderLoaded) return;
+    final current = state as KathaReaderLoaded;
+    if (current.segments.isEmpty) return;
+    final index = current.currentSegmentIndex.clamp(0, current.segments.length - 1);
+    await readingPositionUseCase.savePosition(
+      KathaReadingPosition(
+        storyId: current.story.id,
+        storyTitle: current.story.getTitle(current.activeLanguage),
+        universeId: current.story.universeId,
+        universeTitle: current.universe?.getTitle(current.activeLanguage) ??
+            current.universeTitle ??
+            current.story.universeId,
+        languageCode: current.activeLanguage,
+        segmentId: current.segments[index].id,
+        segmentIndex: index,
+        totalSegments: current.segments.length,
+        updatedAt: DateTime.now(),
+        completed: true,
       ),
     );
   }

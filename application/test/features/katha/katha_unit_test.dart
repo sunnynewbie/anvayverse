@@ -194,6 +194,53 @@ void main() {
       expect(positions.first.progress, closeTo(0.33, 0.01));
     });
 
+    KathaReadingPosition positionAt(int index, {bool completed = false}) => KathaReadingPosition(
+          storyId: 'story-ram-balakanda',
+          storyTitle: 'શ્રી રામ જન્મ',
+          universeId: 'u-ramayana',
+          universeTitle: 'રામાયણ',
+          languageCode: 'gu',
+          segmentId: 'seg-ram-bala-${index + 1}',
+          segmentIndex: index,
+          totalSegments: 3,
+          updatedAt: DateTime.now(),
+          completed: completed,
+        );
+
+    test('landing on the last scene does not finish a story', () async {
+      final usecase = KathaReadingPositionUseCase(repository);
+      await usecase.savePosition(positionAt(2));
+      final saved = (await usecase.getReadingPositions()).dataOrNull!.single;
+      expect(saved.isFinished, isFalse);
+    });
+
+    test('a finished story stays finished when it is opened again', () async {
+      final usecase = KathaReadingPositionUseCase(repository);
+      await usecase.savePosition(positionAt(2, completed: true));
+      await usecase.savePosition(positionAt(0));
+      final saved = (await usecase.getReadingPositions()).dataOrNull!.single;
+      expect(saved.isFinished, isTrue);
+      expect(saved.segmentIndex, 0);
+    });
+
+    test('positions saved before the flag existed keep the old meaning', () async {
+      SharedPreferences.setMockInitialValues({
+        'katha_reading_positions_v1': [
+          '{"storyId":"a","storyTitle":"A","universeId":"u","universeTitle":"U","segmentId":"s3","segmentIndex":2,"totalSegments":3,"updatedAt":"2026-12-01T00:00:00.000"}',
+          '{"storyId":"b","storyTitle":"B","universeId":"u","universeTitle":"U","segmentId":"s1","segmentIndex":0,"totalSegments":3,"updatedAt":"2026-12-01T00:00:00.000"}',
+        ],
+      });
+      final positions = (await KathaReadingPositionUseCase(repository).getReadingPositions()).dataOrNull!;
+      expect(positions.firstWhere((p) => p.storyId == 'a').isFinished, isTrue);
+      expect(positions.firstWhere((p) => p.storyId == 'b').isFinished, isFalse);
+    });
+
+    test('home does not offer a finished story to continue', () async {
+      await KathaReadingPositionUseCase(repository).savePosition(positionAt(2, completed: true));
+      final home = (await GetKathaHomeUseCase(repository).call()).dataOrNull!;
+      expect(home.continueReading, isEmpty);
+    });
+
     test('KathaBookmarkUseCase adds and removes bookmarks idempotently', () async {
       final usecase = KathaBookmarkUseCase(repository);
       final bm = KathaBookmark(
@@ -345,6 +392,24 @@ void main() {
       expect(img1.version, equals(1));
       expect(img2.version, equals(2));
       expect(img1.version != img2.version, isTrue);
+    });
+
+    test('every picture is cached under the art revision, versioned or not', () {
+      const path = '/assets/images/katha/variants/x_scene_1_full.webp';
+      final revision = 'r=${KathaProgressiveImage.artRevision}';
+
+      final plain = KathaProgressiveImage.cacheSource(assetUrl: path)!;
+      expect(plain.url, endsWith('?$revision'));
+      expect(plain.key, endsWith('@$revision'));
+
+      final versioned = KathaProgressiveImage.cacheSource(assetUrl: path, version: 1)!;
+      expect(versioned.url, endsWith('?v=1&$revision'));
+      expect(versioned.key, endsWith('@v=1@$revision'));
+
+      // A scene (no version) and a cover (version 1) of one file must not share
+      // an old cache entry under the bare URL.
+      expect(plain.key, isNot(endsWith('x_scene_1_full.webp')));
+      expect(versioned.key, isNot(plain.key));
     });
 
     test('KathaRepositoryImpl returns ServerFailure when remote fails and cache is empty (never silently shows mock data)', () async {

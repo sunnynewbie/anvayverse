@@ -13,6 +13,10 @@ class KathaReadingPosition extends Equatable {
   final double scrollOffset;
   final DateTime updatedAt;
 
+  /// Set once the reader has shown the end of the story. Only that counts as
+  /// finishing: landing on the last scene (from a search, say) does not.
+  final bool completed;
+
   const KathaReadingPosition({
     required this.storyId,
     required this.storyTitle,
@@ -25,12 +29,27 @@ class KathaReadingPosition extends Equatable {
     required this.totalSegments,
     this.scrollOffset = 0.0,
     required this.updatedAt,
+    this.completed = false,
   });
 
   double get progress => totalSegments > 0 ? (segmentIndex + 1) / totalSegments : 0.0;
 
-  /// Reaching the last scene counts as having read the story.
-  bool get isFinished => segmentIndex + 1 >= totalSegments;
+  bool get isFinished => completed;
+
+  KathaReadingPosition asCompleted() => KathaReadingPosition(
+        storyId: storyId,
+        storyTitle: storyTitle,
+        universeId: universeId,
+        universeTitle: universeTitle,
+        languageCode: languageCode,
+        segmentId: segmentId,
+        blockId: blockId,
+        segmentIndex: segmentIndex,
+        totalSegments: totalSegments,
+        scrollOffset: scrollOffset,
+        updatedAt: updatedAt,
+        completed: true,
+      );
 
   @override
   List<Object?> get props => [
@@ -45,5 +64,6 @@ class KathaReadingPosition extends Equatable {
         totalSegments,
         scrollOffset,
         updatedAt,
+        completed,
       ];
 }
