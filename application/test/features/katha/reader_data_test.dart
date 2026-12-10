@@ -87,13 +87,14 @@ void main() {
   });
 
   group('problem reports', () {
-    KathaReport report(String id) => KathaReport(
+    final now = DateTime.now().toUtc();
+    KathaReport report(String id, {DateTime? at}) => KathaReport(
           id: id,
           storyId: _storyId,
           category: KathaReportCategory.translationIssue,
           description: 'typo',
           languageCode: 'gu',
-          createdAt: DateTime.utc(2026, 12, 8),
+          createdAt: at ?? now,
         );
     Future<List<KathaReport>> pending() =>
         KathaLocalDataSourceImpl().getPendingReports();
@@ -116,6 +117,16 @@ void main() {
       await repository.flushPendingReports();
       expect(remote.sentReports.map((r) => r.id), ['r1', 'r2']);
       expect(await pending(), isEmpty);
+    });
+
+    test('that could not be sent for a month are dropped', () async {
+      remote.shouldThrow = true;
+      await repository.submitReport(
+        report('old', at: now.subtract(const Duration(days: 31))),
+      );
+      await repository.submitReport(report('new'));
+      await repository.flushPendingReports();
+      expect((await pending()).map((r) => r.id), ['new']);
     });
   });
 
@@ -270,6 +281,57 @@ void main() {
       final bloc = buildBloc();
       final loaded = await open(bloc);
       expect(loaded.currentSegmentIndex, loaded.segments.length - 1);
+      await bloc.close();
+    });
+  });
+
+  group('finishing a story', () {
+    test('only reaching the end of the story marks it finished', () async {
+      final bloc = buildBloc();
+      final loaded = await open(bloc);
+      bloc.add(UpdateVisibleSegmentEvent(loaded.segments.length - 1));
+      await pumpEventQueue();
+      expect((await savedPosition()).isFinished, isFalse);
+
+      bloc.add(const CompleteStoryReaderEvent());
+      await pumpEventQueue();
+      expect((await savedPosition()).isFinished, isTrue);
+
+      // Reading it again does not undo that.
+      bloc.add(const UpdateVisibleSegmentEvent(0));
+      await pumpEventQueue();
+      final position = await savedPosition();
+      expect(position.isFinished, isTrue);
+      expect(position.segmentIndex, 0);
+      await bloc.close();
+    });
+  });
+
+  group('changing language', () {
+    test('without a connection the language being read stays', () async {
+      final bloc = buildBloc();
+      final loaded = await open(bloc);
+      // A language whose text has not been loaded or saved.
+      final stripped = loaded.segments
+          .map((s) => KathaSegment.fromJson({
+                ...s.toJson(),
+                'localizedBlocks': {'gu': s.toJson()['localizedBlocks']['gu']},
+              }))
+          .toList();
+      bloc.emit(loaded.copyWith(segments: stripped));
+      // Nothing saved on the phone, and no connection.
+      await (await SharedPreferences.getInstance()).clear();
+      remote.shouldThrow = true;
+
+      final states = <KathaReaderState>[];
+      final sub = bloc.stream.listen(states.add);
+      bloc.add(const ChangeReaderLanguageEvent('hi'));
+      await pumpEventQueue();
+      await sub.cancel();
+
+      final last = states.last as KathaReaderLoaded;
+      expect(last.activeLanguage, 'gu');
+      expect(last.unavailableLanguage, 'hi');
       await bloc.close();
     });
   });

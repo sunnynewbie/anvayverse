@@ -70,8 +70,9 @@ class GetKathaHomeUseCase {
     }
 
     final readingPositionsResult = await repository.getReadingPositions();
+    // A story that has been read to the end is not one to carry on with.
     final continueReading = readingPositionsResult.isSuccess
-        ? readingPositionsResult.dataOrNull!
+        ? readingPositionsResult.dataOrNull!.where((p) => !p.isFinished).toList()
         : <KathaReadingPosition>[];
 
     final universes = universesResult.dataOrNull!;

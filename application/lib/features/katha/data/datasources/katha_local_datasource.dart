@@ -52,6 +52,8 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
     final rawList = prefs.getStringList(_keyPositions) ?? [];
     return rawList.map((item) {
       final map = jsonDecode(item) as Map<String, dynamic>;
+      final segmentIndex = map['segmentIndex'] as int? ?? 0;
+      final totalSegments = map['totalSegments'] as int? ?? 1;
       return KathaReadingPosition(
         storyId: map['storyId'] as String,
         storyTitle: map['storyTitle'] as String,
@@ -60,10 +62,12 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
         languageCode: map['languageCode'] as String? ?? 'gu',
         segmentId: map['segmentId'] as String,
         blockId: map['blockId'] as String?,
-        segmentIndex: map['segmentIndex'] as int? ?? 0,
-        totalSegments: map['totalSegments'] as int? ?? 1,
+        segmentIndex: segmentIndex,
+        totalSegments: totalSegments,
         scrollOffset: (map['scrollOffset'] as num?)?.toDouble() ?? 0.0,
         updatedAt: DateTime.tryParse(map['updatedAt'] as String? ?? '') ?? DateTime.now(),
+        // Saved before the flag existed: the last scene was what counted then.
+        completed: map['completed'] as bool? ?? segmentIndex + 1 >= totalSegments,
       );
     }).toList();
   }
@@ -73,7 +77,9 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
     final prefs = await SharedPreferences.getInstance();
     final current = await getReadingPositions();
     final updated = current.where((p) => p.storyId != position.storyId).toList();
-    updated.insert(0, position);
+    // Having finished a story is kept when it is opened again.
+    final wasCompleted = current.any((p) => p.storyId == position.storyId && p.completed);
+    updated.insert(0, wasCompleted && !position.completed ? position.asCompleted() : position);
 
     final rawList = updated.map((p) => jsonEncode({
       'storyId': p.storyId,
@@ -87,6 +93,7 @@ class KathaLocalDataSourceImpl implements KathaLocalDataSource {
       'totalSegments': p.totalSegments,
       'scrollOffset': p.scrollOffset,
       'updatedAt': p.updatedAt.toIso8601String(),
+      'completed': p.completed,
     })).toList();
 
     await prefs.setStringList(_keyPositions, rawList);

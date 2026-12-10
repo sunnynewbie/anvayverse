@@ -77,6 +77,15 @@ class KathaHomeView extends StatelessWidget {
     // With nothing to resume, offer the first of the chosen world instead.
     final featured = position == null ? data.worldStories.firstOrNull : null;
     final selected = data.selectedUniverseId;
+    // Picking a world offers its first story, so the page is named for it. The
+    // story being read stays "tonight's".
+    final heading = featured == null
+        ? l10n.story('tonight')
+        : data.universes
+                .where((u) => u.id == selected)
+                .firstOrNull
+                ?.getTitle(languageCode) ??
+            l10n.story('tonight');
     final rows = shortStories(
       data.worldStories,
       excluding: position?.storyId ?? featured?.id,
@@ -86,7 +95,7 @@ class KathaHomeView extends StatelessWidget {
       physics: const AlwaysScrollableScrollPhysics(),
       padding: EdgeInsets.only(bottom: bottomPadding),
       children: [
-        _header(l10n),
+        _header(l10n, heading),
         if (position != null || featured != null)
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
@@ -128,7 +137,7 @@ class KathaHomeView extends StatelessWidget {
     );
   }
 
-  Widget _header(AppLocalizations l10n) {
+  Widget _header(AppLocalizations l10n, String heading) {
     return Padding(
       padding: const EdgeInsets.fromLTRB(20, 18, 20, 6),
       child: Row(
@@ -159,7 +168,7 @@ class KathaHomeView extends StatelessWidget {
                       .copyWith(letterSpacing: 2),
                 ),
                 Text(
-                  l10n.story('tonight'),
+                  heading,
                   style: AppTypography.display(28, height: 1.15),
                 ),
               ],

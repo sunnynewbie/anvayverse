@@ -30,6 +30,10 @@ class KathaReaderLoaded extends KathaReaderState {
   final String? universeTitle;
   final KathaUniverse? universe;
 
+  /// A language the reader tried to switch to but could not load. Set once, as
+  /// the switch is undone.
+  final String? unavailableLanguage;
+
   const KathaReaderLoaded({
     required this.story,
     required this.segments,
@@ -40,6 +44,7 @@ class KathaReaderLoaded extends KathaReaderState {
     this.nextStory,
     this.universeTitle,
     this.universe,
+    this.unavailableLanguage,
   });
 
   double get fontSize => prefs.fontSize;
@@ -55,6 +60,8 @@ class KathaReaderLoaded extends KathaReaderState {
     bool clearNextStory = false,
     String? universeTitle,
     KathaUniverse? universe,
+    String? unavailableLanguage,
+    bool clearUnavailableLanguage = false,
   }) {
     return KathaReaderLoaded(
       story: story ?? this.story,
@@ -66,6 +73,8 @@ class KathaReaderLoaded extends KathaReaderState {
       nextStory: clearNextStory ? null : (nextStory ?? this.nextStory),
       universeTitle: universeTitle ?? this.universeTitle,
       universe: universe ?? this.universe,
+      unavailableLanguage:
+          clearUnavailableLanguage ? null : (unavailableLanguage ?? this.unavailableLanguage),
     );
   }
 
@@ -80,6 +89,7 @@ class KathaReaderLoaded extends KathaReaderState {
         nextStory,
         universeTitle,
         universe,
+        unavailableLanguage,
       ];
 }
 

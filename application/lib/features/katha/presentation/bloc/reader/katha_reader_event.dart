@@ -64,6 +64,14 @@ class UpdateVisibleSegmentEvent extends KathaReaderEvent {
   List<Object?> get props => [segmentIndex];
 }
 
+/// The reader has shown the end of the story.
+class CompleteStoryReaderEvent extends KathaReaderEvent {
+  const CompleteStoryReaderEvent();
+
+  @override
+  List<Object?> get props => [];
+}
+
 class BookmarkCurrentSegmentEvent extends KathaReaderEvent {
   final String segmentId;
 

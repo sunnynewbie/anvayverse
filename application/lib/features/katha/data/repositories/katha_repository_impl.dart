@@ -264,6 +264,9 @@ class KathaRepositoryImpl implements KathaRepository {
     return Success(report.id);
   }
 
+  /// How long a report that cannot be sent is kept.
+  static const pendingReportLifetime = Duration(days: 30);
+
   Future<void>? _flushing;
 
   @override
@@ -278,6 +281,12 @@ class KathaRepositoryImpl implements KathaRepository {
       while (true) {
         final report = (await localDataSource.getPendingReports()).firstOrNull;
         if (report == null) return;
+        // One that has failed for this long is not going to get through, and
+        // would otherwise wait at the head of the queue for good.
+        if (DateTime.now().difference(report.createdAt) > pendingReportLifetime) {
+          await localDataSource.removePendingReport(report.id);
+          continue;
+        }
         try {
           await remote.submitReport(report);
         } on DioException catch (e) {

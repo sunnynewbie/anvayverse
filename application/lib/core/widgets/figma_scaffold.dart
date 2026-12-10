@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 import '../constants/app_colors.dart';
 import '../router/app_router.dart';
 import '../../features/navigation/presentation/bloc/navigation_bloc.dart';
@@ -11,10 +12,7 @@ import '../../shared/widgets/paper/paper_bottom_nav.dart';
 class FigmaScaffold extends StatelessWidget {
   final Widget body;
 
-  const FigmaScaffold({
-    super.key,
-    required this.body,
-  });
+  const FigmaScaffold({super.key, required this.body});
 
   @override
   Widget build(BuildContext context) {
@@ -44,26 +42,32 @@ class FigmaScaffold extends StatelessWidget {
               context.go(AppRoutes.home);
             }
           },
-          child: Scaffold(
-            backgroundColor: AppColors.paper,
-            body: SafeArea(
-              bottom: false,
-              child: Stack(
-                children: [
-                  Positioned.fill(child: body),
-                  Positioned(
-                    left: 0,
-                    right: 0,
-                    bottom: 0,
-                    child: PaperBottomNav(
-                      activeTab: currentTab,
-                      onTabSelected: (tab) {
-                        context.read<NavigationBloc>().add(ChangeTabEvent(tab));
-                        context.go(_routeForTab(tab));
-                      },
+          // Dark icons on the paper pages, whatever page was shown before.
+          child: AnnotatedRegion<SystemUiOverlayStyle>(
+            value: SystemUiOverlayStyle.dark,
+            child: Scaffold(
+              backgroundColor: AppColors.paper,
+              body: SafeArea(
+                bottom: false,
+                child: Stack(
+                  children: [
+                    Positioned.fill(child: body),
+                    Positioned(
+                      left: 0,
+                      right: 0,
+                      bottom: 0,
+                      child: PaperBottomNav(
+                        activeTab: currentTab,
+                        onTabSelected: (tab) {
+                          context.read<NavigationBloc>().add(
+                            ChangeTabEvent(tab),
+                          );
+                          context.go(_routeForTab(tab));
+                        },
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),

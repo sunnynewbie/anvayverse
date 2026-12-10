@@ -39,17 +39,6 @@ class KathaProgressiveImage extends StatelessWidget {
     this.cacheKey,
   });
 
-  /// Normalizes any legacy or un-slugged variant keys to verified anchor sprites
-  static String normalizeCandidatePath(String path) {
-    return path
-        .replaceAll('the_monkey_and_the_wedge', 'monkey')
-        .replaceAll('the_jackal_and_the_war_drum', 'jackal')
-        .replaceAll('the_cunning_hare_and_the_lion', 'hare')
-        .replaceAll('the_blue_jackal', 'blue_jackal')
-        .replaceAll('the_loyal_mongoose', 'mongoose')
-        .replaceAll('the_lion_makers', 'subuddhi');
-  }
-
   /// Resolves the candidate image path from responsive maps or assetUrl
   String? get _resolvedSource {
     final candidate = (images?['fullWebp'] ?? images?['full_webp']) as String? ??
@@ -58,7 +47,7 @@ class KathaProgressiveImage extends StatelessWidget {
     if (candidate == null) return null;
     final trimmed = candidate.trim();
     if (trimmed.isEmpty) return null;
-    return normalizeCandidatePath(trimmed);
+    return trimmed;
   }
 
   /// Automatically discovers version from entity metadata or images map
@@ -79,19 +68,33 @@ class KathaProgressiveImage extends StatelessWidget {
     return '${ApiEndpoints.defaultBaseUrl}/$cleanPath';
   }
 
-  /// URL with cache buster query parameter for CDN edge-cache invalidation
-  String _buildRequestUrl(String baseUrl, dynamic v) {
-    if (v == null) return baseUrl;
+  /// Raise this whenever pictures are redrawn without changing their file name.
+  ///
+  /// The server sends every picture with a one-year `immutable` cache header,
+  /// and a story's `contentVersion` is not always raised when its art changes
+  /// (the Ancient Wisdom, Hitopadesha and Jataka art was redrawn at version 1).
+  /// A phone that already holds the old picture would keep it for good; a new
+  /// revision gives every picture a new cache key and URL, so it is fetched again.
+  ///
+  /// 2: the paper-diorama art redrawn after v0.11 (829 files).
+  static const int artRevision = 2;
+
+  /// The picture's address, with a revision (and the content version when there
+  /// is one) so that a changed picture is not served from a cache.
+  String _buildRequestUrl(String baseUrl, dynamic v) => _withRevision(baseUrl, v);
+
+  static String _withRevision(String baseUrl, dynamic v) {
     final separator = baseUrl.contains('?') ? '&' : '?';
-    return '$baseUrl${separator}v=$v';
+    return '$baseUrl$separator${v == null ? '' : 'v=$v&'}r=$artRevision';
   }
 
-  /// Device disk cache key ensuring identical URLs with updated content get refreshed
-  String _buildEffectiveCacheKey(String baseUrl, dynamic v) {
-    if (cacheKey != null) return cacheKey!;
-    if (v == null) return baseUrl;
-    return '$baseUrl@v=$v';
-  }
+  /// Device disk cache key, so that identical URLs with changed content are
+  /// downloaded again.
+  String _buildEffectiveCacheKey(String baseUrl, dynamic v) =>
+      cacheKey != null ? '$cacheKey@r=$artRevision' : _revisionKey(baseUrl, v);
+
+  static String _revisionKey(String baseUrl, dynamic v) =>
+      '$baseUrl@${v == null ? '' : 'v=$v@'}r=$artRevision';
 
   String? get _lqip => (images?['lqip'] ?? images?['placeholder']) as String?;
 
@@ -118,7 +121,8 @@ class KathaProgressiveImage extends StatelessWidget {
   static Future<void> evict(String source, {dynamic version, String? cacheKey}) async {
     final cleanPath = source.startsWith('/') ? source.substring(1) : source;
     final baseUrl = source.startsWith('http') ? source : '${ApiEndpoints.defaultBaseUrl}/$cleanPath';
-    final effectiveKey = cacheKey ?? (version != null ? '$baseUrl@v=$version' : baseUrl);
+    final effectiveKey =
+        cacheKey != null ? '$cacheKey@r=$artRevision' : _revisionKey(baseUrl, version);
     await CachedNetworkImage.evictFromCache(effectiveKey);
     await CachedNetworkImage.evictFromCache(baseUrl);
   }
