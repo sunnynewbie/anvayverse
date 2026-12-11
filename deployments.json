@@ -380,6 +380,63 @@
       "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.12",
       "githubDownloadUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.12/anvay-v0.12-arm64-v8a.apk",
       "vercelProductionUrl": "https://bhajanscapper.vercel.app"
+    },
+    {
+      "version": "0.13",
+      "buildNumber": 13,
+      "type": "Multi-APK (Split ABI) + Vercel Portal",
+      "deployedAt": "2026-12-11T08:34:38.300Z",
+      "apkFileName": "anvay-v0.13-arm64-v8a.apk",
+      "apkSizeBytes": 23896797,
+      "apkSizeMb": 22.8,
+      "sha256": "bf5f3cacc9d584c48fb716f946b72235042163cdc3fd97b5da228ad2e12a6b31",
+      "apks": {
+        "arm64": {
+          "fileName": "anvay-v0.13-arm64-v8a.apk",
+          "architecture": "arm64-v8a",
+          "title": "Modern Smartphones (64-bit ARM)",
+          "sizeBytes": 23896797,
+          "sizeMb": 22.8,
+          "sha256": "bf5f3cacc9d584c48fb716f946b72235042163cdc3fd97b5da228ad2e12a6b31",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.13/anvay-v0.13-arm64-v8a.apk",
+          "isRecommended": true
+        },
+        "armv7": {
+          "fileName": "anvay-v0.13-armeabi-v7a.apk",
+          "architecture": "armeabi-v7a",
+          "title": "Older Phones (32-bit ARM)",
+          "sizeBytes": 21844445,
+          "sizeMb": 20.8,
+          "sha256": "4d79782e8a1e3feea0598d4b3c655a96e4e28254c34d62410b786896be68817a",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.13/anvay-v0.13-armeabi-v7a.apk",
+          "isRecommended": false
+        },
+        "x86_64": {
+          "fileName": "anvay-v0.13-x86_64.apk",
+          "architecture": "x86_64",
+          "title": "Emulators & PC (x86_64)",
+          "sizeBytes": 25197745,
+          "sizeMb": 24,
+          "sha256": "ad9c56c63b19e6921444d5ffd0a4c1ff9bbf343f98f836ef3de696c19b1229ca",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.13/anvay-v0.13-x86_64.apk",
+          "isRecommended": false
+        },
+        "universal": {
+          "fileName": "anvay-v0.13-universal.apk",
+          "architecture": "universal",
+          "title": "Universal All-in-One (All Devices)",
+          "sizeBytes": 62209819,
+          "sizeMb": 59.3,
+          "sha256": "862943887fab1b98620cfcbf5ea7c20ae9be973ff2859cb9e8c78e1953bf89b6",
+          "githubUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.13/anvay-v0.13-universal.apk",
+          "isRecommended": false
+        }
+      },
+      "notes": "- bc57ce0 fix(app): v0.12 audit fixes, including refreshed story art",
+      "archivePath": "archive/apks/anvay-v0.13-arm64-v8a.apk",
+      "githubReleaseUrl": "https://github.com/sunnynewbie/anvayverse/releases/tag/v0.13",
+      "githubDownloadUrl": "https://github.com/sunnynewbie/anvayverse/releases/download/v0.13/anvay-v0.13-arm64-v8a.apk",
+      "vercelProductionUrl": "https://bhajanscapper.vercel.app"
     }
   ]
 }

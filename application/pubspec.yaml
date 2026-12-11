@@ -2,7 +2,7 @@ name: bhaktivaani
 description: "ANVAY अन्वय — Illustrated Indian Story Worlds: Panchatantra, Jataka Tales, Vikram-Betaal & Hitopadesha in Gujarati, Hindi & English."
 publish_to: 'none'
 
-version: 0.12.0+12
+version: 0.13.0+13
 
 environment:
   sdk: ^3.12.2
